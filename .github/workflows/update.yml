@@ -13,8 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: CSV dosyalarini indir
-        run: bash fetch.sh
+      - name: Lig CSV, Avrupa kupalari ve ClubElo verisini indir
+        run: |
+          bash fetch.sh
+          python3 fetch_euro.py
       - name: Degisiklikleri kaydet
         run: |
           git config user.name "github-actions[bot]"
