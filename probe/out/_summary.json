@@ -1,0 +1,82 @@
+{
+ "range_nolimit": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261201-20270131",
+  "keys": [
+   "error"
+  ],
+  "events": 0
+ },
+ "range_limit200": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261201-20270131&limit=200",
+  "keys": [
+   "error"
+  ],
+  "events": 0
+ },
+ "range_uel_season": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20260601-20270630&limit=400",
+  "keys": [
+   "error"
+  ],
+  "events": 0
+ },
+ "_slugs": {
+  "day_20270120": [
+   [
+    "league-phase",
+    "2027-01-20"
+   ]
+  ],
+  "day_20270127": [
+   [
+    "league-phase",
+    "2027-01-27"
+   ]
+  ]
+ },
+ "day_20270120": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20270120",
+  "keys": [
+   "leagues",
+   "events",
+   "provider"
+  ],
+  "events": 9
+ },
+ "day_20270127": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20270127",
+  "keys": [
+   "leagues",
+   "events",
+   "provider"
+  ],
+  "events": 18
+ },
+ "qual_20260722": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20260722",
+  "keys": [
+   "leagues",
+   "events",
+   "provider"
+  ],
+  "events": 0
+ },
+ "qual_20260826": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20260826",
+  "keys": [
+   "leagues",
+   "events",
+   "provider"
+  ],
+  "events": 0
+ },
+ "uecl_qual_20260807": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20260807",
+  "keys": [
+   "leagues",
+   "events",
+   "provider"
+  ],
+  "events": 0
+ }
+}
