@@ -1,0 +1,208 @@
+Date,Time,HomeTeam,AwayTeam,Status
+04/12/2026,19:30,Bayern Munich,SC Paderborn 07,pre
+05/12/2026,14:30,1. FC Union Berlin,Hamburg SV,pre
+05/12/2026,14:30,Bayer Leverkusen,Borussia Mönchengladbach,pre
+05/12/2026,14:30,FC Augsburg,FC Cologne,pre
+05/12/2026,14:30,RB Leipzig,Mainz,pre
+05/12/2026,14:30,SC Freiburg,TSG Hoffenheim,pre
+05/12/2026,17:30,Eintracht Frankfurt,Werder Bremen,pre
+06/12/2026,14:30,Schalke 04,Borussia Dortmund,pre
+06/12/2026,16:30,SV Elversberg,VfB Stuttgart,pre
+11/12/2026,19:30,Hamburg SV,Schalke 04,pre
+12/12/2026,14:30,Borussia Dortmund,FC Augsburg,pre
+12/12/2026,14:30,FC Cologne,RB Leipzig,pre
+12/12/2026,14:30,SC Paderborn 07,SV Elversberg,pre
+12/12/2026,14:30,VfB Stuttgart,1. FC Union Berlin,pre
+12/12/2026,17:30,Borussia Mönchengladbach,Eintracht Frankfurt,pre
+13/12/2026,14:30,Mainz,SC Freiburg,pre
+13/12/2026,16:30,TSG Hoffenheim,Bayern Munich,pre
+13/12/2026,18:30,Werder Bremen,Bayer Leverkusen,pre
+18/12/2026,19:30,Bayern Munich,Werder Bremen,pre
+19/12/2026,14:30,Bayer Leverkusen,Eintracht Frankfurt,pre
+19/12/2026,14:30,FC Augsburg,SC Paderborn 07,pre
+19/12/2026,14:30,Mainz,FC Cologne,pre
+19/12/2026,14:30,SV Elversberg,Hamburg SV,pre
+19/12/2026,17:30,RB Leipzig,Borussia Dortmund,pre
+20/12/2026,14:30,SC Freiburg,VfB Stuttgart,pre
+20/12/2026,16:30,1. FC Union Berlin,TSG Hoffenheim,pre
+20/12/2026,18:30,Schalke 04,Borussia Mönchengladbach,pre
+08/01/2027,19:30,Borussia Dortmund,Mainz,pre
+09/01/2027,14:30,Eintracht Frankfurt,Schalke 04,pre
+09/01/2027,14:30,FC Cologne,SC Freiburg,pre
+09/01/2027,14:30,SC Paderborn 07,RB Leipzig,pre
+09/01/2027,14:30,TSG Hoffenheim,SV Elversberg,pre
+09/01/2027,14:30,VfB Stuttgart,FC Augsburg,pre
+09/01/2027,17:30,Borussia Mönchengladbach,Bayern Munich,pre
+10/01/2027,14:30,Werder Bremen,1. FC Union Berlin,pre
+10/01/2027,16:30,Hamburg SV,Bayer Leverkusen,pre
+12/01/2027,17:30,RB Leipzig,VfB Stuttgart,pre
+12/01/2027,19:30,FC Augsburg,Borussia Mönchengladbach,pre
+12/01/2027,19:30,FC Cologne,Borussia Dortmund,pre
+12/01/2027,19:30,Mainz,TSG Hoffenheim,pre
+13/01/2027,17:30,SV Elversberg,Eintracht Frankfurt,pre
+13/01/2027,19:30,1. FC Union Berlin,SC Paderborn 07,pre
+13/01/2027,19:30,Bayern Munich,Bayer Leverkusen,pre
+13/01/2027,19:30,SC Freiburg,Hamburg SV,pre
+14/01/2027,19:30,Schalke 04,Werder Bremen,pre
+15/01/2027,19:30,VfB Stuttgart,Mainz,pre
+16/01/2027,14:30,Borussia Dortmund,SC Freiburg,pre
+16/01/2027,14:30,Borussia Mönchengladbach,1. FC Union Berlin,pre
+16/01/2027,14:30,Hamburg SV,FC Augsburg,pre
+16/01/2027,14:30,SC Paderborn 07,FC Cologne,pre
+16/01/2027,14:30,TSG Hoffenheim,RB Leipzig,pre
+16/01/2027,17:30,Eintracht Frankfurt,Bayern Munich,pre
+17/01/2027,14:30,Werder Bremen,SV Elversberg,pre
+17/01/2027,16:30,Bayer Leverkusen,Schalke 04,pre
+22/01/2027,19:30,Werder Bremen,SC Freiburg,pre
+23/01/2027,14:30,Borussia Mönchengladbach,RB Leipzig,pre
+23/01/2027,14:30,SC Paderborn 07,Mainz,pre
+23/01/2027,14:30,Schalke 04,FC Augsburg,pre
+23/01/2027,14:30,VfB Stuttgart,Bayern Munich,pre
+23/01/2027,17:30,Hamburg SV,Borussia Dortmund,pre
+24/01/2027,14:30,Eintracht Frankfurt,1. FC Union Berlin,pre
+24/01/2027,16:30,Bayer Leverkusen,SV Elversberg,pre
+24/01/2027,18:30,TSG Hoffenheim,FC Cologne,pre
+30/01/2027,20:00,1. FC Union Berlin,Bayer Leverkusen,pre
+30/01/2027,20:00,Bayern Munich,Schalke 04,pre
+30/01/2027,20:00,Borussia Dortmund,TSG Hoffenheim,pre
+30/01/2027,20:00,FC Augsburg,Eintracht Frankfurt,pre
+30/01/2027,20:00,FC Cologne,VfB Stuttgart,pre
+30/01/2027,20:00,Mainz,Hamburg SV,pre
+30/01/2027,20:00,RB Leipzig,Werder Bremen,pre
+30/01/2027,20:00,SC Freiburg,SC Paderborn 07,pre
+30/01/2027,20:00,SV Elversberg,Borussia Mönchengladbach,pre
+06/02/2027,20:00,Bayer Leverkusen,FC Augsburg,pre
+06/02/2027,20:00,Bayern Munich,SV Elversberg,pre
+06/02/2027,20:00,Borussia Mönchengladbach,SC Freiburg,pre
+06/02/2027,20:00,Eintracht Frankfurt,Mainz,pre
+06/02/2027,20:00,Hamburg SV,RB Leipzig,pre
+06/02/2027,20:00,SC Paderborn 07,Borussia Dortmund,pre
+06/02/2027,20:00,Schalke 04,1. FC Union Berlin,pre
+06/02/2027,20:00,VfB Stuttgart,TSG Hoffenheim,pre
+06/02/2027,20:00,Werder Bremen,FC Cologne,pre
+13/02/2027,20:00,1. FC Union Berlin,Bayern Munich,pre
+13/02/2027,20:00,Borussia Dortmund,VfB Stuttgart,pre
+13/02/2027,20:00,FC Augsburg,Werder Bremen,pre
+13/02/2027,20:00,FC Cologne,Hamburg SV,pre
+13/02/2027,20:00,Mainz,Borussia Mönchengladbach,pre
+13/02/2027,20:00,RB Leipzig,Bayer Leverkusen,pre
+13/02/2027,20:00,SC Freiburg,Eintracht Frankfurt,pre
+13/02/2027,20:00,SV Elversberg,Schalke 04,pre
+13/02/2027,20:00,TSG Hoffenheim,SC Paderborn 07,pre
+20/02/2027,20:00,Bayer Leverkusen,Mainz,pre
+20/02/2027,20:00,Bayern Munich,FC Augsburg,pre
+20/02/2027,20:00,Borussia Mönchengladbach,FC Cologne,pre
+20/02/2027,20:00,Eintracht Frankfurt,RB Leipzig,pre
+20/02/2027,20:00,Hamburg SV,TSG Hoffenheim,pre
+20/02/2027,20:00,Schalke 04,SC Freiburg,pre
+20/02/2027,20:00,SV Elversberg,1. FC Union Berlin,pre
+20/02/2027,20:00,VfB Stuttgart,SC Paderborn 07,pre
+20/02/2027,20:00,Werder Bremen,Borussia Dortmund,pre
+27/02/2027,20:00,Borussia Dortmund,1. FC Union Berlin,pre
+27/02/2027,20:00,FC Augsburg,SV Elversberg,pre
+27/02/2027,20:00,FC Cologne,Eintracht Frankfurt,pre
+27/02/2027,20:00,Mainz,Schalke 04,pre
+27/02/2027,20:00,RB Leipzig,Bayern Munich,pre
+27/02/2027,20:00,SC Freiburg,Bayer Leverkusen,pre
+27/02/2027,20:00,SC Paderborn 07,Werder Bremen,pre
+27/02/2027,20:00,TSG Hoffenheim,Borussia Mönchengladbach,pre
+27/02/2027,20:00,VfB Stuttgart,Hamburg SV,pre
+03/03/2027,20:00,1. FC Union Berlin,FC Augsburg,pre
+03/03/2027,20:00,Bayer Leverkusen,TSG Hoffenheim,pre
+03/03/2027,20:00,Bayern Munich,SC Freiburg,pre
+03/03/2027,20:00,Borussia Mönchengladbach,VfB Stuttgart,pre
+03/03/2027,20:00,Eintracht Frankfurt,Borussia Dortmund,pre
+03/03/2027,20:00,Hamburg SV,SC Paderborn 07,pre
+03/03/2027,20:00,Schalke 04,FC Cologne,pre
+03/03/2027,20:00,SV Elversberg,RB Leipzig,pre
+03/03/2027,20:00,Werder Bremen,Mainz,pre
+06/03/2027,20:00,Borussia Dortmund,Bayern Munich,pre
+06/03/2027,20:00,FC Cologne,1. FC Union Berlin,pre
+06/03/2027,20:00,Hamburg SV,Eintracht Frankfurt,pre
+06/03/2027,20:00,Mainz,SV Elversberg,pre
+06/03/2027,20:00,RB Leipzig,Schalke 04,pre
+06/03/2027,20:00,SC Freiburg,FC Augsburg,pre
+06/03/2027,20:00,SC Paderborn 07,Borussia Mönchengladbach,pre
+06/03/2027,20:00,TSG Hoffenheim,Werder Bremen,pre
+06/03/2027,20:00,VfB Stuttgart,Bayer Leverkusen,pre
+13/03/2027,20:00,1. FC Union Berlin,SC Freiburg,pre
+13/03/2027,20:00,Bayer Leverkusen,FC Cologne,pre
+13/03/2027,20:00,Bayern Munich,Mainz,pre
+13/03/2027,20:00,Borussia Mönchengladbach,Hamburg SV,pre
+13/03/2027,20:00,Eintracht Frankfurt,SC Paderborn 07,pre
+13/03/2027,20:00,FC Augsburg,RB Leipzig,pre
+13/03/2027,20:00,Schalke 04,TSG Hoffenheim,pre
+13/03/2027,20:00,SV Elversberg,Borussia Dortmund,pre
+13/03/2027,20:00,Werder Bremen,VfB Stuttgart,pre
+20/03/2027,18:00,Borussia Dortmund,Borussia Mönchengladbach,pre
+20/03/2027,18:00,FC Cologne,Bayern Munich,pre
+20/03/2027,18:00,Hamburg SV,Werder Bremen,pre
+20/03/2027,18:00,Mainz,FC Augsburg,pre
+20/03/2027,18:00,RB Leipzig,1. FC Union Berlin,pre
+20/03/2027,18:00,SC Freiburg,SV Elversberg,pre
+20/03/2027,18:00,SC Paderborn 07,Bayer Leverkusen,pre
+20/03/2027,18:00,TSG Hoffenheim,Eintracht Frankfurt,pre
+20/03/2027,18:00,VfB Stuttgart,Schalke 04,pre
+03/04/2027,19:00,1. FC Union Berlin,Mainz,pre
+03/04/2027,19:00,Bayer Leverkusen,Borussia Dortmund,pre
+03/04/2027,19:00,Bayern Munich,Hamburg SV,pre
+03/04/2027,19:00,Borussia Mönchengladbach,Werder Bremen,pre
+03/04/2027,19:00,Eintracht Frankfurt,VfB Stuttgart,pre
+03/04/2027,19:00,FC Augsburg,TSG Hoffenheim,pre
+03/04/2027,19:00,RB Leipzig,SC Freiburg,pre
+03/04/2027,19:00,Schalke 04,SC Paderborn 07,pre
+03/04/2027,19:00,SV Elversberg,FC Cologne,pre
+10/04/2027,19:00,Borussia Dortmund,Schalke 04,pre
+10/04/2027,19:00,Borussia Mönchengladbach,Bayer Leverkusen,pre
+10/04/2027,19:00,FC Cologne,FC Augsburg,pre
+10/04/2027,19:00,Hamburg SV,1. FC Union Berlin,pre
+10/04/2027,19:00,Mainz,RB Leipzig,pre
+10/04/2027,19:00,SC Paderborn 07,Bayern Munich,pre
+10/04/2027,19:00,TSG Hoffenheim,SC Freiburg,pre
+10/04/2027,19:00,VfB Stuttgart,SV Elversberg,pre
+10/04/2027,19:00,Werder Bremen,Eintracht Frankfurt,pre
+17/04/2027,19:00,1. FC Union Berlin,VfB Stuttgart,pre
+17/04/2027,19:00,Bayer Leverkusen,Werder Bremen,pre
+17/04/2027,19:00,Bayern Munich,TSG Hoffenheim,pre
+17/04/2027,19:00,Eintracht Frankfurt,Borussia Mönchengladbach,pre
+17/04/2027,19:00,FC Augsburg,Borussia Dortmund,pre
+17/04/2027,19:00,RB Leipzig,FC Cologne,pre
+17/04/2027,19:00,SC Freiburg,Mainz,pre
+17/04/2027,19:00,Schalke 04,Hamburg SV,pre
+17/04/2027,19:00,SV Elversberg,SC Paderborn 07,pre
+24/04/2027,19:00,Borussia Dortmund,RB Leipzig,pre
+24/04/2027,19:00,Borussia Mönchengladbach,Schalke 04,pre
+24/04/2027,19:00,Eintracht Frankfurt,Bayer Leverkusen,pre
+24/04/2027,19:00,FC Cologne,Mainz,pre
+24/04/2027,19:00,Hamburg SV,SV Elversberg,pre
+24/04/2027,19:00,SC Paderborn 07,FC Augsburg,pre
+24/04/2027,19:00,TSG Hoffenheim,1. FC Union Berlin,pre
+24/04/2027,19:00,VfB Stuttgart,SC Freiburg,pre
+24/04/2027,19:00,Werder Bremen,Bayern Munich,pre
+08/05/2027,19:00,1. FC Union Berlin,Werder Bremen,pre
+08/05/2027,19:00,Bayer Leverkusen,Hamburg SV,pre
+08/05/2027,19:00,Bayern Munich,Borussia Mönchengladbach,pre
+08/05/2027,19:00,FC Augsburg,VfB Stuttgart,pre
+08/05/2027,19:00,Mainz,Borussia Dortmund,pre
+08/05/2027,19:00,RB Leipzig,SC Paderborn 07,pre
+08/05/2027,19:00,SC Freiburg,FC Cologne,pre
+08/05/2027,19:00,Schalke 04,Eintracht Frankfurt,pre
+08/05/2027,19:00,SV Elversberg,TSG Hoffenheim,pre
+15/05/2027,19:00,Bayer Leverkusen,Bayern Munich,pre
+15/05/2027,19:00,Borussia Dortmund,FC Cologne,pre
+15/05/2027,19:00,Borussia Mönchengladbach,FC Augsburg,pre
+15/05/2027,19:00,Eintracht Frankfurt,SV Elversberg,pre
+15/05/2027,19:00,Hamburg SV,SC Freiburg,pre
+15/05/2027,19:00,SC Paderborn 07,1. FC Union Berlin,pre
+15/05/2027,19:00,TSG Hoffenheim,Mainz,pre
+15/05/2027,19:00,VfB Stuttgart,RB Leipzig,pre
+15/05/2027,19:00,Werder Bremen,Schalke 04,pre
+22/05/2027,14:30,1. FC Union Berlin,Borussia Mönchengladbach,pre
+22/05/2027,14:30,Bayern Munich,Eintracht Frankfurt,pre
+22/05/2027,14:30,FC Augsburg,Hamburg SV,pre
+22/05/2027,14:30,FC Cologne,SC Paderborn 07,pre
+22/05/2027,14:30,Mainz,VfB Stuttgart,pre
+22/05/2027,14:30,RB Leipzig,TSG Hoffenheim,pre
+22/05/2027,14:30,SC Freiburg,Borussia Dortmund,pre
+22/05/2027,14:30,Schalke 04,Bayer Leverkusen,pre
+22/05/2027,14:30,SV Elversberg,Werder Bremen,pre
