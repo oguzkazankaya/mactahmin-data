@@ -1,6 +1,6 @@
 # mactahmin-data
 
-Maç Tahmin Android uygulaması için veri aynası. GitHub Actions günde iki kez
+Maç Tahmin Android uygulaması için veri aynası. GitHub Actions 3 saatte bir
 [football-data.co.uk](https://www.football-data.co.uk) adresindeki ücretsiz CSV dosyalarını
 (Süper Lig, Premier League, La Liga, Bundesliga, Serie A, Ligue 1 ve fikstür) `data/` klasörüne kopyalar.
 
@@ -25,3 +25,18 @@ Ek sütunlar:
 Lig aşamasının resmi puan tablosu `data/euro/<sezon>/<KOD>_table.csv` dosyasındadır
 (`Rank, Team, P, W, D, L, GF, GA, GD, Pts, Note`). Takım güç reytingleri
 [ClubElo](http://clubelo.com)'dan `data/elo/` klasörüne kopyalanır.
+
+## Sezon fikstürü
+
+`fetch_schedule.py` 6 ligin bütün sezon fikstürünü ESPN'den alır (football-data yalnızca birkaç gün sonrasını
+yayınlar): `data/schedule/<sezon>/<KOD>.csv` (`Date,Time,HomeTeam,AwayTeam,Status`, İngiltere saati, ESPN adları).
+
+## Doğrulama
+
+`verify.py` her güncellemede football-data verisini ESPN ile karşılaştırır:
+
+- skoru farklı çıkan maçlar düzeltilir, veri kaynağına henüz girmemiş sonuçlar eklenir,
+- ertelenen / saati değişen maçların tarih ve saati güncellenir,
+- lig puan silme cezaları resmi tablodan alınır (`data/standings/<sezon>/<KOD>.csv`).
+
+Düzeltmeler `data/corrections.csv` dosyasındadır; uygulama her açılışta indirip uygular. Özet: `data/verify.txt`.
