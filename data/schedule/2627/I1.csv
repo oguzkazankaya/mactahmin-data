@@ -1,251 +1,251 @@
-Date,Time,HomeTeam,AwayTeam,Status
-04/12/2026,19:45,Bologna,AS Roma,pre
-05/12/2026,14:00,Monza,Como,pre
-05/12/2026,17:00,Frosinone,Internazionale,pre
-05/12/2026,19:45,Napoli,Lecce,pre
-06/12/2026,11:30,Genoa,Torino,pre
-06/12/2026,14:00,Lazio,Atalanta,pre
-06/12/2026,17:00,Juventus,Udinese,pre
-06/12/2026,19:45,AC Milan,Parma,pre
-07/12/2026,17:30,Venezia,Sassuolo,pre
-07/12/2026,19:45,Fiorentina,Cagliari,pre
-11/12/2026,19:45,Udinese,Frosinone,pre
-12/12/2026,14:00,Cagliari,Venezia,pre
-12/12/2026,17:00,Lecce,Sassuolo,pre
-12/12/2026,19:45,Como,Bologna,pre
-13/12/2026,11:30,Lazio,AS Roma,pre
-13/12/2026,14:00,Internazionale,Torino,pre
-13/12/2026,17:00,Parma,Fiorentina,pre
-13/12/2026,19:45,Napoli,AC Milan,pre
-14/12/2026,17:30,Atalanta,Genoa,pre
-14/12/2026,19:45,Juventus,Monza,pre
-18/12/2026,17:30,Frosinone,Lazio,pre
-18/12/2026,19:45,Lecce,Internazionale,pre
-19/12/2026,14:00,Sassuolo,Parma,pre
-19/12/2026,17:00,AC Milan,Como,pre
-19/12/2026,19:45,AS Roma,Juventus,pre
-20/12/2026,11:30,Fiorentina,Bologna,pre
-20/12/2026,14:00,Torino,Cagliari,pre
-20/12/2026,14:00,Venezia,Monza,pre
-20/12/2026,17:00,Genoa,Udinese,pre
-20/12/2026,19:45,Atalanta,Napoli,pre
-02/01/2027,11:30,Cagliari,Genoa,pre
-02/01/2027,14:00,Fiorentina,Lazio,pre
-02/01/2027,14:00,Torino,Venezia,pre
-02/01/2027,17:00,AS Roma,Frosinone,pre
-02/01/2027,19:45,Monza,AC Milan,pre
-03/01/2027,11:30,Internazionale,Sassuolo,pre
-03/01/2027,14:00,Como,Lecce,pre
-03/01/2027,14:00,Udinese,Atalanta,pre
-03/01/2027,17:00,Parma,Napoli,pre
-03/01/2027,19:45,Bologna,Juventus,pre
-05/01/2027,17:30,Genoa,Monza,pre
-05/01/2027,17:30,Venezia,AS Roma,pre
-05/01/2027,19:45,AC Milan,Fiorentina,pre
-06/01/2027,11:30,Juventus,Torino,pre
-06/01/2027,14:00,Frosinone,Bologna,pre
-06/01/2027,14:00,Lecce,Parma,pre
-06/01/2027,17:00,Atalanta,Como,pre
-06/01/2027,19:45,Lazio,Internazionale,pre
-07/01/2027,17:30,Sassuolo,Udinese,pre
-07/01/2027,19:45,Napoli,Cagliari,pre
-09/01/2027,14:00,Monza,Frosinone,pre
-09/01/2027,17:00,AS Roma,AC Milan,pre
-09/01/2027,19:45,Bologna,Genoa,pre
-10/01/2027,11:30,Como,Lazio,pre
-10/01/2027,14:00,Fiorentina,Lecce,pre
-10/01/2027,14:00,Parma,Venezia,pre
-10/01/2027,17:00,Torino,Atalanta,pre
-10/01/2027,19:45,Internazionale,Juventus,pre
-11/01/2027,17:30,Cagliari,Sassuolo,pre
-11/01/2027,19:45,Udinese,Napoli,pre
-17/01/2027,20:00,AC Milan,Torino,pre
-17/01/2027,20:00,Atalanta,AS Roma,pre
-17/01/2027,20:00,Cagliari,Como,pre
-17/01/2027,20:00,Juventus,Genoa,pre
-17/01/2027,20:00,Lazio,Bologna,pre
-17/01/2027,20:00,Lecce,Udinese,pre
-17/01/2027,20:00,Napoli,Fiorentina,pre
-17/01/2027,20:00,Parma,Internazionale,pre
-17/01/2027,20:00,Sassuolo,Monza,pre
-17/01/2027,20:00,Venezia,Frosinone,pre
-24/01/2027,20:00,AS Roma,Udinese,pre
-24/01/2027,20:00,Bologna,Atalanta,pre
-24/01/2027,20:00,Como,Napoli,pre
-24/01/2027,20:00,Fiorentina,Sassuolo,pre
-24/01/2027,20:00,Frosinone,AC Milan,pre
-24/01/2027,20:00,Genoa,Parma,pre
-24/01/2027,20:00,Internazionale,Venezia,pre
-24/01/2027,20:00,Juventus,Cagliari,pre
-24/01/2027,20:00,Lecce,Torino,pre
-24/01/2027,20:00,Monza,Lazio,pre
-31/01/2027,20:00,AC Milan,Juventus,pre
-31/01/2027,20:00,Atalanta,Fiorentina,pre
-31/01/2027,20:00,Cagliari,Parma,pre
-31/01/2027,20:00,Genoa,Lecce,pre
-31/01/2027,20:00,Lazio,Venezia,pre
-31/01/2027,20:00,Monza,AS Roma,pre
-31/01/2027,20:00,Napoli,Internazionale,pre
-31/01/2027,20:00,Sassuolo,Como,pre
-31/01/2027,20:00,Torino,Frosinone,pre
-31/01/2027,20:00,Udinese,Bologna,pre
-07/02/2027,20:00,AS Roma,Torino,pre
-07/02/2027,20:00,Atalanta,Lazio,pre
-07/02/2027,20:00,Bologna,AC Milan,pre
-07/02/2027,20:00,Como,Monza,pre
-07/02/2027,20:00,Fiorentina,Udinese,pre
-07/02/2027,20:00,Internazionale,Cagliari,pre
-07/02/2027,20:00,Juventus,Sassuolo,pre
-07/02/2027,20:00,Lecce,Napoli,pre
-07/02/2027,20:00,Parma,Frosinone,pre
-07/02/2027,20:00,Venezia,Genoa,pre
-14/02/2027,20:00,AS Roma,Parma,pre
-14/02/2027,20:00,Bologna,Como,pre
-14/02/2027,20:00,Cagliari,Lazio,pre
-14/02/2027,20:00,Frosinone,Fiorentina,pre
-14/02/2027,20:00,Genoa,Atalanta,pre
-14/02/2027,20:00,Internazionale,AC Milan,pre
-14/02/2027,20:00,Monza,Lecce,pre
-14/02/2027,20:00,Napoli,Juventus,pre
-14/02/2027,20:00,Torino,Sassuolo,pre
-14/02/2027,20:00,Udinese,Venezia,pre
-21/02/2027,20:00,AC Milan,Genoa,pre
-21/02/2027,20:00,Atalanta,Monza,pre
-21/02/2027,20:00,Como,Torino,pre
-21/02/2027,20:00,Fiorentina,Internazionale,pre
-21/02/2027,20:00,Juventus,Bologna,pre
-21/02/2027,20:00,Lazio,Napoli,pre
-21/02/2027,20:00,Lecce,Frosinone,pre
-21/02/2027,20:00,Sassuolo,AS Roma,pre
-21/02/2027,20:00,Udinese,Parma,pre
-21/02/2027,20:00,Venezia,Cagliari,pre
-28/02/2027,20:00,AS Roma,Venezia,pre
-28/02/2027,20:00,Bologna,Lecce,pre
-28/02/2027,20:00,Cagliari,Udinese,pre
-28/02/2027,20:00,Como,AC Milan,pre
-28/02/2027,20:00,Frosinone,Napoli,pre
-28/02/2027,20:00,Genoa,Lazio,pre
-28/02/2027,20:00,Internazionale,Atalanta,pre
-28/02/2027,20:00,Monza,Juventus,pre
-28/02/2027,20:00,Parma,Sassuolo,pre
-28/02/2027,20:00,Torino,Fiorentina,pre
-07/03/2027,20:00,AC Milan,Cagliari,pre
-07/03/2027,20:00,Atalanta,Torino,pre
-07/03/2027,20:00,Fiorentina,Venezia,pre
-07/03/2027,20:00,Juventus,AS Roma,pre
-07/03/2027,20:00,Lazio,Frosinone,pre
-07/03/2027,20:00,Lecce,Como,pre
-07/03/2027,20:00,Monza,Genoa,pre
-07/03/2027,20:00,Napoli,Parma,pre
-07/03/2027,20:00,Sassuolo,Bologna,pre
-07/03/2027,20:00,Udinese,Internazionale,pre
-14/03/2027,18:00,AC Milan,Sassuolo,pre
-14/03/2027,18:00,Bologna,Napoli,pre
-14/03/2027,18:00,Cagliari,Fiorentina,pre
-14/03/2027,18:00,Como,Udinese,pre
-14/03/2027,18:00,Frosinone,Monza,pre
-14/03/2027,18:00,Genoa,AS Roma,pre
-14/03/2027,18:00,Lazio,Juventus,pre
-14/03/2027,18:00,Parma,Lecce,pre
-14/03/2027,18:00,Torino,Internazionale,pre
-14/03/2027,18:00,Venezia,Atalanta,pre
-21/03/2027,18:00,AS Roma,Lecce,pre
-21/03/2027,18:00,Atalanta,AC Milan,pre
-21/03/2027,18:00,Fiorentina,Genoa,pre
-21/03/2027,18:00,Internazionale,Frosinone,pre
-21/03/2027,18:00,Juventus,Como,pre
-21/03/2027,18:00,Monza,Bologna,pre
-21/03/2027,18:00,Napoli,Venezia,pre
-21/03/2027,18:00,Parma,Lazio,pre
-21/03/2027,18:00,Sassuolo,Cagliari,pre
-21/03/2027,18:00,Udinese,Torino,pre
-04/04/2027,19:00,AC Milan,Monza,pre
-04/04/2027,19:00,AS Roma,Bologna,pre
-04/04/2027,19:00,Cagliari,Napoli,pre
-04/04/2027,19:00,Como,Fiorentina,pre
-04/04/2027,19:00,Frosinone,Udinese,pre
-04/04/2027,19:00,Genoa,Internazionale,pre
-04/04/2027,19:00,Lecce,Lazio,pre
-04/04/2027,19:00,Sassuolo,Atalanta,pre
-04/04/2027,19:00,Torino,Juventus,pre
-04/04/2027,19:00,Venezia,Parma,pre
-11/04/2027,19:00,Bologna,Venezia,pre
-11/04/2027,19:00,Cagliari,Atalanta,pre
-11/04/2027,19:00,Fiorentina,AC Milan,pre
-11/04/2027,19:00,Frosinone,Genoa,pre
-11/04/2027,19:00,Internazionale,AS Roma,pre
-11/04/2027,19:00,Juventus,Lecce,pre
-11/04/2027,19:00,Lazio,Torino,pre
-11/04/2027,19:00,Napoli,Sassuolo,pre
-11/04/2027,19:00,Parma,Como,pre
-11/04/2027,19:00,Udinese,Monza,pre
-18/04/2027,19:00,AC Milan,Napoli,pre
-18/04/2027,19:00,AS Roma,Lazio,pre
-18/04/2027,19:00,Atalanta,Udinese,pre
-18/04/2027,19:00,Bologna,Cagliari,pre
-18/04/2027,19:00,Como,Frosinone,pre
-18/04/2027,19:00,Fiorentina,Parma,pre
-18/04/2027,19:00,Monza,Internazionale,pre
-18/04/2027,19:00,Sassuolo,Lecce,pre
-18/04/2027,19:00,Torino,Genoa,pre
-18/04/2027,19:00,Venezia,Juventus,pre
-25/04/2027,19:00,Cagliari,Monza,pre
-25/04/2027,19:00,Frosinone,AS Roma,pre
-25/04/2027,19:00,Genoa,Sassuolo,pre
-25/04/2027,19:00,Internazionale,Bologna,pre
-25/04/2027,19:00,Juventus,Fiorentina,pre
-25/04/2027,19:00,Lazio,Como,pre
-25/04/2027,19:00,Lecce,AC Milan,pre
-25/04/2027,19:00,Napoli,Udinese,pre
-25/04/2027,19:00,Parma,Atalanta,pre
-25/04/2027,19:00,Venezia,Torino,pre
-02/05/2027,19:00,AC Milan,Lazio,pre
-02/05/2027,19:00,AS Roma,Napoli,pre
-02/05/2027,19:00,Atalanta,Juventus,pre
-02/05/2027,19:00,Bologna,Fiorentina,pre
-02/05/2027,19:00,Como,Internazionale,pre
-02/05/2027,19:00,Lecce,Cagliari,pre
-02/05/2027,19:00,Monza,Venezia,pre
-02/05/2027,19:00,Sassuolo,Frosinone,pre
-02/05/2027,19:00,Torino,Parma,pre
-02/05/2027,19:00,Udinese,Genoa,pre
-09/05/2027,19:00,Fiorentina,AS Roma,pre
-09/05/2027,19:00,Frosinone,Atalanta,pre
-09/05/2027,19:00,Genoa,Cagliari,pre
-09/05/2027,19:00,Internazionale,Lecce,pre
-09/05/2027,19:00,Lazio,Sassuolo,pre
-09/05/2027,19:00,Napoli,Monza,pre
-09/05/2027,19:00,Parma,AC Milan,pre
-09/05/2027,19:00,Torino,Bologna,pre
-09/05/2027,19:00,Udinese,Juventus,pre
-09/05/2027,19:00,Venezia,Como,pre
-16/05/2027,19:00,AC Milan,AS Roma,pre
-16/05/2027,19:00,Bologna,Frosinone,pre
-16/05/2027,19:00,Cagliari,Torino,pre
-16/05/2027,19:00,Como,Atalanta,pre
-16/05/2027,19:00,Juventus,Internazionale,pre
-16/05/2027,19:00,Lazio,Udinese,pre
-16/05/2027,19:00,Lecce,Fiorentina,pre
-16/05/2027,19:00,Monza,Parma,pre
-16/05/2027,19:00,Napoli,Genoa,pre
-16/05/2027,19:00,Sassuolo,Venezia,pre
-23/05/2027,19:00,AS Roma,Como,pre
-23/05/2027,19:00,Atalanta,Lecce,pre
-23/05/2027,19:00,Fiorentina,Monza,pre
-23/05/2027,19:00,Frosinone,Cagliari,pre
-23/05/2027,19:00,Genoa,Bologna,pre
-23/05/2027,19:00,Internazionale,Lazio,pre
-23/05/2027,19:00,Parma,Juventus,pre
-23/05/2027,19:00,Torino,Napoli,pre
-23/05/2027,19:00,Udinese,Sassuolo,pre
-23/05/2027,19:00,Venezia,AC Milan,pre
-30/05/2027,19:00,AC Milan,Udinese,pre
-30/05/2027,19:00,Bologna,Parma,pre
-30/05/2027,19:00,Cagliari,AS Roma,pre
-30/05/2027,19:00,Como,Genoa,pre
-30/05/2027,19:00,Juventus,Frosinone,pre
-30/05/2027,19:00,Lazio,Fiorentina,pre
-30/05/2027,19:00,Lecce,Venezia,pre
-30/05/2027,19:00,Monza,Torino,pre
-30/05/2027,19:00,Napoli,Atalanta,pre
-30/05/2027,19:00,Sassuolo,Internazionale,pre
+Date,Time,HomeTeam,AwayTeam,Status,TimeValid
+04/12/2026,19:45,Bologna,AS Roma,pre,1
+05/12/2026,14:00,Monza,Como,pre,1
+05/12/2026,17:00,Frosinone,Internazionale,pre,1
+05/12/2026,19:45,Napoli,Lecce,pre,1
+06/12/2026,11:30,Genoa,Torino,pre,1
+06/12/2026,14:00,Lazio,Atalanta,pre,1
+06/12/2026,17:00,Juventus,Udinese,pre,1
+06/12/2026,19:45,AC Milan,Parma,pre,1
+07/12/2026,17:30,Venezia,Sassuolo,pre,1
+07/12/2026,19:45,Fiorentina,Cagliari,pre,1
+11/12/2026,19:45,Udinese,Frosinone,pre,1
+12/12/2026,14:00,Cagliari,Venezia,pre,1
+12/12/2026,17:00,Lecce,Sassuolo,pre,1
+12/12/2026,19:45,Como,Bologna,pre,1
+13/12/2026,11:30,Lazio,AS Roma,pre,1
+13/12/2026,14:00,Internazionale,Torino,pre,1
+13/12/2026,17:00,Parma,Fiorentina,pre,1
+13/12/2026,19:45,Napoli,AC Milan,pre,1
+14/12/2026,17:30,Atalanta,Genoa,pre,1
+14/12/2026,19:45,Juventus,Monza,pre,1
+18/12/2026,17:30,Frosinone,Lazio,pre,1
+18/12/2026,19:45,Lecce,Internazionale,pre,1
+19/12/2026,14:00,Sassuolo,Parma,pre,1
+19/12/2026,17:00,AC Milan,Como,pre,1
+19/12/2026,19:45,AS Roma,Juventus,pre,1
+20/12/2026,11:30,Fiorentina,Bologna,pre,1
+20/12/2026,14:00,Torino,Cagliari,pre,1
+20/12/2026,14:00,Venezia,Monza,pre,1
+20/12/2026,17:00,Genoa,Udinese,pre,1
+20/12/2026,19:45,Atalanta,Napoli,pre,1
+02/01/2027,11:30,Cagliari,Genoa,pre,1
+02/01/2027,14:00,Fiorentina,Lazio,pre,1
+02/01/2027,14:00,Torino,Venezia,pre,1
+02/01/2027,17:00,AS Roma,Frosinone,pre,1
+02/01/2027,19:45,Monza,AC Milan,pre,1
+03/01/2027,11:30,Internazionale,Sassuolo,pre,1
+03/01/2027,14:00,Como,Lecce,pre,1
+03/01/2027,14:00,Udinese,Atalanta,pre,1
+03/01/2027,17:00,Parma,Napoli,pre,1
+03/01/2027,19:45,Bologna,Juventus,pre,1
+05/01/2027,17:30,Genoa,Monza,pre,1
+05/01/2027,17:30,Venezia,AS Roma,pre,1
+05/01/2027,19:45,AC Milan,Fiorentina,pre,1
+06/01/2027,11:30,Juventus,Torino,pre,1
+06/01/2027,14:00,Frosinone,Bologna,pre,1
+06/01/2027,14:00,Lecce,Parma,pre,1
+06/01/2027,17:00,Atalanta,Como,pre,1
+06/01/2027,19:45,Lazio,Internazionale,pre,1
+07/01/2027,17:30,Sassuolo,Udinese,pre,1
+07/01/2027,19:45,Napoli,Cagliari,pre,1
+09/01/2027,14:00,Monza,Frosinone,pre,1
+09/01/2027,17:00,AS Roma,AC Milan,pre,1
+09/01/2027,19:45,Bologna,Genoa,pre,1
+10/01/2027,11:30,Como,Lazio,pre,1
+10/01/2027,14:00,Fiorentina,Lecce,pre,1
+10/01/2027,14:00,Parma,Venezia,pre,1
+10/01/2027,17:00,Torino,Atalanta,pre,1
+10/01/2027,19:45,Internazionale,Juventus,pre,1
+11/01/2027,17:30,Cagliari,Sassuolo,pre,1
+11/01/2027,19:45,Udinese,Napoli,pre,1
+17/01/2027,20:00,AC Milan,Torino,pre,0
+17/01/2027,20:00,Atalanta,AS Roma,pre,0
+17/01/2027,20:00,Cagliari,Como,pre,0
+17/01/2027,20:00,Juventus,Genoa,pre,0
+17/01/2027,20:00,Lazio,Bologna,pre,0
+17/01/2027,20:00,Lecce,Udinese,pre,0
+17/01/2027,20:00,Napoli,Fiorentina,pre,0
+17/01/2027,20:00,Parma,Internazionale,pre,0
+17/01/2027,20:00,Sassuolo,Monza,pre,0
+17/01/2027,20:00,Venezia,Frosinone,pre,0
+24/01/2027,20:00,AS Roma,Udinese,pre,0
+24/01/2027,20:00,Bologna,Atalanta,pre,0
+24/01/2027,20:00,Como,Napoli,pre,0
+24/01/2027,20:00,Fiorentina,Sassuolo,pre,0
+24/01/2027,20:00,Frosinone,AC Milan,pre,0
+24/01/2027,20:00,Genoa,Parma,pre,0
+24/01/2027,20:00,Internazionale,Venezia,pre,0
+24/01/2027,20:00,Juventus,Cagliari,pre,0
+24/01/2027,20:00,Lecce,Torino,pre,0
+24/01/2027,20:00,Monza,Lazio,pre,0
+31/01/2027,20:00,AC Milan,Juventus,pre,0
+31/01/2027,20:00,Atalanta,Fiorentina,pre,0
+31/01/2027,20:00,Cagliari,Parma,pre,0
+31/01/2027,20:00,Genoa,Lecce,pre,0
+31/01/2027,20:00,Lazio,Venezia,pre,0
+31/01/2027,20:00,Monza,AS Roma,pre,0
+31/01/2027,20:00,Napoli,Internazionale,pre,0
+31/01/2027,20:00,Sassuolo,Como,pre,0
+31/01/2027,20:00,Torino,Frosinone,pre,0
+31/01/2027,20:00,Udinese,Bologna,pre,0
+07/02/2027,20:00,AS Roma,Torino,pre,0
+07/02/2027,20:00,Atalanta,Lazio,pre,0
+07/02/2027,20:00,Bologna,AC Milan,pre,0
+07/02/2027,20:00,Como,Monza,pre,0
+07/02/2027,20:00,Fiorentina,Udinese,pre,0
+07/02/2027,20:00,Internazionale,Cagliari,pre,0
+07/02/2027,20:00,Juventus,Sassuolo,pre,0
+07/02/2027,20:00,Lecce,Napoli,pre,0
+07/02/2027,20:00,Parma,Frosinone,pre,0
+07/02/2027,20:00,Venezia,Genoa,pre,0
+14/02/2027,20:00,AS Roma,Parma,pre,0
+14/02/2027,20:00,Bologna,Como,pre,0
+14/02/2027,20:00,Cagliari,Lazio,pre,0
+14/02/2027,20:00,Frosinone,Fiorentina,pre,0
+14/02/2027,20:00,Genoa,Atalanta,pre,0
+14/02/2027,20:00,Internazionale,AC Milan,pre,0
+14/02/2027,20:00,Monza,Lecce,pre,0
+14/02/2027,20:00,Napoli,Juventus,pre,0
+14/02/2027,20:00,Torino,Sassuolo,pre,0
+14/02/2027,20:00,Udinese,Venezia,pre,0
+21/02/2027,20:00,AC Milan,Genoa,pre,0
+21/02/2027,20:00,Atalanta,Monza,pre,0
+21/02/2027,20:00,Como,Torino,pre,0
+21/02/2027,20:00,Fiorentina,Internazionale,pre,0
+21/02/2027,20:00,Juventus,Bologna,pre,0
+21/02/2027,20:00,Lazio,Napoli,pre,0
+21/02/2027,20:00,Lecce,Frosinone,pre,0
+21/02/2027,20:00,Sassuolo,AS Roma,pre,0
+21/02/2027,20:00,Udinese,Parma,pre,0
+21/02/2027,20:00,Venezia,Cagliari,pre,0
+28/02/2027,20:00,AS Roma,Venezia,pre,0
+28/02/2027,20:00,Bologna,Lecce,pre,0
+28/02/2027,20:00,Cagliari,Udinese,pre,0
+28/02/2027,20:00,Como,AC Milan,pre,0
+28/02/2027,20:00,Frosinone,Napoli,pre,0
+28/02/2027,20:00,Genoa,Lazio,pre,0
+28/02/2027,20:00,Internazionale,Atalanta,pre,0
+28/02/2027,20:00,Monza,Juventus,pre,0
+28/02/2027,20:00,Parma,Sassuolo,pre,0
+28/02/2027,20:00,Torino,Fiorentina,pre,0
+07/03/2027,20:00,AC Milan,Cagliari,pre,0
+07/03/2027,20:00,Atalanta,Torino,pre,0
+07/03/2027,20:00,Fiorentina,Venezia,pre,0
+07/03/2027,20:00,Juventus,AS Roma,pre,0
+07/03/2027,20:00,Lazio,Frosinone,pre,0
+07/03/2027,20:00,Lecce,Como,pre,0
+07/03/2027,20:00,Monza,Genoa,pre,0
+07/03/2027,20:00,Napoli,Parma,pre,0
+07/03/2027,20:00,Sassuolo,Bologna,pre,0
+07/03/2027,20:00,Udinese,Internazionale,pre,0
+14/03/2027,18:00,AC Milan,Sassuolo,pre,0
+14/03/2027,18:00,Bologna,Napoli,pre,0
+14/03/2027,18:00,Cagliari,Fiorentina,pre,0
+14/03/2027,18:00,Como,Udinese,pre,0
+14/03/2027,18:00,Frosinone,Monza,pre,0
+14/03/2027,18:00,Genoa,AS Roma,pre,0
+14/03/2027,18:00,Lazio,Juventus,pre,0
+14/03/2027,18:00,Parma,Lecce,pre,0
+14/03/2027,18:00,Torino,Internazionale,pre,0
+14/03/2027,18:00,Venezia,Atalanta,pre,0
+21/03/2027,18:00,AS Roma,Lecce,pre,0
+21/03/2027,18:00,Atalanta,AC Milan,pre,0
+21/03/2027,18:00,Fiorentina,Genoa,pre,0
+21/03/2027,18:00,Internazionale,Frosinone,pre,0
+21/03/2027,18:00,Juventus,Como,pre,0
+21/03/2027,18:00,Monza,Bologna,pre,0
+21/03/2027,18:00,Napoli,Venezia,pre,0
+21/03/2027,18:00,Parma,Lazio,pre,0
+21/03/2027,18:00,Sassuolo,Cagliari,pre,0
+21/03/2027,18:00,Udinese,Torino,pre,0
+04/04/2027,19:00,AC Milan,Monza,pre,0
+04/04/2027,19:00,AS Roma,Bologna,pre,0
+04/04/2027,19:00,Cagliari,Napoli,pre,0
+04/04/2027,19:00,Como,Fiorentina,pre,0
+04/04/2027,19:00,Frosinone,Udinese,pre,0
+04/04/2027,19:00,Genoa,Internazionale,pre,0
+04/04/2027,19:00,Lecce,Lazio,pre,0
+04/04/2027,19:00,Sassuolo,Atalanta,pre,0
+04/04/2027,19:00,Torino,Juventus,pre,0
+04/04/2027,19:00,Venezia,Parma,pre,0
+11/04/2027,19:00,Bologna,Venezia,pre,0
+11/04/2027,19:00,Cagliari,Atalanta,pre,0
+11/04/2027,19:00,Fiorentina,AC Milan,pre,0
+11/04/2027,19:00,Frosinone,Genoa,pre,0
+11/04/2027,19:00,Internazionale,AS Roma,pre,0
+11/04/2027,19:00,Juventus,Lecce,pre,0
+11/04/2027,19:00,Lazio,Torino,pre,0
+11/04/2027,19:00,Napoli,Sassuolo,pre,0
+11/04/2027,19:00,Parma,Como,pre,0
+11/04/2027,19:00,Udinese,Monza,pre,0
+18/04/2027,19:00,AC Milan,Napoli,pre,0
+18/04/2027,19:00,AS Roma,Lazio,pre,0
+18/04/2027,19:00,Atalanta,Udinese,pre,0
+18/04/2027,19:00,Bologna,Cagliari,pre,0
+18/04/2027,19:00,Como,Frosinone,pre,0
+18/04/2027,19:00,Fiorentina,Parma,pre,0
+18/04/2027,19:00,Monza,Internazionale,pre,0
+18/04/2027,19:00,Sassuolo,Lecce,pre,0
+18/04/2027,19:00,Torino,Genoa,pre,0
+18/04/2027,19:00,Venezia,Juventus,pre,0
+25/04/2027,19:00,Cagliari,Monza,pre,0
+25/04/2027,19:00,Frosinone,AS Roma,pre,0
+25/04/2027,19:00,Genoa,Sassuolo,pre,0
+25/04/2027,19:00,Internazionale,Bologna,pre,0
+25/04/2027,19:00,Juventus,Fiorentina,pre,0
+25/04/2027,19:00,Lazio,Como,pre,0
+25/04/2027,19:00,Lecce,AC Milan,pre,0
+25/04/2027,19:00,Napoli,Udinese,pre,0
+25/04/2027,19:00,Parma,Atalanta,pre,0
+25/04/2027,19:00,Venezia,Torino,pre,0
+02/05/2027,19:00,AC Milan,Lazio,pre,0
+02/05/2027,19:00,AS Roma,Napoli,pre,0
+02/05/2027,19:00,Atalanta,Juventus,pre,0
+02/05/2027,19:00,Bologna,Fiorentina,pre,0
+02/05/2027,19:00,Como,Internazionale,pre,0
+02/05/2027,19:00,Lecce,Cagliari,pre,0
+02/05/2027,19:00,Monza,Venezia,pre,0
+02/05/2027,19:00,Sassuolo,Frosinone,pre,0
+02/05/2027,19:00,Torino,Parma,pre,0
+02/05/2027,19:00,Udinese,Genoa,pre,0
+09/05/2027,19:00,Fiorentina,AS Roma,pre,0
+09/05/2027,19:00,Frosinone,Atalanta,pre,0
+09/05/2027,19:00,Genoa,Cagliari,pre,0
+09/05/2027,19:00,Internazionale,Lecce,pre,0
+09/05/2027,19:00,Lazio,Sassuolo,pre,0
+09/05/2027,19:00,Napoli,Monza,pre,0
+09/05/2027,19:00,Parma,AC Milan,pre,0
+09/05/2027,19:00,Torino,Bologna,pre,0
+09/05/2027,19:00,Udinese,Juventus,pre,0
+09/05/2027,19:00,Venezia,Como,pre,0
+16/05/2027,19:00,AC Milan,AS Roma,pre,0
+16/05/2027,19:00,Bologna,Frosinone,pre,0
+16/05/2027,19:00,Cagliari,Torino,pre,0
+16/05/2027,19:00,Como,Atalanta,pre,0
+16/05/2027,19:00,Juventus,Internazionale,pre,0
+16/05/2027,19:00,Lazio,Udinese,pre,0
+16/05/2027,19:00,Lecce,Fiorentina,pre,0
+16/05/2027,19:00,Monza,Parma,pre,0
+16/05/2027,19:00,Napoli,Genoa,pre,0
+16/05/2027,19:00,Sassuolo,Venezia,pre,0
+23/05/2027,19:00,AS Roma,Como,pre,0
+23/05/2027,19:00,Atalanta,Lecce,pre,0
+23/05/2027,19:00,Fiorentina,Monza,pre,0
+23/05/2027,19:00,Frosinone,Cagliari,pre,0
+23/05/2027,19:00,Genoa,Bologna,pre,0
+23/05/2027,19:00,Internazionale,Lazio,pre,0
+23/05/2027,19:00,Parma,Juventus,pre,0
+23/05/2027,19:00,Torino,Napoli,pre,0
+23/05/2027,19:00,Udinese,Sassuolo,pre,0
+23/05/2027,19:00,Venezia,AC Milan,pre,0
+30/05/2027,19:00,AC Milan,Udinese,pre,0
+30/05/2027,19:00,Bologna,Parma,pre,0
+30/05/2027,19:00,Cagliari,AS Roma,pre,0
+30/05/2027,19:00,Como,Genoa,pre,0
+30/05/2027,19:00,Juventus,Frosinone,pre,0
+30/05/2027,19:00,Lazio,Fiorentina,pre,0
+30/05/2027,19:00,Lecce,Venezia,pre,0
+30/05/2027,19:00,Monza,Torino,pre,0
+30/05/2027,19:00,Napoli,Atalanta,pre,0
+30/05/2027,19:00,Sassuolo,Internazionale,pre,0
