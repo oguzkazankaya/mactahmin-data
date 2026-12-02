@@ -4,7 +4,10 @@ Avrupa kupaları (Şampiyonlar Ligi, Avrupa Ligi, Konferans Ligi) verisini ESPN'
 takım güç reytinglerini ClubElo'dan indirip uygulamanın okuduğu CSV biçimine çevirir.
 
 Çıktı:
-  data/euro/<sezon>/<KOD>.csv   (KOD: UCL, UEL, UECL)
+  data/euro/<sezon>/<KOD>.csv   (KOD: UCL, UEL, UECL) maçlar; Stage = tur (league-phase,
+                                knockout-round-playoffs, round-of-16, quarterfinals, semifinals, final),
+                                Leg = 1/2. ayak, AggHome/AggAway = toplam skor, Advance = tur atlayan (H/A)
+  data/euro/<sezon>/<KOD>_table.csv  lig aşaması resmi puan tablosu
   data/elo/ratings.csv          ClubElo günlük reytingleri
   data/elo/fixtures.csv         ClubElo fikstür olasılıkları
   data/euro/unmatched.txt       ClubElo'da eşleşmeyen takım adları (kontrol için)
@@ -30,7 +33,11 @@ LONDON = ZoneInfo("Europe/London")
 ROOT = "data"
 FIELDS = ["Id", "Div", "Date", "Time", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "HTHG", "HTAG",
           "HS", "AS", "HST", "AST", "HC", "AC", "HY", "AY", "HR", "AR", "Status",
-          "HomeElo", "AwayElo", "PH", "PD", "PA", "POver25"]
+          "HomeElo", "AwayElo", "PH", "PD", "PA", "POver25",
+          "Stage", "Leg", "AggHome", "AggAway", "Advance", "Note", "Neutral"]
+TABLE_FIELDS = ["Rank", "Team", "P", "W", "D", "L", "GF", "GA", "GD", "Pts", "Note"]
+# Gelecekteki maçlar için kaç gün ileri bakılır (lig aşamasının kalan haftaları dahil)
+AHEAD_DAYS = 120
 
 
 def get(url, tries=3):
@@ -66,12 +73,30 @@ def parse_event(ev, div):
     loc = utc.astimezone(LONDON)
     state = ev.get("status", {}).get("type", {}).get("state", "pre")
     row = {k: "" for k in FIELDS}
+    stage = (ev.get("season") or {}).get("slug", "")
     row.update({
         "Id": ev["id"], "Div": div,
         "Date": loc.strftime("%d/%m/%Y"), "Time": loc.strftime("%H:%M"),
         "HomeTeam": h["team"].get("displayName", ""), "AwayTeam": a["team"].get("displayName", ""),
         "Status": state,
+        "Stage": stage,
+        "Leg": (comp.get("leg") or {}).get("value", ""),
+        "Note": " | ".join(n.get("headline") or n.get("text") or "" for n in comp.get("notes", []) if n),
+        "Neutral": 1 if (comp.get("neutralSite") or stage == "final") else 0,
     })
+    series = comp.get("series") or {}
+    agg = {c.get("id"): c for c in series.get("competitors", [])}
+    if hid in agg and aid in agg:
+        ah, aa = agg[hid].get("aggregateScore"), agg[aid].get("aggregateScore")
+        if ah is not None and aa is not None:
+            row["AggHome"], row["AggAway"] = int(ah), int(aa)
+        if series.get("completed"):
+            if agg[hid].get("winner"):
+                row["Advance"] = "H"
+            elif agg[aid].get("winner"):
+                row["Advance"] = "A"
+    if not row["Advance"] and state == "post" and stage == "final":
+        row["Advance"] = "H" if h.get("winner") else ("A" if a.get("winner") else "")
     if state == "post":
         row["FTHG"], row["FTAG"] = h.get("score", ""), a.get("score", "")
         hthg = htag = 0
@@ -125,34 +150,90 @@ def load_csv(path):
     if not os.path.exists(path):
         return {}
     with open(path, encoding="utf-8") as f:
-        return {r["Id"]: r for r in csv.DictReader(f)}
+        return {r["Id"]: {k: (v if v is not None else "") for k, v in r.items()} for r in csv.DictReader(f)}
 
 
 def update_comp(code, slug, start_year, today):
     path = f"{ROOT}/euro/{season_code(start_year)}/{code}.csv"
     rows = load_csv(path)
     s_start, s_end = date(start_year, 6, 20), date(start_year + 1, 6, 30)
-    last = min(s_end, today + timedelta(days=21))
-    if rows:
+    # tur bilgisi (Stage) olmayan eski kayıtlar varsa bütün sezon bir kez yeniden çekilir
+    complete = bool(rows) and all(r.get("Stage") for r in rows.values())
+    if complete:
         first = max(s_start, today - timedelta(days=4))  # yalnız son günler + gelecek
+        last = min(s_end, today + timedelta(days=AHEAD_DAYS))
     else:
-        first = s_start  # ilk çalıştırma: tüm sezon
+        first, last = s_start, s_end
     if first > last:
         return rows
     d = first
     n = 0
+    seen = set()
+    ok_days = set()
     while d <= last:
         evs = fetch_day(slug, d)
         if evs is not None:
+            ok_days.add(d)
             for ev in evs:
                 r = parse_event(ev, code)
                 if r:
                     rows[r["Id"]] = r
+                    seen.add(r["Id"])
                     n += 1
         d += timedelta(days=1)
         time.sleep(0.15)
+    # taranan aralıkta artık görünmeyen (ertelenen / silinen) oynanmamış maçları kaldır
+    for rid in list(rows):
+        r = rows[rid]
+        if rid in seen or r.get("Status") == "post":
+            continue
+        try:
+            rd = datetime.strptime(r["Date"], "%d/%m/%Y").date()
+        except (KeyError, ValueError):
+            continue
+        if first < rd < last and rd in ok_days and (rd - timedelta(days=1)) in ok_days and (rd + timedelta(days=1)) in ok_days:
+            del rows[rid]
     print(f"{code} {season_code(start_year)}: {first}..{last} -> {n} olay, toplam {len(rows)}")
     return rows, path
+
+
+def update_table(code, slug, start_year):
+    """Lig aşaması resmi puan tablosu (ESPN). Tablo yoksa (ör. eski format) dosya yazılmaz."""
+    txt = get(f"https://site.api.espn.com/apis/v2/sports/soccer/{slug}/standings?season={start_year}")
+    if not txt:
+        return
+    try:
+        d = json.loads(txt)
+    except json.JSONDecodeError:
+        return
+    if (d.get("season") or {}).get("year") != start_year:
+        return
+    out = []
+    for ch in d.get("children", []):
+        for e in (ch.get("standings") or {}).get("entries", []):
+            st = {x.get("name"): x.get("value") for x in e.get("stats", [])}
+            def num(k):
+                v = st.get(k)
+                try:
+                    return int(v)
+                except (TypeError, ValueError):
+                    return ""
+            out.append({
+                "Rank": num("rank"), "Team": e.get("team", {}).get("displayName", ""),
+                "P": num("gamesPlayed"), "W": num("wins"), "D": num("ties"), "L": num("losses"),
+                "GF": num("pointsFor"), "GA": num("pointsAgainst"), "GD": num("pointDifferential"),
+                "Pts": num("points"), "Note": (e.get("note") or {}).get("description", ""),
+            })
+    if not out:
+        return
+    out.sort(key=lambda r: r["Rank"] if isinstance(r["Rank"], int) else 999)
+    path = f"{ROOT}/euro/{season_code(start_year)}/{code}_table.csv"
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=TABLE_FIELDS)
+        w.writeheader()
+        w.writerows(out)
+    print(f"{code} {season_code(start_year)} puan tablosu: {len(out)} takım")
 
 
 # ------------------------------------------------------------------ ClubElo
@@ -293,13 +374,16 @@ def main():
     idx = EloIndex(ratings, fixtures)
     print(f"ClubElo: {len(idx.elo)} takım, {len(idx.fixtures)} fikstür satırı")
 
-    for sy in (start - 1, start):
+    for sy in (start - 2, start - 1, start):
         for code, slug in COMPS.items():
+            update_table(code, slug, sy)
             res = update_comp(code, slug, sy, today)
             if isinstance(res, dict):
                 continue
             rows, path = res
             for r in rows.values():
+                for k in FIELDS:
+                    r.setdefault(k, "")
                 he, ae = idx.match(r["HomeTeam"]), idx.match(r["AwayTeam"])
                 r["HomeElo"] = f"{idx.elo[he]:.0f}" if he else ""
                 r["AwayElo"] = f"{idx.elo[ae]:.0f}" if ae else ""

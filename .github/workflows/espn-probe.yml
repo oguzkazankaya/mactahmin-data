@@ -1,18 +1,18 @@
-name: ESPN deneme (gecici)
+name: Avrupa verisi deneme (gecici)
 on:
   push:
     branches: [ccr-746a9072-meyhgs]
-    paths: [probe/probe.py, .github/workflows/espn-probe.yml]
+    paths: [fetch_euro.py, .github/workflows/espn-probe.yml]
 permissions:
   contents: write
 jobs:
-  probe:
+  euro:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 probe/probe.py
+      - run: python3 fetch_euro.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add probe/out
-          git commit -m "ESPN deneme ciktisi" && git push
+          git add data
+          git commit -m "Avrupa verisi deneme ciktisi" && git push
