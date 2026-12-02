@@ -1,0 +1,1136 @@
+{
+ "tur.1": {
+  "teams": [
+   [
+    "Alanyaspor",
+    "Alanyaspor",
+    "Alanyaspor",
+    "Alanyaspor"
+   ],
+   [
+    "Amed SFK",
+    "Amed SFK",
+    "Amed SFK",
+    "Amed SFK"
+   ],
+   [
+    "Besiktas",
+    "Besiktas",
+    "Besiktas",
+    "Besiktas"
+   ],
+   [
+    "Caykur Rizespor",
+    "Caykur Rizespor",
+    "Caykur Rizespor",
+    "Caykur Rizespor"
+   ],
+   [
+    "Erzurum BB",
+    "Erzurum",
+    "Erzurum BB",
+    "Erzurum BB"
+   ],
+   [
+    "Eyupspor",
+    "Eyupspor",
+    "Eyupspor",
+    "Eyupspor"
+   ],
+   [
+    "Fenerbahce",
+    "Fenerbahce",
+    "Fenerbahce",
+    "Fenerbahce"
+   ],
+   [
+    "Galatasaray",
+    "Galatasaray",
+    "Galatasaray",
+    "Galatasaray"
+   ],
+   [
+    "Gaziantep FK",
+    "Gaziantep",
+    "Gaziantep FK",
+    "Gaziantep FK"
+   ],
+   [
+    "Genclerbirligi",
+    "Genclerbirli",
+    "Genclerbirligi",
+    "Genclerbirligi"
+   ],
+   [
+    "Goztepe",
+    "Goztepe",
+    "Goztepe",
+    "Goztepe"
+   ],
+   [
+    "Istanbul Basaksehir",
+    "Istanbul BB",
+    "Istanbul Basaksehir",
+    "Istanbul Basaksehir"
+   ],
+   [
+    "Kasimpasa",
+    "Kasimpasa",
+    "Kasimpasa",
+    "Kasimpasa"
+   ],
+   [
+    "Kocaelispor",
+    "Kocaelispor",
+    "Kocaelispor",
+    "Kocaelispor"
+   ],
+   [
+    "Konyaspor",
+    "Konyaspor",
+    "Konyaspor",
+    "Konyaspor"
+   ],
+   [
+    "Samsunspor",
+    "Samsunspor",
+    "Samsunspor",
+    "Samsunspor"
+   ],
+   [
+    "Trabzonspor",
+    "Trabzonspor",
+    "Trabzonspor",
+    "Trabzonspor"
+   ],
+   [
+    "Çorum FK",
+    "Çorum FK",
+    "Çorum FK",
+    "Çorum FK"
+   ]
+  ],
+  "events": [
+   [
+    "2026-11-29T10:30Z",
+    "post",
+    "FT",
+    "90'+5'",
+    [
+     [
+      "home",
+      "Çorum FK",
+      "0"
+     ],
+     [
+      "away",
+      "Kocaelispor",
+      "1"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T13:00Z",
+    "post",
+    "FT",
+    "90'+3'",
+    [
+     [
+      "home",
+      "Eyupspor",
+      "1"
+     ],
+     [
+      "away",
+      "Istanbul Basaksehir",
+      "5"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T16:00Z",
+    "post",
+    "FT",
+    "90'+4'",
+    [
+     [
+      "home",
+      "Fenerbahce",
+      "3"
+     ],
+     [
+      "away",
+      "Erzurum BB",
+      "0"
+     ]
+    ]
+   ]
+  ]
+ },
+ "eng.1": {
+  "teams": [
+   [
+    "AFC Bournemouth",
+    "Bournemouth",
+    "AFC Bournemouth",
+    "AFC Bournemouth"
+   ],
+   [
+    "Arsenal",
+    "Arsenal",
+    "Arsenal",
+    "Arsenal"
+   ],
+   [
+    "Aston Villa",
+    "Aston Villa",
+    "Aston Villa",
+    "Aston Villa"
+   ],
+   [
+    "Brentford",
+    "Brentford",
+    "Brentford",
+    "Brentford"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Brighton",
+    "Brighton & Hove Albion",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "Chelsea",
+    "Chelsea",
+    "Chelsea",
+    "Chelsea"
+   ],
+   [
+    "Coventry City",
+    "Coventry",
+    "Coventry City",
+    "Coventry City"
+   ],
+   [
+    "Crystal Palace",
+    "C Palace",
+    "Crystal Palace",
+    "Crystal Palace"
+   ],
+   [
+    "Everton",
+    "Everton",
+    "Everton",
+    "Everton"
+   ],
+   [
+    "Fulham",
+    "Fulham",
+    "Fulham",
+    "Fulham"
+   ],
+   [
+    "Hull City",
+    "Hull",
+    "Hull City",
+    "Hull City"
+   ],
+   [
+    "Ipswich Town",
+    "Ipswich",
+    "Ipswich Town",
+    "Ipswich Town"
+   ],
+   [
+    "Leeds United",
+    "Leeds",
+    "Leeds United",
+    "Leeds United"
+   ],
+   [
+    "Liverpool",
+    "Liverpool",
+    "Liverpool",
+    "Liverpool"
+   ],
+   [
+    "Manchester City",
+    "Man City",
+    "Manchester City",
+    "Manchester City"
+   ],
+   [
+    "Manchester United",
+    "Man Utd",
+    "Manchester United",
+    "Manchester United"
+   ],
+   [
+    "Newcastle United",
+    "Newcastle",
+    "Newcastle United",
+    "Newcastle United"
+   ],
+   [
+    "Nottingham Forest",
+    "Nottm Forest",
+    "Nottingham Forest",
+    "Nottingham Forest"
+   ],
+   [
+    "Sunderland",
+    "Sunderland",
+    "Sunderland",
+    "Sunderland"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Spurs",
+    "Tottenham Hotspur",
+    "Tottenham Hotspur"
+   ]
+  ],
+  "events": [
+   [
+    "2026-11-29T12:00Z",
+    "post",
+    "FT",
+    "90'+4'",
+    [
+     [
+      "home",
+      "Everton",
+      "1"
+     ],
+     [
+      "away",
+      "Liverpool",
+      "1"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T14:05Z",
+    "post",
+    "FT",
+    "90'+6'",
+    [
+     [
+      "home",
+      "Brighton & Hove Albion",
+      "0"
+     ],
+     [
+      "away",
+      "Newcastle United",
+      "1"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T14:05Z",
+    "post",
+    "FT",
+    "90'+7'",
+    [
+     [
+      "home",
+      "Crystal Palace",
+      "2"
+     ],
+     [
+      "away",
+      "Hull City",
+      "3"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T14:05Z",
+    "post",
+    "FT",
+    "90'+7'",
+    [
+     [
+      "home",
+      "Fulham",
+      "1"
+     ],
+     [
+      "away",
+      "AFC Bournemouth",
+      "2"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T14:05Z",
+    "post",
+    "FT",
+    "90'+6'",
+    [
+     [
+      "home",
+      "Sunderland",
+      "0"
+     ],
+     [
+      "away",
+      "Tottenham Hotspur",
+      "2"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T16:30Z",
+    "post",
+    "FT",
+    "90'+8'",
+    [
+     [
+      "home",
+      "Arsenal",
+      "2"
+     ],
+     [
+      "away",
+      "Manchester City",
+      "2"
+     ]
+    ]
+   ]
+  ]
+ },
+ "esp.1": {
+  "teams": [
+   [
+    "Alavés",
+    "Alavés",
+    "Alavés",
+    "Alavés"
+   ],
+   [
+    "Athletic Club",
+    "Athletic",
+    "Athletic Club",
+    "Athletic Club"
+   ],
+   [
+    "Atlético Madrid",
+    "Atlético",
+    "Atlético Madrid",
+    "Atlético Madrid"
+   ],
+   [
+    "Barcelona",
+    "Barcelona",
+    "Barcelona",
+    "Barcelona"
+   ],
+   [
+    "Celta Vigo",
+    "Celta Vigo",
+    "Celta Vigo",
+    "Celta Vigo"
+   ],
+   [
+    "Deportivo",
+    "Deportivo",
+    "Deportivo",
+    "Deportivo"
+   ],
+   [
+    "Elche",
+    "Elche",
+    "Elche",
+    "Elche"
+   ],
+   [
+    "Espanyol",
+    "Espanyol",
+    "Espanyol",
+    "Espanyol"
+   ],
+   [
+    "Getafe",
+    "Getafe",
+    "Getafe",
+    "Getafe"
+   ],
+   [
+    "Levante",
+    "Levante",
+    "Levante",
+    "Levante"
+   ],
+   [
+    "Málaga",
+    "Málaga",
+    "Málaga",
+    "Málaga"
+   ],
+   [
+    "Osasuna",
+    "Osasuna",
+    "Osasuna",
+    "Osasuna"
+   ],
+   [
+    "Racing Santander",
+    "Racing",
+    "Racing Santander",
+    "Racing Santander"
+   ],
+   [
+    "Rayo Vallecano",
+    "Rayo",
+    "Rayo Vallecano",
+    "Rayo Vallecano"
+   ],
+   [
+    "Real Betis",
+    "Betis",
+    "Real Betis",
+    "Real Betis"
+   ],
+   [
+    "Real Madrid",
+    "Real Madrid",
+    "Real Madrid",
+    "Real Madrid"
+   ],
+   [
+    "Real Sociedad",
+    "Real Sociedad",
+    "Real Sociedad",
+    "Real Sociedad"
+   ],
+   [
+    "Sevilla",
+    "Sevilla",
+    "Sevilla",
+    "Sevilla"
+   ],
+   [
+    "Valencia",
+    "Valencia",
+    "Valencia",
+    "Valencia"
+   ],
+   [
+    "Villarreal",
+    "Villarreal",
+    "Villarreal",
+    "Villarreal"
+   ]
+  ],
+  "events": [
+   [
+    "2026-11-29T13:00Z",
+    "post",
+    "FT",
+    "90'+7'",
+    [
+     [
+      "home",
+      "Valencia",
+      "1"
+     ],
+     [
+      "away",
+      "Osasuna",
+      "1"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T15:15Z",
+    "post",
+    "FT",
+    "90'+4'",
+    [
+     [
+      "home",
+      "Deportivo",
+      "1"
+     ],
+     [
+      "away",
+      "Barcelona",
+      "5"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T17:30Z",
+    "post",
+    "FT",
+    "90'+6'",
+    [
+     [
+      "home",
+      "Celta Vigo",
+      "1"
+     ],
+     [
+      "away",
+      "Villarreal",
+      "2"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T20:00Z",
+    "post",
+    "FT",
+    "90'+8'",
+    [
+     [
+      "home",
+      "Real Sociedad",
+      "2"
+     ],
+     [
+      "away",
+      "Sevilla",
+      "4"
+     ]
+    ]
+   ]
+  ]
+ },
+ "ger.1": {
+  "teams": [
+   [
+    "1. FC Union Berlin",
+    "Union Berlin",
+    "1. FC Union Berlin",
+    "1. FC Union Berlin"
+   ],
+   [
+    "Bayer Leverkusen",
+    "Leverkusen",
+    "Bayer Leverkusen",
+    "Bayer Leverkusen"
+   ],
+   [
+    "Bayern Munich",
+    "Bayern",
+    "Bayern Munich",
+    "Bayern Munich"
+   ],
+   [
+    "Borussia Dortmund",
+    "Dortmund",
+    "Borussia Dortmund",
+    "Borussia Dortmund"
+   ],
+   [
+    "Borussia Mönchengladbach",
+    "Gladbach",
+    "Borussia Mönchengladbach",
+    "Borussia Mönchengladbach"
+   ],
+   [
+    "Eintracht Frankfurt",
+    "Frankfurt",
+    "Eintracht Frankfurt",
+    "Eintracht Frankfurt"
+   ],
+   [
+    "FC Augsburg",
+    "Augsburg",
+    "FC Augsburg",
+    "FC Augsburg"
+   ],
+   [
+    "FC Cologne",
+    "Cologne",
+    "FC Cologne",
+    "FC Cologne"
+   ],
+   [
+    "Hamburg SV",
+    "Hamburg",
+    "Hamburg SV",
+    "Hamburg SV"
+   ],
+   [
+    "Mainz",
+    "Mainz",
+    "Mainz",
+    "Mainz"
+   ],
+   [
+    "RB Leipzig",
+    "RB Leipzig",
+    "RB Leipzig",
+    "RB Leipzig"
+   ],
+   [
+    "SC Freiburg",
+    "Freiburg",
+    "SC Freiburg",
+    "SC Freiburg"
+   ],
+   [
+    "SC Paderborn 07",
+    "Paderborn",
+    "SC Paderborn 07",
+    "SC Paderborn 07"
+   ],
+   [
+    "SV Elversberg",
+    "Elversberg",
+    "SV Elversberg",
+    "SV Elversberg"
+   ],
+   [
+    "Schalke 04",
+    "Schalke",
+    "Schalke 04",
+    "Schalke 04"
+   ],
+   [
+    "TSG Hoffenheim",
+    "Hoffenheim",
+    "TSG Hoffenheim",
+    "TSG Hoffenheim"
+   ],
+   [
+    "VfB Stuttgart",
+    "Stuttgart",
+    "VfB Stuttgart",
+    "VfB Stuttgart"
+   ],
+   [
+    "Werder Bremen",
+    "Bremen",
+    "Werder Bremen",
+    "Werder Bremen"
+   ]
+  ],
+  "events": [
+   [
+    "2026-11-29T14:30Z",
+    "post",
+    "FT",
+    "90'+5'",
+    [
+     [
+      "home",
+      "SC Freiburg",
+      "2"
+     ],
+     [
+      "away",
+      "RB Leipzig",
+      "2"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T16:30Z",
+    "post",
+    "FT",
+    "90'+2'",
+    [
+     [
+      "home",
+      "TSG Hoffenheim",
+      "0"
+     ],
+     [
+      "away",
+      "FC Augsburg",
+      "4"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T18:30Z",
+    "post",
+    "FT",
+    "90'+4'",
+    [
+     [
+      "home",
+      "Borussia Dortmund",
+      "1"
+     ],
+     [
+      "away",
+      "Bayer Leverkusen",
+      "2"
+     ]
+    ]
+   ]
+  ]
+ },
+ "ita.1": {
+  "teams": [
+   [
+    "AC Milan",
+    "Milan",
+    "AC Milan",
+    "AC Milan"
+   ],
+   [
+    "AS Roma",
+    "AS Roma",
+    "AS Roma",
+    "AS Roma"
+   ],
+   [
+    "Atalanta",
+    "Atalanta",
+    "Atalanta",
+    "Atalanta"
+   ],
+   [
+    "Bologna",
+    "Bologna",
+    "Bologna",
+    "Bologna"
+   ],
+   [
+    "Cagliari",
+    "Cagliari",
+    "Cagliari",
+    "Cagliari"
+   ],
+   [
+    "Como",
+    "Como",
+    "Como",
+    "Como"
+   ],
+   [
+    "Fiorentina",
+    "Fiorentina",
+    "Fiorentina",
+    "Fiorentina"
+   ],
+   [
+    "Frosinone",
+    "Frosinone",
+    "Frosinone",
+    "Frosinone"
+   ],
+   [
+    "Genoa",
+    "Genoa",
+    "Genoa",
+    "Genoa"
+   ],
+   [
+    "Internazionale",
+    "Inter Milan",
+    "Internazionale",
+    "Internazionale"
+   ],
+   [
+    "Juventus",
+    "Juventus",
+    "Juventus",
+    "Juventus"
+   ],
+   [
+    "Lazio",
+    "Lazio",
+    "Lazio",
+    "Lazio"
+   ],
+   [
+    "Lecce",
+    "Lecce",
+    "Lecce",
+    "Lecce"
+   ],
+   [
+    "Monza",
+    "Monza",
+    "Monza",
+    "Monza"
+   ],
+   [
+    "Napoli",
+    "Napoli",
+    "Napoli",
+    "Napoli"
+   ],
+   [
+    "Parma",
+    "Parma",
+    "Parma",
+    "Parma"
+   ],
+   [
+    "Sassuolo",
+    "Sassuolo",
+    "Sassuolo",
+    "Sassuolo"
+   ],
+   [
+    "Torino",
+    "Torino",
+    "Torino",
+    "Torino"
+   ],
+   [
+    "Udinese",
+    "Udinese",
+    "Udinese",
+    "Udinese"
+   ],
+   [
+    "Venezia",
+    "Venezia",
+    "Venezia",
+    "Venezia"
+   ]
+  ],
+  "events": [
+   [
+    "2026-11-29T11:30Z",
+    "post",
+    "FT",
+    "90'+6'",
+    [
+     [
+      "home",
+      "Udinese",
+      "1"
+     ],
+     [
+      "away",
+      "Fiorentina",
+      "0"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T14:00Z",
+    "post",
+    "FT",
+    "90'+6'",
+    [
+     [
+      "home",
+      "Sassuolo",
+      "0"
+     ],
+     [
+      "away",
+      "Napoli",
+      "0"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T17:00Z",
+    "post",
+    "FT",
+    "90'+4'",
+    [
+     [
+      "home",
+      "AS Roma",
+      "4"
+     ],
+     [
+      "away",
+      "Monza",
+      "0"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T19:45Z",
+    "post",
+    "FT",
+    "90'+2'",
+    [
+     [
+      "home",
+      "Como",
+      "3"
+     ],
+     [
+      "away",
+      "Juventus",
+      "0"
+     ]
+    ]
+   ]
+  ]
+ },
+ "fra.1": {
+  "teams": [
+   [
+    "AJ Auxerre",
+    "Auxerre",
+    "AJ Auxerre",
+    "AJ Auxerre"
+   ],
+   [
+    "AS Monaco",
+    "Monaco",
+    "AS Monaco",
+    "AS Monaco"
+   ],
+   [
+    "Angers",
+    "Angers",
+    "Angers",
+    "Angers"
+   ],
+   [
+    "Brest",
+    "Brest",
+    "Brest",
+    "Brest"
+   ],
+   [
+    "Le Havre AC",
+    "Le Havre AC",
+    "Le Havre AC",
+    "Le Havre AC"
+   ],
+   [
+    "Le Mans",
+    "Le Mans",
+    "Le Mans",
+    "Le Mans"
+   ],
+   [
+    "Lens",
+    "Lens",
+    "Lens",
+    "Lens"
+   ],
+   [
+    "Lille",
+    "Lille",
+    "Lille",
+    "Lille"
+   ],
+   [
+    "Lorient",
+    "Lorient",
+    "Lorient",
+    "Lorient"
+   ],
+   [
+    "Lyon",
+    "Lyon",
+    "Lyon",
+    "Lyon"
+   ],
+   [
+    "Marseille",
+    "Marseille",
+    "Marseille",
+    "Marseille"
+   ],
+   [
+    "Nice",
+    "Nice",
+    "Nice",
+    "Nice"
+   ],
+   [
+    "Paris FC",
+    "Paris FC",
+    "Paris FC",
+    "Paris FC"
+   ],
+   [
+    "Paris Saint-Germain",
+    "PSG",
+    "Paris Saint-Germain",
+    "Paris Saint-Germain"
+   ],
+   [
+    "Stade Rennais",
+    "Rennes",
+    "Stade Rennais",
+    "Stade Rennais"
+   ],
+   [
+    "Strasbourg",
+    "Strasbourg",
+    "Strasbourg",
+    "Strasbourg"
+   ],
+   [
+    "Toulouse",
+    "Toulouse",
+    "Toulouse",
+    "Toulouse"
+   ],
+   [
+    "Troyes",
+    "Troyes",
+    "Troyes",
+    "Troyes"
+   ]
+  ],
+  "events": [
+   [
+    "2026-11-29T14:00Z",
+    "post",
+    "FT",
+    "90'+6'",
+    [
+     [
+      "home",
+      "AJ Auxerre",
+      "0"
+     ],
+     [
+      "away",
+      "Marseille",
+      "2"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T16:15Z",
+    "post",
+    "FT",
+    "90'+12'",
+    [
+     [
+      "home",
+      "Toulouse",
+      "3"
+     ],
+     [
+      "away",
+      "Stade Rennais",
+      "2"
+     ]
+    ]
+   ],
+   [
+    "2026-11-29T19:45Z",
+    "post",
+    "FT",
+    "90'+11'",
+    [
+     [
+      "home",
+      "Lyon",
+      "1"
+     ],
+     [
+      "away",
+      "AS Monaco",
+      "3"
+     ]
+    ]
+   ]
+  ]
+ }
+}
