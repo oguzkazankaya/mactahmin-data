@@ -15,19 +15,26 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - name: Lig CSV, Avrupa kupalari ve ClubElo verisini indir
-        run: |
-          bash fetch.sh
-          python3 fetch_euro.py
+      - name: Lig CSV verisini indir (football-data)
+        run: bash fetch.sh
+      - name: Avrupa kupalari ve ClubElo (ESPN)
+        continue-on-error: true
+        timeout-minutes: 20
+        run: python3 fetch_euro.py
       - name: Sezon fiksturu (ESPN)
+        continue-on-error: true
+        timeout-minutes: 20
         run: python3 fetch_schedule.py
       - name: Dogrulama (ESPN ile karsilastirma, duzeltmeler, puan cezalari)
+        continue-on-error: true
+        timeout-minutes: 15
         run: python3 verify.py
       - name: Bulten (uygulamanin tahmin motoruyla; site bu dosyalari okur)
         continue-on-error: true
+        timeout-minutes: 15
         run: bash bulletin.sh
       - name: Degisiklikleri kaydet
         run: |

@@ -71,7 +71,11 @@ def parse_event(ev, div):
     hid, aid = h["team"]["id"], a["team"]["id"]
     utc = datetime.strptime(ev["date"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=timezone.utc)
     loc = utc.astimezone(LONDON)
-    state = ev.get("status", {}).get("type", {}).get("state", "pre")
+    st_type = ev.get("status", {}).get("type", {})
+    state = st_type.get("state", "pre")
+    # ertelenen / iptal edilen / yarıda kalan maçlar ESPN'de "post" görünür ama oynanmamıştır (0-0 sayılmamalı)
+    if state == "post" and (st_type.get("completed") is False or any(k in st_type.get("name", "") for k in ("POSTPONED", "CANCEL", "ABANDON", "SUSPEND"))):
+        state = "postponed"
     row = {k: "" for k in FIELDS}
     stage = (ev.get("season") or {}).get("slug", "")
     row.update({
