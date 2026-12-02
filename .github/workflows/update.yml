@@ -2,21 +2,30 @@ name: Verileri guncelle
 
 on:
   schedule:
-    - cron: "0 4,16 * * *"   # gunde iki kez (UTC 04:00 ve 16:00)
+    - cron: "17 */3 * * *"   # 3 saatte bir (saat basi yogunlugundan kacmak icin 17. dakikada)
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: veri-guncelle
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - name: Lig CSV, Avrupa kupalari ve ClubElo verisini indir
         run: |
           bash fetch.sh
           python3 fetch_euro.py
+      - name: Sezon fiksturu (ESPN)
+        run: python3 fetch_schedule.py
+      - name: Dogrulama (ESPN ile karsilastirma, duzeltmeler, puan cezalari)
+        run: python3 verify.py
       - name: Degisiklikleri kaydet
         run: |
           git config user.name "github-actions[bot]"
@@ -24,4 +33,5 @@ jobs:
           git add data
           if git diff --cached --quiet; then echo "Degisiklik yok"; exit 0; fi
           git commit -m "Veri guncellemesi $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash origin main || true
           git push
