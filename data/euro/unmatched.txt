@@ -1,3 +1,4 @@
+1. FC Heidenheim 1846
 AC Milan
 AEK Athens
 AEK Larnaca
@@ -9,6 +10,7 @@ AZ Alkmaar
 Aberdeen
 Ajax Amsterdam
 Anderlecht
+Apoel Nicosia
 Ararat-Armenia
 Arsenal
 Aston Villa
@@ -27,20 +29,25 @@ Borac Banja Luka
 Borussia Dortmund
 Braga
 Breidablik
+Brest
 Brighton & Hove Albion
 CSKA Sofia
 Celta Vigo
 Celtic
+Cercle Brugge KSV
 Chelsea
 Club Brugge
 Como
 Crystal Palace
+Dinamo Minsk
 Dinamo Zagreb
+Djurgården
 Drita Gjilan
 Dynamo Kyiv
 Egnatia
 Eintracht Frankfurt
 F.C. København
+FC Astana
 FC Basel
 FC Lugano
 FC Midtjylland
@@ -52,20 +59,25 @@ FC Twente
 FC Utrecht
 FCSB
 FK Qarabag
+FK TSC
 Fenerbahce
 Ferencvaros
 Feyenoord Rotterdam
 Fiorentina
 Galatasaray
 Getafe
+Girona
 Go Ahead Eagles
+HJK Helsinki
 Hajduk Split
 Hamrun Spartans
 Hapoel Be'er
 Heart of Midlothian
+IF Elfsborg
 Iberia 1999
 Inter D'Escaldes
 Internazionale
+Istanbul Basaksehir
 Jablonec
 Jagiellonia Bialystok
 Juventus
@@ -75,7 +87,9 @@ Kairat Almaty
 Kauno Zalgiris
 KuPS Kuopio
 LASK Linz
+Larne
 Lausanne Sports
+Lazio
 Lech Poznan
 Legia Warsaw
 Lens
@@ -93,6 +107,8 @@ Manchester City
 Manchester United
 Marseille
 Mjällby AIF
+Mlada Boleslav
+Molde
 NEC Nijmegen
 NK Celje
 Napoli
@@ -100,6 +116,7 @@ Newcastle United
 Nice
 Nottingham Forest
 OFI Crete
+Olimpija Ljubljana
 Olympiacos
 Omonia Nicosia
 PAOK
@@ -107,6 +124,7 @@ PSV Eindhoven
 Pafos
 Panathinaikos
 Paris Saint-Germain
+Petrocub
 RB Leipzig
 RB Salzburg
 Racing Genk
@@ -119,6 +137,7 @@ Real Madrid
 Real Sociedad
 Red Star Belgrade
 Riga FC
+Rigas Futbola Skola
 Rijeka
 SC Freiburg
 SK Brann
@@ -134,10 +153,12 @@ Slavia Prague
 Slovan Bratislava
 Sparta Prague
 Sporting CP
+St. Gallen
 Stade Rennais
 Strasbourg
 Sunderland
 TSG Hoffenheim
+The New Saints
 Torreense
 Tottenham Hotspur
 Trabzonspor
@@ -145,7 +166,9 @@ Union St.-Gilloise
 Universitatea Craiova
 VfB Stuttgart
 Viking FK
+Vikingur Reykjavik
 Viktoria Plzen
 Villarreal
+Vitória de Guimaraes
 Young Boys
 Zrinjski Mostar
