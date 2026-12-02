@@ -1,0 +1,117 @@
+{
+ "ucl_range_2627": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20260601-20270630&limit=1000",
+  "keys": [
+   "error"
+  ],
+  "events": 0
+ },
+ "ucl_day_league": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261125",
+  "keys": [
+   "leagues",
+   "events",
+   "provider"
+  ],
+  "events": 9
+ },
+ "ucl_day_ko_playoff_2526": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20260224",
+  "keys": [
+   "leagues",
+   "events",
+   "provider"
+  ],
+  "events": 4
+ },
+ "ucl_day_r16_2526": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20260310",
+  "keys": [
+   "leagues",
+   "events",
+   "provider"
+  ],
+  "events": 4
+ },
+ "ucl_day_final_2526": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20260530",
+  "keys": [
+   "leagues",
+   "events",
+   "provider"
+  ],
+  "events": 1
+ },
+ "ucl_day_qual_2627": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20260819",
+  "keys": [
+   "leagues",
+   "events",
+   "provider"
+  ],
+  "events": 0
+ },
+ "ucl_standings": {
+  "url": "https://site.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings",
+  "keys": [
+   "uid",
+   "id",
+   "name",
+   "abbreviation",
+   "children",
+   "season",
+   "seasons"
+  ],
+  "events": 0
+ },
+ "ucl_standings_2025": {
+  "url": "https://site.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings?season=2025",
+  "keys": [
+   "uid",
+   "id",
+   "name",
+   "abbreviation",
+   "children",
+   "season",
+   "seasons"
+  ],
+  "events": 0
+ },
+ "uel_standings": {
+  "url": "https://site.api.espn.com/apis/v2/sports/soccer/uefa.europa/standings",
+  "keys": [
+   "uid",
+   "id",
+   "name",
+   "abbreviation",
+   "children",
+   "season",
+   "seasons"
+  ],
+  "events": 0
+ },
+ "uecl_standings": {
+  "url": "https://site.api.espn.com/apis/v2/sports/soccer/uefa.europa.conf/standings",
+  "keys": [
+   "uid",
+   "id",
+   "name",
+   "abbreviation",
+   "children",
+   "season",
+   "seasons"
+  ],
+  "events": 0
+ },
+ "ucl_scoreboard_default": {
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard",
+  "keys": [
+   "leagues",
+   "season",
+   "day",
+   "events",
+   "provider"
+  ],
+  "events": 9
+ }
+}
