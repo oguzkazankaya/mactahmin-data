@@ -1,0 +1,151 @@
+AC Milan
+AEK Athens
+AEK Larnaca
+AFC Bournemouth
+AGF
+AS Monaco
+AS Roma
+AZ Alkmaar
+Aberdeen
+Ajax Amsterdam
+Anderlecht
+Ararat-Armenia
+Arsenal
+Aston Villa
+Atalanta
+Athletic Club
+Atlético Madrid
+BK Häcken
+Barcelona
+Bayer Leverkusen
+Bayern Munich
+Benfica
+Besiktas
+Bodo/Glimt
+Bologna
+Borac Banja Luka
+Borussia Dortmund
+Braga
+Breidablik
+Brighton & Hove Albion
+CSKA Sofia
+Celta Vigo
+Celtic
+Chelsea
+Club Brugge
+Como
+Crystal Palace
+Dinamo Zagreb
+Drita Gjilan
+Dynamo Kyiv
+Egnatia
+Eintracht Frankfurt
+F.C. København
+FC Basel
+FC Lugano
+FC Midtjylland
+FC Noah
+FC Nordsjælland
+FC Porto
+FC Thun
+FC Twente
+FC Utrecht
+FCSB
+FK Qarabag
+Fenerbahce
+Ferencvaros
+Feyenoord Rotterdam
+Fiorentina
+Galatasaray
+Getafe
+Go Ahead Eagles
+Hajduk Split
+Hamrun Spartans
+Hapoel Be'er
+Heart of Midlothian
+Iberia 1999
+Inter D'Escaldes
+Internazionale
+Jablonec
+Jagiellonia Bialystok
+Juventus
+KAA Gent
+KF Shkëndija
+Kairat Almaty
+Kauno Zalgiris
+KuPS Kuopio
+LASK Linz
+Lausanne Sports
+Lech Poznan
+Legia Warsaw
+Lens
+Levski Sofia
+Lille
+Lillestrom
+Lincoln Red Imps
+Liverpool
+Ludogorets Razgrad
+Lyon
+Maccabi Tel-Aviv
+Mainz
+Malmö FF
+Manchester City
+Manchester United
+Marseille
+Mjällby AIF
+NEC Nijmegen
+NK Celje
+Napoli
+Newcastle United
+Nice
+Nottingham Forest
+OFI Crete
+Olympiacos
+Omonia Nicosia
+PAOK
+PSV Eindhoven
+Pafos
+Panathinaikos
+Paris Saint-Germain
+RB Leipzig
+RB Salzburg
+Racing Genk
+Raków Czestochowa
+Rangers
+Rapid Vienna
+Rayo Vallecano
+Real Betis
+Real Madrid
+Real Sociedad
+Red Star Belgrade
+Riga FC
+Rijeka
+SC Freiburg
+SK Brann
+SK Sturm Graz
+Sabah FK
+Samsunspor
+Shakhtar Donetsk
+Shamrock Rovers
+Shelbourne
+Sigma Olomouc
+Sint-Truidense
+Slavia Prague
+Slovan Bratislava
+Sparta Prague
+Sporting CP
+Stade Rennais
+Strasbourg
+Sunderland
+TSG Hoffenheim
+Torreense
+Tottenham Hotspur
+Trabzonspor
+Union St.-Gilloise
+Universitatea Craiova
+VfB Stuttgart
+Viking FK
+Viktoria Plzen
+Villarreal
+Young Boys
+Zrinjski Mostar
