@@ -26,6 +26,9 @@ jobs:
         run: python3 fetch_schedule.py
       - name: Dogrulama (ESPN ile karsilastirma, duzeltmeler, puan cezalari)
         run: python3 verify.py
+      - name: Bulten (uygulamanin tahmin motoruyla; site bu dosyalari okur)
+        continue-on-error: true
+        run: bash bulletin.sh
       - name: Degisiklikleri kaydet
         run: |
           git config user.name "github-actions[bot]"
