@@ -99,11 +99,13 @@ def main():
         path = f"{ROOT}/schedule/{code}/{div}.csv"
         # alınamayan günlerin maçları eski dosyadan korunur (kısmi ESPN hatası fikstürü silmesin)
         kept = []
+        # başka bir güne taşınıp yeni yerinde görülen maç eski gününden tekrar eklenmesin
+        pairs = {(r["HomeTeam"], r["AwayTeam"]) for r in rows.values()}
         if failed and os.path.exists(path):
             with open(path, encoding="utf-8") as f:
                 for r in csv.DictReader(f):
                     try:
-                        if datetime.strptime(r["Date"], "%d/%m/%Y").date() in failed:
+                        if datetime.strptime(r["Date"], "%d/%m/%Y").date() in failed and (r["HomeTeam"], r["AwayTeam"]) not in pairs:
                             kept.append({k: r.get(k, "") for k in FIELDS})
                     except (KeyError, ValueError):
                         pass
