@@ -279,8 +279,9 @@ def main():
     start = today.year if today.month >= 7 else today.year - 1
 
     os.makedirs(f"{ROOT}/elo", exist_ok=True)
-    ratings = get(f"http://api.clubelo.com/{today:%Y-%m-%d}")
-    fixtures = get("http://api.clubelo.com/Fixtures")
+    use_elo = os.environ.get("CLUBELO") == "1"  # ClubElo su an erisilemiyor; uygulama kendi Elo hesabini yapar
+    ratings = get(f"http://api.clubelo.com/{today:%Y-%m-%d}", tries=1) if use_elo else None
+    fixtures = get("http://api.clubelo.com/Fixtures", tries=1) if use_elo else None
     if ratings and ratings.startswith("Rank"):
         open(f"{ROOT}/elo/ratings.csv", "w", encoding="utf-8").write(ratings)
     elif os.path.exists(f"{ROOT}/elo/ratings.csv"):
