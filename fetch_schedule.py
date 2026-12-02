@@ -4,7 +4,8 @@ Lig fikstürü: 6 ligin bütün sezon maç takvimini ESPN'den alır (football-da
 sonrasını yayınladığı için). Her çalışmada bugünden sezon sonuna kadarki maç günleri yenilenir
 (ertelenen ve saati değişen maçlar dahil).
 
-Çıktı: data/schedule/<sezon>/<KOD>.csv   Date,Time,HomeTeam,AwayTeam,Status   (tarih / saat İngiltere saati,
+Çıktı: data/schedule/<sezon>/<KOD>.csv   Date,Time,HomeTeam,AwayTeam,Status,TimeValid   (tarih / saat İngiltere saati,
+TimeValid=0: saat / tarih henüz kesinleşmedi,
 takım adları ESPN adlarıdır; uygulama bunları lig verisindeki adlara eşler)
 Yalnızca standart kütüphane kullanır.
 """
@@ -20,7 +21,7 @@ ROOT = "data"
 UA = "Mozilla/5.0 (X11; Linux x86_64) mactahmin-data-mirror"
 LONDON = ZoneInfo("Europe/London")
 SLUGS = {"T1": "tur.1", "E0": "eng.1", "SP1": "esp.1", "D1": "ger.1", "I1": "ita.1", "F1": "fra.1"}
-FIELDS = ["Date", "Time", "HomeTeam", "AwayTeam", "Status"]
+FIELDS = ["Date", "Time", "HomeTeam", "AwayTeam", "Status", "TimeValid"]
 
 
 def get(url, tries=3):
@@ -81,6 +82,8 @@ def main():
                     "Date": loc.strftime("%d/%m/%Y"), "Time": loc.strftime("%H:%M"),
                     "HomeTeam": t["home"]["team"]["displayName"], "AwayTeam": t["away"]["team"]["displayName"],
                     "Status": "postponed" if "POSTPONED" in st.get("name", "") else st.get("state", "pre"),
+                    # saat henüz belli değilse ESPN timeValid=false verir (tarih geçici olabilir)
+                    "TimeValid": 1 if comp.get("timeValid", True) else 0,
                 }
         if not rows:
             print(f"{div}: fikstür alınamadı, eski dosya korunuyor")
