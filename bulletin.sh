@@ -2,6 +2,8 @@
 # Bülten: uygulamanın tahmin motorunu (mactahmin-app deposundaki aynı kod) bu deponun verisiyle çalıştırır
 # ve data/bulletin/<tarih>.json dosyalarını üretir. Site bülteni bu dosyaları okur.
 set -euo pipefail
+# Kotlin derleyicisi yeni Java sürümleriyle (25) çalışmıyor: sunucudaki Java 17 kullanılır
+if [ -n "${JAVA_HOME_17_X64:-}" ]; then export JAVA_HOME="$JAVA_HOME_17_X64"; export PATH="$JAVA_HOME/bin:$PATH"; fi
 APP_REF="${APP_REF:-ccr-746a9072-meyhgs}"
 KV=2.0.21
 WORK="$(mktemp -d)"
