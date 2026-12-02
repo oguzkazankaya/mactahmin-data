@@ -1,109 +1,145 @@
-Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25
-401915594,UEL,16/09/2026,17:45,Ararat-Armenia,Sparta Prague,1,4,0,2,13,23,2,8,2,13,3,0,0,0,post,,,,,,
-401915611,UEL,16/09/2026,17:45,Omonia Nicosia,Celta Vigo,1,0,0,0,10,19,4,5,3,12,0,1,0,0,post,,,,,,
-401915586,UEL,16/09/2026,20:00,AC Milan,Benfica,0,2,0,1,17,11,4,4,10,1,1,5,0,0,post,,,,,,
-401915590,UEL,16/09/2026,20:00,Anderlecht,Lyon,1,2,0,2,14,13,5,10,6,4,0,2,0,0,post,,,,,,
-401915587,UEL,16/09/2026,20:00,Bayer Leverkusen,NK Celje,2,0,1,0,17,5,8,3,6,2,0,0,0,0,post,,,,,,
-401915589,UEL,16/09/2026,20:00,Hapoel Be'er,Dinamo Zagreb,0,0,0,0,15,7,2,1,6,2,0,0,0,0,post,,,,,,
-401915588,UEL,16/09/2026,20:00,Olympiacos,Jagiellonia Bialystok,2,1,1,1,26,4,6,3,13,0,2,3,0,0,post,,,,,,
-401915593,UEL,16/09/2026,20:00,SK Sturm Graz,Stade Rennais,0,0,0,0,11,23,4,5,5,4,3,0,0,0,post,,,,,,
-401915592,UEL,16/09/2026,20:00,Sunderland,AZ Alkmaar,1,0,0,0,20,11,5,2,12,5,3,2,0,0,post,,,,,,
-401915584,UEL,17/09/2026,17:45,Levski Sofia,RB Salzburg,0,1,0,1,14,12,0,7,5,4,1,5,0,0,post,,,,,,
-401915585,UEL,17/09/2026,17:45,OFI Crete,TSG Hoffenheim,2,0,1,0,9,21,3,5,4,8,2,3,0,0,post,,,,,,
-401915591,UEL,17/09/2026,20:00,Besiktas,Marseille,4,1,1,1,18,14,7,3,3,3,2,1,0,0,post,,,,,,
-401915581,UEL,17/09/2026,20:00,Celtic,Ferencvaros,1,3,1,2,16,14,4,6,11,3,0,2,0,0,post,,,,,,
-401915569,UEL,17/09/2026,20:00,Crystal Palace,Lech Poznan,4,0,3,0,16,17,6,6,6,5,0,1,0,1,post,,,,,,
-401915582,UEL,17/09/2026,20:00,Juventus,NEC Nijmegen,5,0,3,0,11,11,7,3,0,1,1,1,0,0,post,,,,,,
-401915570,UEL,17/09/2026,20:00,Lillestrom,Torreense,1,2,0,1,25,11,6,3,11,2,1,4,0,1,post,,,,,,
-401915583,UEL,17/09/2026,20:00,Real Sociedad,AFC Bournemouth,1,2,0,2,16,11,5,3,10,3,3,3,0,0,post,,,,,,
-401915580,UEL,17/09/2026,20:00,Viktoria Plzen,Union St.-Gilloise,0,3,0,2,14,22,5,13,5,1,2,2,0,0,post,,,,,,
-401915573,UEL,15/10/2026,17:45,AZ Alkmaar,Hapoel Be'er,2,1,0,0,15,6,7,4,5,1,4,4,0,0,post,,,,,,
-401915576,UEL,15/10/2026,17:45,Lech Poznan,Bayer Leverkusen,0,4,0,3,10,22,3,10,4,5,1,2,0,0,post,,,,,,
-401915566,UEL,15/10/2026,17:45,Lyon,Crystal Palace,3,2,2,0,11,12,4,4,5,3,1,3,0,0,post,,,,,,
-401915577,UEL,15/10/2026,17:45,NK Celje,Omonia Nicosia,0,3,0,1,13,14,2,6,3,6,4,2,0,0,post,,,,,,
-401915568,UEL,15/10/2026,17:45,RB Salzburg,AC Milan,0,4,0,2,14,15,2,10,3,2,1,1,0,1,post,,,,,,
-401915567,UEL,15/10/2026,17:45,Sparta Prague,Lillestrom,1,1,0,0,15,6,8,2,6,1,3,2,0,0,post,,,,,,
-401915575,UEL,15/10/2026,17:45,Torreense,Sunderland,1,2,1,0,3,22,1,5,2,9,1,3,0,0,post,,,,,,
-401915574,UEL,15/10/2026,17:45,Union St.-Gilloise,Real Sociedad,1,1,0,0,16,5,5,1,4,2,3,1,0,0,post,,,,,,
-401915571,UEL,15/10/2026,20:00,AFC Bournemouth,SK Sturm Graz,3,0,1,0,23,6,7,1,7,3,3,3,0,0,post,,,,,,
-401915562,UEL,15/10/2026,20:00,Benfica,Celtic,4,1,3,0,26,14,7,7,8,6,3,0,0,0,post,,,,,,
-401915560,UEL,15/10/2026,20:00,Celta Vigo,Juventus,1,2,1,0,9,22,2,6,2,7,2,2,0,0,post,,,,,,
-401915549,UEL,15/10/2026,20:00,Dinamo Zagreb,Anderlecht,1,0,0,0,13,10,3,6,6,2,2,2,0,0,post,,,,,,
-401915564,UEL,15/10/2026,20:00,Ferencvaros,Viktoria Plzen,2,1,0,0,12,18,6,7,7,3,3,2,0,0,post,,,,,,
-401915561,UEL,15/10/2026,20:00,Jagiellonia Bialystok,Ararat-Armenia,3,1,2,1,13,15,5,4,2,3,3,3,0,0,post,,,,,,
-401915550,UEL,15/10/2026,20:00,Marseille,Olympiacos,0,1,0,1,11,9,5,4,9,1,2,2,0,0,post,,,,,,
-401915565,UEL,15/10/2026,20:00,NEC Nijmegen,Levski Sofia,1,1,0,1,18,8,9,2,6,1,1,0,0,0,post,,,,,,
-401915572,UEL,15/10/2026,20:00,Stade Rennais,OFI Crete,2,1,0,1,25,2,9,1,13,3,3,2,0,0,post,,,,,,
-401915563,UEL,15/10/2026,20:00,TSG Hoffenheim,Besiktas,2,3,0,0,13,19,3,5,7,5,5,1,0,0,post,,,,,,
-401915548,UEL,22/10/2026,17:45,Ararat-Armenia,AZ Alkmaar,0,4,0,2,9,17,4,9,5,6,2,0,0,0,post,,,,,,
-401915556,UEL,22/10/2026,17:45,Dinamo Zagreb,NEC Nijmegen,2,4,2,2,16,15,10,5,5,2,1,2,0,0,post,,,,,,
-401915558,UEL,22/10/2026,17:45,Ferencvaros,Torreense,4,1,1,1,14,8,5,4,7,4,4,2,0,0,post,,,,,,
-401915547,UEL,22/10/2026,17:45,Juventus,Stade Rennais,2,2,1,2,14,16,4,5,7,5,1,1,0,0,post,,,,,,
-401915546,UEL,22/10/2026,17:45,Lech Poznan,Sunderland,1,1,0,1,16,25,6,11,3,6,0,1,0,0,post,,,,,,
-401915559,UEL,22/10/2026,17:45,OFI Crete,Bayer Leverkusen,0,2,0,2,6,33,2,15,5,10,1,4,0,0,post,,,,,,
-401915557,UEL,22/10/2026,17:45,SK Sturm Graz,Marseille,1,0,1,0,13,14,5,1,2,4,3,3,0,0,post,,,,,,
-401915545,UEL,22/10/2026,17:45,Union St.-Gilloise,Hapoel Be'er,4,0,1,0,29,6,15,4,4,0,2,3,0,0,post,,,,,,
-401915552,UEL,22/10/2026,20:00,AFC Bournemouth,AC Milan,3,0,2,0,20,3,7,0,6,4,2,3,0,1,post,,,,,,
-401915553,UEL,22/10/2026,20:00,Besiktas,Crystal Palace,2,2,1,0,5,8,2,3,1,3,2,1,1,0,post,,,,,,
-401915555,UEL,22/10/2026,20:00,Celtic,Celta Vigo,1,2,0,0,8,22,4,4,2,6,5,0,0,0,post,,,,,,
-401915542,UEL,22/10/2026,20:00,Jagiellonia Bialystok,Anderlecht,0,3,0,1,6,15,1,8,4,4,3,3,0,0,post,,,,,,
-401915540,UEL,22/10/2026,20:00,Lillestrom,Real Sociedad,0,6,0,3,14,16,2,8,3,4,1,2,0,0,post,,,,,,
-401915541,UEL,22/10/2026,20:00,NK Celje,RB Salzburg,2,2,0,1,9,15,3,4,2,3,2,2,0,0,post,,,,,,
-401915554,UEL,22/10/2026,20:00,Olympiacos,Sparta Prague,1,0,0,0,23,14,2,1,14,3,2,4,0,0,post,,,,,,
-401915544,UEL,22/10/2026,20:00,Omonia Nicosia,Benfica,1,4,1,1,7,23,5,10,4,5,1,4,0,0,post,,,,,,
-401915543,UEL,22/10/2026,20:00,TSG Hoffenheim,Lyon,3,0,1,0,21,8,8,2,11,9,4,1,0,0,post,,,,,,
-401915539,UEL,22/10/2026,20:00,Viktoria Plzen,Levski Sofia,1,2,0,1,13,6,2,3,4,1,1,1,0,0,post,,,,,,
-401915551,UEL,04/11/2026,15:30,Stade Rennais,Olympiacos,0,0,0,0,9,12,4,3,3,3,2,0,0,0,post,,,,,,
-401915534,UEL,05/11/2026,17:45,AC Milan,Ferencvaros,0,2,0,0,15,12,2,8,2,4,2,1,0,1,post,,,,,,
-401915538,UEL,05/11/2026,17:45,Anderlecht,RB Salzburg,2,0,1,0,12,8,7,3,5,4,4,3,0,0,post,,,,,,
-401915526,UEL,05/11/2026,17:45,Crystal Palace,TSG Hoffenheim,1,1,0,1,13,15,5,5,5,5,5,3,1,0,post,,,,,,
-401915536,UEL,05/11/2026,17:45,Levski Sofia,Jagiellonia Bialystok,1,0,0,0,13,10,5,2,4,5,3,3,0,0,post,,,,,,
-401915527,UEL,05/11/2026,17:45,Lillestrom,Viktoria Plzen,0,1,0,1,15,17,4,11,3,6,2,5,0,0,post,,,,,,
-401915535,UEL,05/11/2026,17:45,NEC Nijmegen,Omonia Nicosia,3,1,0,1,19,6,9,3,5,2,1,0,0,0,post,,,,,,
-401915537,UEL,05/11/2026,17:45,Real Sociedad,Lyon,1,1,1,0,11,12,4,4,5,6,3,4,0,0,post,,,,,,
-401915528,UEL,05/11/2026,17:45,Sparta Prague,AFC Bournemouth,1,3,1,0,12,20,3,9,3,10,3,2,1,0,post,,,,,,
-401915529,UEL,05/11/2026,20:00,AZ Alkmaar,Juventus,1,2,0,2,18,9,3,3,4,2,1,3,0,0,post,,,,,,
-401915533,UEL,05/11/2026,20:00,Bayer Leverkusen,Marseille,0,1,0,0,10,8,3,2,6,2,1,3,0,0,post,,,,,,
-401915525,UEL,05/11/2026,20:00,Benfica,Lech Poznan,3,1,1,0,24,6,11,5,6,3,2,1,0,0,post,,,,,,
-401915531,UEL,05/11/2026,20:00,Celta Vigo,Union St.-Gilloise,1,2,1,1,13,15,4,3,11,1,1,1,0,0,post,,,,,,
-401915522,UEL,05/11/2026,20:00,Celtic,Besiktas,3,2,0,0,10,15,6,4,5,7,1,2,0,0,post,,,,,,
-401915532,UEL,05/11/2026,20:00,Hapoel Be'er,OFI Crete,0,2,0,1,16,11,4,3,4,2,3,1,0,0,post,,,,,,
-401915524,UEL,05/11/2026,20:00,SK Sturm Graz,NK Celje,2,3,1,2,30,8,7,7,12,2,1,2,0,0,post,,,,,,
-401915523,UEL,05/11/2026,20:00,Sunderland,Dinamo Zagreb,0,2,0,2,17,9,7,4,5,3,3,2,0,0,post,,,,,,
-401915530,UEL,05/11/2026,20:00,Torreense,Ararat-Armenia,3,2,1,1,12,19,5,8,4,6,3,5,1,1,post,,,,,,
-401915506,UEL,26/11/2026,17:45,Besiktas,Hapoel Be'er,2,1,0,0,28,9,10,9,11,4,5,3,0,0,post,,,,,,
-401915519,UEL,26/11/2026,17:45,Celta Vigo,AFC Bournemouth,1,2,1,0,20,10,5,6,6,5,3,2,0,1,post,,,,,,
-401915517,UEL,26/11/2026,17:45,Dinamo Zagreb,Bayer Leverkusen,0,2,0,2,14,9,3,2,6,6,3,1,0,0,post,,,,,,
-401915507,UEL,26/11/2026,17:45,Marseille,Levski Sofia,1,0,1,0,12,8,5,1,3,2,1,2,0,0,post,,,,,,
-401915521,UEL,26/11/2026,17:45,Olympiacos,AC Milan,2,4,1,0,18,12,5,6,6,1,3,2,0,0,post,,,,,,
-401915520,UEL,26/11/2026,17:45,RB Salzburg,Ararat-Armenia,2,0,0,0,24,8,8,1,9,3,1,4,0,0,post,,,,,,
-401915508,UEL,26/11/2026,17:45,Union St.-Gilloise,Lech Poznan,2,2,0,2,24,5,10,2,9,0,2,3,0,0,post,,,,,,
-401915518,UEL,26/11/2026,17:45,Viktoria Plzen,Benfica,4,0,3,0,15,16,11,2,4,10,1,1,0,0,post,,,,,,
-401915504,UEL,26/11/2026,20:00,Crystal Palace,Real Sociedad,2,1,0,0,16,19,4,7,2,7,2,5,0,1,post,,,,,,
-401915516,UEL,26/11/2026,20:00,Ferencvaros,NK Celje,0,0,0,0,27,6,6,2,6,2,0,1,0,0,post,,,,,,
-401915502,UEL,26/11/2026,20:00,Juventus,Omonia Nicosia,4,1,2,1,23,13,9,5,5,3,1,2,0,0,post,,,,,,
-401915501,UEL,26/11/2026,20:00,Lyon,Lillestrom,0,0,0,0,22,10,7,1,9,6,2,2,0,0,post,,,,,,
-401915505,UEL,26/11/2026,20:00,NEC Nijmegen,Stade Rennais,3,1,1,1,16,21,4,8,1,5,3,3,0,0,post,,,,,,
-401915503,UEL,26/11/2026,20:00,OFI Crete,Anderlecht,1,3,0,2,6,17,2,8,3,7,3,4,0,0,post,,,,,,
-401915514,UEL,26/11/2026,20:00,Sparta Prague,AZ Alkmaar,2,4,2,0,19,18,5,6,2,0,1,3,0,0,post,,,,,,
-401915513,UEL,26/11/2026,20:00,Sunderland,Jagiellonia Bialystok,1,1,0,0,16,12,7,5,8,3,1,2,0,0,post,,,,,,
-401915512,UEL,26/11/2026,20:00,Torreense,Celtic,1,2,1,1,11,14,3,6,3,7,3,1,0,0,post,,,,,,
-401915515,UEL,26/11/2026,20:00,TSG Hoffenheim,SK Sturm Graz,3,1,0,1,24,12,7,6,10,4,0,3,0,0,post,,,,,,
-401915511,UEL,10/12/2026,17:45,Anderlecht,TSG Hoffenheim,,,,,,,,,,,,,,,pre,,,,,,
-401915500,UEL,10/12/2026,17:45,Ararat-Armenia,NEC Nijmegen,,,,,,,,,,,,,,,pre,,,,,,
-401915494,UEL,10/12/2026,17:45,AZ Alkmaar,SK Sturm Graz,,,,,,,,,,,,,,,pre,,,,,,
-401915499,UEL,10/12/2026,17:45,Hapoel Be'er,Juventus,,,,,,,,,,,,,,,pre,,,,,,
-401915496,UEL,10/12/2026,17:45,Jagiellonia Bialystok,Crystal Palace,,,,,,,,,,,,,,,pre,,,,,,
-401915495,UEL,10/12/2026,17:45,Marseille,Celta Vigo,,,,,,,,,,,,,,,pre,,,,,,
-401915487,UEL,10/12/2026,17:45,NK Celje,Olympiacos,,,,,,,,,,,,,,,pre,,,,,,
-401915498,UEL,10/12/2026,17:45,Omonia Nicosia,Celtic,,,,,,,,,,,,,,,pre,,,,,,
-401915497,UEL,10/12/2026,17:45,Stade Rennais,Dinamo Zagreb,,,,,,,,,,,,,,,pre,,,,,,
-401915493,UEL,10/12/2026,20:00,AC Milan,Sunderland,,,,,,,,,,,,,,,pre,,,,,,
-401915488,UEL,10/12/2026,20:00,AFC Bournemouth,Viktoria Plzen,,,,,,,,,,,,,,,pre,,,,,,
-401915492,UEL,10/12/2026,20:00,Bayer Leverkusen,Besiktas,,,,,,,,,,,,,,,pre,,,,,,
-401915491,UEL,10/12/2026,20:00,Benfica,OFI Crete,,,,,,,,,,,,,,,pre,,,,,,
-401915486,UEL,10/12/2026,20:00,Lech Poznan,Ferencvaros,,,,,,,,,,,,,,,pre,,,,,,
-401915510,UEL,10/12/2026,20:00,Levski Sofia,Lillestrom,,,,,,,,,,,,,,,pre,,,,,,
-401915485,UEL,10/12/2026,20:00,Lyon,Union St.-Gilloise,,,,,,,,,,,,,,,pre,,,,,,
-401915489,UEL,10/12/2026,20:00,RB Salzburg,Sparta Prague,,,,,,,,,,,,,,,pre,,,,,,
-401915490,UEL,10/12/2026,20:00,Real Sociedad,Torreense,,,,,,,,,,,,,,,pre,,,,,,
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral
+401915594,UEL,16/09/2026,17:45,Ararat-Armenia,Sparta Prague,1,4,0,2,13,23,2,8,2,13,3,0,0,0,post,,,,,,,league-phase,,,,,,0
+401915611,UEL,16/09/2026,17:45,Omonia Nicosia,Celta Vigo,1,0,0,0,10,19,4,5,3,12,0,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915586,UEL,16/09/2026,20:00,AC Milan,Benfica,0,2,0,1,17,11,4,4,10,1,1,5,0,0,post,,,,,,,league-phase,,,,,,0
+401915590,UEL,16/09/2026,20:00,Anderlecht,Lyon,1,2,0,2,14,13,5,10,6,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915587,UEL,16/09/2026,20:00,Bayer Leverkusen,NK Celje,2,0,1,0,17,5,8,3,6,2,0,0,0,0,post,,,,,,,league-phase,,,,,,0
+401915589,UEL,16/09/2026,20:00,Hapoel Be'er,Dinamo Zagreb,0,0,0,0,15,7,2,1,6,2,0,0,0,0,post,,,,,,,league-phase,,,,,,0
+401915588,UEL,16/09/2026,20:00,Olympiacos,Jagiellonia Bialystok,2,1,1,1,26,4,6,3,13,0,2,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915593,UEL,16/09/2026,20:00,SK Sturm Graz,Stade Rennais,0,0,0,0,11,23,4,5,5,4,3,0,0,0,post,,,,,,,league-phase,,,,,,0
+401915592,UEL,16/09/2026,20:00,Sunderland,AZ Alkmaar,1,0,0,0,20,11,5,2,12,5,3,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915584,UEL,17/09/2026,17:45,Levski Sofia,RB Salzburg,0,1,0,1,14,12,0,7,5,4,1,5,0,0,post,,,,,,,league-phase,,,,,,0
+401915585,UEL,17/09/2026,17:45,OFI Crete,TSG Hoffenheim,2,0,1,0,9,21,3,5,4,8,2,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915591,UEL,17/09/2026,20:00,Besiktas,Marseille,4,1,1,1,18,14,7,3,3,3,2,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915581,UEL,17/09/2026,20:00,Celtic,Ferencvaros,1,3,1,2,16,14,4,6,11,3,0,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915569,UEL,17/09/2026,20:00,Crystal Palace,Lech Poznan,4,0,3,0,16,17,6,6,6,5,0,1,0,1,post,,,,,,,league-phase,,,,,,0
+401915582,UEL,17/09/2026,20:00,Juventus,NEC Nijmegen,5,0,3,0,11,11,7,3,0,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915570,UEL,17/09/2026,20:00,Lillestrom,Torreense,1,2,0,1,25,11,6,3,11,2,1,4,0,1,post,,,,,,,league-phase,,,,,,0
+401915583,UEL,17/09/2026,20:00,Real Sociedad,AFC Bournemouth,1,2,0,2,16,11,5,3,10,3,3,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915580,UEL,17/09/2026,20:00,Viktoria Plzen,Union St.-Gilloise,0,3,0,2,14,22,5,13,5,1,2,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915573,UEL,15/10/2026,17:45,AZ Alkmaar,Hapoel Be'er,2,1,0,0,15,6,7,4,5,1,4,4,0,0,post,,,,,,,league-phase,,,,,,0
+401915576,UEL,15/10/2026,17:45,Lech Poznan,Bayer Leverkusen,0,4,0,3,10,22,3,10,4,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915566,UEL,15/10/2026,17:45,Lyon,Crystal Palace,3,2,2,0,11,12,4,4,5,3,1,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915577,UEL,15/10/2026,17:45,NK Celje,Omonia Nicosia,0,3,0,1,13,14,2,6,3,6,4,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915568,UEL,15/10/2026,17:45,RB Salzburg,AC Milan,0,4,0,2,14,15,2,10,3,2,1,1,0,1,post,,,,,,,league-phase,,,,,,0
+401915567,UEL,15/10/2026,17:45,Sparta Prague,Lillestrom,1,1,0,0,15,6,8,2,6,1,3,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915575,UEL,15/10/2026,17:45,Torreense,Sunderland,1,2,1,0,3,22,1,5,2,9,1,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915574,UEL,15/10/2026,17:45,Union St.-Gilloise,Real Sociedad,1,1,0,0,16,5,5,1,4,2,3,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915571,UEL,15/10/2026,20:00,AFC Bournemouth,SK Sturm Graz,3,0,1,0,23,6,7,1,7,3,3,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915562,UEL,15/10/2026,20:00,Benfica,Celtic,4,1,3,0,26,14,7,7,8,6,3,0,0,0,post,,,,,,,league-phase,,,,,,0
+401915560,UEL,15/10/2026,20:00,Celta Vigo,Juventus,1,2,1,0,9,22,2,6,2,7,2,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915549,UEL,15/10/2026,20:00,Dinamo Zagreb,Anderlecht,1,0,0,0,13,10,3,6,6,2,2,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915564,UEL,15/10/2026,20:00,Ferencvaros,Viktoria Plzen,2,1,0,0,12,18,6,7,7,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915561,UEL,15/10/2026,20:00,Jagiellonia Bialystok,Ararat-Armenia,3,1,2,1,13,15,5,4,2,3,3,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915550,UEL,15/10/2026,20:00,Marseille,Olympiacos,0,1,0,1,11,9,5,4,9,1,2,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915565,UEL,15/10/2026,20:00,NEC Nijmegen,Levski Sofia,1,1,0,1,18,8,9,2,6,1,1,0,0,0,post,,,,,,,league-phase,,,,,,0
+401915572,UEL,15/10/2026,20:00,Stade Rennais,OFI Crete,2,1,0,1,25,2,9,1,13,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915563,UEL,15/10/2026,20:00,TSG Hoffenheim,Besiktas,2,3,0,0,13,19,3,5,7,5,5,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915548,UEL,22/10/2026,17:45,Ararat-Armenia,AZ Alkmaar,0,4,0,2,9,17,4,9,5,6,2,0,0,0,post,,,,,,,league-phase,,,,,,0
+401915556,UEL,22/10/2026,17:45,Dinamo Zagreb,NEC Nijmegen,2,4,2,2,16,15,10,5,5,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915558,UEL,22/10/2026,17:45,Ferencvaros,Torreense,4,1,1,1,14,8,5,4,7,4,4,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915547,UEL,22/10/2026,17:45,Juventus,Stade Rennais,2,2,1,2,14,16,4,5,7,5,1,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915546,UEL,22/10/2026,17:45,Lech Poznan,Sunderland,1,1,0,1,16,25,6,11,3,6,0,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915559,UEL,22/10/2026,17:45,OFI Crete,Bayer Leverkusen,0,2,0,2,6,33,2,15,5,10,1,4,0,0,post,,,,,,,league-phase,,,,,,0
+401915557,UEL,22/10/2026,17:45,SK Sturm Graz,Marseille,1,0,1,0,13,14,5,1,2,4,3,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915545,UEL,22/10/2026,17:45,Union St.-Gilloise,Hapoel Be'er,4,0,1,0,29,6,15,4,4,0,2,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915552,UEL,22/10/2026,20:00,AFC Bournemouth,AC Milan,3,0,2,0,20,3,7,0,6,4,2,3,0,1,post,,,,,,,league-phase,,,,,,0
+401915553,UEL,22/10/2026,20:00,Besiktas,Crystal Palace,2,2,1,0,5,8,2,3,1,3,2,1,1,0,post,,,,,,,league-phase,,,,,,0
+401915555,UEL,22/10/2026,20:00,Celtic,Celta Vigo,1,2,0,0,8,22,4,4,2,6,5,0,0,0,post,,,,,,,league-phase,,,,,,0
+401915542,UEL,22/10/2026,20:00,Jagiellonia Bialystok,Anderlecht,0,3,0,1,6,15,1,8,4,4,3,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915540,UEL,22/10/2026,20:00,Lillestrom,Real Sociedad,0,6,0,3,14,16,2,8,3,4,1,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915541,UEL,22/10/2026,20:00,NK Celje,RB Salzburg,2,2,0,1,9,15,3,4,2,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915554,UEL,22/10/2026,20:00,Olympiacos,Sparta Prague,1,0,0,0,23,14,2,1,14,3,2,4,0,0,post,,,,,,,league-phase,,,,,,0
+401915544,UEL,22/10/2026,20:00,Omonia Nicosia,Benfica,1,4,1,1,7,23,5,10,4,5,1,4,0,0,post,,,,,,,league-phase,,,,,,0
+401915543,UEL,22/10/2026,20:00,TSG Hoffenheim,Lyon,3,0,1,0,21,8,8,2,11,9,4,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915539,UEL,22/10/2026,20:00,Viktoria Plzen,Levski Sofia,1,2,0,1,13,6,2,3,4,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915551,UEL,04/11/2026,15:30,Stade Rennais,Olympiacos,0,0,0,0,9,12,4,3,3,3,2,0,0,0,post,,,,,,,league-phase,,,,,,0
+401915534,UEL,05/11/2026,17:45,AC Milan,Ferencvaros,0,2,0,0,15,12,2,8,2,4,2,1,0,1,post,,,,,,,league-phase,,,,,,0
+401915538,UEL,05/11/2026,17:45,Anderlecht,RB Salzburg,2,0,1,0,12,8,7,3,5,4,4,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915526,UEL,05/11/2026,17:45,Crystal Palace,TSG Hoffenheim,1,1,0,1,13,15,5,5,5,5,5,3,1,0,post,,,,,,,league-phase,,,,,,0
+401915536,UEL,05/11/2026,17:45,Levski Sofia,Jagiellonia Bialystok,1,0,0,0,13,10,5,2,4,5,3,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915527,UEL,05/11/2026,17:45,Lillestrom,Viktoria Plzen,0,1,0,1,15,17,4,11,3,6,2,5,0,0,post,,,,,,,league-phase,,,,,,0
+401915535,UEL,05/11/2026,17:45,NEC Nijmegen,Omonia Nicosia,3,1,0,1,19,6,9,3,5,2,1,0,0,0,post,,,,,,,league-phase,,,,,,0
+401915537,UEL,05/11/2026,17:45,Real Sociedad,Lyon,1,1,1,0,11,12,4,4,5,6,3,4,0,0,post,,,,,,,league-phase,,,,,,0
+401915528,UEL,05/11/2026,17:45,Sparta Prague,AFC Bournemouth,1,3,1,0,12,20,3,9,3,10,3,2,1,0,post,,,,,,,league-phase,,,,,,0
+401915529,UEL,05/11/2026,20:00,AZ Alkmaar,Juventus,1,2,0,2,18,9,3,3,4,2,1,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915533,UEL,05/11/2026,20:00,Bayer Leverkusen,Marseille,0,1,0,0,10,8,3,2,6,2,1,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915525,UEL,05/11/2026,20:00,Benfica,Lech Poznan,3,1,1,0,24,6,11,5,6,3,2,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915531,UEL,05/11/2026,20:00,Celta Vigo,Union St.-Gilloise,1,2,1,1,13,15,4,3,11,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915522,UEL,05/11/2026,20:00,Celtic,Besiktas,3,2,0,0,10,15,6,4,5,7,1,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915532,UEL,05/11/2026,20:00,Hapoel Be'er,OFI Crete,0,2,0,1,16,11,4,3,4,2,3,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915524,UEL,05/11/2026,20:00,SK Sturm Graz,NK Celje,2,3,1,2,30,8,7,7,12,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915523,UEL,05/11/2026,20:00,Sunderland,Dinamo Zagreb,0,2,0,2,17,9,7,4,5,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915530,UEL,05/11/2026,20:00,Torreense,Ararat-Armenia,3,2,1,1,12,19,5,8,4,6,3,5,1,1,post,,,,,,,league-phase,,,,,,0
+401915506,UEL,26/11/2026,17:45,Besiktas,Hapoel Be'er,2,1,0,0,28,9,10,9,11,4,5,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915519,UEL,26/11/2026,17:45,Celta Vigo,AFC Bournemouth,1,2,1,0,20,10,5,6,6,5,3,2,0,1,post,,,,,,,league-phase,,,,,,0
+401915517,UEL,26/11/2026,17:45,Dinamo Zagreb,Bayer Leverkusen,0,2,0,2,14,9,3,2,6,6,3,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915507,UEL,26/11/2026,17:45,Marseille,Levski Sofia,1,0,1,0,12,8,5,1,3,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915521,UEL,26/11/2026,17:45,Olympiacos,AC Milan,2,4,1,0,18,12,5,6,6,1,3,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915520,UEL,26/11/2026,17:45,RB Salzburg,Ararat-Armenia,2,0,0,0,24,8,8,1,9,3,1,4,0,0,post,,,,,,,league-phase,,,,,,0
+401915508,UEL,26/11/2026,17:45,Union St.-Gilloise,Lech Poznan,2,2,0,2,24,5,10,2,9,0,2,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915518,UEL,26/11/2026,17:45,Viktoria Plzen,Benfica,4,0,3,0,15,16,11,2,4,10,1,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915504,UEL,26/11/2026,20:00,Crystal Palace,Real Sociedad,2,1,0,0,16,19,4,7,2,7,2,5,0,1,post,,,,,,,league-phase,,,,,,0
+401915516,UEL,26/11/2026,20:00,Ferencvaros,NK Celje,0,0,0,0,27,6,6,2,6,2,0,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915502,UEL,26/11/2026,20:00,Juventus,Omonia Nicosia,4,1,2,1,23,13,9,5,5,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915501,UEL,26/11/2026,20:00,Lyon,Lillestrom,0,0,0,0,22,10,7,1,9,6,2,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915505,UEL,26/11/2026,20:00,NEC Nijmegen,Stade Rennais,3,1,1,1,16,21,4,8,1,5,3,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915503,UEL,26/11/2026,20:00,OFI Crete,Anderlecht,1,3,0,2,6,17,2,8,3,7,3,4,0,0,post,,,,,,,league-phase,,,,,,0
+401915514,UEL,26/11/2026,20:00,Sparta Prague,AZ Alkmaar,2,4,2,0,19,18,5,6,2,0,1,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915513,UEL,26/11/2026,20:00,Sunderland,Jagiellonia Bialystok,1,1,0,0,16,12,7,5,8,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0
+401915512,UEL,26/11/2026,20:00,Torreense,Celtic,1,2,1,1,11,14,3,6,3,7,3,1,0,0,post,,,,,,,league-phase,,,,,,0
+401915515,UEL,26/11/2026,20:00,TSG Hoffenheim,SK Sturm Graz,3,1,0,1,24,12,7,6,10,4,0,3,0,0,post,,,,,,,league-phase,,,,,,0
+401915511,UEL,10/12/2026,17:45,Anderlecht,TSG Hoffenheim,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915500,UEL,10/12/2026,17:45,Ararat-Armenia,NEC Nijmegen,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915494,UEL,10/12/2026,17:45,AZ Alkmaar,SK Sturm Graz,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915499,UEL,10/12/2026,17:45,Hapoel Be'er,Juventus,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915496,UEL,10/12/2026,17:45,Jagiellonia Bialystok,Crystal Palace,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915495,UEL,10/12/2026,17:45,Marseille,Celta Vigo,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915487,UEL,10/12/2026,17:45,NK Celje,Olympiacos,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915498,UEL,10/12/2026,17:45,Omonia Nicosia,Celtic,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915497,UEL,10/12/2026,17:45,Stade Rennais,Dinamo Zagreb,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915493,UEL,10/12/2026,20:00,AC Milan,Sunderland,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915488,UEL,10/12/2026,20:00,AFC Bournemouth,Viktoria Plzen,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915492,UEL,10/12/2026,20:00,Bayer Leverkusen,Besiktas,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915491,UEL,10/12/2026,20:00,Benfica,OFI Crete,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915486,UEL,10/12/2026,20:00,Lech Poznan,Ferencvaros,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915510,UEL,10/12/2026,20:00,Levski Sofia,Lillestrom,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915485,UEL,10/12/2026,20:00,Lyon,Union St.-Gilloise,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915489,UEL,10/12/2026,20:00,RB Salzburg,Sparta Prague,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915490,UEL,10/12/2026,20:00,Real Sociedad,Torreense,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915483,UEL,21/01/2027,17:45,Ararat-Armenia,NK Celje,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915509,UEL,21/01/2027,17:45,Besiktas,Union St.-Gilloise,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915484,UEL,21/01/2027,17:45,Ferencvaros,Juventus,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915480,UEL,21/01/2027,17:45,Jagiellonia Bialystok,Lyon,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915478,UEL,21/01/2027,17:45,Lillestrom,AFC Bournemouth,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915433,UEL,21/01/2027,17:45,NEC Nijmegen,Benfica,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915482,UEL,21/01/2027,17:45,Olympiacos,TSG Hoffenheim,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915481,UEL,21/01/2027,17:45,Real Sociedad,Viktoria Plzen,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915479,UEL,21/01/2027,17:45,SK Sturm Graz,OFI Crete,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915432,UEL,21/01/2027,20:00,Anderlecht,Sunderland,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915471,UEL,21/01/2027,20:00,AZ Alkmaar,Dinamo Zagreb,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915477,UEL,21/01/2027,20:00,Bayer Leverkusen,RB Salzburg,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915475,UEL,21/01/2027,20:00,Celtic,Marseille,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915472,UEL,21/01/2027,20:00,Crystal Palace,Sparta Prague,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915431,UEL,21/01/2027,20:00,Hapoel Be'er,Celta Vigo,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915474,UEL,21/01/2027,20:00,Lech Poznan,Torreense,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915473,UEL,21/01/2027,20:00,Levski Sofia,AC Milan,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915476,UEL,21/01/2027,20:00,Stade Rennais,Omonia Nicosia,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915456,UEL,28/01/2027,20:00,AC Milan,Ararat-Armenia,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915465,UEL,28/01/2027,20:00,AFC Bournemouth,Hapoel Be'er,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915468,UEL,28/01/2027,20:00,Benfica,AZ Alkmaar,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915463,UEL,28/01/2027,20:00,Celta Vigo,Lillestrom,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915458,UEL,28/01/2027,20:00,Dinamo Zagreb,SK Sturm Graz,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915462,UEL,28/01/2027,20:00,Juventus,Real Sociedad,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915459,UEL,28/01/2027,20:00,Lyon,Bayer Leverkusen,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915429,UEL,28/01/2027,20:00,Marseille,Anderlecht,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915428,UEL,28/01/2027,20:00,NK Celje,NEC Nijmegen,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915470,UEL,28/01/2027,20:00,OFI Crete,Lech Poznan,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915469,UEL,28/01/2027,20:00,Omonia Nicosia,Besiktas,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915466,UEL,28/01/2027,20:00,RB Salzburg,Crystal Palace,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915464,UEL,28/01/2027,20:00,Sparta Prague,Stade Rennais,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915461,UEL,28/01/2027,20:00,Sunderland,Levski Sofia,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915460,UEL,28/01/2027,20:00,Torreense,Olympiacos,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915467,UEL,28/01/2027,20:00,TSG Hoffenheim,Ferencvaros,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915430,UEL,28/01/2027,20:00,Union St.-Gilloise,Celtic,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
+401915457,UEL,28/01/2027,20:00,Viktoria Plzen,Jagiellonia Bialystok,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0
