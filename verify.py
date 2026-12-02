@@ -214,6 +214,8 @@ def main():
 
         # resmi puan tablosu (puan silme cezaları)
         js = get(f"https://site.api.espn.com/apis/v2/sports/soccer/{slug}/standings?season={y}")
+        if js and ((js.get("season") or {}).get("year") != y):
+            js = None  # yeni sezonun tablosu henüz yok: geçen sezonun tablosu yeni sezona yazılmasın
         rows_out = []
         for ch in (js or {}).get("children", []):
             for e in (ch.get("standings") or {}).get("entries", []):

@@ -60,6 +60,10 @@ def main():
     season_end = date(y + 1, 6, 30)
     for div, slug in SLUGS.items():
         first = scoreboard(slug, today)
+        if first is None:
+            # ESPN'e ulaşılamadı: sezon sonuna kadar gün gün denemek yerine eski dosya korunur
+            print(f"{div}: ESPN yanıt vermedi, eski dosya korunuyor")
+            continue
         days = sorted(d for d in calendar_days(first) if today - timedelta(days=1) <= d <= season_end)
         mode = "takvim"
         if not days:
@@ -67,9 +71,13 @@ def main():
             days = [today + timedelta(days=i) for i in range((season_end - today).days + 1)]
             mode = "gün gün"
         rows = {}
+        failed = set()
         for d in days:
             js = first if d == today else scoreboard(slug, d)
             time.sleep(0.12)
+            if js is None:
+                failed.add(d)
+                continue
             for ev in (js or {}).get("events", []):
                 comp = ev["competitions"][0]
                 t = {c["homeAway"]: c for c in comp["competitors"]}
@@ -88,9 +96,21 @@ def main():
         if not rows:
             print(f"{div}: fikstür alınamadı, eski dosya korunuyor")
             continue
+        path = f"{ROOT}/schedule/{code}/{div}.csv"
+        # alınamayan günlerin maçları eski dosyadan korunur (kısmi ESPN hatası fikstürü silmesin)
+        kept = []
+        if failed and os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                for r in csv.DictReader(f):
+                    try:
+                        if datetime.strptime(r["Date"], "%d/%m/%Y").date() in failed:
+                            kept.append({k: r.get(k, "") for k in FIELDS})
+                    except (KeyError, ValueError):
+                        pass
+            print(f"{div}: {len(failed)} gün alınamadı, o günlerin {len(kept)} maçı eski dosyadan korundu")
         os.makedirs(f"{ROOT}/schedule/{code}", exist_ok=True)
-        ordered = sorted(rows.values(), key=lambda r: (datetime.strptime(r["Date"], "%d/%m/%Y"), r["Time"]))
-        with open(f"{ROOT}/schedule/{code}/{div}.csv", "w", encoding="utf-8", newline="") as f:
+        ordered = sorted(list(rows.values()) + kept, key=lambda r: (datetime.strptime(r["Date"], "%d/%m/%Y"), r["Time"]))
+        with open(path, "w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=FIELDS)
             w.writeheader()
             w.writerows(ordered)
