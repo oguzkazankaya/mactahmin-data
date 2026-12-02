@@ -1,0 +1,22 @@
+{
+ "summary": {
+  "plain": [
+   416914,
+   null
+  ],
+  "gzip": [
+   35610,
+   "gzip"
+  ]
+ },
+ "scoreboard": {
+  "plain": [
+   77348,
+   null
+  ],
+  "gzip": [
+   8228,
+   "gzip"
+  ]
+ }
+}
