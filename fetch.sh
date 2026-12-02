@@ -10,10 +10,11 @@ SEASONS=4
 year=$(date -u +%Y); month=$(date -u +%-m)
 if [ "$month" -ge 7 ]; then start=$year; else start=$((year - 1)); fi
 
+OK=0
 fetch() { # url hedef
   local tmp; tmp=$(mktemp)
   if curl -fsSL -A "$UA" --retry 3 --max-time 60 "$1" -o "$tmp" && [ -s "$tmp" ] && head -1 "$tmp" | grep -q "Div"; then
-    mkdir -p "$(dirname "$2")"; mv "$tmp" "$2"; echo "OK   $2"
+    mkdir -p "$(dirname "$2")"; mv "$tmp" "$2"; echo "OK   $2"; OK=$((OK + 1))
   else
     rm -f "$tmp"; echo "YOK  $1"
   fi
@@ -28,4 +29,5 @@ for i in $(seq 0 $((SEASONS - 1))); do
   done
 done
 fetch "$BASE/fixtures.csv" "data/fixtures.csv"
-date -u +%Y-%m-%dT%H:%M:%SZ > data/updated.txt
+# hiçbir dosya indirilemediyse "güncellendi" zamanı ilerletilmez (uygulama eski veriyi yeni sanmasın)
+if [ "$OK" -gt 0 ]; then date -u +%Y-%m-%dT%H:%M:%SZ > data/updated.txt; else echo "Hicbir dosya indirilemedi; updated.txt degismedi"; fi

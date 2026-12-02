@@ -7,6 +7,10 @@ takım güç reytinglerini ClubElo'dan indirip uygulamanın okuduğu CSV biçimi
   data/euro/<sezon>/<KOD>.csv   (KOD: UCL, UEL, UECL) maçlar; Stage = tur (league-phase,
                                 knockout-round-playoffs, round-of-16, quarterfinals, semifinals, final),
                                 Leg = 1/2. ayak, AggHome/AggAway = toplam skor, Advance = tur atlayan (H/A)
+                                ET = 1: maç uzatmaya gitti. Bu maçlarda FTHG/FTAG uzatmalar dahil sonuçtur,
+                                RegHG/RegAG 90 dakikanın skorudur; kartlar 90 dakikaya kadar sayılır, korner yazılmaz
+                                (tahminler 90 dakikaya göredir). Kartlarda football-data kuralı: ikinci sarıdan kırmızı
+                                görende ilk sarı sayılmaz.
   data/euro/<sezon>/<KOD>_table.csv  lig aşaması resmi puan tablosu
   data/elo/ratings.csv          ClubElo günlük reytingleri
   data/elo/fixtures.csv         ClubElo fikstür olasılıkları
@@ -34,7 +38,7 @@ ROOT = "data"
 FIELDS = ["Id", "Div", "Date", "Time", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "HTHG", "HTAG",
           "HS", "AS", "HST", "AST", "HC", "AC", "HY", "AY", "HR", "AR", "Status",
           "HomeElo", "AwayElo", "PH", "PD", "PA", "POver25",
-          "Stage", "Leg", "AggHome", "AggAway", "Advance", "Note", "Neutral"]
+          "Stage", "Leg", "AggHome", "AggAway", "Advance", "Note", "Neutral", "ET", "RegHG", "RegAG"]
 TABLE_FIELDS = ["Rank", "Team", "P", "W", "D", "L", "GF", "GA", "GD", "Pts", "Note"]
 # Gelecekteki maçlar için kaç gün ileri bakılır (lig aşamasının kalan haftaları dahil)
 AHEAD_DAYS = 120
@@ -103,22 +107,42 @@ def parse_event(ev, div):
         row["Advance"] = "H" if h.get("winner") else ("A" if a.get("winner") else "")
     if state == "post":
         row["FTHG"], row["FTAG"] = h.get("score", ""), a.get("score", "")
+        name = st_type.get("name", "")
+        et = "AET" in name or "PEN" in name
         hthg = htag = 0
+        rhg = rag = 0
         hy = ay = hr = ar = 0
+        booked = set()
         for d in comp.get("details", []):
             t = d.get("type", {}).get("text", "")
             tid = d.get("team", {}).get("id")
             mnt, added = minute_of(d.get("clock", {}).get("displayValue", ""))
-            if d.get("scoringPlay") and not d.get("shootout") and mnt is not None and (mnt < 45 or (mnt == 45)):
-                if tid == hid:
-                    hthg += 1
-                elif tid == aid:
-                    htag += 1
+            try:
+                secs = float((d.get("clock") or {}).get("value"))
+            except (TypeError, ValueError):
+                secs = (mnt or 0) * 60
+            # uzatmalı maçta 90+ eklemeleri 5400 sn'de kalır; uzatma olayları daha büyük saatle gelir
+            in90 = secs <= 5400
+            if d.get("scoringPlay") and not d.get("shootout"):
+                if mnt is not None and mnt <= 45:
+                    hthg += tid == hid; htag += tid == aid
+                if in90:
+                    rhg += tid == hid; rag += tid == aid
+            if d.get("shootout") or (et and not in90):
+                continue
+            ath = ((d.get("athletesInvolved") or [{}])[0] or {}).get("id")
             if t == "Yellow Card":
                 hy += tid == hid; ay += tid == aid
+                if ath:
+                    booked.add((tid, ath))
             elif t == "Red Card":
                 hr += tid == hid; ar += tid == aid
-        row.update({"HTHG": hthg, "HTAG": htag, "HY": hy, "AY": ay, "HR": hr, "AR": ar})
+                # ikinci sarıdan kırmızı: ilk sarı sayılmaz (football-data ile aynı)
+                if ath and (tid, ath) in booked:
+                    hy -= tid == hid; ay -= tid == aid
+                    booked.discard((tid, ath))
+        row.update({"HTHG": hthg, "HTAG": htag, "HY": hy, "AY": ay, "HR": hr, "AR": ar,
+                    "ET": 1 if et else "", "RegHG": rhg if et else "", "RegAG": rag if et else ""})
 
         def stat(c, name):
             for s in c.get("statistics", []):
@@ -131,7 +155,7 @@ def parse_event(ev, div):
         row.update({
             "HS": stat(h, "totalShots"), "AS": stat(a, "totalShots"),
             "HST": stat(h, "shotsOnTarget"), "AST": stat(a, "shotsOnTarget"),
-            "HC": stat(h, "wonCorners"), "AC": stat(a, "wonCorners"),
+            "HC": "" if et else stat(h, "wonCorners"), "AC": "" if et else stat(a, "wonCorners"),
         })
     return row
 
@@ -168,13 +192,18 @@ def update_comp(code, slug, start_year, today):
         last = min(s_end, today + timedelta(days=AHEAD_DAYS))
     else:
         first, last = s_start, s_end
-    if first > last:
+    # 90 dakika skoru (RegHG) eklenmeden önce yazılmış eleme maçları: o günler bir kez yeniden çekilir
+    redo = {datetime.strptime(r["Date"], "%d/%m/%Y").date() for r in rows.values()
+            if "RegHG" not in r and r.get("Status") == "post" and r.get("Stage") not in ("", "league-phase")
+            and re.match(r"\d{2}/\d{2}/\d{4}$", r.get("Date", ""))}
+    if first > last and not redo:
         return rows
-    d = first
+    span = {first + timedelta(days=i) for i in range((last - first).days + 1)} if first <= last else set()
+    days = sorted(redo | span)
     n = 0
     seen = set()
     ok_days = set()
-    while d <= last:
+    for d in days:
         evs = fetch_day(slug, d)
         if evs is not None:
             ok_days.add(d)
@@ -184,7 +213,6 @@ def update_comp(code, slug, start_year, today):
                     rows[r["Id"]] = r
                     seen.add(r["Id"])
                     n += 1
-        d += timedelta(days=1)
         time.sleep(0.15)
     # taranan aralıkta artık görünmeyen (ertelenen / silinen) oynanmamış maçları kaldır
     for rid in list(rows):
