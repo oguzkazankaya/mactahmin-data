@@ -350,6 +350,9 @@ def write_all(stores, names, cur, data, log):
     write_tables(names, cur, data, stand)
     lib = write_library(stores, names, cur, data)
     write_players(cur_stores, names, cur, data, squads, prof, lib, now, log)
+    # maç olayları (gol, kart, oyuncu değişikliği): maç sayfası canlı veri tablosunda olmayan (14 günden eski) maçlar için
+    import apif_archive
+    apif_archive.write_events(cur_stores, names, data, [])
     mirror_logos(data, log)
     stamp = now.strftime("%Y-%m-%dT%H:%MZ")
     write_rows(os.path.join(data, "corrections.csv"),

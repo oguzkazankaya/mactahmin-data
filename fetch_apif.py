@@ -32,7 +32,7 @@ from zoneinfo import ZoneInfo
 
 API = "https://v3.football.api-sports.io"
 ROOT = os.path.dirname(os.path.abspath(__file__))
-STORE = os.path.join(ROOT, "apif", "store")
+STORE = os.environ.get("APIF_STORE") or os.path.join(ROOT, "apif", "store")   # arşiv sezonları ayrı klasörde
 LONDON = ZoneInfo("Europe/London")
 
 # uygulamadaki yarışma kodu -> API-Football lig kimliği (2026-12-03'te /leagues ile doğrulandı;
@@ -757,7 +757,8 @@ def stage_of(code, rnd):
         return None
     if lo.startswith("regular season"):
         return ""
-    if code in EURO and lo in ("play-offs", "playoff round", "play-off round", "preliminary round"):
+    if code in EURO and (lo in ("play-offs", "playoff round", "play-off round", "play-offs round")
+                         or lo.startswith("preliminary")):
         return None
     if code in DOMESTIC:
         return None   # play-off / küme düşme maçları eski veride de yoktu
@@ -790,6 +791,10 @@ def stage_of(code, rnd):
 # Yerel kupaların tur merdiveni: eski (ESPN / TFF) verideki tur kodları ve tur başına tipik eşleşme sayısı.
 # API'nin tur adları sezondan sezona değişiyor (ör. 2026-27'de "Round of 128" = FA Cup 2. tur; Türkiye Kupası 4. turu
 # "Semi-finals" diye geliyor). Bu yüzden tur, tarih sırası korunarak eşleşme sayısı en yakın basamağa oturtulur.
+# Tur adları API'de doğru gelen eski sezonlar (merdiven bu sezonların farklı tur sayısına uymaz):
+# İtalya Kupası 2017-18 .. 2020-21 sekiz turluydu (1.-4. tur, son 16, çeyrek, iki ayaklı yarı final, final)
+RAW_ROUNDS = {("CIT", 2017), ("CIT", 2018), ("CIT", 2019), ("CIT", 2020)}
+
 LADDER = {
     "FAC": [("first-round", 40), ("second-round", 20), ("third-round", 32), ("fourth-round", 16), ("fifth-round", 8),
             ("quarterfinals", 4), ("semifinals", 2), ("final", 1)],
@@ -1017,7 +1022,7 @@ def export(stores, names, out_dir, log):
             ties = {}
             plan = {}
             tkf_letters = group_letters(rows, tkf_groups(s)) if code == "TKF" else {}
-            if code in LADDER:
+            if code in LADDER and (code, s) not in RAW_ROUNDS:
                 # grup dışı turlar: tarih sırasıyla, eşleşme (iki takım) sayısıyla merdivene oturtulur
                 first, pairs = {}, {}
                 rkey = round_keys(code, rows)
@@ -1034,7 +1039,7 @@ def export(stores, names, out_dir, log):
                 stg = stage_of(code, r["r"])
                 if stg is None:
                     continue
-                if code in LADDER and r["id"] in rkey:
+                if code in LADDER and (code, s) not in RAW_ROUNDS and r["id"] in rkey:
                     stg = plan.get(rkey[r["id"]], stg)
                 if stg == "group-stage" and code == "TKF":
                     stg = tkf_letters.get(r["id"], "group-stage")
@@ -1115,7 +1120,9 @@ def export(stores, names, out_dir, log):
                 for t in (x["HomeId"], x["AwayId"]):
                     last[t] = max(last.get(t, dkey(x)), dkey(x))
             for x in out:
-                if (x["Status"] == "post" and not x["Advance"] and not x["Leg"] and x["FTHG"] == x["FTAG"]
+                # tek maç berabere ya da iki ayaklı eşleşmede toplam skor eşit (eski deplasman golü kuralı)
+                level = (x["FTHG"] == x["FTAG"]) if not x["Leg"] else (x["Leg"] == 2 and x["AggHome"] == x["AggAway"])
+                if (x["Status"] == "post" and not x["Advance"] and level
                         and x["Stage"] not in ("league-phase", "group-stage") and not x["Stage"].startswith("group-")):
                     h_on, a_on = last[x["HomeId"]] > dkey(x), last[x["AwayId"]] > dkey(x)
                     if h_on != a_on:

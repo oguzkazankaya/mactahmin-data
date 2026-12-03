@@ -42,10 +42,20 @@ Ardından `bulletin.sh` uygulamanın tahmin motoruyla bülteni (`data/bulletin/`
 | `data/teams.csv` | Takım kütüphanesi: uygulamadaki ad, görünen ad, kısa ad, API takım kimliği, logo, yarışmalar |
 | `data/players/<sezon>/` | Takım kadroları, oyuncu bilgileri ve maç maç oyuncu istatistikleri (`team/<API takım kimliği>.json`, `index.csv`) |
 | `data/bulletin/` | Günlük bülten (tahminler, öneriler) |
+| `data/events/<sezon>/<KOD>.json` | Maç olayları: goller (asistiyle), kartlar, oyuncu değişiklikleri (`[tarih, ev, deplasman, [[dakika, tür, ev mi, oyuncu, öbür oyuncu], ...]]`). Süren sezonunki her çalışmada yazılır |
+| `data/archive/teams.csv` | Arşiv dizini: takım -> arşiv sezonları ve oynadığı yarışmalar |
 
 Takım adları önceki veriyle aynı kalır (`apif/teams.csv`: API kimliği -> uygulamadaki ad); yeni takım API adıyla eklenir.
 Takım ve yarışma logoları bir kez indirilip `logos/t/<API takım kimliği>.png`, `logos/l/<API lig kimliği>.png`
 olarak saklanır; uygulama ve site logoları buradan gösterir. Oyuncu fotoğrafları veri kaynağının görsel sunucusundan
 (`media.api-sports.io`) gösterilir ve telefonda / tarayıcıda önbelleğe alınır.
 
-Geçmiş sezon dosyalarının bir kısmı (2025-26 ve öncesi) önceki kaynaklardan derlenmiştir ve olduğu gibi arşivde durur.
+Geçmiş sezon dosyalarının bir kısmı (2023-24 .. 2025-26) önceki kaynaklardan derlenmiştir ve olduğu gibi arşivde durur.
+
+## Arşiv (2010-11 .. 2022-23)
+
+Veri kaynağının en eski sezonlarından (ligine göre 2010-11 ile 2021-22 arası) 2022-23'e kadar bütün maçlar bir kez
+indirildi; ham kayıt gizli depoda ayrı daldadır (`mactahmin-apif`, `arsiv` dalı) ve bir daha istenmez. Bu sezonların
+maç dosyaları (`data/<sezon>/`, `data/euro|cup/<sezon>/`), olay dosyaları ve takım dizini `apif_archive.py` ile
+bir kez yazıldı. Uygulama bu sezonları açılışta okumaz: takım sayfasında eski bir sezon seçilince indirir ve saklar
+(tahmin modeli yalnızca son 4 sezonu kullanır).

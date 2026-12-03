@@ -45,9 +45,10 @@ jobs:
         timeout-minutes: 15
         run: bash bulletin.sh
       - name: Boyut denetimi
-        # veri büyürse fark edilsin (indirmeler zaten gzip ile sıkıştırılmış gelir; 50 MB'ı geçerse sıkıştırma / ayıklama gerekir)
+        # veri büyürse fark edilsin (indirmeler zaten gzip ile sıkıştırılmış gelir; 50 MB'ı geçerse sıkıştırma / ayıklama gerekir).
+        # Arşiv (maç olayları ve takım dizini) yalnızca istenince indirilir, sayılmaz.
         run: |
-          kb=$(du -sk data | cut -f1)
+          kb=$(du -sk --exclude=events --exclude=archive data | cut -f1)
           echo "Veri klasoru: $((kb / 1024)) MB"
           if [ "$kb" -gt 51200 ]; then echo "::warning::Veri klasoru 50 MB'i gecti ($((kb / 1024)) MB): sikistirma ya da eski verileri ayiklama gerekebilir"; fi
       - name: Degisiklikleri kaydet
