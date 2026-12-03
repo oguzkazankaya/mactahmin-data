@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Lig CSV verisini indir (football-data)
         run: bash fetch.sh
-      - name: Avrupa kupalari ve ClubElo (ESPN)
+      - name: Avrupa ve yerel kupalar (ESPN)
         id: euro
         continue-on-error: true
         timeout-minutes: 20
@@ -30,6 +30,11 @@ jobs:
         continue-on-error: true
         timeout-minutes: 20
         run: python3 fetch_schedule.py
+      - name: Takim kutuphanesi (ad eslestirme, logo; lig listeleri gunde bir)
+        id: teams
+        continue-on-error: true
+        timeout-minutes: 10
+        run: python3 teams.py
       - name: Dogrulama (ESPN ile karsilastirma, duzeltmeler, puan cezalari)
         id: verify
         continue-on-error: true
@@ -62,6 +67,7 @@ jobs:
           bad=""
           [ "${{ steps.euro.outcome }}" = "failure" ] && bad="$bad avrupa"
           [ "${{ steps.schedule.outcome }}" = "failure" ] && bad="$bad fikstur"
+          [ "${{ steps.teams.outcome }}" = "failure" ] && bad="$bad takimlar"
           [ "${{ steps.verify.outcome }}" = "failure" ] && bad="$bad dogrulama"
           [ "${{ steps.bulletin.outcome }}" = "failure" ] && bad="$bad bulten"
           if [ -n "$bad" ]; then echo "::error::Basarisiz adimlar:$bad"; exit 1; fi

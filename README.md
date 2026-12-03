@@ -2,7 +2,8 @@
 
 Maç Tahmin Android uygulaması için veri aynası. GitHub Actions 3 saatte bir
 [football-data.co.uk](https://www.football-data.co.uk) adresindeki ücretsiz CSV dosyalarını
-(Süper Lig, Premier League, La Liga, Bundesliga, Serie A, Ligue 1 ve fikstür) `data/` klasörüne kopyalar.
+(Süper Lig, Premier League, La Liga, Bundesliga, Serie A, Ligue 1, bu beş ülkenin 2. ligleri — Championship,
+LaLiga 2, 2. Bundesliga, Serie B, Ligue 2 — ve fikstür) `data/` klasörüne kopyalar.
 
 Veri kaynağı: football-data.co.uk
 
@@ -22,14 +23,24 @@ Ek sütunlar:
 | `Note` | ESPN notu (ör. "2nd Leg - X advance 3-1 on aggregate", penaltılar) |
 | `Neutral` | Tarafsız saha (final) |
 
+Yerel kupalar (FA Cup `FAC`, Lig Kupası `EFL`, Kral Kupası `CDR`) aynı biçimde `data/cup/<sezon>/<KOD>.csv`
+dosyalarına yazılır. `HomeId`, `AwayId`: ESPN takım kimlikleri (logolar ve takım kütüphanesi için).
+
 Lig aşamasının resmi puan tablosu `data/euro/<sezon>/<KOD>_table.csv` dosyasındadır
 (`Rank, Team, P, W, D, L, GF, GA, GD, Pts, Note`). Takım güç reytingleri
 [ClubElo](http://clubelo.com)'dan `data/elo/` klasörüne kopyalanır.
 
 ## Sezon fikstürü
 
-`fetch_schedule.py` 6 ligin bütün sezon fikstürünü ESPN'den alır (football-data yalnızca birkaç gün sonrasını
+`fetch_schedule.py` 11 ligin bütün sezon fikstürünü ESPN'den alır (football-data yalnızca birkaç gün sonrasını
 yayınlar): `data/schedule/<sezon>/<KOD>.csv` (`Date,Time,HomeTeam,AwayTeam,Status`, İngiltere saati, ESPN adları).
+
+## Takım kütüphanesi
+
+`teams.py` bütün lig ve kupa takımlarını `data/teams.csv` dosyasında toplar: uygulamadaki ad (football-data adı;
+ligde yoksa ESPN adı), ESPN tam adı, kısa adı, kimliği, logo adresi, yarışmaları. ESPN ve football-data adları
+arasındaki köprü bir kez öğrenilip saklanır (eşleşmeyen takımın ESPN fikstüründeki skorlar football-data maçlarıyla
+oylanır); lig takım listeleri günde bir yenilenir. Eşlenemeyen lig takımları `data/teams_unmatched.txt` dosyasındadır.
 
 ## Doğrulama
 

@@ -1,0 +1,285 @@
+#!/usr/bin/env python3
+"""
+Takım kütüphanesi: bütün liglerin ve kupaların takımları için tek kaynak (uygulama ve site okur).
+
+Her takım için: uygulamadaki ad (lig verisindeki football-data adı; ligde yoksa ESPN adı),
+ESPN tam adı, kısa adı, kimliği, logo adresi ve oynadığı yarışmalar.
+
+ESPN adı ile football-data adı arasındaki köprü bir kez öğrenilir ve dosyada saklanır:
+  1) önceki kütüphanedeki eşleşme (ESPN kimliğiyle),
+  2) elle yazılmış eşleşmeler (verify.py ALIAS),
+  3) normalleştirilmiş ad eşitliği,
+  4) eşleşmeyen takım için ESPN takım fikstürü: aynı tarih + aynı skor + aynı ev/deplasman olan
+     football-data maçlarındaki adlar oylanır (en az 2 oy ve tek kazanan).
+Yeni takım çıkmadıkça ESPN'e yalnızca lig takım listeleri için gidilir (günde bir; diğer çalışmalarda dosya aynen kalır).
+
+Çıktı: data/teams.csv (Name,Espn,Id,Short,Abbr,Logo,Comps; Comps "|" ile ayrılmış),
+       data/teams_meta.txt (lig listelerinin son yenilenme zamanı),
+       data/teams_unmatched.txt (eşlenemeyen lig takımları, kontrol için)
+Yalnızca standart kütüphane kullanır.
+"""
+import csv
+import json
+import os
+import sys
+import time
+import urllib.request
+from collections import Counter
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+from verify import ALIAS, norm
+
+ROOT = "data"
+UA = "Mozilla/5.0 (X11; Linux x86_64) mactahmin-data-mirror"
+LONDON = ZoneInfo("Europe/London")
+# lig kodu -> ESPN kısaltması (uygulamadaki Competition.slug ile aynı)
+LEAGUES = {"T1": "tur.1", "E0": "eng.1", "SP1": "esp.1", "D1": "ger.1", "I1": "ita.1", "F1": "fra.1",
+           "E1": "eng.2", "SP2": "esp.2", "D2": "ger.2", "I2": "ita.2", "F2": "fra.2"}
+# ESPN maç dosyaları (kupa / Avrupa): klasör -> kodlar
+EVENT_FILES = {"euro": ["UCL", "UEL", "UECL"], "cup": ["FAC", "EFL", "CDR"]}
+OUT = f"{ROOT}/teams.csv"
+META = f"{ROOT}/teams_meta.txt"
+FIELDS = ["Name", "Espn", "Id", "Short", "Abbr", "Logo", "Comps"]
+LOGO = "https://a.espncdn.com/i/teamlogos/soccer/500/{}.png"
+REFRESH_HOURS = 20
+
+
+def get(url, tries=3):
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return json.loads(r.read().decode("utf-8", "replace"))
+        except Exception as e:  # noqa: BLE001
+            print(f"  hata ({i + 1}/{tries}) {url}: {e}")
+            time.sleep(2 + 3 * i)
+    return None
+
+
+def season_codes(today):
+    y = today.year if today.month >= 7 else today.year - 1
+    return [f"{(y - i) % 100:02d}{(y - i + 1) % 100:02d}" for i in range(4)]
+
+
+def read_csv(path):
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8-sig", errors="replace") as f:
+        return [r for r in csv.DictReader(f) if r.get("HomeTeam")]
+
+
+def parse_date(s):
+    try:
+        return datetime.strptime(s, "%d/%m/%Y").date()
+    except (TypeError, ValueError):
+        return None
+
+
+def score(r, k):
+    try:
+        return int(float(r.get(k) or ""))
+    except ValueError:
+        return None
+
+
+def league_teams(slug):
+    js = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/teams")
+    if js is None:
+        return None
+    out = []
+    for t in ((js.get("sports") or [{}])[0].get("leagues") or [{}])[0].get("teams", []):
+        t = t.get("team") or {}
+        if not t.get("id") or not t.get("displayName"):
+            continue
+        logo = next((x.get("href") for x in t.get("logos", []) if x.get("href", "").startswith("https://")), None)
+        out.append({"id": str(t["id"]), "espn": t["displayName"], "short": t.get("shortDisplayName") or t["displayName"],
+                    "abbr": t.get("abbreviation") or "", "logo": logo or LOGO.format(t["id"])})
+    return out
+
+
+def learn(slug, team_id, fd_rows):
+    """ESPN takım fikstüründeki biten maçları football-data maçlarıyla oylayarak football-data adını bulur."""
+    js = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/teams/{team_id}/schedule")
+    if not js:
+        return None
+    by_day = {}
+    for r in fd_rows:
+        d = parse_date(r.get("Date"))
+        hg, ag = score(r, "FTHG"), score(r, "FTAG")
+        if d and hg is not None and ag is not None:
+            by_day.setdefault(d, []).append((r["HomeTeam"], r["AwayTeam"], hg, ag))
+    votes = Counter()
+    for ev in js.get("events", []):
+        comp = (ev.get("competitions") or [{}])[0]
+        if not (comp.get("status") or ev.get("status") or {}).get("type", {}).get("completed"):
+            continue
+        cs = {c.get("homeAway"): c for c in comp.get("competitors", [])}
+        if "home" not in cs or "away" not in cs:
+            continue
+        try:
+            hg = int(float((cs["home"].get("score") or {}).get("value")))
+            ag = int(float((cs["away"].get("score") or {}).get("value")))
+            utc = datetime.strptime(ev["date"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=timezone.utc)
+        except (TypeError, ValueError, KeyError):
+            continue
+        side = "home" if str(cs["home"].get("team", {}).get("id")) == team_id else "away"
+        d = utc.astimezone(LONDON).date()
+        cands = set()
+        for dd in (d - timedelta(days=1), d, d + timedelta(days=1)):
+            for h, a, x, y in by_day.get(dd, []):
+                if (x, y) == (hg, ag):
+                    cands.add(h if side == "home" else a)
+        # aynı gün aynı skorla biten birden çok maç varsa oy bölünür
+        for c in cands:
+            votes[c] += 1.0 / len(cands)
+    if not votes:
+        return None
+    (best, v), *rest = votes.most_common(2) + [(None, 0)]
+    second = rest[0][1] if rest else 0
+    return best if v >= 2 and v >= 2 * second else None
+
+
+def _read_lib():
+    if not os.path.exists(OUT):
+        return []
+    with open(OUT, encoding="utf-8") as f:
+        return [r for r in csv.DictReader(f) if r.get("Name")]
+
+
+def main():
+    today = datetime.now(timezone.utc).date()
+    seasons = season_codes(today)
+    old_teams = {}
+    for r in _read_lib():
+        old_teams[r["Name"]] = {"id": r.get("Id") or "", "espn": r.get("Espn") or "", "short": r.get("Short") or "",
+                                "abbr": r.get("Abbr") or "", "logo": r.get("Logo") or "",
+                                "comps": [c for c in (r.get("Comps") or "").split("|") if c]}
+    old_by_id = {t["id"]: (name, t) for name, t in old_teams.items() if t.get("id")}
+    # lig takım listeleri günde bir yenilenir (TAM_TARAMA=1 ile her zaman)
+    stamp = open(META, encoding="utf-8").read().strip() if os.path.exists(META) else None
+    fresh = False
+    if stamp and os.environ.get("TAM_TARAMA") != "1":
+        try:
+            fresh = datetime.now(timezone.utc) - datetime.fromisoformat(stamp.replace("Z", "+00:00")) < timedelta(hours=REFRESH_HOURS)
+        except ValueError:
+            fresh = False
+
+    teams = {}          # uygulamadaki ad -> kayıt
+    unmatched = []
+    all_fd = set()
+    for div in LEAGUES:
+        for s in seasons:
+            for r in read_csv(f"{ROOT}/{s}/{div}.csv"):
+                all_fd.update((r["HomeTeam"], r["AwayTeam"]))
+    for r in read_csv(f"{ROOT}/fixtures.csv"):
+        all_fd.update((r["HomeTeam"], r["AwayTeam"]))
+    fd_by_norm = {}
+    for n in sorted(all_fd):
+        fd_by_norm.setdefault(norm(n), n)
+
+    def put(name, rec, comp):
+        t = teams.setdefault(name, {**rec, "comps": []})
+        for k in ("id", "espn", "short", "abbr", "logo"):
+            if not t.get(k) and rec.get(k):
+                t[k] = rec[k]
+        if comp and comp not in t["comps"]:
+            t["comps"].append(comp)
+
+    learned = 0
+    for div, slug in LEAGUES.items():
+        listed = None if fresh else league_teams(slug)
+        if listed is None:
+            # ESPN yanıt vermedi ya da bugün zaten yenilendi: önceki kütüphanedeki bu ligin takımları aynen
+            for name, t in old_teams.items():
+                if div in t.get("comps", []):
+                    put(name, t, div)
+            continue
+        cur = read_csv(f"{ROOT}/{seasons[0]}/{div}.csv") + [r for r in read_csv(f"{ROOT}/fixtures.csv") if r.get("Div") == div]
+        cur_names = {r["HomeTeam"] for r in cur} | {r["AwayTeam"] for r in cur}
+        taken = set()
+        for rec in listed:
+            name = None
+            prev = old_by_id.get(rec["id"])
+            if prev and prev[0] in all_fd:
+                name = prev[0]
+            if name is None:
+                a = ALIAS.get(norm(rec["espn"]))
+                if a in all_fd:
+                    name = a
+            if name is None:
+                name = fd_by_norm.get(norm(rec["espn"]))
+            if name is None and cur:
+                name = learn(slug, rec["id"], cur)
+                time.sleep(0.15)
+                if name:
+                    learned += 1
+                    print(f"  öğrenildi {div}: {rec['espn']} -> {name}")
+            if name in taken:
+                # aynı ligde iki ESPN takımı aynı ada eşlenemez: ikincisi eşlenmemiş sayılır
+                print(f"  çakışma {div}: {rec['espn']} -> {name} zaten kullanılıyor")
+                name = None
+            if name is None:
+                # ligde henüz maç yok ya da veri kaynağında yok: ESPN adıyla tutulur
+                if cur_names:
+                    unmatched.append(f"{div}: {rec['espn']} (id {rec['id']})")
+                name = rec["espn"]
+            taken.add(name)
+            put(name, rec, div)
+        time.sleep(0.1)
+
+    # kupa / Avrupa maç dosyalarındaki takımlar (ESPN kimliğiyle; logolar kimlikten)
+    espn_to_name = {t["espn"]: n for n, t in teams.items() if t.get("espn")}
+    for folder, codes in EVENT_FILES.items():
+        for s in seasons[:3]:
+            for code in codes:
+                for r in read_csv(f"{ROOT}/{folder}/{s}/{code}.csv"):
+                    for side in ("Home", "Away"):
+                        espn = r.get(f"{side}Team", "")
+                        tid = (r.get(f"{side}Id") or "").strip()
+                        if not espn:
+                            continue
+                        name = espn_to_name.get(espn) or (old_by_id.get(tid) or (None,))[0] \
+                            or ALIAS.get(norm(espn)) or fd_by_norm.get(norm(espn)) or espn
+                        rec = {"id": tid, "espn": espn, "short": espn, "abbr": "", "logo": LOGO.format(tid) if tid else None}
+                        put(name, rec, code if s == seasons[0] else None)
+
+    # aynı ESPN kimliği iki ada bağlanmasın (yanlış öğrenme): lig verisinde olan ad kalır
+    by_id = {}
+    for name, t in list(teams.items()):
+        tid = t.get("id")
+        if not tid:
+            continue
+        if tid in by_id and by_id[tid] != name:
+            keep, drop = (by_id[tid], name) if by_id[tid] in all_fd else (name, by_id[tid])
+            teams[keep]["comps"] = sorted(set(teams[keep]["comps"]) | set(teams[drop]["comps"]))
+            teams.pop(drop, None)
+            by_id[tid] = keep
+        else:
+            by_id[tid] = name
+
+    for t in teams.values():
+        t["comps"] = sorted(t.get("comps", []))
+        for k in [k for k, v in t.items() if v in (None, "")]:
+            t.pop(k)
+    if not teams:
+        print("Takım kütüphanesi boş kaldı; eski dosya korunuyor")
+        return 1
+    with open(OUT, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=FIELDS)
+        w.writeheader()
+        for name, t in sorted(teams.items()):
+            w.writerow({"Name": name, "Espn": t.get("espn", ""), "Id": t.get("id", ""), "Short": t.get("short", ""),
+                        "Abbr": t.get("abbr", ""), "Logo": t.get("logo", ""), "Comps": "|".join(t.get("comps", []))})
+    if not fresh:
+        with open(META, "w", encoding="utf-8") as f:
+            f.write(datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") + "\n")
+    with open(f"{ROOT}/teams_unmatched.txt", "w", encoding="utf-8") as f:
+        f.write("\n".join(unmatched))
+    print(f"Takım kütüphanesi: {len(teams)} takım, {learned} yeni eşleşme öğrenildi, {len(unmatched)} eşlenemeyen"
+          + (" (lig listeleri bugün zaten yenilenmişti)" if fresh else ""))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

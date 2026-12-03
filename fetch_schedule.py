@@ -20,7 +20,8 @@ from zoneinfo import ZoneInfo
 ROOT = "data"
 UA = "Mozilla/5.0 (X11; Linux x86_64) mactahmin-data-mirror"
 LONDON = ZoneInfo("Europe/London")
-SLUGS = {"T1": "tur.1", "E0": "eng.1", "SP1": "esp.1", "D1": "ger.1", "I1": "ita.1", "F1": "fra.1"}
+SLUGS = {"T1": "tur.1", "E0": "eng.1", "SP1": "esp.1", "D1": "ger.1", "I1": "ita.1", "F1": "fra.1",
+         "E1": "eng.2", "SP2": "esp.2", "D2": "ger.2", "I2": "ita.2", "F2": "fra.2"}
 FIELDS = ["Date", "Time", "HomeTeam", "AwayTeam", "Status", "TimeValid"]
 
 

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Avrupa kupaları (Şampiyonlar Ligi, Avrupa Ligi, Konferans Ligi) verisini ESPN'den,
+Avrupa kupaları (Şampiyonlar Ligi, Avrupa Ligi, Konferans Ligi) ve yerel kupalar (FA Cup, Lig Kupası,
+Kral Kupası) verisini ESPN'den,
 takım güç reytinglerini ClubElo'dan indirip uygulamanın okuduğu CSV biçimine çevirir.
 
 Çıktı:
@@ -11,6 +12,7 @@ takım güç reytinglerini ClubElo'dan indirip uygulamanın okuduğu CSV biçimi
                                 RegHG/RegAG 90 dakikanın skorudur; kartlar 90 dakikaya kadar sayılır, korner yazılmaz
                                 (tahminler 90 dakikaya göredir). Kartlarda football-data kuralı: ikinci sarıdan kırmızı
                                 görende ilk sarı sayılmaz.
+  data/cup/<sezon>/<KOD>.csv    yerel kupalar (KOD: FAC, EFL, CDR), aynı biçim
   data/euro/<sezon>/<KOD>_table.csv  lig aşaması resmi puan tablosu
   data/elo/ratings.csv          ClubElo günlük reytingleri
   data/elo/fixtures.csv         ClubElo fikstür olasılıkları
@@ -28,20 +30,27 @@ import sys
 import time
 import unicodedata
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 COMPS = {"UCL": "uefa.champions", "UEL": "uefa.europa", "UECL": "uefa.europa.conf"}
+# yerel kupalar: data/cup/<sezon>/<KOD>.csv (uygulamadaki Competition kodları ve ESPN kısaltmaları)
+CUPS = {"FAC": "eng.fa", "EFL": "eng.league_cup", "CDR": "esp.copa_del_rey"}
+# yarı final de tarafsız sahada oynanan kupalar (FA Cup: Wembley)
+NEUTRAL_SEMIS = {"FAC"}
+FOLDER = {**{c: "euro" for c in COMPS}, **{c: "cup" for c in CUPS}}
 UA = "Mozilla/5.0 (X11; Linux x86_64) mactahmin-data-mirror"
 LONDON = ZoneInfo("Europe/London")
 ROOT = "data"
 FIELDS = ["Id", "Div", "Date", "Time", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "HTHG", "HTAG",
           "HS", "AS", "HST", "AST", "HC", "AC", "HY", "AY", "HR", "AR", "Status",
           "HomeElo", "AwayElo", "PH", "PD", "PA", "POver25",
-          "Stage", "Leg", "AggHome", "AggAway", "Advance", "Note", "Neutral", "ET", "RegHG", "RegAG", "Pv"]
+          "Stage", "Leg", "AggHome", "AggAway", "Advance", "Note", "Neutral", "ET", "RegHG", "RegAG", "Pv",
+          "HomeId", "AwayId"]
 # Biten maç satırını yazan ayrıştırıcının sürümü. Kural değişince (ör. ikinci sarı, 90 dakika skoru) artırılır:
 # daha eski sürümle yazılmış biten maçların günleri yeniden çekilir; çekilemeyen gün sonraki çalışmada tekrar denenir.
-PARSER_V = 2
+PARSER_V = 3  # 3: takım kimlikleri (HomeId / AwayId: takım kütüphanesi ve logolar için)
 # bir çalışmada yeniden çekilecek en fazla eski gün (adım zaman aşımına düşmesin, kalan sonraki turlara)
 REDO_MAX = 40
 TABLE_FIELDS = ["Rank", "Team", "P", "W", "D", "L", "GF", "GA", "GD", "Pts", "Note"]
@@ -103,7 +112,8 @@ def parse_event(ev, div):
         "Stage": stage,
         "Leg": (comp.get("leg") or {}).get("value", ""),
         "Note": " | ".join(n.get("headline") or n.get("text") or "" for n in comp.get("notes", []) if n),
-        "Neutral": 1 if (comp.get("neutralSite") or stage == "final") else 0,
+        "Neutral": 1 if (comp.get("neutralSite") or stage == "final" or (stage == "semifinals" and div in NEUTRAL_SEMIS)) else 0,
+        "HomeId": hid, "AwayId": aid,
     })
     series = comp.get("series") or {}
     agg = {c.get("id"): c for c in series.get("competitors", [])}
@@ -116,7 +126,9 @@ def parse_event(ev, div):
                 row["Advance"] = "H"
             elif agg[aid].get("winner"):
                 row["Advance"] = "A"
-    if not row["Advance"] and state == "post" and stage == "final":
+    # tek maçlık eleme (final, yerel kupa turları): tur atlayan maçın kazananı (penaltılar dahil)
+    single = not row["Leg"] and stage not in ("", "league-phase")
+    if not row["Advance"] and state == "post" and single:
         row["Advance"] = "H" if h.get("winner") else ("A" if a.get("winner") else "")
     if state == "post":
         row["FTHG"], row["FTAG"] = h.get("score", ""), a.get("score", "")
@@ -195,7 +207,7 @@ def load_csv(path):
 
 
 def update_comp(code, slug, start_year, today):
-    path = f"{ROOT}/euro/{season_code(start_year)}/{code}.csv"
+    path = f"{ROOT}/{FOLDER[code]}/{season_code(start_year)}/{code}.csv"
     rows = load_csv(path)
     s_start, s_end = date(start_year, 6, 20), date(start_year + 1, 6, 30)
     # tur bilgisi (Stage) olmayan eski kayıtlar varsa bütün sezon bir kez yeniden çekilir
@@ -223,8 +235,10 @@ def update_comp(code, slug, start_year, today):
     n = 0
     seen = set()
     ok_days = set()
-    for d in days:
-        evs = fetch_day(slug, d)
+    # günler paralel çekilir (ilk doldurmada bütün sezon: sıra ile dakikalar sürerdi); sonuçlar tarih sırasıyla işlenir
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        fetched = list(ex.map(lambda d: (d, fetch_day(slug, d)), days))
+    for d, evs in fetched:
         if evs is not None:
             ok_days.add(d)
             for ev in evs:
@@ -233,7 +247,6 @@ def update_comp(code, slug, start_year, today):
                     rows[r["Id"]] = r
                     seen.add(r["Id"])
                     n += 1
-        time.sleep(0.15)
     # yeniden çekilen günde ESPN'in artık göstermediği biten maç: sonsuza dek yeniden denenmesin
     for r in rows.values():
         if r.get("Status") == "post" and r["Id"] not in seen and old_parse(r):
@@ -438,8 +451,9 @@ def main():
     print(f"ClubElo: {len(idx.elo)} takım, {len(idx.fixtures)} fikstür satırı")
 
     for sy in (start - 2, start - 1, start):
-        for code, slug in COMPS.items():
-            update_table(code, slug, sy, finished=sy < start)
+        for code, slug in {**COMPS, **CUPS}.items():
+            if code in COMPS:
+                update_table(code, slug, sy, finished=sy < start)
             res = update_comp(code, slug, sy, today)
             if isinstance(res, dict):
                 continue

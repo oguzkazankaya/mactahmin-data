@@ -28,7 +28,8 @@ from zoneinfo import ZoneInfo
 ROOT = "data"
 UA = "Mozilla/5.0 (X11; Linux x86_64) mactahmin-data-mirror"
 LONDON = ZoneInfo("Europe/London")
-SLUGS = {"T1": "tur.1", "E0": "eng.1", "SP1": "esp.1", "D1": "ger.1", "I1": "ita.1", "F1": "fra.1"}
+SLUGS = {"T1": "tur.1", "E0": "eng.1", "SP1": "esp.1", "D1": "ger.1", "I1": "ita.1", "F1": "fra.1",
+         "E1": "eng.2", "SP2": "esp.2", "D2": "ger.2", "I2": "ita.2", "F2": "fra.2"}
 FIELDS = ["Div", "Date", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "NewDate", "NewTime", "Note", "Checked"]
 TABLE_FIELDS = ["Team", "P", "W", "D", "L", "GF", "GA", "Pts", "Deductions"]
 PAST_DAYS = 10     # her çalışmada geriye bakılan gün
@@ -93,7 +94,23 @@ def load_rows(path):
         return [r for r in csv.DictReader(f) if r.get("HomeTeam")]
 
 
+# takım kütüphanesindeki (teams.py) ESPN adı -> veri adı köprüsü; yoksa boş
+LIB = {}
+
+
+def load_library():
+    try:
+        with open(f"{ROOT}/teams.csv", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r.get("Espn") and r.get("Name"):
+                    LIB.setdefault(r["Espn"], r["Name"])
+    except (OSError, ValueError, csv.Error):
+        pass
+
+
 def canon(espn_name, known):
+    if LIB.get(espn_name) in known:
+        return LIB[espn_name]
     n = norm(espn_name)
     if n in ALIAS:
         return ALIAS[n]
@@ -141,6 +158,7 @@ def espn_events(slug, d):
 
 def main():
     today = datetime.now(timezone.utc).date()
+    load_library()
     y = season_start(today)
     code = season_code(y)
     corr_path = f"{ROOT}/corrections.csv"
