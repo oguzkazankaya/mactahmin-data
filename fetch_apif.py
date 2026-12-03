@@ -642,6 +642,21 @@ def load_names():
         with open(p, encoding="utf-8") as f:
             for r in csv.DictReader(f):
                 out[int(r["ApiId"])] = r
+    # iki ayrı kulüp aynı ada eşlenmişse (eski veriyle yanlış eşleşme) ad yalnızca birinde kalır, öbürü API adını alır;
+    # yoksa kupa eşleşmeleri ve takım sayfaları iki kulübü karıştırır
+    for kind in ("League", "Cup"):
+        by = {}
+        for tid, r in out.items():
+            if r.get(kind):
+                by.setdefault(r[kind], []).append(tid)
+        for name, ids in by.items():
+            if len(ids) < 2:
+                continue
+            keep = next((t for t in ids if out[t].get("ApiName") == name), None) or \
+                next((t for t in ids if out[t].get("League") == name), None) or min(ids)
+            for t in ids:
+                if t != keep:
+                    out[t] = dict(out[t], **{kind: out[t].get("ApiName") or name})
     return out
 
 
