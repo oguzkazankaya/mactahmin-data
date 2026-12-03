@@ -29,7 +29,7 @@ Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY
 401911785,CIT,15/09/2026,20:00,Fiorentina,Pisa,3,0,1,0,13,6,7,0,3,0,2,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,109,3956
 401912257,CIT,01/12/2026,20:00,Internazionale,Genoa,1,0,1,0,14,10,2,3,5,4,1,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,110,3263
 401912495,CIT,02/12/2026,20:00,Como,Cremonese,0,2,0,0,21,10,3,5,11,4,1,2,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,2572,4050
-401912261,CIT,03/12/2026,20:00,Juventus,Sassuolo,,,,,,,,,,,,,,,pre,,,,,,,round-of-16,,,,,,0,,,,,111,3997
+401912261,CIT,03/12/2026,20:00,Juventus,Sassuolo,,,,,,,,,,,,,,,in,,,,,,,round-of-16,,,,,,0,,,,,111,3997
 401912258,CIT,15/12/2026,20:00,Bologna,Palermo,,,,,,,,,,,,,,,pre,,,,,,,round-of-16,,,,,,0,,,,,107,2923
 401912251,CIT,16/12/2026,20:00,Napoli,Fiorentina,,,,,,,,,,,,,,,pre,,,,,,,round-of-16,,,,,,0,,,,,114,109
 401912496,CIT,12/01/2027,20:00,AS Roma,Hellas Verona,,,,,,,,,,,,,,,pre,,,,,,,round-of-16,,,,,,0,,,,,104,119

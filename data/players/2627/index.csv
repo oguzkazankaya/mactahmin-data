@@ -337,8 +337,8 @@ Player,Name,Team,Pos
 229392,Aitor Cantalapiedra,1010,F
 331429,Aitor Elena,22084,LB
 144759,Aitor Fernández,97,G
-368327,Aitor Fraga,20983,G
 368327,Aitor Fraga,89,G
+368327,Aitor Fraga,20983,G
 393930,Aitor Galarza,8678,
 170562,Aitor Garcia,2571,CF-L
 375402,Aitor Hidalgo,131466,CM-R
@@ -474,7 +474,7 @@ Player,Name,Team,Pos
 421762,Alejandro Morante,10629,
 3117406,Alejandro Moya Grediaga,1538,D
 250756,Alejandro Mula,17856,F
-3138572,Alejandro Muñiz García,22439,CD-L
+3138572,Alejandro Muñiz García,22439,LM
 3144401,Alejandro Mínguez Navarro,3751,F
 375196,Alejandro Pavón,133834,CD-R
 37448,Alejandro Perez,5401,CF-R
@@ -581,11 +581,11 @@ Player,Name,Team,Pos
 3144631,Alex Joseph Hernández Cascante,20770,AM
 307173,Alex Kirk,3231,CD-R
 257085,Alex Král,909,M
-366886,Alex Lebarbier,20983,M
 366886,Alex Lebarbier,89,M
+366886,Alex Lebarbier,20983,M
 354339,Alex Macías,22430,LB
-396613,Alex Marchal,20983,F
 396613,Alex Marchal,89,F
+396613,Alex Marchal,20983,F
 335913,Alex Matos,789,M
 209746,Alex Meret,114,G
 129749,Alex Mitchell,307,LB
@@ -643,8 +643,8 @@ Player,Name,Team,Pos
 308318,Alexandru Borbei,113,G
 239724,Alexandru Cicaldau,8089,M
 218120,Alexandru Cretu,8089,M
-173816,Alexandru Maxim,20070,G
 173816,Alexandru Maxim,8089,G
+173816,Alexandru Maxim,20070,G
 304881,Alexandru Mihai Isfan,92,F
 395638,Alexej Maros,521,F
 355113,Alexey Batrakov,432,M
@@ -1082,7 +1082,7 @@ Player,Name,Team,Pos
 357340,Antonio Imputato,2573,M
 98505,Antonio Jesús López,21291,CD-L
 5324317,Antonio Lebrón Diánez,133844,G
-379189,Antonio Molina,22439,RM
+379189,Antonio Molina,22439,CF-R
 267460,Antonio Montoro,5424,
 411953,Antonio Moreno,2737,M
 319368,Antonio Nusa,11420,M
@@ -1161,6 +1161,7 @@ Player,Name,Team,Pos
 3118243,Arian Ortivero Calderon,135,
 346807,Aribim Pepple,307,CF-L
 420359,Arick Betancourt,5404,M
+222423,Aridane Hernández,21717,CD-R
 355367,Arif Bosluk,7648,D
 387502,Arif Simsir,132334,G
 259838,Arijanet Muric,3997,G
@@ -1345,7 +1346,7 @@ Player,Name,Team,Pos
 372092,Ayoube Akabou,5404,G
 416636,Ayoube Amaimouni,125,F
 192133,Ayoze Pérez,102,F
-279844,Aythami Perera,21717,
+279844,Aythami Perera,21717,CF-L
 258270,Ayumu Seko,3236,D
 373927,Ayyoub Bouaddi,382,M
 406968,Azamat Tuyakbayev,2528,M
@@ -1439,8 +1440,8 @@ Player,Name,Team,Pos
 323830,Ben Bobzien,7017,F
 251701,Ben Brereton Díaz,398,F
 369870,Ben Broggio,285,CF-R
-358433,Ben Brooks,3231,LB
 358433,Ben Brooks,315,LB
+358433,Ben Brooks,3231,LB
 275596,Ben Cabango,318,D
 225426,Ben Chilwell,384,D
 3128727,Ben Cisse,383,G
@@ -1633,7 +1634,7 @@ Player,Name,Team,Pos
 228319,Borna Sosa,122,D
 5324274,Bosco Bayarri Martín,133831,CF-L
 323201,Bosun Lawal,336,D
-3126315,Boubacar Bonfing Diallo,22439,LM
+3126315,Boubacar Bonfing Diallo,22439,CD-R
 24020,Boubacar Diallo,3170,D
 176914,Boubacar Fofana,272,F
 250936,Boubacar Kamara,362,M
@@ -1660,8 +1661,8 @@ Player,Name,Team,Pos
 3107528,Brage Berg Haugen,620,M
 246532,Brahim Díaz,86,M
 421172,Brahima Magassa,8169,D
-279137,Brahimi Bilal,2697,M
 279137,Brahimi Bilal,10678,M
+279137,Brahimi Bilal,2697,M
 413517,Braian,131465,RB
 367559,Braiden Graham,368,F
 422017,Brain Obosso,95,F
@@ -1905,7 +1906,7 @@ Player,Name,Team,Pos
 175089,Carlos Hernández,5404,D
 3140438,Carlos Juaristi Badiola,20776,CM-L
 331587,Carlos Llamas,21723,RM
-411590,Carlos Luengo,22439,
+411590,Carlos Luengo,22439,RM
 398861,Carlos Lumbreras,3752,F
 355503,Carlos López,99,G
 375015,Carlos López,9141,CM-L
@@ -2250,8 +2251,8 @@ Player,Name,Team,Pos
 192060,Corentin Tolisso,167,M
 234323,Corey Addai,2567,G
 378557,Corey Edwards,642,LM
-250881,Corey O'Keefe,387,RM
 250881,Corey O'Keefe,397,RM
+250881,Corey O'Keefe,387,RM
 225430,Corey Taylor,374,F
 182128,Corey Whelan,13884,
 241159,Corey Whitely,3129,RM
@@ -2355,8 +2356,8 @@ Player,Name,Team,Pos
 245550,Dan Batty,313,LM
 237240,Dan Biton,13083,M
 198138,Dan Burn,361,D
-182066,Dan Butler,341,RM
 182066,Dan Butler,285,RM
+182066,Dan Butler,341,RM
 127035,Dan Casey,344,CD-R
 3146174,Dan Mason,133366,
 260748,Dan McNamara,372,D
@@ -2411,8 +2412,8 @@ Player,Name,Team,Pos
 194117,Daniel Crowley,390,CM-L
 192893,Daniel Cárdenas,101,G
 390613,Daniel Denoon,3956,D
-387496,Daniel Díaz,20983,F
 387496,Daniel Díaz,89,F
+387496,Daniel Díaz,20983,F
 343993,Daniel Elfadli,4411,M
 256250,Daniel Elliott,131494,F
 418093,Daniel Ezendu,333,M
@@ -2594,8 +2595,8 @@ Player,Name,Team,Pos
 367200,David Hummel,128,
 157965,David Jiménez,92,D
 335996,David Jurásek,494,D
-393126,David Kamara,345,
 393126,David Kamara,342,
+393126,David Kamara,345,
 236018,David Kasumu,335,CM-L
 408609,David Kawa,312,
 205808,David Kinsombi,17491,CM-R
@@ -2720,8 +2721,8 @@ Player,Name,Team,Pos
 360322,Delano Mccoy-Splatt,3802,
 5334128,Delfim Betuela Luwawu,379,M
 194403,Demarai Gray,392,F
-250460,Demba Thiam,7869,D
 250460,Demba Thiam,4007,D
+250460,Demba Thiam,7869,D
 347940,Dembo Sylla,273,D
 194113,Demetri Mitchell,309,CF-R
 399563,Demi Akarakiri,2925,M
@@ -2816,7 +2817,7 @@ Player,Name,Team,Pos
 388898,Diego Ferrer,2922,G
 150191,Diego Fuentes,5401,
 306293,Diego Fuoli,11487,G
-300164,Diego González,22439,AM
+300164,Diego González,22439,CM-L
 398639,Diego González,12597,G
 192278,Diego Gómez,331,M
 375567,Diego Gómez,5413,
@@ -3058,6 +3059,7 @@ Player,Name,Team,Pos
 285150,Eduardo Camavinga,86,M
 398054,Eduardo Felicíssimo,2250,M
 3116605,Eduardo Ferreira,437,F
+186331,Eduardo Loscos,21717,G
 300364,Eduardo Luna Cano,131466,CD-R
 284696,Eduardo López,5535,
 299214,Eduardo Mingotes,131403,CD-R
@@ -3292,6 +3294,7 @@ Player,Name,Team,Pos
 3099462,Enrico Silletti,3952,D
 394700,Enrique Aguilar,2790,F
 209580,Enrique Barja,97,F
+5326299,Enrique Castaño Cervera,21717,CM-L
 292217,Enrique Clemente,98,D
 135422,Enrique García,88,F
 257871,Enrique Gómez,17856,F
@@ -4201,8 +4204,8 @@ Player,Name,Team,Pos
 326029,Gorby,2994,M
 316796,Gori,21290,CM-R
 353804,Gorka Aguirre,12587,
-406383,Gorka Carrera,20983,F
 406383,Gorka Carrera,89,F
+406383,Gorka Carrera,20983,F
 411986,Gorka Crespo,5464,LM
 406389,Gorka Gorosabel,20983,M
 231905,Gorka Guruzeta,93,F
@@ -4586,8 +4589,8 @@ Player,Name,Team,Pos
 5334139,Ianis Sacko,7868,G
 3126810,Iason Georgakopoulos,435,G
 416234,Iason Nempis,443,F
-410486,Ibai Aguirre,20983,M
 410486,Ibai Aguirre,89,M
+410486,Ibai Aguirre,20983,M
 421929,Ibai Asenjo,7206,
 353812,Ibai Sanz,8447,F
 357769,Ibane Bowat,335,CD-L
@@ -4622,8 +4625,8 @@ Player,Name,Team,Pos
 418988,Ibrahima Cisse,3611,F
 3121766,Ibrahima Danfakha Keita,2922,F
 251634,Ibrahima Konaté,86,D
-41549,Ibrahima Koné,6832,F
 41549,Ibrahima Koné,7869,F
+41549,Ibrahima Koné,6832,F
 236004,Ibrahima Sissoko,165,M
 371543,Ibrahima Sow,243,F
 395605,Ibán,5419,AM
@@ -4874,8 +4877,8 @@ Player,Name,Team,Pos
 331283,Iván Gil,3752,M
 280489,Iván Jaime,98,M
 5323380,Iván Jiménez Vallejos,133832,CM-L
-332006,Iván López Martínez,17888,CD-L
 332006,Iván López Martínez,14263,CD-L
+332006,Iván López Martínez,17888,CD-L
 330545,Iván Martín,87,M
 414055,Iván Martínez,12597,D
 414085,Iván Medina,98,F
@@ -4902,8 +4905,8 @@ Player,Name,Team,Pos
 333385,Iñaki León,20821,CD-L
 282680,Iñaki Peña,443,G
 320770,Iñaki Recio,5464,LB
-379457,Iñaki Rupérez,20983,D
 379457,Iñaki Rupérez,89,D
+379457,Iñaki Rupérez,20983,D
 3127508,Iñaki Saenz De Viteri Barrado,6856,
 214412,Iñaki Williams,93,F
 299954,Iñaki Álvarez,5424,G
@@ -5308,8 +5311,8 @@ Player,Name,Team,Pos
 409129,Jay Smith-Sway,335,LM
 301248,Jay Stansfield,392,F
 326219,Jay Turner-Cook,302,CM-R
-277524,Jay Williams,339,LM
 277524,Jay Williams,2594,LM
+277524,Jay Williams,339,LM
 358178,Jayce Fitzgerald,402,CM-L
 386199,Jaydan Kamason,360,D
 386252,Jaydee Canvot,384,D
@@ -5453,7 +5456,7 @@ Player,Name,Team,Pos
 300951,Jesús Cruz,19288,AM
 5324162,Jesús Cruz Morales,243,M
 279899,Jesús De Miguel,245,F
-331731,Jesús Del Amo,22439,LB
+331731,Jesús Del Amo,22439,CD-L
 405544,Jesús Fortea,86,D
 384168,Jesús Martínez,2922,M
 331445,Jesús Ocaña,5535,RB
@@ -5534,8 +5537,8 @@ Player,Name,Team,Pos
 277531,Joe Gelhardt,306,F
 102053,Joe Gomez,364,D
 176951,Joe Ironside,345,F
-374056,Joe Knight,3231,RF
 374056,Joe Knight,285,RF
+374056,Joe Knight,3231,RF
 279145,Joe Lewis,2567,CD
 401429,Joe Lewis-Evans,632,
 325200,Joe Low,335,CD
@@ -5983,6 +5986,7 @@ Player,Name,Team,Pos
 387948,José Breno,21615,M
 348744,José Cambra,9028,LM
 202603,José Carlos,2571,
+3121769,José Carlos León Amate,21717,LM
 3134867,José Carlos Padilla Rodríguez,22043,CF-R
 264181,José Corpas,2737,F
 394364,José Currás,20821,RB
@@ -6356,8 +6360,8 @@ Player,Name,Team,Pos
 274062,Kayne Ramsay,372,D
 324582,Kayne Van Oevelen,94,G
 301345,Kazimcan Karatas,432,D
-360178,Kazunari Kita,20983,D
 360178,Kazunari Kita,89,D
+360178,Kazunari Kita,20983,D
 3116725,Kaïs Houdoussi Barry,441,D
 354937,Kealey Adamson,334,D
 284490,Keane Lewis-Potter,337,F
@@ -6699,8 +6703,8 @@ Player,Name,Team,Pos
 404531,Lasse Isbruch,121,M
 344856,Lasse Rosenboom,7884,D
 250785,Lasse Sorenson,335,RM
-268019,Lassina Traoré,493,D
 268019,Lassina Traoré,2790,D
+268019,Lassina Traoré,493,D
 142743,Lassine Diarra,167,G
 271137,Lassine Sinayoko,6851,F
 353498,Lateef Adaja,20770,
@@ -6894,8 +6898,8 @@ Player,Name,Team,Pos
 298939,Liam Gibbs,394,M
 191340,Liam Gordon,348,LB
 107568,Liam Henderson,2734,M
-303686,Liam Kelly,390,CM
 303686,Liam Kelly,342,CM
+303686,Liam Kelly,390,CM
 418762,Liam Kennedy,256,M
 269341,Liam Kitching,398,D
 179624,Liam Lindsay,394,D
@@ -7304,8 +7308,8 @@ Player,Name,Team,Pos
 167127,Luke Shaw,360,D
 227706,Luke Thomas,375,LM
 261083,Luke Woolfenden,388,D
-396607,Luken Beitia,20983,D
 396607,Luken Beitia,89,D
+396607,Luken Beitia,20983,D
 351860,Lukás Ambros,441,M
 303726,Lukás Cerv,11706,M
 413729,Lukás Franc,433,G
@@ -8069,12 +8073,12 @@ Player,Name,Team,Pos
 385849,Matyás Vojta,433,F
 179497,Matz Sels,393,G
 323974,Matìas Soulè,104,F
-5326295,Matías Cedrés Batista,21717,
+5326295,Matías Cedrés Batista,21717,RB
 173749,Matías Dituro,3751,G
 5324378,Matías Enmanuel Barrios Alvariza,133843,CD-L
 186457,Matías Moreno,17530,F
 405713,Matías Orozco,4438,M
-5326290,Matías Oscar Pezzolesi,21717,CD-L
+5326290,Matías Pezzolesi,21717,CD-L
 178309,Matías Valdez,133844,
 191945,Matús Bero,622,M
 345113,Matús Holícek,396,LM
@@ -8182,8 +8186,8 @@ Player,Name,Team,Pos
 290816,Maxwell Gyamfi,130,D
 417373,Maycon Cardozo,132,M
 3114369,Mayson Grothe,129,D
-234128,Maziar Kouhyar,340,AM-L
 234128,Maziar Kouhyar,319,AM-L
+234128,Maziar Kouhyar,340,AM-L
 255822,Mazire Soula,490,F
 416406,Maël Debondt,3243,D
 416401,Maël Gernigon,7868,D
@@ -8312,6 +8316,7 @@ Player,Name,Team,Pos
 421249,Miguel Conde,3788,F
 421996,Miguel Cubo,1068,F
 3126029,Miguel De La Maza Verano,17888,
+394901,Miguel De La Peña,22439,CM-R
 19421,Miguel Fernandes,22272,
 414316,Miguel Figueiredo,1929,M
 354730,Miguel Freckleton,4411,D
@@ -8404,8 +8409,8 @@ Player,Name,Team,Pos
 346449,Miles Leaburn,372,F
 357141,Mileta Rajovic,572,F
 3100706,Milian Herbst,3812,M
-412491,Millar Matthews-Lewis,13884,
 412491,Millar Matthews-Lewis,2567,
+412491,Millar Matthews-Lewis,13884,
 324205,Millenic Alli,372,F
 305628,Million Manhoef,336,F
 5334956,Milo Barde,2428,F
@@ -8558,7 +8563,7 @@ Player,Name,Team,Pos
 5323564,Mouhamadou Moustapha Gning,100,CM-L
 346359,Mouhamed Diop,170,F
 408085,Mouhamed N'Diaye,3236,D
-3138609,Mouhamed Ndiaye Sarr,22439,CF-R
+3138609,Mouhamed Ndiaye Sarr,22439,F
 344701,Mouhamed Ngom,3611,D
 416258,Mouhamed Sissokho,7732,G
 3102991,Mouhammade Camara,7853,D
@@ -8933,8 +8938,8 @@ Player,Name,Team,Pos
 387763,Nikoloz Chikovani,395,F
 385863,Nikoloz Dadiani,20025,M
 283144,Nikos Christogeorgos,1010,G
-313326,Nikos Zografakis,6631,
 313326,Nikos Zografakis,20735,
+313326,Nikos Zografakis,6631,
 3132509,Nil Calderó Soteres,131466,RM
 220119,Nili,21717,RM
 3127753,Nils Ahmann,131785,
@@ -9787,8 +9792,8 @@ Player,Name,Team,Pos
 302721,Razvan Sava,8089,G
 403248,Raúl Alarcón,9449,
 388338,Raúl Asencio,86,D
-324889,Raúl Caballero,4475,
 324889,Raúl Caballero,14263,
+324889,Raúl Caballero,4475,
 3122312,Raúl Carrasco Atarés,22432,
 200773,Raúl Castro,9141,
 5323812,Raúl Chirveches Sánchez,131858,D
@@ -10372,6 +10377,7 @@ Player,Name,Team,Pos
 5326294,Samuel Casais Ojeda,21717,CM-L
 3145314,Samuel Chesworth,352,F
 228298,Samuel Chukwueze,103,F
+5326297,Samuel Corral Valero,21717,CF-R
 329653,Samuel Dahl,1929,D
 307119,Samuel Edozie,376,M
 3137638,Samuel Franganillo Moreno,92,G
@@ -10834,8 +10840,8 @@ Player,Name,Team,Pos
 151855,Stefan Ortega,435,G
 394701,Stefan Pirgic,11706,M
 238906,Stefan Posch,2950,D
-150541,Stefan Savic,20710,M
 150541,Stefan Savic,997,M
+150541,Stefan Savic,20710,M
 192453,Stefan Simic,617,D
 385354,Stefan Smarkalev,137,G
 238696,Stefan Wolk,18747,
@@ -11777,8 +11783,8 @@ Player,Name,Team,Pos
 319431,William Osula,361,F
 277385,William Saliba,359,D
 3107702,William Suljemani Faber,3101,F
-277042,William Wright,2595,
 277042,William Wright,280,
+277042,William Wright,2595,
 287005,Willian Pacho,160,D
 300920,Willian Peña,22440,
 322652,Williot Swedberg,85,F
@@ -12181,6 +12187,7 @@ Player,Name,Team,Pos
 307419,Ángel Fortuño,88,G
 3094856,Ángel Francisco Díaz Villa,133370,CF-L
 3142123,Ángel Guerrero González,5535,CM-R
+28860,Ángel López,21717,
 3142553,Ángel Nalda Gonzalo,17569,
 395941,Ángel Ortiz,244,D
 343289,Ángel Pérez,20703,M
@@ -12205,6 +12212,7 @@ Player,Name,Team,Pos
 231303,Óscar Arroyo,21291,RB
 420149,Óscar Bazaga,245,F
 279592,Óscar Conde,17888,
+303964,Óscar De Frutos,22439,CD
 3131030,Óscar De La Hera Suárez,92,F
 375796,Óscar González,99,D
 3122346,Óscar Gómez Marcos,21722,
