@@ -1,0 +1,653 @@
+#!/usr/bin/env python3
+"""API-Football (api-sports.io) veri hattı: ESPN / football-data / TFF kaynaklarının yerine geçecek lisanslı kaynak.
+
+İstek tasarrufu esastır (ücretsiz plan: günde 100, dakikada 10 istek):
+  * Ham veri apif/store/<sezon>/<KOD>.jsonl dosyalarında tutulur (maç başına bir satır). Bitmiş maçın ayrıntısı
+    (istatistik, olaylar, kadrolar) bir kez alınır ve bir daha istenmez ("fin": true).
+  * Sezon fikstürü bir istekte gelir; biten sezonun listesi tamamlanınca bir daha istenmez. Süren sezonun listesi
+    günde bir kez yenilenir, arada yalnızca bugünün ve dünün maçları (tarih başına bir istek, bütün ligler) sorulur.
+  * Ayrıntılar 20 maçlık paketlerle istenir (fixtures?ids=a-b-...): maç başına 3-4 istek yerine 20 maça 1 istek.
+  * Her yanıttaki kalan hak okunur; günlük hak RESERVE'e inince durulur. İstekler arasında en az GAP saniye beklenir
+    (dakika sınırı aşılmaz: aşılması hesabın askıya alınmasına yol açabiliyor).
+  * Puan durumu istenmez (sonuçlardan hesaplanır).
+
+Çıktı (export): uygulamanın bugün okuduğu biçimde CSV (lig: football-data biçimi, kupa: fetch_euro.py biçimi).
+Geçiş sırasında karşılaştırma için ayrı klasöre yazılır (varsayılan apif/out); doğrulandıktan sonra data/'ya yazılacak.
+
+Kullanım:
+  APISPORTS_KEY=... python3 fetch_apif.py [--seasons 2023,2024] [--comps E0,FAC] [--budget 90] [--export] [--offline]
+  --offline: hiç istek atmaz, yalnızca kayıttan CSV üretir.
+"""
+import argparse
+import csv
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+API = "https://v3.football.api-sports.io"
+ROOT = os.path.dirname(os.path.abspath(__file__))
+STORE = os.path.join(ROOT, "apif", "store")
+LONDON = ZoneInfo("Europe/London")
+
+# uygulamadaki yarışma kodu -> API-Football lig kimliği (2026-12-03'te /leagues ile doğrulandı;
+# UEL / UECL kimlikleri API belgesindeki bilinen değerler, ilk istekte doğrulanacak)
+DOMESTIC = {"E0": 39, "E1": 40, "SP1": 140, "SP2": 141, "D1": 78, "D2": 79,
+            "I1": 135, "I2": 136, "F1": 61, "F2": 62, "T1": 203, "T2": 204}
+EURO = {"UCL": 2, "UEL": 3, "UECL": 848}
+CUPS = {"FAC": 45, "EFL": 48, "CDR": 143, "DFB": 81, "CIT": 137, "CDF": 66, "TKF": 206}
+ALL = {**DOMESTIC, **EURO, **CUPS}
+BY_ID = {v: k for k, v in ALL.items()}
+# ligler gibi 4 sezon (bu sezon + 3 yıllık arşiv)
+SEASONS = 4
+
+FINISHED = {"FT", "AET", "PEN"}
+# oynanmayacak / sonucu masa başında: ayrıntı istenmez
+DEAD = {"CANC", "ABD", "AWD", "WO", "PST"}
+LIVE = {"1H", "HT", "2H", "ET", "BT", "P", "SUSP", "INT", "LIVE"}
+# istatistik bazen maç bitiminden sonra gelir: bu süre dolmadan boş istatistikli maç "bitti" sayılmaz
+STATS_GRACE = timedelta(hours=72)
+
+# uzatma oynanmayan kupalar (fetch_euro.py ile aynı): berabere maç doğrudan penaltıya gider (final hariç)
+NO_EXTRA_TIME = {"EFL", "CIT", "CDF"}
+NEUTRAL_SEMIS = {"FAC"}
+
+LEAGUE_FIELDS = ["Div", "Date", "Time", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "FTR", "HTHG", "HTAG", "HTR",
+                 "HS", "AS", "HST", "AST", "HF", "AF", "HC", "AC", "HY", "AY", "HR", "AR", "HxG", "AxG"]
+CUP_FIELDS = ["Id", "Div", "Date", "Time", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "HTHG", "HTAG",
+              "HS", "AS", "HST", "AST", "HC", "AC", "HY", "AY", "HR", "AR", "Status",
+              "HomeElo", "AwayElo", "PH", "PD", "PA", "POver25",
+              "Stage", "Leg", "AggHome", "AggAway", "Advance", "Note", "Neutral", "ET", "RegHG", "RegAG", "Pv",
+              "HomeId", "AwayId"]
+
+
+def season_code(y):
+    return f"{y % 100:02d}{(y + 1) % 100:02d}"
+
+
+def season_start(d):
+    return d.year if d.month >= 7 else d.year - 1
+
+
+# ---------------------------------------------------------------- istek katmanı
+
+class Stop(Exception):
+    """Hak bitti, hesap kapalı ya da dakika sınırı: bu çalıştırmada başka istek atılmaz."""
+
+
+class Client:
+    def __init__(self, budget, reserve, gap):
+        self.key = os.environ.get("APISPORTS_KEY", "")
+        self.budget = budget          # bu çalıştırmada en fazla istek
+        self.reserve = reserve        # günlük hakkın bu kadarı hep boş bırakılır
+        self.gap = gap                # iki istek arası en az saniye
+        self.used = 0
+        self.remaining = None         # sunucunun bildirdiği günlük kalan hak
+        self._last = 0.0
+
+    def get(self, path, **params):
+        if self.used >= self.budget:
+            raise Stop(f"çalıştırma bütçesi doldu ({self.budget})")
+        if self.remaining is not None and self.remaining <= self.reserve:
+            raise Stop(f"günlük hak {self.remaining}, yedek {self.reserve}")
+        wait = self.gap - (time.monotonic() - self._last)
+        if wait > 0:
+            time.sleep(wait)
+        url = f"{API}/{path}" + ("?" + urllib.parse.urlencode(params) if params else "")
+        req = urllib.request.Request(url, headers={"x-apisports-key": self.key or "proxy-injected",
+                                                   "User-Agent": "santra-data"})
+        self._last = time.monotonic()
+        self.used += 1
+        with urllib.request.urlopen(req, timeout=60) as r:
+            rem = r.headers.get("x-ratelimit-requests-remaining")
+            minute = r.headers.get("X-RateLimit-Remaining")
+            body = json.loads(r.read().decode("utf-8"))
+        if rem is not None and rem.lstrip("-").isdigit():
+            self.remaining = int(rem)
+        if minute is not None and minute.isdigit() and int(minute) <= 1:
+            self._last = time.monotonic() + 60 - self.gap  # dakika penceresi boşalsın
+        errs = body.get("errors")
+        if errs:
+            # {"access": "...suspended..."}, {"rateLimit": ...}, {"requests": "...limit..."}, {"plan": "...season..."}
+            if isinstance(errs, dict) and "plan" in errs and len(errs) == 1:
+                return None   # bu sezon planda yok: atlanır, istek boşa gitmesin diye sonra sorulmaz
+            raise Stop(f"API hatası: {errs}")
+        print(f"  istek {self.used}: {path} {params} -> {body.get('results')} sonuç, kalan {self.remaining}")
+        return body.get("response", [])
+
+
+# ---------------------------------------------------------------- kayıt
+
+def store_path(season, code):
+    return os.path.join(STORE, season_code(season), f"{code}.jsonl")
+
+
+def meta_path(season):
+    return os.path.join(STORE, season_code(season), "_meta.json")
+
+
+def load_store(season, code):
+    p = store_path(season, code)
+    out = {}
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as f:
+            for line in f:
+                if line.strip():
+                    r = json.loads(line)
+                    out[r["id"]] = r
+    return out
+
+
+def save_store(season, code, rows):
+    p = store_path(season, code)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    tmp = p + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        for k in sorted(rows):
+            f.write(json.dumps(rows[k], ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n")
+    os.replace(tmp, p)
+
+
+def load_meta(season):
+    p = meta_path(season)
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+def save_meta(season, meta):
+    p = meta_path(season)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(meta, f, ensure_ascii=False, indent=1, sort_keys=True)
+
+
+def pair(x):
+    x = x or {}
+    return [x.get("home"), x.get("away")]
+
+
+def compact_fixture(f, old=None):
+    """Fikstür / ayrıntı yanıtından saklanacak alanlar. Ayrıntı yoksa eski kaydın ayrıntısı korunur."""
+    fx, lg, tm, sc = f["fixture"], f["league"], f["teams"], f.get("score") or {}
+    r = {
+        "id": fx["id"], "d": fx["date"], "st": (fx.get("status") or {}).get("short", ""),
+        "el": (fx.get("status") or {}).get("elapsed"),
+        "r": lg.get("round", ""),
+        "h": [tm["home"]["id"], tm["home"]["name"]], "a": [tm["away"]["id"], tm["away"]["name"]],
+        "w": [tm["home"].get("winner"), tm["away"].get("winner")],
+        "g": pair(f.get("goals")), "ht": pair(sc.get("halftime")), "ft": pair(sc.get("fulltime")),
+        "et": pair(sc.get("extratime")), "pen": pair(sc.get("penalty")),
+        "ven": ((fx.get("venue") or {}).get("id")),
+        "ref": fx.get("referee"),
+    }
+    if "statistics" in f or "events" in f or "lineups" in f:
+        r["det"] = compact_detail(f)
+    elif old and "det" in old:
+        r["det"] = old["det"]
+        if old.get("fin"):
+            r["fin"] = True
+    return r
+
+
+STAT_KEYS = {"Total Shots": "sh", "Shots on Goal": "sot", "Corner Kicks": "co", "Fouls": "fo",
+             "Yellow Cards": "yc", "Red Cards": "rc", "expected_goals": "xg", "Ball Possession": "pos",
+             "Offsides": "off", "Goalkeeper Saves": "sav", "Total passes": "pas"}
+
+
+def num(v):
+    if v is None:
+        return None
+    if isinstance(v, (int, float)):
+        return v
+    s = str(v).strip().rstrip("%")
+    try:
+        return int(s)
+    except ValueError:
+        try:
+            return float(s)
+        except ValueError:
+            return None
+
+
+def compact_detail(f):
+    stats = {}
+    for t in f.get("statistics") or []:
+        tid = (t.get("team") or {}).get("id")
+        stats[str(tid)] = {STAT_KEYS[s["type"]]: num(s.get("value")) for s in t.get("statistics") or []
+                           if s.get("type") in STAT_KEYS}
+    events = []
+    for e in f.get("events") or []:
+        t = e.get("time") or {}
+        events.append([t.get("elapsed"), t.get("extra"), (e.get("team") or {}).get("id"), e.get("type"), e.get("detail"),
+                       (e.get("player") or {}).get("id"), (e.get("player") or {}).get("name"),
+                       (e.get("assist") or {}).get("id"), (e.get("assist") or {}).get("name")])
+    lineups = []
+    for l in f.get("lineups") or []:
+        def pl(x):
+            p = x.get("player") or {}
+            return [p.get("id"), p.get("name"), p.get("number"), p.get("pos"), p.get("grid")]
+        lineups.append({"t": (l.get("team") or {}).get("id"), "f": l.get("formation"),
+                        "c": [(l.get("coach") or {}).get("id"), (l.get("coach") or {}).get("name")],
+                        "xi": [pl(x) for x in l.get("startXI") or []], "sub": [pl(x) for x in l.get("substitutes") or []]})
+    return {"s": stats, "ev": events, "lu": lineups}
+
+
+def kickoff(r):
+    return datetime.fromisoformat(r["d"])
+
+
+def needs_detail(r, now):
+    """Ayrıntısı alınacak maç: bitmiş ama ayrıntısı kesinleşmemiş."""
+    if r.get("fin") or r["st"] not in FINISHED:
+        return False
+    return True
+
+
+def finalize(r, now):
+    """Ayrıntı geldikten sonra: istatistik varsa ya da bekleme süresi dolduysa maç donar."""
+    if r["st"] in FINISHED and "det" in r and (r["det"]["s"] or now - kickoff(r) > STATS_GRACE):
+        r["fin"] = True
+
+
+# ---------------------------------------------------------------- güncelleme
+
+def update(client, seasons, comps, today, log):
+    now = datetime.now(timezone.utc)
+    cur = season_start(today)
+    stores = {(s, c): load_store(s, c) for s in seasons for c in comps}
+    metas = {s: load_meta(s) for s in seasons}
+    dirty = set()
+
+    def merge(s, code, items):
+        st = stores[(s, code)]
+        for f in items:
+            old = st.get(f["fixture"]["id"])
+            new = compact_fixture(f, old)
+            if old != new:
+                st[new["id"]] = new
+                dirty.add((s, code))
+
+    try:
+        _steps(client, seasons, comps, today, now, cur, stores, metas, dirty, merge, log)
+    except Stop as e:
+        log.append(f"durdu: {e}")
+    return stores, metas, dirty
+
+
+def _steps(client, seasons, comps, today, now, cur, stores, metas, dirty, merge, log):
+    # 1) sezon listeleri: biten sezonda yalnız bir kez (tamamlanana dek), süren sezonda günde bir
+    for s in seasons:
+        for code in comps:
+            m = metas[s].setdefault(code, {})
+            if m.get("noplan") or m.get("complete"):
+                continue
+            last = m.get("listed")
+            if s == cur and last and now - datetime.fromisoformat(last) < timedelta(hours=20):
+                continue
+            items = client.get("fixtures", league=ALL[code], season=s, timezone="Europe/London")
+            if items is None:
+                m["noplan"] = True   # ücretsiz plan bu sezonu vermiyor: ücretli plana geçince elle silinir
+                log.append(f"{code} {s}: planda yok")
+                continue
+            merge(s, code, items)
+            m["listed"] = now.isoformat(timespec="seconds")
+            rows = stores[(s, code)].values()
+            if s < cur and rows and all(r["st"] in FINISHED | DEAD for r in rows):
+                m["complete"] = True
+
+    # 2) süren sezonda bugünün ve dünün maçları (tarih başına 1 istek, bütün ligler): liste günde birken skorlar taze
+    if cur in seasons:
+        ids = {ALL[c]: c for c in comps}
+        for d in (today - timedelta(days=1), today):
+            items = client.get("fixtures", date=d.isoformat(), timezone="Europe/London")
+            if items is None:
+                break
+            mine = {}
+            for f in items:
+                code = ids.get(f["league"]["id"])
+                if code and f["league"].get("season") == cur:
+                    mine.setdefault(code, []).append(f)
+            for code, fs in mine.items():
+                merge(cur, code, fs)
+
+    # 3) ayrıntılar: 20'li paketler, en yeni maçlar önce (süren sezon kullanıcıya en yakın olan)
+    todo = []
+    for (s, code), st in stores.items():
+        for r in st.values():
+            if needs_detail(r, now):
+                todo.append((kickoff(r), s, code, r["id"]))
+    todo.sort(reverse=True)
+    where = {fid: (s, code) for _, s, code, fid in todo}
+    for i in range(0, len(todo), 20):
+        chunk = [fid for _, _, _, fid in todo[i:i + 20]]
+        items = client.get("fixtures", ids="-".join(map(str, chunk)), timezone="Europe/London")
+        if items is None:
+            break
+        got = set()
+        for f in items:
+            fid = f["fixture"]["id"]
+            if fid not in where:
+                continue
+            s, code = where[fid]
+            st = stores[(s, code)]
+            new = compact_fixture(f, st.get(fid))
+            finalize(new, now)
+            st[fid] = new
+            got.add(fid)
+            dirty.add((s, code))
+        # yanıtta gelmeyen maç (silinmiş) sonsuza dek istenmesin
+        for fid in chunk:
+            if fid not in got:
+                s, code = where[fid]
+                stores[(s, code)][fid]["fin"] = True
+                dirty.add((s, code))
+
+
+# ---------------------------------------------------------------- takım adları
+
+def load_names():
+    """API takım kimliği -> uygulamadaki ad. apif/teams.csv: ApiId,ApiName,League (football-data adı),Cup (ESPN adı)"""
+    p = os.path.join(ROOT, "apif", "teams.csv")
+    out = {}
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                out[int(r["ApiId"])] = r
+    return out
+
+
+def learn_names(stores, data_dir):
+    """Aynı maçları (tarih + skor) eski veriyle eşleyerek API kimliği -> eski ad öğrenilir. İstek atmaz."""
+    names = load_names()
+    votes = {}
+
+    def vote(tid, kind, name, api_name, wgt):
+        votes.setdefault((tid, kind), {}).setdefault(name, 0)
+        votes[(tid, kind)][name] += wgt
+        names.setdefault(tid, {"ApiId": str(tid), "ApiName": api_name, "League": "", "Cup": ""})
+
+    for (s, code), st in stores.items():
+        sc = season_code(s)
+        kind = "League" if code in DOMESTIC else "Cup"
+        path = os.path.join(data_dir, sc, f"{code}.csv") if kind == "League" else \
+            os.path.join(data_dir, "euro" if code in EURO else "cup", sc, f"{code}.csv")
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8-sig") as f:
+            old = list(csv.DictReader(f))
+        idx = {}
+        for o in old:
+            idx.setdefault((o.get("Date"), o.get("FTHG"), o.get("FTAG")), []).append(o)
+        for r in st.values():
+            if r["st"] not in FINISHED or r["g"][0] is None:
+                continue
+            loc = kickoff(r).astimezone(LONDON)
+            # aynı gün önce; o gün aynı skorlu birden çok maç varsa eşleme yapılmaz (yanlış ad öğrenilmesin).
+            # Komşu güne yalnızca o gün hiç aday yoksa bakılır (saat dilimi kayması), oyu daha az sayılır
+            for dd, wgt in ((0, 3), (-1, 1), (1, 1)):
+                key = ((loc + timedelta(days=dd)).strftime("%d/%m/%Y"), str(r["g"][0]), str(r["g"][1]))
+                cands = idx.get(key, [])
+                if len(cands) == 1:
+                    o = cands[0]
+                    vote(r["h"][0], kind, o["HomeTeam"], r["h"][1], wgt)
+                    vote(r["a"][0], kind, o["AwayTeam"], r["a"][1], wgt)
+                if cands:
+                    break
+    for (tid, kind), v in votes.items():
+        best = max(v.items(), key=lambda kv: kv[1])[0]
+        names[tid][kind] = best
+    p = os.path.join(ROOT, "apif", "teams.csv")
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["ApiId", "ApiName", "League", "Cup"])
+        w.writeheader()
+        for tid in sorted(names):
+            w.writerow({k: names[tid].get(k, "") for k in ["ApiId", "ApiName", "League", "Cup"]})
+    return names
+
+
+def team_name(names, tid, api_name, kind):
+    r = names.get(tid)
+    if r:
+        return r.get(kind) or r.get("Cup" if kind == "League" else "League") or api_name
+    return api_name
+
+
+# ---------------------------------------------------------------- dışa aktarım
+
+ORD = {"1st": "first", "2nd": "second", "3rd": "third", "4th": "fourth", "5th": "fifth", "6th": "sixth",
+       "7th": "seventh", "8th": "eighth", "9th": "ninth"}
+
+
+def stage_of(code, rnd):
+    """API tur adı -> uygulamadaki tur kodu (ESPN'den gelen kodlarla aynı). None: dışarıda kalır (ön eleme)."""
+    x = rnd.strip()
+    lo = x.lower()
+    if lo.startswith("regular season"):
+        return ""
+    if lo.startswith("league stage") or lo.startswith("league phase"):
+        return "league-phase"
+    m = re.match(r"group\s+([a-z])\b", lo)
+    if m:
+        return f"group-{m.group(1)}" if code == "TKF" else "group-stage"
+    if lo.startswith("group stage"):
+        return "group-stage"
+    if code in EURO and ("qualifying" in lo or lo in ("play-offs", "preliminary round")):
+        return None
+    if "knockout round play-offs" in lo or lo == "knockout round playoffs":
+        return "knockout-round-playoffs"
+    table = {"round of 128": "round-of-128", "round of 64": "round-of-64", "round of 32": "round-of-32",
+             "round of 16": "round-of-16", "8th finals": "round-of-16", "1/8-finals": "round-of-16",
+             "16th finals": "round-of-32", "32nd finals": "round-of-64",
+             "quarter-finals": "quarterfinals", "semi-finals": "semifinals", "final": "final",
+             "preliminary round": "preliminary-round", "qualifying round": "qualifying-round"}
+    if lo in table:
+        return table[lo]
+    m = re.match(r"(\d+(?:st|nd|rd|th)) round$", lo)
+    if m and m.group(1) in ORD:
+        return f"{ORD[m.group(1)]}-round"
+    return "?" + x
+
+
+def cards(r, in_reg_only):
+    """Sarı / kırmızı (football-data kuralı: ikinci sarıdan kırmızıda ilk sarı sayılmaz); uzatma kartları sayılmaz."""
+    hid, aid = r["h"][0], r["a"][0]
+    y = {hid: 0, aid: 0}
+    red = {hid: 0, aid: 0}
+    booked = set()
+    for el, ex, tid, typ, det, pid, *_ in r["det"]["ev"]:
+        if typ != "Card" or tid not in y:
+            continue
+        if in_reg_only and el is not None and el > 90:
+            continue
+        d = (det or "").lower()
+        if "second yellow" in d:
+            red[tid] += 1
+            if (tid, pid) in booked:
+                booked.discard((tid, pid))
+                y[tid] -= 1
+        elif "yellow" in d:
+            y[tid] += 1
+            booked.add((tid, pid))
+        elif "red" in d:
+            red[tid] += 1
+            if (tid, pid) in booked:   # ikinci sarı "Red Card" olarak gelirse
+                booked.discard((tid, pid))
+                y[tid] -= 1
+    return y[hid], y[aid], red[hid], red[aid]
+
+
+def st_of(r, side, key):
+    tid = r["h"][0] if side == 0 else r["a"][0]
+    v = ((r.get("det") or {}).get("s") or {}).get(str(tid), {}).get(key)
+    return "" if v is None else v
+
+
+def export(stores, names, out_dir, log):
+    unknown_rounds = set()
+    for (s, code), st in sorted(stores.items()):
+        sc = season_code(s)
+        rows = sorted(st.values(), key=lambda r: (r["d"], r["id"]))
+        if code in DOMESTIC:
+            out = []
+            for r in rows:
+                if r["st"] in DEAD and r["st"] != "PST":
+                    continue
+                loc = kickoff(r).astimezone(LONDON)
+                row = {k: "" for k in LEAGUE_FIELDS}
+                row.update({"Div": code, "Date": loc.strftime("%d/%m/%Y"), "Time": loc.strftime("%H:%M"),
+                            "HomeTeam": team_name(names, r["h"][0], r["h"][1], "League"),
+                            "AwayTeam": team_name(names, r["a"][0], r["a"][1], "League")})
+                if r["st"] in FINISHED and r["g"][0] is not None:
+                    hg, ag = r["g"]
+                    row.update({"FTHG": hg, "FTAG": ag, "FTR": "H" if hg > ag else "A" if ag > hg else "D"})
+                    if r["ht"][0] is not None:
+                        hh, ha = r["ht"]
+                        row.update({"HTHG": hh, "HTAG": ha, "HTR": "H" if hh > ha else "A" if ha > hh else "D"})
+                    if "det" in r:
+                        row.update({"HS": st_of(r, 0, "sh"), "AS": st_of(r, 1, "sh"),
+                                    "HST": st_of(r, 0, "sot"), "AST": st_of(r, 1, "sot"),
+                                    "HF": st_of(r, 0, "fo"), "AF": st_of(r, 1, "fo"),
+                                    "HC": st_of(r, 0, "co"), "AC": st_of(r, 1, "co"),
+                                    "HxG": st_of(r, 0, "xg"), "AxG": st_of(r, 1, "xg")})
+                        if r["det"]["ev"] or r["det"]["s"]:
+                            hy, ay, hr, ar = cards(r, False)
+                            row.update({"HY": hy, "AY": ay, "HR": hr, "AR": ar})
+                out.append(row)
+            path = os.path.join(out_dir, sc, f"{code}.csv")
+            write_csv(path, LEAGUE_FIELDS, out)
+        else:
+            out = []
+            # iki ayaklı eşleşmeler: aynı tur, aynı iki takım
+            ties = {}
+            for r in rows:
+                stg = stage_of(code, r["r"])
+                if stg is None:
+                    continue
+                if stg.startswith("?"):
+                    unknown_rounds.add(f"{code}: {stg[1:]}")
+                    continue
+                r["_stage"] = stg
+                if stg not in ("league-phase", "group-stage") and not stg.startswith("group-"):
+                    ties.setdefault((stg, tuple(sorted((r["h"][0], r["a"][0])))), []).append(r)
+            leg = {}
+            for (stg, _), legs in ties.items():
+                if len(legs) == 2:
+                    legs.sort(key=lambda r: r["d"])
+                    leg[legs[0]["id"]] = (1, None)
+                    leg[legs[1]["id"]] = (2, legs[0])
+            for r in rows:
+                stg = r.get("_stage")
+                if stg is None:
+                    continue
+                loc = kickoff(r).astimezone(LONDON)
+                fin = r["st"] in FINISHED and r["g"][0] is not None
+                row = {k: "" for k in CUP_FIELDS}
+                row.update({"Id": r["id"], "Div": code, "Date": loc.strftime("%d/%m/%Y"), "Time": loc.strftime("%H:%M"),
+                            "HomeTeam": team_name(names, r["h"][0], r["h"][1], "Cup"),
+                            "AwayTeam": team_name(names, r["a"][0], r["a"][1], "Cup"),
+                            "Status": "post" if fin else "postponed" if r["st"] in DEAD else "in" if r["st"] in LIVE else "pre",
+                            "Stage": stg, "HomeId": r["h"][0], "AwayId": r["a"][0], "Pv": "api1",
+                            "Neutral": 1 if (stg == "final" or (stg == "semifinals" and code in NEUTRAL_SEMIS)) else 0})
+                lg = leg.get(r["id"])
+                if lg:
+                    row["Leg"] = lg[0]
+                if fin:
+                    hg, ag = r["g"]
+                    et = r["st"] in ("AET",) or (r["st"] == "PEN" and not (code in NO_EXTRA_TIME and stg != "final"))
+                    row.update({"FTHG": hg, "FTAG": ag, "HTHG": r["ht"][0] if r["ht"][0] is not None else "",
+                                "HTAG": r["ht"][1] if r["ht"][1] is not None else ""})
+                    if et:
+                        row.update({"ET": 1, "RegHG": r["ft"][0], "RegAG": r["ft"][1]})
+                    if "det" in r:
+                        row.update({"HS": st_of(r, 0, "sh"), "AS": st_of(r, 1, "sh"),
+                                    "HST": st_of(r, 0, "sot"), "AST": st_of(r, 1, "sot")})
+                        if not et:
+                            row.update({"HC": st_of(r, 0, "co"), "AC": st_of(r, 1, "co")})
+                        if r["det"]["ev"] or r["det"]["s"]:
+                            hy, ay, hr, ar = cards(r, et)
+                            row.update({"HY": hy, "AY": ay, "HR": hr, "AR": ar})
+                    pen = r["pen"]
+                    if pen[0] is not None:
+                        row["Note"] = f"Penaltılar {pen[0]}-{pen[1]}"
+                    # tur atlayan: tek maçta kazanan (penaltı dahil), iki ayakta toplam skor (+ penaltı)
+                    single = stg not in ("league-phase", "group-stage") and not stg.startswith("group-") and not lg
+                    if lg and lg[0] == 2 and lg[1]["g"][0] is not None:
+                        first = lg[1]
+                        # ilk maçta ev sahibi bu maçın deplasmanı
+                        ah = hg + (first["g"][1] if first["h"][0] == r["a"][0] else first["g"][0])
+                        aa = ag + (first["g"][0] if first["h"][0] == r["a"][0] else first["g"][1])
+                        row.update({"AggHome": ah, "AggAway": aa})
+                        if ah != aa:
+                            row["Advance"] = "H" if ah > aa else "A"
+                        elif pen[0] is not None:
+                            row["Advance"] = "H" if pen[0] > pen[1] else "A"
+                    elif single:
+                        if hg != ag:
+                            row["Advance"] = "H" if hg > ag else "A"
+                        elif pen[0] is not None:
+                            row["Advance"] = "H" if pen[0] > pen[1] else "A"
+                out.append(row)
+            folder = "euro" if code in EURO else "cup"
+            write_csv(os.path.join(out_dir, folder, sc, f"{code}.csv"), CUP_FIELDS, out)
+    for u in sorted(unknown_rounds):
+        log.append(f"bilinmeyen tur adı: {u}")
+
+
+def write_csv(path, fields, rows):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        w.writerows(rows)
+
+
+# ---------------------------------------------------------------- ana akış
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--seasons", help="başlangıç yılları, ör. 2023,2024 (varsayılan: son 4 sezon)")
+    ap.add_argument("--comps", help="yarışma kodları, ör. E0,FAC (varsayılan: hepsi)")
+    ap.add_argument("--budget", type=int, default=int(os.environ.get("APIF_BUDGET", "90")))
+    ap.add_argument("--reserve", type=int, default=int(os.environ.get("APIF_RESERVE", "5")))
+    ap.add_argument("--gap", type=float, default=float(os.environ.get("APIF_GAP", "7")))
+    ap.add_argument("--offline", action="store_true", help="istek atma, yalnızca kayıttan CSV üret")
+    ap.add_argument("--export", action="store_true", help="CSV üret")
+    ap.add_argument("--out", default=os.path.join(ROOT, "apif", "out"))
+    ap.add_argument("--data", default=os.path.join(ROOT, "data"), help="ad eşleme için eski veri")
+    a = ap.parse_args()
+
+    today = datetime.now(LONDON).date()
+    cur = season_start(today)
+    seasons = [int(x) for x in a.seasons.split(",")] if a.seasons else list(range(cur - SEASONS + 1, cur + 1))
+    comps = [c.strip().upper() for c in a.comps.split(",")] if a.comps else list(ALL)
+    bad = [c for c in comps if c not in ALL]
+    if bad:
+        sys.exit(f"bilinmeyen yarışma: {bad}")
+    log = []
+    client = Client(a.budget, a.reserve, a.gap)
+    if a.offline:
+        stores = {(s, c): load_store(s, c) for s in seasons for c in comps}
+    else:
+        stores, metas, dirty = update(client, seasons, comps, today, log)
+        for (s, c) in dirty:
+            save_store(s, c, stores[(s, c)])
+        for s, m in metas.items():
+            save_meta(s, m)
+        print(f"istek: {client.used}, günlük kalan: {client.remaining}")
+    if a.export or a.offline:
+        names = learn_names(stores, a.data)
+        export(stores, names, a.out, log)
+    for line in log:
+        print(line)
+
+
+if __name__ == "__main__":
+    main()
