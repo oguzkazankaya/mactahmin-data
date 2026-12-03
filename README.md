@@ -12,16 +12,20 @@ Lig Kupası, Kral Kupası, DFB-Pokal, İtalya Kupası, Fransa Kupası.
 
 `fetch_apif.py --write` (anahtar `APISPORTS_KEY` gizli değişkeninde):
 
-1. **Kayıt** `apif/store/<sezon>/<KOD>.jsonl`: maç başına bir satır (skor, tur, takımlar; bitmiş maçta istatistik,
+1. **Kayıt** `apif/store/<sezon>/<KOD>.jsonl` (lisans gereği **gizli depoda**: `oguzkazankaya/mactahmin-apif`; workflow
+   `STORE_TOKEN` gizli anahtarıyla bu klasöre açar ve sonra geri yazar): maç başına bir satır (skor, tur, takımlar; bitmiş maçta istatistik,
    olaylar, kadrolar ve oyuncu istatistikleri). Bitmiş maçın ayrıntısı bir kez alınır ve donar; biten sezonlar bir
    daha istenmez. Süren sezonun listesi günde bir, bugünün ve dünün maçları her çalışmada (tarih başına tek istek)
    yenilenir. Ayrıntılar 20 maçlık paketlerle istenir.
-2. **Ek bilgiler** (yalnızca süren sezon, `apif/store/<sezon>/_*.json`): bahis oranları (maçı yaklaşan ligler, maç
-   başlayınca donar), puan durumları (maç bittikçe), takım kadroları (iki günde bir) ve oyuncu bilgileri (haftada bir).
+2. **Ek bilgiler** (yalnızca süren sezon, `apif/store/<sezon>/_*.json`): bahis oranları (lig başına 6 saatte bir;
+   3 saat içinde maç varsa 90 dakikada bir, maç başlayınca donar), puan durumları (yeni sonuç varsa 6 saatte bir, yoksa
+   günde bir), takım kadroları (haftada bir; transfer dönemlerinde iki günde bir) ve oyuncu bilgileri (takım başına ayda
+   bir; kadroya yeni giren oyuncu tek tek).
 3. **Yazım** (`apif_write.py`): süren sezonun dosyaları eski biçimleriyle `data/` altına yazılır. Geçmiş sezonların
    dosyalarına dokunulmaz.
 
-İstek bütçesi: çalışma başına en fazla 1500, günlük hakkın 2500'ü canlı skor sunucusuna (Supabase) bırakılır.
+İstek bütçesi: olağan çalışma 50-150 istek (çalışma başına üst sınır 500); günlük hakkın 2500'ü canlı skor sunucusuna
+(Supabase) bırakılır. Günlük kullanım her çalışmada gizli depodaki `usage.csv` dosyasına yazılır, %85'i geçerse uyarı verilir.
 
 Ardından `bulletin.sh` uygulamanın tahmin motoruyla bülteni (`data/bulletin/`) üretir.
 

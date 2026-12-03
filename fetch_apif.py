@@ -126,6 +126,18 @@ class Client:
         print(f"  istek {self.used}: {path} {params} -> {body.get('results')} sonuç, kalan {self.remaining}")
         return body.get("response", [])
 
+    def status(self):
+        """Günlük kullanım (status isteği kotadan düşmez): (kullanılan, günlük sınır) ya da None."""
+        try:
+            req = urllib.request.Request(f"{API}/status", headers={"x-apisports-key": self.key or "proxy-injected",
+                                                                     "User-Agent": "santra-data"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                d = json.loads(r.read().decode("utf-8")).get("response") or {}
+            q = d.get("requests") or {}
+            return int(q.get("current")), int(q.get("limit_day"))
+        except Exception:  # noqa: BLE001
+            return None
+
     def pages(self, path, **params):
         """Sayfalı uç nokta (odds, players): bütün sayfalar."""
         out = self.get(path, **params)
@@ -490,8 +502,12 @@ def summarize_odds(item):
 
 
 def extras(client, cur, comps, stores, now, log):
-    """Oranlar (her çalışmada, maçı yaklaşan ligler), puan durumu (maç bittikçe), kadrolar ve oyuncu bilgileri
-    (takım başına iki günde / haftada bir). Her biri ayrı dosyada saklanır; hata ya da hak bitimi kaydı bozmaz."""
+    """Oranlar, puan durumu, kadrolar ve oyuncu bilgileri. İstek tasarrufu için her birinin kendi tazelenme aralığı var:
+      oranlar: lig başına 6 saatte bir; ligde 3 saat içinde başlayacak maç varsa 90 dakikada bir (kapanış oranı)
+      puan durumu: yeni sonuç varsa 6 saatte bir, yoksa günde bir
+      kadrolar: haftada bir (transfer dönemlerinde iki günde bir)
+      oyuncu bilgileri: takım başına ayda bir; kadroya yeni giren oyuncu tek tek (çalışma başına en fazla 40)
+    Her biri ayrı dosyada saklanır; hata ya da hak bitimi kaydı bozmaz."""
     odds = load_side(cur, "odds")
     stand = load_side(cur, "standings")
     squads = load_side(cur, "squads")
@@ -507,7 +523,15 @@ def extras(client, cur, comps, stores, now, log):
                        and now - kickoff(r) < timedelta(days=5)]
             if not soon and not missing:
                 continue
+            last = odds.setdefault("_t", {}).get(code)
+            if last:
+                ago = now - datetime.fromisoformat(last)
+                closing = any(kickoff(r) < now + timedelta(hours=3) for r in soon)
+                if ago < (timedelta(minutes=90) if closing else timedelta(hours=6)):
+                    continue
             items = client.pages("odds", league=ALL[code], season=cur)
+            if items is not None:
+                odds["_t"][code] = now.isoformat(timespec="seconds")
             for it in items or []:
                 fid = (it.get("fixture") or {}).get("id")
                 r = stores[(cur, code)].get(fid)
@@ -526,7 +550,7 @@ def extras(client, cur, comps, stores, now, log):
             last = datetime.fromisoformat(m["t"]) if m.get("t") else None
             rows = stores[(cur, code)].values()
             fresh_result = last is None or any(r["st"] in FINISHED and kickoff(r) > last - timedelta(hours=3) for r in rows)
-            if last and (now - last < timedelta(hours=2) or (not fresh_result and now - last < timedelta(hours=24))):
+            if last and (now - last < timedelta(hours=6) or (not fresh_result and now - last < timedelta(hours=24))):
                 continue
             if code in EURO and not any(stage_of(code, r["r"]) == "league-phase" for r in rows):
                 continue
@@ -542,7 +566,7 @@ def extras(client, cur, comps, stores, now, log):
                                     ((t.get("all") or {}).get("goals") or {}).get("against"), t.get("points"),
                                     t.get("description") or "", t.get("group") or ""] for t in table])
             stand[code] = {"t": now.isoformat(timespec="seconds"), "tables": tables}
-        # 3) kadrolar (iki günde bir) ve oyuncu bilgileri (haftada bir): ligler ve Avrupa kupaları
+        # 3) kadrolar ve oyuncu bilgileri: ligler ve Avrupa kupaları
         teams = set()
         for code in comps:
             if code in DOMESTIC or code in EURO:
@@ -555,8 +579,10 @@ def extras(client, cur, comps, stores, now, log):
 
         def age(x):
             return now - datetime.fromisoformat(x["t"]) if x and x.get("t") else timedelta(days=999)
+        window = now.month in (1, 7, 8) or (now.month == 9 and now.day <= 5)
+        squad_every = timedelta(days=2) if window else timedelta(days=7)
         for tid in sorted(teams, key=lambda t: -age(squads.get(str(t))).total_seconds()):
-            if age(squads.get(str(tid))) < timedelta(hours=46):
+            if age(squads.get(str(tid))) < squad_every:
                 break
             resp = client.get("players/squads", team=tid)
             if resp is None:
@@ -567,7 +593,7 @@ def extras(client, cur, comps, stores, now, log):
                     pl.append([p.get("id"), p.get("name"), p.get("age"), p.get("number"), p.get("position")])
             squads[str(tid)] = {"t": now.isoformat(timespec="seconds"), "p": pl}
         for tid in sorted(teams, key=lambda t: -age(prof.get("_team", {}).get(str(t))).total_seconds()):
-            if age(prof.get("_team", {}).get(str(tid))) < timedelta(days=7):
+            if age(prof.get("_team", {}).get(str(tid))) < timedelta(days=30):
                 break
             resp = client.pages("players", team=tid, season=cur)
             if resp is None:
@@ -581,6 +607,22 @@ def extras(client, cur, comps, stores, now, log):
                                       "h": num((p.get("height") or "").replace("cm", "").strip() or None),
                                       "w": num((p.get("weight") or "").replace("kg", "").strip() or None)}
             prof.setdefault("_team", {})[str(tid)] = {"t": now.isoformat(timespec="seconds")}
+        # kadroya sonradan giren oyuncular: tek tek (takımın bütün sayfalarını ay dolmadan yeniden istemek yerine)
+        new = sorted({p[0] for sq in squads.values() for p in sq.get("p") or [] if p[0] and str(p[0]) not in prof
+                      and str(p[0]) not in prof.get("_none", {})})
+        for pid in new[:40]:
+            resp = client.get("players", id=pid, season=cur)
+            if resp is None:
+                continue
+            if not resp:
+                prof.setdefault("_none", {})[str(pid)] = now.isoformat(timespec="seconds")
+            for x in resp:
+                p = x.get("player") or {}
+                if p.get("id"):
+                    prof[str(p["id"])] = {"n": p.get("name"), "fn": p.get("firstname"), "ln": p.get("lastname"),
+                                          "dob": (p.get("birth") or {}).get("date"), "nat": p.get("nationality"),
+                                          "h": num((p.get("height") or "").replace("cm", "").strip() or None),
+                                          "w": num((p.get("weight") or "").replace("kg", "").strip() or None)}
     except Stop as e:
         log.append(f"ek veriler durdu: {e}")
     finally:
@@ -1124,6 +1166,9 @@ def main():
     client.extras = a.write
     if a.offline:
         stores = {(s, c): load_store(s, c) for s in seasons for c in comps}
+    elif a.write and not os.path.exists(meta_path(cur)):
+        # gizli depo açılamadıysa kayıt boştur: baştan doldurmak binlerce istek harcar, çalışma durdurulur
+        sys.exit(f"kayıt bulunamadı ({meta_path(cur)}): gizli depo (apif/store) açılamamış olabilir")
     else:
         stores, metas, dirty = update(client, seasons, comps, today, log)
         for (s, c) in dirty:
@@ -1131,6 +1176,18 @@ def main():
         for s, m in metas.items():
             save_meta(s, m)
         print(f"istek: {client.used}, günlük kalan: {client.remaining}")
+        st = client.status()
+        if st:
+            used, limit = st
+            print(f"günlük kullanım (canlı skor sunucusu dahil): {used} / {limit}")
+            p = os.path.join(STORE, "usage.csv")
+            new = not os.path.exists(p)
+            with open(p, "a", encoding="utf-8") as f:
+                if new:
+                    f.write("Time,Used,Limit,ThisRun\n")
+                f.write(f"{datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%MZ')},{used},{limit},{client.used}\n")
+            if used > limit * 0.85:
+                print(f"::warning::API günlük kullanımı yüksek: {used} / {limit}")
     if a.write:
         import apif_write
         names = learn_names(stores, a.data)

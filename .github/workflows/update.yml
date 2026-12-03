@@ -18,6 +18,15 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+      # ham API kaydı lisans gereği gizli depoda (oguzkazankaya/mactahmin-apif): apif/store klasörüne açılır
+      - name: Ham kayit (gizli depo)
+        id: store
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: oguzkazankaya/mactahmin-apif
+          token: ${{ secrets.STORE_TOKEN }}
+          path: apif/store
       - name: Veriler (API-Football; ligler, kupalar, fikstur, oranlar, puan durumu, takimlar, oyuncular)
         id: api
         continue-on-error: true
@@ -26,8 +35,10 @@ jobs:
           APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
         run: |
           if [ -z "$APISPORTS_KEY" ]; then echo "::error::APISPORTS_KEY gizli anahtari tanimli degil (Settings > Secrets and variables > Actions)"; exit 1; fi
-          # gunluk hakkin 2500'u canli skor sunucusuna birakilir; dakika siniri (300) asilmaz
-          python3 fetch_apif.py --write --budget 1500 --reserve 2500 --gap 0.4
+          if [ "${{ steps.store.outcome }}" != "success" ]; then echo "::error::Gizli depo acilamadi (STORE_TOKEN)"; exit 1; fi
+          # gunluk hakkin 2500'u canli skor sunucusuna birakilir; dakika siniri (300) asilmaz.
+          # Olagan calisma ~50-150 istek; ust sinir hata durumunda hakkin bosa gitmesini onler
+          python3 fetch_apif.py --write --budget 500 --reserve 2500 --gap 0.4
       - name: Bulten (uygulamanin tahmin motoruyla; site bu dosyalari okur)
         id: bulletin
         continue-on-error: true
@@ -37,17 +48,26 @@ jobs:
         # veri büyürse fark edilsin (indirmeler zaten gzip ile sıkıştırılmış gelir; 50 MB'ı geçerse sıkıştırma / ayıklama gerekir)
         run: |
           kb=$(du -sk data | cut -f1)
-          echo "API kaydi: $(( $(du -sk apif | cut -f1) / 1024 )) MB"
           echo "Veri klasoru: $((kb / 1024)) MB"
           if [ "$kb" -gt 51200 ]; then echo "::warning::Veri klasoru 50 MB'i gecti ($((kb / 1024)) MB): sikistirma ya da eski verileri ayiklama gerekebilir"; fi
       - name: Degisiklikleri kaydet
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data apif
+          git add data apif/teams.csv
           if git diff --cached --quiet; then echo "Degisiklik yok"; exit 0; fi
           git commit -m "Veri guncellemesi $(date -u +%Y-%m-%d)"
           git pull --rebase --autostash origin main || true
+          git push
+      - name: Ham kaydi gizli depoya yaz
+        if: steps.store.outcome == 'success'
+        working-directory: apif/store
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Degisiklik yok"; exit 0; fi
+          git commit -q -m "Kayit $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
       # adımlar birbirini durdurmasın diye hata yutuluyor; ama bir adım düştüyse çalışma kırmızı görünsün
       - name: Basarisiz adim var mi

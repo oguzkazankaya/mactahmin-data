@@ -17,7 +17,6 @@ Player,Name,Team,Pos
 680592,A. Bar,85,G
 639174,A. Baradji,4799,F
 625163,A. Bargain,89,D
-18890,A. Barreca,870,D
 570594,A. Bashirov,556,M
 629811,A. Beaudouin,433,M
 664015,A. Beltran,724,D
@@ -1049,6 +1048,7 @@ Player,Name,Team,Pos
 31543,Antonino Gallo,867,D
 389600,Antonino García Lopéz,547,F
 484027,Antonio Arena,497,F
+18890,Antonio Barreca,870,D
 162686,Antonio Blanco Conde,542,M
 30770,Antonio Candela,1687,M
 31604,Antonio Caracciolo,801,D
@@ -2268,7 +2268,6 @@ Player,Name,Team,Pos
 334028,D. Vincze,781,D
 125717,D. Waidner,4265,M
 626989,D. Yildiz,3569,F
-13,D. Zagadou,172,D
 31241,D. Šarić,1005,M
 272726,Daan Rots,415,M
 361412,Dachi Lordkipanidze,520,M
@@ -2305,6 +2304,7 @@ Player,Name,Team,Pos
 48648,Dan Ndoye,65,F
 284212,Dan Sassi,1367,D
 18405,Dan Sweeney,1333,D
+13,Dan-Axel Zagadou,172,D
 311820,Dane Murray,247,D
 1672,Danel Sinani,498,M
 284797,Dango Ouattara,55,F
@@ -2475,7 +2475,6 @@ Player,Name,Team,Pos
 480403,David Kusso,646,F
 190253,David Larrubia Romano,535,M
 376335,David Ludvíček,3723,D
-2283,David Luiz,3403,D
 335697,David López Guijarro,798,D
 183999,David López Herrera,3342,M
 47334,David López Silva,547,D
@@ -2484,6 +2483,7 @@ Player,Name,Team,Pos
 335720,David Mella Boullón,544,M
 93007,David Min,188,F
 182576,David Morante,9605,D
+2283,David Moreira Marinho,3403,D
 400679,David Moses,560,M
 265782,David Møller Wolfe,175,D
 7649,David Nemeth,186,D
@@ -4350,7 +4350,6 @@ Player,Name,Team,Pos
 421863,I. Traoré,110,F
 585302,I. Ugoh,191,M
 584010,I. Zubiria,545,F
-1324,I. Šunjić,3403,M
 47445,Iago Aspas Juncal,538,F
 693837,Iago Mendes Vicens,798,D
 439614,Iago Parente Novoa,5254,D
@@ -4569,6 +4568,7 @@ Player,Name,Team,Pos
 126314,Ivan Ćalušić,4360,M
 270203,Ivan Ćubelić,561,M
 291873,Ivan Šaranić,1003,F
+1324,Ivan Šunjić,3403,M
 587871,Ivano Srdoc,630,F
 14297,Ivica Ivušić,608,G
 14268,Ivor Pandur,257,G
@@ -5798,7 +5798,6 @@ Player,Name,Team,Pos
 585415,K. Ribes,538,D
 585415,K. Ribes,9571,D
 259987,K. Sahan,12783,
-2860,K. Sema,3403,M
 548551,K. Skolik,12831,F
 568260,K. Solhaug,327,M
 231036,K. Spence,73,M
@@ -5955,6 +5954,7 @@ Player,Name,Team,Pos
 413122,Kennedy Okpala,183,F
 372574,Kenneth Mamah,10139,M
 19077,Kenneth McLean,71,M
+2860,Kenneth Sema,3403,M
 38749,Kenneth Taylor,487,M
 22247,Kenny Lala,106,D
 370876,Kenny Mixtur,1578,F
@@ -6175,7 +6175,6 @@ Player,Name,Team,Pos
 280413,L. Böggemann,1324,G
 450410,L. Băsceanu,632,M
 629781,L. C. Laine M.,106,F
-6931,L. Cacace,1837,D
 553275,L. Caccavo,863,F
 614124,L. Caliskan,17259,M
 32118,L. Carissoni,870,M
@@ -6461,6 +6460,7 @@ Player,Name,Team,Pos
 69450,Liam Scales,247,D
 161662,Liam Thompson,1374,M
 19276,Liam Walsh,1359,M
+6931,Liberato Cacace,1837,D
 126757,Lilian Brassier,169,D
 179567,Lilian Egloff,785,M
 174660,Lillian Rao-Lisoa,77,D
@@ -6932,7 +6932,6 @@ Player,Name,Team,Pos
 551021,M. Ozkan,3569,G
 564761,M. Paalberg,1063,F
 672837,M. Pachon,546,F
-1868,M. Papastylianou,3403,G
 619649,M. Pecenicic,573,M
 598593,M. Pellini,1578,D
 643876,M. Pereyra,492,F
@@ -7736,6 +7735,7 @@ Player,Name,Team,Pos
 154928,Michal Kukučka,1122,G
 241,Michal Sadílek,560,M
 66023,Michal Sáček,340,D
+1868,Michalis Papastylianou,3403,G
 25634,Michaël Dominique Cuisance,116,M
 394956,Michał Gurgul,347,D
 125618,Michał Karbownik,564,D
@@ -8072,7 +8072,6 @@ Player,Name,Team,Pos
 584940,N. Hildebrandt,159,F
 693186,N. Horstmann,178,D
 567977,N. Ilicevic,169,M
-15281,N. Ioannou,3403,M
 329472,N. Jahn,1620,M
 606201,N. Jozepovic,781,F
 667751,N. K. Mouyema,115,F
@@ -8092,7 +8091,6 @@ Player,Name,Team,Pos
 19008,N. Mendez-Laing,1348,M
 526403,N. Mohr,185,M
 687042,N. Motta,899,D
-955,N. Moumi Ngamaleu,3403,F
 567804,N. Nsoki,620,M
 567979,N. Ogulcan Yancel,645,M
 553958,N. Oriola,51,F
@@ -8211,6 +8209,7 @@ Player,Name,Team,Pos
 161858,Niccolò Squizzato,527,M
 162181,Nicholas Bonfanti,1581,F
 45162,Nicholas Cadden,249,M
+15281,Nicholas Ioannou,3403,M
 3418,Nicholas Opoku,534,D
 546536,Nicholas Oyekunle,1373,F
 30849,Nicholas Pierini,488,F
@@ -8255,6 +8254,7 @@ Player,Name,Team,Pos
 24189,Nicolas Kocik,1298,G
 178194,Nicolas Kristof,1660,G
 21995,Nicolas Lemaître,94,G
+955,Nicolas Moumi Ngamaleu,3403,F
 349616,Nicolas Pays,82,F
 427089,Nicolas Previtali,527,D
 3246,Nicolas Pépé,533,M
@@ -9595,7 +9595,6 @@ Player,Name,Team,Pos
 548486,S. Horozovic,14524,M
 20351,S. Humphrys,1343,F
 597964,S. Ibrahimov,13976,M
-2361,S. Ingason,617,D
 443703,S. Johannesen,397,M
 535385,S. Keita,1693,M
 674072,S. Kigbafory,996,M
@@ -9608,7 +9607,6 @@ Player,Name,Team,Pos
 346866,S. Mbangula,500,F
 668688,S. Mellier,433,M
 693620,S. Merino,720,M
-8503,S. Mmaee,3403,D
 554185,S. Monaco,511,F
 585719,S. Mulumba,537,D
 18572,S. Nombe,1348,F
@@ -9781,6 +9779,7 @@ Player,Name,Team,Pos
 286472,Samuele Vitale,507,G
 85774,Samy Baghdadi,115,F
 206404,Samy Chouchane,89,M
+8503,Samy Mmaee A Nwambeben,3403,D
 19558,Samy Morsy,67,M
 1934,Sander Bolin Berge,36,M
 362570,Sander Håvik Innvær,325,D
@@ -10174,6 +10173,7 @@ Player,Name,Team,Pos
 7564,Sven Sprangler,1342,M
 498,Sven Ulreich,157,G
 356678,Sverre Hakami Sandal,1359,M
+2361,Sverrir Ingason,617,D
 11292,Svetoslav Velislavov Vutsov,646,G
 45824,Svetozar Marković,656,D
 109987,Svit Sešlar,4360,M
