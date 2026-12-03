@@ -1,19 +1,307 @@
 Date,Time,HomeTeam,AwayTeam,Status,TimeValid
-04/12/2026,17:30,Arminia Bielefeld,Dynamo Dresden,pre,1
-04/12/2026,17:30,Energie Cottbus,VfL Osnabruck,pre,1
-05/12/2026,12:00,1. FC Nürnberg,VfL Bochum,pre,1
-05/12/2026,12:00,Kaiserslautern,SpVgg Greuther Fürth,pre,1
-05/12/2026,12:00,Karlsruher SC,Holstein Kiel,pre,1
-05/12/2026,19:30,Hannover 96,Hertha Berlin,pre,1
-06/12/2026,12:30,St. Pauli,1. FC Heidenheim 1846,pre,1
-06/12/2026,12:30,SV Darmstadt 98,TSV Eintracht Braunschweig,pre,1
-06/12/2026,12:30,VfL Wolfsburg,1. FC Magdeburg,pre,1
-11/12/2026,17:30,1. FC Magdeburg,1. FC Nürnberg,pre,1
-11/12/2026,17:30,Arminia Bielefeld,Kaiserslautern,pre,1
-12/12/2026,12:00,Hertha Berlin,SV Darmstadt 98,pre,1
-12/12/2026,12:00,Holstein Kiel,Hannover 96,pre,1
-12/12/2026,12:00,TSV Eintracht Braunschweig,Karlsruher SC,pre,1
-12/12/2026,19:30,Dynamo Dresden,Energie Cottbus,pre,1
-13/12/2026,12:30,SpVgg Greuther Fürth,VfL Wolfsburg,pre,1
-13/12/2026,12:30,VfL Bochum,1. FC Heidenheim 1846,pre,1
-13/12/2026,12:30,VfL Osnabruck,St. Pauli,pre,1
+07/08/2026,19:30,Bochum,Hertha,post,1
+08/08/2026,12:00,Darmstadt,Holstein Kiel,post,1
+08/08/2026,12:00,Heidenheim,Osnabruck,post,1
+08/08/2026,12:00,Karlsruhe,Bielefeld,post,1
+08/08/2026,12:00,Magdeburg,Braunschweig,post,1
+08/08/2026,19:30,Wolfsburg,Kaiserslautern,post,1
+09/08/2026,12:30,Cottbus,Hannover,post,1
+09/08/2026,12:30,Nurnberg,Dresden,post,1
+09/08/2026,12:30,St Pauli,Greuther Furth,post,1
+14/08/2026,17:30,Braunschweig,Bochum,post,1
+14/08/2026,17:30,Holstein Kiel,St Pauli,post,1
+15/08/2026,12:00,Greuther Furth,Nurnberg,post,1
+15/08/2026,12:00,Hertha,Heidenheim,post,1
+15/08/2026,12:00,Osnabruck,Magdeburg,post,1
+15/08/2026,19:30,Kaiserslautern,Karlsruhe,post,1
+16/08/2026,12:30,Bielefeld,Cottbus,post,1
+16/08/2026,12:30,Hannover,Wolfsburg,post,1
+16/08/2026,12:30,Dresden,Darmstadt,post,1
+28/08/2026,17:30,Bochum,Osnabruck,post,1
+28/08/2026,17:30,Braunschweig,Hertha,post,1
+29/08/2026,12:00,Cottbus,Greuther Furth,post,1
+29/08/2026,12:00,Heidenheim,Dresden,post,1
+29/08/2026,12:00,Karlsruhe,Wolfsburg,post,1
+29/08/2026,19:30,Nurnberg,Bielefeld,post,1
+30/08/2026,12:30,Darmstadt,Hannover,post,1
+30/08/2026,12:30,Magdeburg,Holstein Kiel,post,1
+30/08/2026,12:30,St Pauli,Kaiserslautern,post,1
+04/09/2026,17:30,Bielefeld,St Pauli,post,1
+04/09/2026,17:30,Hannover,Karlsruhe,post,1
+05/09/2026,12:00,Holstein Kiel,Nurnberg,post,1
+05/09/2026,12:00,Kaiserslautern,Darmstadt,post,1
+05/09/2026,12:00,Wolfsburg,Cottbus,post,1
+05/09/2026,19:30,Dresden,Bochum,post,1
+06/09/2026,12:30,Greuther Furth,Heidenheim,post,1
+06/09/2026,12:30,Hertha,Magdeburg,post,1
+06/09/2026,12:30,Osnabruck,Braunschweig,post,1
+11/09/2026,17:30,Darmstadt,Bielefeld,post,1
+11/09/2026,17:30,Nurnberg,Hannover,post,1
+12/09/2026,12:00,Bochum,Greuther Furth,post,1
+12/09/2026,12:00,Braunschweig,Dresden,post,1
+12/09/2026,12:00,Magdeburg,Kaiserslautern,post,1
+12/09/2026,19:30,St Pauli,Wolfsburg,post,1
+13/09/2026,12:30,Heidenheim,Holstein Kiel,post,1
+13/09/2026,12:30,Karlsruhe,Cottbus,post,1
+13/09/2026,12:30,Osnabruck,Hertha,post,1
+18/09/2026,17:30,Greuther Furth,Magdeburg,post,1
+18/09/2026,17:30,Wolfsburg,Darmstadt,post,1
+19/09/2026,12:00,Holstein Kiel,Osnabruck,post,1
+19/09/2026,12:00,Kaiserslautern,Braunschweig,post,1
+19/09/2026,12:00,Karlsruhe,Nurnberg,post,1
+19/09/2026,19:30,Dresden,Hertha,post,1
+20/09/2026,12:30,Bielefeld,Heidenheim,post,1
+20/09/2026,12:30,Cottbus,St Pauli,post,1
+20/09/2026,12:30,Hannover,Bochum,post,1
+09/10/2026,17:30,Braunschweig,Holstein Kiel,post,1
+09/10/2026,17:30,Heidenheim,Kaiserslautern,post,1
+10/10/2026,12:00,Darmstadt,Cottbus,post,1
+10/10/2026,12:00,Magdeburg,Hannover,post,1
+10/10/2026,12:00,Osnabruck,Dresden,post,1
+10/10/2026,19:30,Nurnberg,Wolfsburg,post,1
+11/10/2026,12:30,Bochum,Bielefeld,post,1
+11/10/2026,12:30,Hertha,Greuther Furth,post,1
+11/10/2026,12:30,St Pauli,Karlsruhe,post,1
+16/10/2026,17:30,Cottbus,Nurnberg,post,1
+16/10/2026,17:30,Holstein Kiel,Hertha,post,1
+17/10/2026,12:00,Greuther Furth,Braunschweig,post,1
+17/10/2026,12:00,Kaiserslautern,Bochum,post,1
+17/10/2026,12:00,Wolfsburg,Heidenheim,post,1
+17/10/2026,19:30,Hannover,St Pauli,post,1
+18/10/2026,12:30,Bielefeld,Osnabruck,post,1
+18/10/2026,12:30,Karlsruhe,Darmstadt,post,1
+18/10/2026,12:30,Dresden,Magdeburg,post,1
+23/10/2026,17:30,Bochum,Wolfsburg,post,1
+23/10/2026,17:30,Darmstadt,St Pauli,post,1
+24/10/2026,12:00,Heidenheim,Cottbus,post,1
+24/10/2026,12:00,Hertha,Bielefeld,post,1
+24/10/2026,12:00,Magdeburg,Karlsruhe,post,1
+24/10/2026,19:30,Nurnberg,Kaiserslautern,post,1
+25/10/2026,12:30,Braunschweig,Hannover,post,1
+25/10/2026,12:30,Holstein Kiel,Dresden,post,1
+25/10/2026,12:30,Osnabruck,Greuther Furth,post,1
+30/10/2026,17:30,Bielefeld,Braunschweig,post,1
+30/10/2026,17:30,Cottbus,Bochum,post,1
+31/10/2026,12:00,Darmstadt,Magdeburg,post,1
+31/10/2026,12:00,Kaiserslautern,Hertha,post,1
+31/10/2026,12:00,Wolfsburg,Osnabruck,post,1
+31/10/2026,19:30,Karlsruhe,Heidenheim,post,1
+01/11/2026,12:30,Greuther Furth,Holstein Kiel,post,1
+01/11/2026,12:30,Hannover,Dresden,post,1
+01/11/2026,12:30,St Pauli,Nurnberg,post,1
+06/11/2026,17:30,Braunschweig,Cottbus,post,1
+06/11/2026,17:30,Dresden,Greuther Furth,post,1
+07/11/2026,12:00,Holstein Kiel,Bielefeld,post,1
+07/11/2026,12:00,Nurnberg,Darmstadt,post,1
+07/11/2026,12:00,Osnabruck,Kaiserslautern,post,1
+07/11/2026,19:30,Hertha,Wolfsburg,post,1
+08/11/2026,12:30,Bochum,Karlsruhe,post,1
+08/11/2026,12:30,Heidenheim,Hannover,post,1
+08/11/2026,12:30,Magdeburg,St Pauli,post,1
+20/11/2026,17:30,Bielefeld,Magdeburg,post,1
+20/11/2026,17:30,Darmstadt,Heidenheim,post,1
+21/11/2026,12:00,Hannover,Greuther Furth,post,1
+21/11/2026,12:00,Nurnberg,Braunschweig,post,1
+21/11/2026,12:00,Wolfsburg,Holstein Kiel,post,1
+21/11/2026,19:30,St Pauli,Bochum,post,1
+22/11/2026,12:30,Cottbus,Hertha,post,1
+22/11/2026,12:30,Kaiserslautern,Dresden,post,1
+22/11/2026,12:30,Karlsruhe,Osnabruck,post,1
+27/11/2026,17:30,Bochum,Darmstadt,post,1
+27/11/2026,17:30,Heidenheim,Nurnberg,post,1
+28/11/2026,12:00,Hertha,Karlsruhe,post,1
+28/11/2026,12:00,Holstein Kiel,Kaiserslautern,post,1
+28/11/2026,12:00,Dresden,St Pauli,post,1
+28/11/2026,19:30,Osnabruck,Hannover,post,1
+29/11/2026,12:30,Braunschweig,Wolfsburg,post,1
+29/11/2026,12:30,Greuther Furth,Bielefeld,post,1
+29/11/2026,12:30,Magdeburg,Cottbus,post,1
+04/12/2026,17:30,Bielefeld,Dresden,pre,1
+04/12/2026,17:30,Cottbus,Osnabruck,pre,1
+05/12/2026,12:00,Kaiserslautern,Greuther Furth,pre,1
+05/12/2026,12:00,Karlsruhe,Holstein Kiel,pre,1
+05/12/2026,12:00,Nurnberg,Bochum,pre,1
+05/12/2026,19:30,Hannover,Hertha,pre,1
+06/12/2026,12:30,Darmstadt,Braunschweig,pre,1
+06/12/2026,12:30,St Pauli,Heidenheim,pre,1
+06/12/2026,12:30,Wolfsburg,Magdeburg,pre,1
+11/12/2026,17:30,Bielefeld,Kaiserslautern,pre,1
+11/12/2026,17:30,Magdeburg,Nurnberg,pre,1
+12/12/2026,12:00,Braunschweig,Karlsruhe,pre,1
+12/12/2026,12:00,Hertha,Darmstadt,pre,1
+12/12/2026,12:00,Holstein Kiel,Hannover,pre,1
+12/12/2026,19:30,Dresden,Cottbus,pre,1
+13/12/2026,12:30,Bochum,Heidenheim,pre,1
+13/12/2026,12:30,Greuther Furth,Wolfsburg,pre,1
+13/12/2026,12:30,Osnabruck,St Pauli,pre,1
+18/12/2026,17:30,Cottbus,Holstein Kiel,pre,1
+18/12/2026,17:30,Nurnberg,Osnabruck,pre,1
+19/12/2026,12:00,Karlsruhe,Dresden,pre,1
+19/12/2026,12:00,St Pauli,Hertha,pre,1
+19/12/2026,12:00,Wolfsburg,Bielefeld,pre,1
+19/12/2026,19:30,Bochum,Magdeburg,pre,1
+20/12/2026,12:30,Darmstadt,Greuther Furth,pre,1
+20/12/2026,12:30,Hannover,Kaiserslautern,pre,1
+20/12/2026,12:30,Heidenheim,Braunschweig,pre,1
+15/01/2027,17:30,Bielefeld,Hannover,pre,1
+15/01/2027,17:30,Greuther Furth,Karlsruhe,pre,1
+16/01/2027,12:00,Braunschweig,St Pauli,pre,1
+16/01/2027,12:00,Holstein Kiel,Bochum,pre,1
+16/01/2027,12:00,Magdeburg,Heidenheim,pre,1
+16/01/2027,19:30,Hertha,Nurnberg,pre,1
+17/01/2027,12:30,Kaiserslautern,Cottbus,pre,1
+17/01/2027,12:30,Dresden,Wolfsburg,pre,1
+17/01/2027,12:30,Osnabruck,Darmstadt,pre,1
+22/01/2027,17:30,Braunschweig,Magdeburg,pre,1
+22/01/2027,17:30,Dresden,Nurnberg,pre,1
+23/01/2027,12:00,Hannover,Cottbus,pre,1
+23/01/2027,12:00,Hertha,Bochum,pre,1
+23/01/2027,12:00,Osnabruck,Heidenheim,pre,1
+23/01/2027,19:30,Kaiserslautern,Wolfsburg,pre,1
+24/01/2027,12:30,Bielefeld,Karlsruhe,pre,1
+24/01/2027,12:30,Greuther Furth,St Pauli,pre,1
+24/01/2027,12:30,Holstein Kiel,Darmstadt,pre,1
+31/01/2027,12:30,Bochum,Braunschweig,pre,1
+31/01/2027,12:30,Cottbus,Bielefeld,pre,1
+31/01/2027,12:30,Darmstadt,Dresden,pre,1
+31/01/2027,12:30,Heidenheim,Hertha,pre,1
+31/01/2027,12:30,Karlsruhe,Kaiserslautern,pre,1
+31/01/2027,12:30,Magdeburg,Osnabruck,pre,1
+31/01/2027,12:30,Nurnberg,Greuther Furth,pre,1
+31/01/2027,12:30,St Pauli,Holstein Kiel,pre,1
+31/01/2027,12:30,Wolfsburg,Hannover,pre,1
+07/02/2027,12:30,Bielefeld,Nurnberg,pre,1
+07/02/2027,12:30,Greuther Furth,Cottbus,pre,1
+07/02/2027,12:30,Hannover,Darmstadt,pre,1
+07/02/2027,12:30,Hertha,Braunschweig,pre,1
+07/02/2027,12:30,Holstein Kiel,Magdeburg,pre,1
+07/02/2027,12:30,Kaiserslautern,St Pauli,pre,1
+07/02/2027,12:30,Dresden,Heidenheim,pre,1
+07/02/2027,12:30,Osnabruck,Bochum,pre,1
+07/02/2027,12:30,Wolfsburg,Karlsruhe,pre,1
+14/02/2027,12:30,Bochum,Dresden,pre,1
+14/02/2027,12:30,Braunschweig,Osnabruck,pre,1
+14/02/2027,12:30,Cottbus,Wolfsburg,pre,1
+14/02/2027,12:30,Darmstadt,Kaiserslautern,pre,1
+14/02/2027,12:30,Heidenheim,Greuther Furth,pre,1
+14/02/2027,12:30,Karlsruhe,Hannover,pre,1
+14/02/2027,12:30,Magdeburg,Hertha,pre,1
+14/02/2027,12:30,Nurnberg,Holstein Kiel,pre,1
+14/02/2027,12:30,St Pauli,Bielefeld,pre,1
+21/02/2027,12:30,Bielefeld,Darmstadt,pre,1
+21/02/2027,12:30,Cottbus,Karlsruhe,pre,1
+21/02/2027,12:30,Greuther Furth,Bochum,pre,1
+21/02/2027,12:30,Hannover,Nurnberg,pre,1
+21/02/2027,12:30,Hertha,Osnabruck,pre,1
+21/02/2027,12:30,Holstein Kiel,Heidenheim,pre,1
+21/02/2027,12:30,Kaiserslautern,Magdeburg,pre,1
+21/02/2027,12:30,Dresden,Braunschweig,pre,1
+21/02/2027,12:30,Wolfsburg,St Pauli,pre,1
+28/02/2027,12:30,Bochum,Hannover,pre,1
+28/02/2027,12:30,Braunschweig,Kaiserslautern,pre,1
+28/02/2027,12:30,Darmstadt,Wolfsburg,pre,1
+28/02/2027,12:30,Heidenheim,Bielefeld,pre,1
+28/02/2027,12:30,Hertha,Dresden,pre,1
+28/02/2027,12:30,Magdeburg,Greuther Furth,pre,1
+28/02/2027,12:30,Nurnberg,Karlsruhe,pre,1
+28/02/2027,12:30,St Pauli,Cottbus,pre,1
+28/02/2027,12:30,Osnabruck,Holstein Kiel,pre,1
+02/03/2027,17:30,Bielefeld,Bochum,pre,1
+02/03/2027,17:30,Cottbus,Darmstadt,pre,1
+02/03/2027,17:30,Greuther Furth,Hertha,pre,1
+02/03/2027,17:30,Hannover,Magdeburg,pre,1
+02/03/2027,17:30,Holstein Kiel,Braunschweig,pre,1
+02/03/2027,17:30,Kaiserslautern,Heidenheim,pre,1
+02/03/2027,17:30,Karlsruhe,St Pauli,pre,1
+02/03/2027,17:30,Dresden,Osnabruck,pre,1
+02/03/2027,17:30,Wolfsburg,Nurnberg,pre,1
+07/03/2027,12:30,Bochum,Kaiserslautern,pre,1
+07/03/2027,12:30,Braunschweig,Greuther Furth,pre,1
+07/03/2027,12:30,Darmstadt,Karlsruhe,pre,1
+07/03/2027,12:30,Heidenheim,Wolfsburg,pre,1
+07/03/2027,12:30,Hertha,Holstein Kiel,pre,1
+07/03/2027,12:30,Magdeburg,Dresden,pre,1
+07/03/2027,12:30,Nurnberg,Cottbus,pre,1
+07/03/2027,12:30,St Pauli,Hannover,pre,1
+07/03/2027,12:30,Osnabruck,Bielefeld,pre,1
+14/03/2027,12:30,Bielefeld,Hertha,pre,1
+14/03/2027,12:30,Cottbus,Heidenheim,pre,1
+14/03/2027,12:30,Greuther Furth,Osnabruck,pre,1
+14/03/2027,12:30,Hannover,Braunschweig,pre,1
+14/03/2027,12:30,Kaiserslautern,Nurnberg,pre,1
+14/03/2027,12:30,Karlsruhe,Magdeburg,pre,1
+14/03/2027,12:30,Dresden,Holstein Kiel,pre,1
+14/03/2027,12:30,St Pauli,Darmstadt,pre,1
+14/03/2027,12:30,Wolfsburg,Bochum,pre,1
+21/03/2027,12:30,Bochum,Cottbus,pre,1
+21/03/2027,12:30,Braunschweig,Bielefeld,pre,1
+21/03/2027,12:30,Heidenheim,Karlsruhe,pre,1
+21/03/2027,12:30,Hertha,Kaiserslautern,pre,1
+21/03/2027,12:30,Holstein Kiel,Greuther Furth,pre,1
+21/03/2027,12:30,Magdeburg,Darmstadt,pre,1
+21/03/2027,12:30,Nurnberg,St Pauli,pre,1
+21/03/2027,12:30,Dresden,Hannover,pre,1
+21/03/2027,12:30,Osnabruck,Wolfsburg,pre,1
+04/04/2027,12:30,Bielefeld,Holstein Kiel,pre,1
+04/04/2027,12:30,Cottbus,Braunschweig,pre,1
+04/04/2027,12:30,Darmstadt,Nurnberg,pre,1
+04/04/2027,12:30,Greuther Furth,Dresden,pre,1
+04/04/2027,12:30,Hannover,Heidenheim,pre,1
+04/04/2027,12:30,Kaiserslautern,Osnabruck,pre,1
+04/04/2027,12:30,Karlsruhe,Bochum,pre,1
+04/04/2027,12:30,St Pauli,Magdeburg,pre,1
+04/04/2027,12:30,Wolfsburg,Hertha,pre,1
+11/04/2027,12:30,Bochum,St Pauli,pre,1
+11/04/2027,12:30,Braunschweig,Nurnberg,pre,1
+11/04/2027,12:30,Greuther Furth,Hannover,pre,1
+11/04/2027,12:30,Heidenheim,Darmstadt,pre,1
+11/04/2027,12:30,Hertha,Cottbus,pre,1
+11/04/2027,12:30,Holstein Kiel,Wolfsburg,pre,1
+11/04/2027,12:30,Magdeburg,Bielefeld,pre,1
+11/04/2027,12:30,Dresden,Kaiserslautern,pre,1
+11/04/2027,12:30,Osnabruck,Karlsruhe,pre,1
+18/04/2027,12:30,Bielefeld,Greuther Furth,pre,1
+18/04/2027,12:30,Cottbus,Magdeburg,pre,1
+18/04/2027,12:30,Darmstadt,Bochum,pre,1
+18/04/2027,12:30,Hannover,Osnabruck,pre,1
+18/04/2027,12:30,Kaiserslautern,Holstein Kiel,pre,1
+18/04/2027,12:30,Karlsruhe,Hertha,pre,1
+18/04/2027,12:30,Nurnberg,Heidenheim,pre,1
+18/04/2027,12:30,St Pauli,Dresden,pre,1
+18/04/2027,12:30,Wolfsburg,Braunschweig,pre,1
+25/04/2027,12:30,Bochum,Nurnberg,pre,1
+25/04/2027,12:30,Braunschweig,Darmstadt,pre,1
+25/04/2027,12:30,Greuther Furth,Kaiserslautern,pre,1
+25/04/2027,12:30,Heidenheim,St Pauli,pre,1
+25/04/2027,12:30,Hertha,Hannover,pre,1
+25/04/2027,12:30,Holstein Kiel,Karlsruhe,pre,1
+25/04/2027,12:30,Magdeburg,Wolfsburg,pre,1
+25/04/2027,12:30,Dresden,Bielefeld,pre,1
+25/04/2027,12:30,Osnabruck,Cottbus,pre,1
+09/05/2027,12:30,Cottbus,Dresden,pre,1
+09/05/2027,12:30,Darmstadt,Hertha,pre,1
+09/05/2027,12:30,Hannover,Holstein Kiel,pre,1
+09/05/2027,12:30,Heidenheim,Bochum,pre,1
+09/05/2027,12:30,Kaiserslautern,Bielefeld,pre,1
+09/05/2027,12:30,Karlsruhe,Braunschweig,pre,1
+09/05/2027,12:30,Nurnberg,Magdeburg,pre,1
+09/05/2027,12:30,St Pauli,Osnabruck,pre,1
+09/05/2027,12:30,Wolfsburg,Greuther Furth,pre,1
+16/05/2027,12:30,Bielefeld,Wolfsburg,pre,1
+16/05/2027,12:30,Braunschweig,Heidenheim,pre,1
+16/05/2027,12:30,Greuther Furth,Darmstadt,pre,1
+16/05/2027,12:30,Hertha,St Pauli,pre,1
+16/05/2027,12:30,Holstein Kiel,Cottbus,pre,1
+16/05/2027,12:30,Kaiserslautern,Hannover,pre,1
+16/05/2027,12:30,Magdeburg,Bochum,pre,1
+16/05/2027,12:30,Dresden,Karlsruhe,pre,1
+16/05/2027,12:30,Osnabruck,Nurnberg,pre,1
+23/05/2027,14:30,Bochum,Holstein Kiel,pre,1
+23/05/2027,14:30,Cottbus,Kaiserslautern,pre,1
+23/05/2027,14:30,Darmstadt,Osnabruck,pre,1
+23/05/2027,14:30,Hannover,Bielefeld,pre,1
+23/05/2027,14:30,Heidenheim,Magdeburg,pre,1
+23/05/2027,14:30,Karlsruhe,Greuther Furth,pre,1
+23/05/2027,14:30,Nurnberg,Hertha,pre,1
+23/05/2027,14:30,St Pauli,Braunschweig,pre,1
+23/05/2027,14:30,Wolfsburg,Dresden,pre,1

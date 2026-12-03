@@ -643,6 +643,42 @@ def learn_names(stores, data_dir):
     for (tid, kind), v in votes.items():
         best = max(v.items(), key=lambda kv: kv[1])[0]
         names[tid][kind] = best
+    # ikinci adım: aynı gün aynı skorlu birden çok maç yüzünden eşlenemeyen takım, rakibi zaten eşlenmişse
+    # o maçtan öğrenilir (ör. Avrupa kupasında aynı akşam aynı skorla biten maçlar)
+    votes2 = {}
+    for (s, code), st in stores.items():
+        sc = season_code(s)
+        kind = "League" if code in DOMESTIC else "Cup"
+        path = os.path.join(data_dir, sc, f"{code}.csv") if kind == "League" else \
+            os.path.join(data_dir, "euro" if code in EURO else "cup", sc, f"{code}.csv")
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8-sig") as f:
+            old = list(csv.DictReader(f))
+        idx = {}
+        for o in old:
+            idx.setdefault((o.get("Date"), o.get("FTHG"), o.get("FTAG")), []).append(o)
+        for r in st.values():
+            if r["st"] not in FINISHED or r["g"][0] is None:
+                continue
+            (ht, hn), (at, an) = r["h"], r["a"]
+            kh, ka = names.get(ht, {}).get(kind), names.get(at, {}).get(kind)
+            if bool(kh) == bool(ka):
+                continue
+            loc = kickoff(r).astimezone(LONDON)
+            for dd in (0, -1, 1):
+                key = ((loc + timedelta(days=dd)).strftime("%d/%m/%Y"), str(r["g"][0]), str(r["g"][1]))
+                hit = [o for o in idx.get(key, []) if (kh and o["HomeTeam"] == kh) or (ka and o["AwayTeam"] == ka)]
+                if len(hit) == 1:
+                    o = hit[0]
+                    tid, nm, api = (at, o["AwayTeam"], an) if kh else (ht, o["HomeTeam"], hn)
+                    votes2.setdefault((tid, kind), {}).setdefault(nm, 0)
+                    votes2[(tid, kind)][nm] += 1
+                    names.setdefault(tid, {"ApiId": str(tid), "ApiName": api, "League": "", "Cup": ""})
+                    break
+    for (tid, kind), v in votes2.items():
+        if not names[tid].get(kind):
+            names[tid][kind] = max(v.items(), key=lambda kv: kv[1])[0]
     p = os.path.join(ROOT, "apif", "teams.csv")
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, "w", encoding="utf-8", newline="") as f:
@@ -679,6 +715,8 @@ def stage_of(code, rnd):
         return None
     if lo.startswith("regular season"):
         return ""
+    if code in EURO and lo in ("play-offs", "playoff round", "play-off round", "preliminary round"):
+        return None
     if code in DOMESTIC:
         return None   # play-off / küme düşme maçları eski veride de yoktu
     if lo.startswith("league stage") or lo.startswith("league phase"):
@@ -690,7 +728,7 @@ def stage_of(code, rnd):
         return f"group-{m.group(1)}" if code == "TKF" else "group-stage"
     if lo.startswith("group stage"):
         return "group-stage"
-    if code in EURO and ("qualifying" in lo or lo in ("play-offs", "preliminary round")):
+    if code in EURO and ("qualifying" in lo or lo in ("play-offs", "playoff round", "play-off round", "preliminary round")):
         return None
     if "knockout round play-offs" in lo or lo == "knockout round playoffs":
         return "knockout-round-playoffs"
@@ -1016,12 +1054,30 @@ def export(stores, names, out_dir, log):
                             row["Advance"] = "H" if ah > aa else "A"
                         elif pen[0] is not None:
                             row["Advance"] = "H" if pen[0] > pen[1] else "A"
+                        elif r.get("w") and any(r["w"]):
+                            row["Advance"] = "H" if r["w"][0] else "A"   # penaltı skoru gelmemiş: kazanan bayrağı
                     elif single:
                         if hg != ag:
                             row["Advance"] = "H" if hg > ag else "A"
                         elif pen[0] is not None:
                             row["Advance"] = "H" if pen[0] > pen[1] else "A"
+                        elif r.get("w") and any(r["w"]):
+                            row["Advance"] = "H" if r["w"][0] else "A"   # penaltı skoru gelmemiş: kazanan bayrağı
                 out.append(row)
+            # tur atlayan hâlâ belirsizse (berabere, penaltı skoru da kazanan bilgisi de yok): sonraki turda oynayan
+            # takım tur atlamıştır
+            def dkey(x):
+                return datetime.strptime(x["Date"], "%d/%m/%Y")
+            last = {}
+            for x in out:
+                for t in (x["HomeId"], x["AwayId"]):
+                    last[t] = max(last.get(t, dkey(x)), dkey(x))
+            for x in out:
+                if (x["Status"] == "post" and not x["Advance"] and not x["Leg"] and x["FTHG"] == x["FTAG"]
+                        and x["Stage"] not in ("league-phase", "group-stage") and not x["Stage"].startswith("group-")):
+                    h_on, a_on = last[x["HomeId"]] > dkey(x), last[x["AwayId"]] > dkey(x)
+                    if h_on != a_on:
+                        x["Advance"] = "H" if h_on else "A"
             folder = "euro" if code in EURO else "cup"
             write_csv(os.path.join(out_dir, folder, sc, f"{code}.csv"), CUP_FIELDS, out)
     for u in sorted(unknown_rounds):

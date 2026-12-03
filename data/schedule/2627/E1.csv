@@ -1,37 +1,553 @@
 Date,Time,HomeTeam,AwayTeam,Status,TimeValid
-04/12/2026,20:00,Sheffield United,West Ham United,pre,1
-05/12/2026,12:30,Bolton Wanderers,Blackburn Rovers,pre,1
-05/12/2026,12:30,Bristol City,Swansea City,pre,1
-05/12/2026,12:30,Middlesbrough,Derby County,pre,1
+14/08/2026,20:00,Wolves,Blackburn,post,1
+15/08/2026,12:30,Bolton,Preston,post,1
+15/08/2026,15:00,Bristol City,Millwall,post,1
+15/08/2026,15:00,Charlton,Derby,post,1
+15/08/2026,15:00,Middlesbrough,Lincoln,post,1
+15/08/2026,15:00,Norwich,West Brom,post,1
+15/08/2026,15:00,Portsmouth,QPR,post,1
+15/08/2026,15:00,Stoke,Swansea,post,1
+15/08/2026,17:30,Sheffield United,Birmingham,post,1
+16/08/2026,13:30,Watford,Southampton,post,1
+16/08/2026,16:00,Burnley,West Ham,post,1
+17/08/2026,20:00,Cardiff,Wrexham,post,1
+22/08/2026,12:30,Birmingham,Bristol City,post,1
+22/08/2026,12:30,Lincoln,Portsmouth,post,1
+22/08/2026,12:30,Millwall,Norwich,post,1
+22/08/2026,15:00,Blackburn,Middlesbrough,post,1
+22/08/2026,15:00,Derby,Cardiff,post,1
+22/08/2026,15:00,Preston,Wolves,post,1
+22/08/2026,15:00,QPR,Bolton,post,1
+22/08/2026,15:00,Southampton,Stoke,post,1
+22/08/2026,15:00,Swansea,Sheffield United,post,1
+22/08/2026,15:00,West Ham,Charlton,post,1
+22/08/2026,15:00,Wrexham,Watford,post,1
+23/08/2026,12:00,West Brom,Burnley,post,1
+28/08/2026,20:00,Wrexham,Birmingham,post,1
+29/08/2026,12:30,Derby,Swansea,post,1
+29/08/2026,12:30,Middlesbrough,West Brom,post,1
+29/08/2026,12:30,Wolves,Stoke,post,1
+29/08/2026,15:00,Blackburn,QPR,post,1
+29/08/2026,15:00,Bolton,Lincoln,post,1
+29/08/2026,15:00,Bristol City,Portsmouth,post,1
+29/08/2026,15:00,Cardiff,Sheffield United,post,1
+29/08/2026,15:00,Charlton,Preston,post,1
+29/08/2026,15:00,Norwich,Burnley,post,1
+29/08/2026,15:00,Southampton,Millwall,post,1
+29/08/2026,15:00,Watford,West Ham,post,1
+01/09/2026,19:45,Lincoln,Blackburn,post,1
+01/09/2026,19:45,Portsmouth,Derby,post,1
+01/09/2026,19:45,Preston,Bristol City,post,1
+01/09/2026,19:45,Sheffield United,Bolton,post,1
+01/09/2026,19:45,Swansea,Watford,post,1
+01/09/2026,19:45,West Ham,Wolves,post,1
+01/09/2026,20:00,Birmingham,Southampton,post,1
+01/09/2026,20:00,Stoke,Norwich,post,1
+02/09/2026,19:45,Millwall,Wrexham,post,1
+02/09/2026,19:45,QPR,Cardiff,post,1
+02/09/2026,19:45,West Brom,Charlton,post,1
+02/09/2026,20:00,Burnley,Middlesbrough,post,1
+05/09/2026,12:30,Lincoln,Southampton,post,1
+05/09/2026,12:30,Preston,Blackburn,post,1
+05/09/2026,12:30,Stoke,Charlton,post,1
+05/09/2026,15:00,Burnley,Bristol City,post,1
+05/09/2026,15:00,Millwall,Bolton,post,1
+05/09/2026,15:00,Portsmouth,Cardiff,post,1
+05/09/2026,15:00,QPR,Middlesbrough,post,1
+05/09/2026,15:00,Sheffield United,Norwich,post,1
+05/09/2026,15:00,West Brom,Watford,post,1
+05/09/2026,15:00,West Ham,Derby,post,1
+05/09/2026,20:00,Swansea,Wrexham,post,1
+06/09/2026,12:00,Birmingham,Wolves,post,1
+08/09/2026,19:45,Blackburn,Sheffield United,post,1
+08/09/2026,19:45,Cardiff,Stoke,post,1
+08/09/2026,19:45,Southampton,Swansea,post,1
+08/09/2026,19:45,Watford,Preston,post,1
+08/09/2026,19:45,Wrexham,Burnley,post,1
+08/09/2026,20:00,Bolton,West Ham,post,1
+09/09/2026,19:45,Derby,West Brom,post,1
+09/09/2026,19:45,Norwich,Birmingham,post,1
+09/09/2026,20:00,Charlton,QPR,post,1
+11/09/2026,20:00,West Ham,Wrexham,post,1
+12/09/2026,12:30,Bolton,Cardiff,post,1
+12/09/2026,12:30,Derby,Birmingham,post,1
+12/09/2026,12:30,West Brom,QPR,post,1
+12/09/2026,15:00,Blackburn,Millwall,post,1
+12/09/2026,15:00,Charlton,Portsmouth,post,1
+12/09/2026,15:00,Middlesbrough,Norwich,post,1
+12/09/2026,15:00,Preston,Lincoln,post,1
+12/09/2026,15:00,Southampton,Bristol City,post,1
+12/09/2026,15:00,Swansea,Burnley,post,1
+12/09/2026,15:00,Watford,Stoke,post,1
+13/09/2026,12:00,Sheffield United,Wolves,post,1
+15/09/2026,19:45,Bristol City,Lincoln,post,1
+15/09/2026,19:45,Middlesbrough,Millwall,post,1
+18/09/2026,20:00,Bristol City,Watford,post,1
+19/09/2026,12:30,Cardiff,Charlton,post,1
+19/09/2026,12:30,Millwall,West Ham,post,1
+19/09/2026,12:30,Stoke,Sheffield United,post,1
+19/09/2026,15:00,Birmingham,Middlesbrough,post,1
+19/09/2026,15:00,Burnley,Derby,post,1
+19/09/2026,15:00,Lincoln,Swansea,post,1
+19/09/2026,15:00,Portsmouth,Blackburn,post,1
+19/09/2026,15:00,QPR,Preston,post,1
+19/09/2026,15:00,Wrexham,Southampton,post,1
+20/09/2026,12:00,Wolves,West Brom,post,1
+20/09/2026,13:30,Norwich,Bolton,post,1
+09/10/2026,20:00,West Ham,QPR,post,1
+10/10/2026,12:30,Charlton,Bristol City,post,1
+10/10/2026,12:30,Swansea,Norwich,post,1
+10/10/2026,12:30,West Brom,Birmingham,post,1
+10/10/2026,15:00,Blackburn,Cardiff,post,1
+10/10/2026,15:00,Bolton,Stoke,post,1
+10/10/2026,15:00,Derby,Wrexham,post,1
+10/10/2026,15:00,Middlesbrough,Wolves,post,1
+10/10/2026,15:00,Preston,Millwall,post,1
+10/10/2026,15:00,Sheffield United,Lincoln,post,1
+10/10/2026,15:00,Watford,Burnley,post,1
+11/10/2026,12:00,Southampton,Portsmouth,post,1
+13/10/2026,19:45,Bristol City,Blackburn,post,1
+13/10/2026,19:45,Burnley,Charlton,post,1
+13/10/2026,19:45,Cardiff,Watford,post,1
+13/10/2026,19:45,Millwall,Swansea,post,1
+13/10/2026,19:45,Wolves,Bolton,post,1
+13/10/2026,19:45,Wrexham,West Brom,post,1
+13/10/2026,20:00,Birmingham,Preston,post,1
+13/10/2026,20:00,Stoke,Middlesbrough,post,1
+14/10/2026,19:45,Norwich,Southampton,post,1
+14/10/2026,19:45,Portsmouth,Sheffield United,post,1
+14/10/2026,19:45,QPR,Derby,post,1
+14/10/2026,20:00,Lincoln,West Ham,post,1
+16/10/2026,20:00,Burnley,Wolves,post,1
+17/10/2026,12:30,Middlesbrough,Cardiff,post,1
+17/10/2026,12:30,Millwall,Lincoln,post,1
+17/10/2026,12:30,Watford,Charlton,post,1
+17/10/2026,15:00,Birmingham,QPR,post,1
+17/10/2026,15:00,Bristol City,Sheffield United,post,1
+17/10/2026,15:00,Derby,Stoke,post,1
+17/10/2026,15:00,Norwich,Portsmouth,post,1
+17/10/2026,15:00,Southampton,Bolton,post,1
+17/10/2026,15:00,Swansea,West Ham,post,1
+17/10/2026,15:00,West Brom,Blackburn,post,1
+17/10/2026,15:00,Wrexham,Preston,post,1
+20/10/2026,19:45,Wolves,Portsmouth,post,1
+23/10/2026,20:00,Bolton,Middlesbrough,post,1
+24/10/2026,12:30,Charlton,Norwich,post,1
+24/10/2026,12:30,Portsmouth,Millwall,post,1
+24/10/2026,12:30,Sheffield United,Derby,post,1
+24/10/2026,15:00,Blackburn,Wrexham,post,1
+24/10/2026,15:00,Cardiff,Birmingham,post,1
+24/10/2026,15:00,Lincoln,Burnley,post,1
+24/10/2026,15:00,Preston,West Brom,post,1
+24/10/2026,15:00,QPR,Swansea,post,1
+24/10/2026,15:00,Stoke,Bristol City,post,1
+24/10/2026,15:00,West Ham,Southampton,post,1
+24/10/2026,15:00,Wolves,Watford,post,1
+30/10/2026,20:00,Sheffield United,Wrexham,post,1
+31/10/2026,12:30,Lincoln,Birmingham,post,1
+31/10/2026,12:30,Norwich,Watford,post,1
+31/10/2026,12:30,Stoke,Preston,post,1
+31/10/2026,15:00,Bolton,Bristol City,post,1
+31/10/2026,15:00,Burnley,Portsmouth,post,1
+31/10/2026,15:00,Middlesbrough,Charlton,post,1
+31/10/2026,15:00,Millwall,Derby,post,1
+31/10/2026,15:00,Southampton,QPR,post,1
+31/10/2026,15:00,Swansea,Blackburn,post,1
+31/10/2026,15:00,West Ham,West Brom,post,1
+31/10/2026,15:00,Wolves,Cardiff,post,1
+03/11/2026,19:45,Blackburn,Stoke,post,1
+03/11/2026,19:45,Derby,Norwich,post,1
+03/11/2026,19:45,Portsmouth,Swansea,post,1
+03/11/2026,19:45,Preston,Sheffield United,post,1
+03/11/2026,19:45,QPR,Burnley,post,1
+03/11/2026,19:45,Watford,Lincoln,post,1
+03/11/2026,19:45,Charlton,Bolton,post,1
+03/11/2026,20:00,Birmingham,Millwall,post,1
+03/11/2026,20:00,West Brom,Southampton,post,1
+04/11/2026,19:45,Cardiff,West Ham,post,1
+04/11/2026,19:45,Wrexham,Middlesbrough,post,1
+04/11/2026,20:00,Bristol City,Wolves,post,1
+06/11/2026,20:00,Derby,Bolton,post,1
+07/11/2026,12:30,Bristol City,Norwich,post,1
+07/11/2026,12:30,Portsmouth,Stoke,post,1
+07/11/2026,12:30,Wrexham,Wolves,post,1
+07/11/2026,15:00,Birmingham,Swansea,post,1
+07/11/2026,15:00,Blackburn,West Ham,post,1
+07/11/2026,15:00,Cardiff,Burnley,post,1
+07/11/2026,15:00,Charlton,Sheffield United,post,1
+07/11/2026,15:00,Preston,Southampton,post,1
+07/11/2026,15:00,QPR,Lincoln,post,1
+07/11/2026,15:00,Watford,Middlesbrough,post,1
+07/11/2026,15:00,West Brom,Millwall,post,1
+21/11/2026,12:30,Millwall,QPR,post,1
+21/11/2026,12:30,Norwich,Cardiff,post,1
+21/11/2026,12:30,Southampton,Derby,post,1
+21/11/2026,15:00,Bolton,Portsmouth,post,1
+21/11/2026,15:00,Lincoln,Wrexham,post,1
+21/11/2026,15:00,Middlesbrough,Bristol City,post,1
+21/11/2026,15:00,Sheffield United,Watford,post,1
+21/11/2026,15:00,Stoke,Birmingham,post,1
+21/11/2026,15:00,Swansea,West Brom,post,1
+21/11/2026,15:00,West Ham,Preston,post,1
+21/11/2026,15:00,Wolves,Charlton,post,1
+22/11/2026,12:00,Burnley,Blackburn,post,1
+24/11/2026,19:45,Bristol City,Wrexham,post,1
+24/11/2026,19:45,Cardiff,Preston,post,1
+24/11/2026,19:45,Charlton,Lincoln,post,1
+24/11/2026,19:45,Middlesbrough,Swansea,post,1
+24/11/2026,19:45,Norwich,QPR,post,1
+24/11/2026,19:45,Portsmouth,West Ham,post,1
+24/11/2026,19:45,Sheffield United,Southampton,post,1
+24/11/2026,20:00,Wolves,Derby,post,1
+25/11/2026,19:45,Bolton,West Brom,post,1
+25/11/2026,19:45,Burnley,Birmingham,post,1
+25/11/2026,19:45,Watford,Blackburn,post,1
+25/11/2026,20:00,Stoke,Millwall,post,1
+27/11/2026,20:00,Southampton,Middlesbrough,post,1
+28/11/2026,12:30,Blackburn,Charlton,post,1
+28/11/2026,12:30,Lincoln,Wolves,post,1
+28/11/2026,12:30,Preston,Norwich,post,1
+28/11/2026,15:00,Birmingham,Bolton,post,1
+28/11/2026,15:00,Derby,Watford,post,1
+28/11/2026,15:00,Millwall,Burnley,post,1
+28/11/2026,15:00,QPR,Sheffield United,post,1
+28/11/2026,15:00,West Brom,Bristol City,post,1
+28/11/2026,15:00,West Ham,Stoke,post,1
+28/11/2026,15:00,Wrexham,Portsmouth,post,1
+29/11/2026,12:00,Swansea,Cardiff,post,1
+04/12/2026,20:00,Sheffield United,West Ham,pre,1
+05/12/2026,12:30,Bolton,Blackburn,pre,1
+05/12/2026,12:30,Bristol City,Swansea,pre,1
+05/12/2026,12:30,Middlesbrough,Derby,pre,1
 05/12/2026,12:30,Watford,Millwall,pre,1
-05/12/2026,15:00,Cardiff City,Lincoln City,pre,1
-05/12/2026,15:00,Charlton Athletic,Birmingham City,pre,1
-05/12/2026,15:00,Norwich City,Wrexham,pre,1
-05/12/2026,15:00,Portsmouth,West Bromwich Albion,pre,1
-05/12/2026,15:00,Stoke City,Queens Park Rangers,pre,1
-05/12/2026,15:00,Wolverhampton Wanderers,Southampton,pre,1
-06/12/2026,12:00,Burnley,Preston North End,pre,1
-08/12/2026,19:45,Blackburn Rovers,Norwich City,pre,1
+05/12/2026,15:00,Cardiff,Lincoln,pre,1
+05/12/2026,15:00,Charlton,Birmingham,pre,1
+05/12/2026,15:00,Norwich,Wrexham,pre,1
+05/12/2026,15:00,Portsmouth,West Brom,pre,1
+05/12/2026,15:00,Stoke,QPR,pre,1
+05/12/2026,15:00,Wolves,Southampton,pre,1
+06/12/2026,12:00,Burnley,Preston,pre,1
+08/12/2026,19:45,Blackburn,Norwich,pre,1
 08/12/2026,19:45,Millwall,Sheffield United,pre,1
-08/12/2026,19:45,Queens Park Rangers,Wolverhampton Wanderers,pre,1
-08/12/2026,19:45,Swansea City,Bolton Wanderers,pre,1
-08/12/2026,19:45,West Bromwich Albion,Cardiff City,pre,1
-08/12/2026,19:45,Wrexham,Charlton Athletic,pre,1
-08/12/2026,20:00,Birmingham City,Watford,pre,1
-08/12/2026,20:00,West Ham United,Middlesbrough,pre,1
-09/12/2026,19:45,Derby County,Bristol City,pre,1
-09/12/2026,19:45,Lincoln City,Stoke City,pre,1
-09/12/2026,19:45,Preston North End,Portsmouth,pre,1
+08/12/2026,19:45,QPR,Wolves,pre,1
+08/12/2026,19:45,Swansea,Bolton,pre,1
+08/12/2026,19:45,West Brom,Cardiff,pre,1
+08/12/2026,19:45,Wrexham,Charlton,pre,1
+08/12/2026,20:00,Birmingham,Watford,pre,1
+08/12/2026,20:00,West Ham,Middlesbrough,pre,1
+09/12/2026,19:45,Derby,Bristol City,pre,1
+09/12/2026,19:45,Lincoln,Stoke,pre,1
+09/12/2026,19:45,Preston,Portsmouth,pre,1
 09/12/2026,20:00,Southampton,Burnley,pre,1
-11/12/2026,20:00,Bolton Wanderers,Wrexham,pre,1
-12/12/2026,12:30,Preston North End,Middlesbrough,pre,1
-12/12/2026,12:30,Queens Park Rangers,Watford,pre,1
-12/12/2026,12:30,Stoke City,West Bromwich Albion,pre,1
-12/12/2026,15:00,Blackburn Rovers,Derby County,pre,1
-12/12/2026,15:00,Cardiff City,Southampton,pre,1
-12/12/2026,15:00,Charlton Athletic,Swansea City,pre,1
-12/12/2026,15:00,Portsmouth,Birmingham City,pre,1
+11/12/2026,20:00,Bolton,Wrexham,pre,1
+12/12/2026,12:30,Preston,Middlesbrough,pre,1
+12/12/2026,12:30,QPR,Watford,pre,1
+12/12/2026,12:30,Stoke,West Brom,pre,1
+12/12/2026,15:00,Blackburn,Derby,pre,1
+12/12/2026,15:00,Cardiff,Southampton,pre,1
+12/12/2026,15:00,Charlton,Swansea,pre,1
+12/12/2026,15:00,Portsmouth,Birmingham,pre,1
 12/12/2026,15:00,Sheffield United,Burnley,pre,1
-12/12/2026,15:00,West Ham United,Bristol City,pre,1
-12/12/2026,15:00,Wolverhampton Wanderers,Millwall,pre,1
-13/12/2026,14:00,Lincoln City,Norwich City,pre,1
+12/12/2026,15:00,West Ham,Bristol City,pre,1
+12/12/2026,15:00,Wolves,Millwall,pre,1
+13/12/2026,14:00,Lincoln,Norwich,pre,1
+18/12/2026,20:00,West Brom,Sheffield United,pre,1
+19/12/2026,12:30,Birmingham,West Ham,pre,1
+19/12/2026,12:30,Bristol City,Cardiff,pre,1
+19/12/2026,12:30,Millwall,Charlton,pre,1
+19/12/2026,12:30,Swansea,Preston,pre,1
+19/12/2026,12:30,Watford,Bolton,pre,1
+19/12/2026,15:00,Burnley,Stoke,pre,1
+19/12/2026,15:00,Derby,Lincoln,pre,1
+19/12/2026,15:00,Middlesbrough,Portsmouth,pre,1
+19/12/2026,15:00,Norwich,Wolves,pre,1
+19/12/2026,15:00,Southampton,Blackburn,pre,1
+19/12/2026,15:00,Wrexham,QPR,pre,1
+26/12/2026,12:30,Bolton,Burnley,pre,1
+26/12/2026,12:30,Sheffield United,Middlesbrough,pre,1
+26/12/2026,15:00,Blackburn,Birmingham,pre,1
+26/12/2026,15:00,Cardiff,Millwall,pre,1
+26/12/2026,15:00,Charlton,Southampton,pre,1
+26/12/2026,15:00,Lincoln,West Brom,pre,1
+26/12/2026,15:00,Portsmouth,Watford,pre,1
+26/12/2026,15:00,Preston,Derby,pre,1
+26/12/2026,15:00,QPR,Bristol City,pre,1
+26/12/2026,15:00,Stoke,Wrexham,pre,1
+26/12/2026,15:00,West Ham,Norwich,pre,1
+26/12/2026,15:00,Wolves,Swansea,pre,1
+29/12/2026,18:00,Wrexham,Blackburn,pre,1
+29/12/2026,19:45,Bristol City,Stoke,pre,1
+29/12/2026,19:45,Burnley,Lincoln,pre,1
+29/12/2026,19:45,Derby,Sheffield United,pre,1
+29/12/2026,19:45,Middlesbrough,Bolton,pre,1
+29/12/2026,19:45,Millwall,Portsmouth,pre,1
+29/12/2026,19:45,Norwich,Charlton,pre,1
+29/12/2026,19:45,Swansea,QPR,pre,1
+29/12/2026,19:45,Watford,Wolves,pre,1
+29/12/2026,19:45,West Brom,Preston,pre,1
+29/12/2026,20:00,Birmingham,Cardiff,pre,1
+29/12/2026,20:15,Southampton,West Ham,pre,1
+01/01/2027,12:30,Millwall,Wolves,pre,1
+01/01/2027,15:00,Birmingham,Portsmouth,pre,1
+01/01/2027,15:00,Bristol City,West Ham,pre,1
+01/01/2027,15:00,Derby,Blackburn,pre,1
+01/01/2027,15:00,Middlesbrough,Preston,pre,1
+01/01/2027,15:00,Norwich,Lincoln,pre,1
+01/01/2027,15:00,Southampton,Cardiff,pre,1
+01/01/2027,15:00,Swansea,Charlton,pre,1
+01/01/2027,15:00,Watford,QPR,pre,1
+01/01/2027,15:00,West Brom,Stoke,pre,1
+01/01/2027,15:00,Wrexham,Bolton,pre,1
+01/01/2027,17:30,Burnley,Sheffield United,pre,1
+16/01/2027,15:00,Blackburn,West Brom,pre,1
+16/01/2027,15:00,Bolton,Southampton,pre,1
+16/01/2027,15:00,Cardiff,Middlesbrough,pre,1
+16/01/2027,15:00,Charlton,Watford,pre,1
+16/01/2027,15:00,Lincoln,Millwall,pre,1
+16/01/2027,15:00,Portsmouth,Norwich,pre,1
+16/01/2027,15:00,Preston,Wrexham,pre,1
+16/01/2027,15:00,QPR,Birmingham,pre,1
+16/01/2027,15:00,Sheffield United,Bristol City,pre,1
+16/01/2027,15:00,Stoke,Derby,pre,1
+16/01/2027,15:00,West Ham,Swansea,pre,1
+16/01/2027,15:00,Wolves,Burnley,pre,1
+23/01/2027,15:00,Birmingham,Lincoln,pre,1
+23/01/2027,15:00,Blackburn,Swansea,pre,1
+23/01/2027,15:00,Bristol City,Bolton,pre,1
+23/01/2027,15:00,Cardiff,Wolves,pre,1
+23/01/2027,15:00,Charlton,Middlesbrough,pre,1
+23/01/2027,15:00,Derby,Millwall,pre,1
+23/01/2027,15:00,Portsmouth,Burnley,pre,1
+23/01/2027,15:00,Preston,Stoke,pre,1
+23/01/2027,15:00,QPR,Southampton,pre,1
+23/01/2027,15:00,Watford,Norwich,pre,1
+23/01/2027,15:00,West Brom,West Ham,pre,1
+23/01/2027,15:00,Wrexham,Sheffield United,pre,1
+26/01/2027,19:45,Bolton,Charlton,pre,1
+26/01/2027,19:45,Burnley,QPR,pre,1
+26/01/2027,19:45,Lincoln,Watford,pre,1
+26/01/2027,19:45,Millwall,Birmingham,pre,1
+26/01/2027,19:45,Norwich,Derby,pre,1
+26/01/2027,19:45,Sheffield United,Preston,pre,1
+26/01/2027,19:45,Southampton,West Brom,pre,1
+26/01/2027,19:45,Stoke,Blackburn,pre,1
+27/01/2027,19:45,Middlesbrough,Wrexham,pre,1
+27/01/2027,19:45,Swansea,Portsmouth,pre,1
+27/01/2027,19:45,West Ham,Cardiff,pre,1
+27/01/2027,19:45,Wolves,Bristol City,pre,1
+30/01/2027,15:00,Bolton,Derby,pre,1
+30/01/2027,15:00,Burnley,Cardiff,pre,1
+30/01/2027,15:00,Lincoln,QPR,pre,1
+30/01/2027,15:00,Middlesbrough,Watford,pre,1
+30/01/2027,15:00,Millwall,West Brom,pre,1
+30/01/2027,15:00,Norwich,Bristol City,pre,1
+30/01/2027,15:00,Sheffield United,Charlton,pre,1
+30/01/2027,15:00,Southampton,Preston,pre,1
+30/01/2027,15:00,Stoke,Portsmouth,pre,1
+30/01/2027,15:00,Swansea,Birmingham,pre,1
+30/01/2027,15:00,West Ham,Blackburn,pre,1
+30/01/2027,15:00,Wolves,Wrexham,pre,1
+06/02/2027,15:00,Birmingham,Stoke,pre,1
+06/02/2027,15:00,Blackburn,Burnley,pre,1
+06/02/2027,15:00,Bristol City,Middlesbrough,pre,1
+06/02/2027,15:00,Cardiff,Norwich,pre,1
+06/02/2027,15:00,Charlton,Wolves,pre,1
+06/02/2027,15:00,Derby,Southampton,pre,1
+06/02/2027,15:00,Portsmouth,Bolton,pre,1
+06/02/2027,15:00,Preston,West Ham,pre,1
+06/02/2027,15:00,QPR,Millwall,pre,1
+06/02/2027,15:00,Watford,Sheffield United,pre,1
+06/02/2027,15:00,West Brom,Swansea,pre,1
+06/02/2027,15:00,Wrexham,Lincoln,pre,1
+13/02/2027,15:00,Birmingham,Derby,pre,1
+13/02/2027,15:00,Bristol City,Southampton,pre,1
+13/02/2027,15:00,Burnley,Swansea,pre,1
+13/02/2027,15:00,Cardiff,Bolton,pre,1
+13/02/2027,15:00,Lincoln,Preston,pre,1
+13/02/2027,15:00,Millwall,Blackburn,pre,1
+13/02/2027,15:00,Norwich,Middlesbrough,pre,1
+13/02/2027,15:00,Portsmouth,Charlton,pre,1
+13/02/2027,15:00,QPR,West Brom,pre,1
+13/02/2027,15:00,Stoke,Watford,pre,1
+13/02/2027,15:00,Wolves,Sheffield United,pre,1
+13/02/2027,15:00,Wrexham,West Ham,pre,1
+16/02/2027,19:45,Blackburn,Bristol City,pre,1
+16/02/2027,19:45,Charlton,Burnley,pre,1
+16/02/2027,19:45,Derby,QPR,pre,1
+16/02/2027,19:45,Preston,Birmingham,pre,1
+16/02/2027,19:45,Sheffield United,Portsmouth,pre,1
+16/02/2027,19:45,Watford,Cardiff,pre,1
+16/02/2027,19:45,West Brom,Wrexham,pre,1
+16/02/2027,19:45,West Ham,Lincoln,pre,1
+17/02/2027,19:45,Bolton,Wolves,pre,1
+17/02/2027,19:45,Middlesbrough,Stoke,pre,1
+17/02/2027,19:45,Southampton,Norwich,pre,1
+17/02/2027,19:45,Swansea,Millwall,pre,1
+20/02/2027,15:00,Blackburn,Portsmouth,pre,1
+20/02/2027,15:00,Bolton,Norwich,pre,1
+20/02/2027,15:00,Charlton,Cardiff,pre,1
+20/02/2027,15:00,Derby,Burnley,pre,1
+20/02/2027,15:00,Middlesbrough,Birmingham,pre,1
+20/02/2027,15:00,Preston,QPR,pre,1
+20/02/2027,15:00,Sheffield United,Stoke,pre,1
+20/02/2027,15:00,Southampton,Wrexham,pre,1
+20/02/2027,15:00,Swansea,Lincoln,pre,1
+20/02/2027,15:00,Watford,Bristol City,pre,1
+20/02/2027,15:00,West Brom,Wolves,pre,1
+21/02/2027,12:00,West Ham,Millwall,pre,1
+27/02/2027,15:00,Birmingham,West Brom,pre,1
+27/02/2027,15:00,Bristol City,Charlton,pre,1
+27/02/2027,15:00,Burnley,Watford,pre,1
+27/02/2027,15:00,Cardiff,Blackburn,pre,1
+27/02/2027,15:00,Lincoln,Sheffield United,pre,1
+27/02/2027,15:00,Millwall,Preston,pre,1
+27/02/2027,15:00,Norwich,Swansea,pre,1
+27/02/2027,15:00,QPR,West Ham,pre,1
+27/02/2027,15:00,Stoke,Bolton,pre,1
+27/02/2027,15:00,Wolves,Middlesbrough,pre,1
+27/02/2027,15:00,Wrexham,Derby,pre,1
+28/02/2027,12:00,Portsmouth,Southampton,pre,1
+02/03/2027,19:45,Bolton,QPR,pre,1
+02/03/2027,19:45,Bristol City,Birmingham,pre,1
+02/03/2027,19:45,Burnley,West Brom,pre,1
+02/03/2027,19:45,Cardiff,Derby,pre,1
+02/03/2027,19:45,Charlton,West Ham,pre,1
+02/03/2027,19:45,Middlesbrough,Blackburn,pre,1
+02/03/2027,19:45,Norwich,Millwall,pre,1
+02/03/2027,19:45,Watford,Wrexham,pre,1
+03/03/2027,19:45,Portsmouth,Lincoln,pre,1
+03/03/2027,19:45,Sheffield United,Swansea,pre,1
+03/03/2027,19:45,Stoke,Southampton,pre,1
+03/03/2027,19:45,Wolves,Preston,pre,1
+06/03/2027,15:00,Birmingham,Sheffield United,pre,1
+06/03/2027,15:00,Blackburn,Wolves,pre,1
+06/03/2027,15:00,Derby,Charlton,pre,1
+06/03/2027,15:00,Lincoln,Middlesbrough,pre,1
+06/03/2027,15:00,Millwall,Bristol City,pre,1
+06/03/2027,15:00,Preston,Bolton,pre,1
+06/03/2027,15:00,QPR,Portsmouth,pre,1
+06/03/2027,15:00,Southampton,Watford,pre,1
+06/03/2027,15:00,Swansea,Stoke,pre,1
+06/03/2027,15:00,West Brom,Norwich,pre,1
+06/03/2027,15:00,West Ham,Burnley,pre,1
+06/03/2027,15:00,Wrexham,Cardiff,pre,1
+13/03/2027,15:00,Bolton,Birmingham,pre,1
+13/03/2027,15:00,Bristol City,West Brom,pre,1
+13/03/2027,15:00,Burnley,Millwall,pre,1
+13/03/2027,15:00,Cardiff,Swansea,pre,1
+13/03/2027,15:00,Charlton,Blackburn,pre,1
+13/03/2027,15:00,Middlesbrough,Southampton,pre,1
+13/03/2027,15:00,Norwich,Preston,pre,1
+13/03/2027,15:00,Portsmouth,Wrexham,pre,1
+13/03/2027,15:00,Sheffield United,QPR,pre,1
+13/03/2027,15:00,Stoke,West Ham,pre,1
+13/03/2027,15:00,Watford,Derby,pre,1
+13/03/2027,15:00,Wolves,Lincoln,pre,1
+16/03/2027,19:45,Derby,Middlesbrough,pre,1
+16/03/2027,19:45,Lincoln,Cardiff,pre,1
+16/03/2027,19:45,Preston,Burnley,pre,1
+16/03/2027,19:45,QPR,Stoke,pre,1
+16/03/2027,19:45,Southampton,Wolves,pre,1
+16/03/2027,19:45,Swansea,Bristol City,pre,1
+16/03/2027,19:45,West Brom,Portsmouth,pre,1
+16/03/2027,19:45,Wrexham,Norwich,pre,1
+17/03/2027,19:45,Blackburn,Bolton,pre,1
+17/03/2027,19:45,Millwall,Watford,pre,1
+17/03/2027,19:45,West Ham,Sheffield United,pre,1
+17/03/2027,20:00,Birmingham,Charlton,pre,1
+20/03/2027,15:00,Birmingham,Blackburn,pre,1
+20/03/2027,15:00,Bristol City,QPR,pre,1
+20/03/2027,15:00,Burnley,Bolton,pre,1
+20/03/2027,15:00,Derby,Preston,pre,1
+20/03/2027,15:00,Middlesbrough,Sheffield United,pre,1
+20/03/2027,15:00,Millwall,Cardiff,pre,1
+20/03/2027,15:00,Norwich,West Ham,pre,1
+20/03/2027,15:00,Southampton,Charlton,pre,1
+20/03/2027,15:00,Swansea,Wolves,pre,1
+20/03/2027,15:00,Watford,Portsmouth,pre,1
+20/03/2027,15:00,West Brom,Lincoln,pre,1
+20/03/2027,15:00,Wrexham,Stoke,pre,1
+03/04/2027,12:30,Charlton,Millwall,pre,1
+03/04/2027,15:00,Blackburn,Southampton,pre,1
+03/04/2027,15:00,Bolton,Watford,pre,1
+03/04/2027,15:00,Cardiff,Bristol City,pre,1
+03/04/2027,15:00,Lincoln,Derby,pre,1
+03/04/2027,15:00,Portsmouth,Middlesbrough,pre,1
+03/04/2027,15:00,Preston,Swansea,pre,1
+03/04/2027,15:00,QPR,Wrexham,pre,1
+03/04/2027,15:00,Sheffield United,West Brom,pre,1
+03/04/2027,15:00,Stoke,Burnley,pre,1
+03/04/2027,15:00,West Ham,Birmingham,pre,1
+03/04/2027,15:00,Wolves,Norwich,pre,1
+06/04/2027,19:45,Burnley,Wrexham,pre,1
+06/04/2027,19:45,Lincoln,Bristol City,pre,1
+06/04/2027,19:45,Millwall,Middlesbrough,pre,1
+06/04/2027,19:45,Portsmouth,Wolves,pre,1
+06/04/2027,19:45,QPR,Charlton,pre,1
+06/04/2027,19:45,Stoke,Cardiff,pre,1
+06/04/2027,19:45,Swansea,Southampton,pre,1
+06/04/2027,19:45,West Ham,Bolton,pre,1
+07/04/2027,19:45,Preston,Watford,pre,1
+07/04/2027,19:45,Sheffield United,Blackburn,pre,1
+07/04/2027,19:45,West Brom,Derby,pre,1
+07/04/2027,20:00,Birmingham,Norwich,pre,1
+10/04/2027,15:00,Blackburn,Preston,pre,1
+10/04/2027,15:00,Bolton,Millwall,pre,1
+10/04/2027,15:00,Bristol City,Burnley,pre,1
+10/04/2027,15:00,Cardiff,Portsmouth,pre,1
+10/04/2027,15:00,Charlton,Stoke,pre,1
+10/04/2027,15:00,Derby,West Ham,pre,1
+10/04/2027,15:00,Middlesbrough,QPR,pre,1
+10/04/2027,15:00,Norwich,Sheffield United,pre,1
+10/04/2027,15:00,Southampton,Lincoln,pre,1
+10/04/2027,15:00,Watford,West Brom,pre,1
+10/04/2027,15:00,Wolves,Birmingham,pre,1
+10/04/2027,15:00,Wrexham,Swansea,pre,1
+17/04/2027,15:00,Birmingham,Wrexham,pre,1
+17/04/2027,15:00,Burnley,Norwich,pre,1
+17/04/2027,15:00,Lincoln,Bolton,pre,1
+17/04/2027,15:00,Millwall,Southampton,pre,1
+17/04/2027,15:00,Portsmouth,Bristol City,pre,1
+17/04/2027,15:00,Preston,Charlton,pre,1
+17/04/2027,15:00,QPR,Blackburn,pre,1
+17/04/2027,15:00,Sheffield United,Cardiff,pre,1
+17/04/2027,15:00,Stoke,Wolves,pre,1
+17/04/2027,15:00,Swansea,Derby,pre,1
+17/04/2027,15:00,West Brom,Middlesbrough,pre,1
+17/04/2027,15:00,West Ham,Watford,pre,1
+20/04/2027,19:45,Bolton,Sheffield United,pre,1
+20/04/2027,19:45,Charlton,West Brom,pre,1
+20/04/2027,19:45,Derby,Portsmouth,pre,1
+20/04/2027,19:45,Middlesbrough,Burnley,pre,1
+20/04/2027,19:45,Norwich,Stoke,pre,1
+20/04/2027,19:45,Southampton,Birmingham,pre,1
+20/04/2027,19:45,Wolves,West Ham,pre,1
+20/04/2027,19:45,Wrexham,Millwall,pre,1
+21/04/2027,19:45,Blackburn,Lincoln,pre,1
+21/04/2027,19:45,Bristol City,Preston,pre,1
+21/04/2027,19:45,Cardiff,QPR,pre,1
+21/04/2027,19:45,Watford,Swansea,pre,1
+24/04/2027,15:00,Bolton,Swansea,pre,1
+24/04/2027,15:00,Bristol City,Derby,pre,1
+24/04/2027,15:00,Burnley,Southampton,pre,1
+24/04/2027,15:00,Cardiff,West Brom,pre,1
+24/04/2027,15:00,Charlton,Wrexham,pre,1
+24/04/2027,15:00,Middlesbrough,West Ham,pre,1
+24/04/2027,15:00,Norwich,Blackburn,pre,1
+24/04/2027,15:00,Portsmouth,Preston,pre,1
+24/04/2027,15:00,Sheffield United,Millwall,pre,1
+24/04/2027,15:00,Stoke,Lincoln,pre,1
+24/04/2027,15:00,Watford,Birmingham,pre,1
+24/04/2027,15:00,Wolves,QPR,pre,1
+01/05/2027,12:30,Birmingham,Burnley,pre,1
+01/05/2027,12:30,Blackburn,Watford,pre,1
+01/05/2027,12:30,Derby,Wolves,pre,1
+01/05/2027,12:30,Lincoln,Charlton,pre,1
+01/05/2027,12:30,Millwall,Stoke,pre,1
+01/05/2027,12:30,Preston,Cardiff,pre,1
+01/05/2027,12:30,QPR,Norwich,pre,1
+01/05/2027,12:30,Southampton,Sheffield United,pre,1
+01/05/2027,12:30,Swansea,Middlesbrough,pre,1
+01/05/2027,12:30,West Brom,Bolton,pre,1
+01/05/2027,12:30,West Ham,Portsmouth,pre,1
+01/05/2027,12:30,Wrexham,Bristol City,pre,1

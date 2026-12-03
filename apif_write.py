@@ -171,7 +171,8 @@ def write_library(stores, names, cur, data):
         if s != cur:
             continue
         for r in st.values():
-            if A.stage_of(code, r["r"]) is None:
+            stg = A.stage_of(code, r["r"])
+            if stg is None or stg.startswith("?"):
                 continue
             for tid, nm in (r["h"], r["a"]):
                 key = (league_name if code in A.DOMESTIC else cup_name)(names, tid, nm)

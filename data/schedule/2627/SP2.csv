@@ -1,26 +1,463 @@
 Date,Time,HomeTeam,AwayTeam,Status,TimeValid
-05/12/2026,13:00,Real Sociedad II,Leganés,pre,1
-05/12/2026,15:15,CD Sabadell,Eibar,pre,1
-05/12/2026,17:30,FC Andorra,Real Oviedo,pre,1
+14/08/2026,19:30,Sociedad B,Castellon,post,1
+15/08/2026,16:00,Andorra,Ceuta,post,1
+15/08/2026,18:00,Cadiz,Celta B,post,1
+15/08/2026,18:00,Oviedo,Granada,post,1
+15/08/2026,20:30,Mallorca,Valladolid,post,1
+16/08/2026,16:00,Eibar,Tenerife,post,1
+16/08/2026,18:00,Burgos,Cordoba,post,1
+16/08/2026,18:00,Girona,Leganes,post,1
+16/08/2026,20:30,Las Palmas,Albacete,post,1
+17/08/2026,18:00,Sp Gijon,Sabadell,post,1
+17/08/2026,20:30,Almeria,Eldense,post,1
+21/08/2026,20:00,Cordoba,Girona,post,1
+22/08/2026,16:00,Oviedo,Leganes,post,1
+22/08/2026,18:00,Albacete,Sociedad B,post,1
+22/08/2026,18:00,Ceuta,Las Palmas,post,1
+22/08/2026,20:30,Eldense,Cadiz,post,1
+23/08/2026,16:00,Eibar,Valladolid,post,1
+23/08/2026,18:00,Castellon,Sabadell,post,1
+23/08/2026,18:00,Sp Gijon,Burgos,post,1
+23/08/2026,20:30,Tenerife,Almeria,post,1
+24/08/2026,18:00,Celta B,Andorra,post,1
+24/08/2026,20:30,Granada,Mallorca,post,1
+28/08/2026,20:00,Tenerife,Sp Gijon,post,1
+29/08/2026,16:00,Sabadell,Almeria,post,1
+29/08/2026,18:00,Albacete,Oviedo,post,1
+29/08/2026,18:00,Leganes,Eldense,post,1
+29/08/2026,20:30,Girona,Las Palmas,post,1
+30/08/2026,16:00,Andorra,Eibar,post,1
+30/08/2026,18:00,Cadiz,Valladolid,post,1
+30/08/2026,18:00,Mallorca,Ceuta,post,1
+30/08/2026,20:30,Cordoba,Granada,post,1
+31/08/2026,18:00,Burgos,Sociedad B,post,1
+31/08/2026,20:30,Celta B,Castellon,post,1
+04/09/2026,19:30,Las Palmas,Leganes,post,1
+05/09/2026,13:00,Sociedad B,Tenerife,post,1
+05/09/2026,15:15,Sp Gijon,Girona,post,1
+05/09/2026,17:30,Ceuta,Celta B,post,1
+05/09/2026,17:30,Valladolid,Andorra,post,1
+05/09/2026,20:00,Eldense,Mallorca,post,1
+06/09/2026,13:00,Eibar,Granada,post,1
+06/09/2026,15:15,Oviedo,Burgos,post,1
+06/09/2026,17:30,Castellon,Albacete,post,1
+06/09/2026,20:00,Almeria,Cadiz,post,1
+07/09/2026,19:30,Sabadell,Cordoba,post,1
+11/09/2026,19:30,Burgos,Ceuta,post,1
+12/09/2026,13:00,Andorra,Sociedad B,post,1
+12/09/2026,15:15,Cadiz,Las Palmas,post,1
+12/09/2026,17:30,Girona,Castellon,post,1
+12/09/2026,17:30,Granada,Albacete,post,1
+12/09/2026,20:00,Cordoba,Almeria,post,1
+13/09/2026,13:00,Sp Gijon,Eldense,post,1
+13/09/2026,15:15,Valladolid,Oviedo,post,1
+13/09/2026,17:30,Mallorca,Sabadell,post,1
+13/09/2026,20:00,Tenerife,Leganes,post,1
+14/09/2026,19:30,Celta B,Eibar,post,1
+18/09/2026,19:30,Albacete,Cordoba,post,1
+19/09/2026,13:00,Sociedad B,Mallorca,post,1
+19/09/2026,15:15,Andorra,Sp Gijon,post,1
+19/09/2026,17:30,Castellon,Tenerife,post,1
+19/09/2026,17:30,Eldense,Eibar,post,1
+19/09/2026,20:00,Cadiz,Girona,post,1
+20/09/2026,13:00,Sabadell,Oviedo,post,1
+20/09/2026,15:15,Ceuta,Valladolid,post,1
+20/09/2026,17:30,Almeria,Celta B,post,1
+20/09/2026,17:30,Las Palmas,Burgos,post,1
+20/09/2026,20:00,Leganes,Granada,post,1
+25/09/2026,19:30,Girona,Albacete,post,1
+26/09/2026,13:00,Ceuta,Sociedad B,post,1
+26/09/2026,15:15,Granada,Andorra,post,1
+26/09/2026,17:30,Celta B,Sabadell,post,1
+26/09/2026,17:30,Tenerife,Cadiz,post,1
+27/09/2026,13:00,Valladolid,Cordoba,post,1
+27/09/2026,15:15,Mallorca,Almeria,post,1
+27/09/2026,17:30,Burgos,Eldense,post,1
+27/09/2026,17:30,Eibar,Las Palmas,post,1
+27/09/2026,20:00,Oviedo,Sp Gijon,post,1
+28/09/2026,19:30,Leganes,Castellon,post,1
+02/10/2026,19:30,Eldense,Oviedo,post,1
+03/10/2026,13:00,Albacete,Eibar,post,1
+03/10/2026,15:15,Almeria,Burgos,post,1
+03/10/2026,17:30,Cadiz,Leganes,post,1
+04/10/2026,13:00,Sociedad B,Granada,post,1
+04/10/2026,15:15,Sp Gijon,Celta B,post,1
+04/10/2026,17:30,Castellon,Ceuta,post,1
+04/10/2026,17:30,Las Palmas,Valladolid,post,1
+04/10/2026,20:00,Girona,Mallorca,post,1
+04/10/2026,20:00,Sabadell,Andorra,post,1
+05/10/2026,19:30,Cordoba,Tenerife,post,1
+10/10/2026,15:15,Ceuta,Sabadell,post,1
+10/10/2026,17:30,Eldense,Cordoba,post,1
+10/10/2026,20:00,Celta B,Sociedad B,post,1
+11/10/2026,13:00,Andorra,Castellon,post,1
+11/10/2026,15:15,Almeria,Leganes,post,1
+11/10/2026,17:30,Mallorca,Las Palmas,post,1
+11/10/2026,20:00,Cadiz,Sp Gijon,post,1
+12/10/2026,13:00,Valladolid,Albacete,post,1
+12/10/2026,15:15,Burgos,Granada,post,1
+12/10/2026,17:30,Oviedo,Eibar,post,1
+12/10/2026,20:00,Tenerife,Girona,post,1
+16/10/2026,19:30,Leganes,Cordoba,post,1
+17/10/2026,13:00,Sociedad B,Almeria,post,1
+17/10/2026,15:15,Eibar,Mallorca,post,1
+17/10/2026,17:30,Sp Gijon,Albacete,post,1
+17/10/2026,20:00,Las Palmas,Castellon,post,1
+18/10/2026,13:00,Ceuta,Oviedo,post,1
+18/10/2026,15:15,Granada,Cadiz,post,1
+18/10/2026,17:30,Girona,Andorra,post,1
+18/10/2026,17:30,Valladolid,Eldense,post,1
+18/10/2026,20:00,Burgos,Sabadell,post,1
+19/10/2026,19:30,Celta B,Tenerife,post,1
+23/10/2026,19:30,Granada,Valladolid,post,1
+24/10/2026,13:00,Cordoba,Eibar,post,1
+24/10/2026,15:15,Leganes,Mallorca,post,1
+24/10/2026,17:30,Girona,Celta B,post,1
+24/10/2026,17:30,Las Palmas,Sociedad B,post,1
+24/10/2026,20:00,Almeria,Oviedo,post,1
+25/10/2026,13:00,Sabadell,Tenerife,post,1
+25/10/2026,15:15,Albacete,Eldense,post,1
+25/10/2026,15:15,Cadiz,Ceuta,post,1
+25/10/2026,17:30,Castellon,Sp Gijon,post,1
+26/10/2026,19:30,Andorra,Burgos,post,1
+31/10/2026,13:00,Sociedad B,Girona,post,1
+31/10/2026,15:15,Eibar,Almeria,post,1
+31/10/2026,17:30,Celta B,Cordoba,post,1
+31/10/2026,20:00,Albacete,Sabadell,post,1
+01/11/2026,13:00,Eldense,Granada,post,1
+01/11/2026,15:15,Ceuta,Sp Gijon,post,1
+01/11/2026,17:30,Burgos,Castellon,post,1
+02/11/2026,13:00,Tenerife,Andorra,post,1
+02/11/2026,15:15,Oviedo,Las Palmas,post,1
+02/11/2026,17:30,Valladolid,Leganes,post,1
+02/11/2026,20:00,Mallorca,Cadiz,post,1
+07/11/2026,13:00,Burgos,Celta B,post,1
+07/11/2026,15:15,Cadiz,Oviedo,post,1
+07/11/2026,17:30,Cordoba,Ceuta,post,1
+07/11/2026,17:30,Leganes,Albacete,post,1
+08/11/2026,15:15,Girona,Almeria,post,1
+08/11/2026,17:30,Sp Gijon,Valladolid,post,1
+09/11/2026,19:30,Las Palmas,Eldense,post,1
+09/11/2026,19:30,Sabadell,Sociedad B,post,1
+13/11/2026,19:30,Leganes,Burgos,post,1
+14/11/2026,13:00,Valladolid,Castellon,post,1
+14/11/2026,15:15,Sociedad B,Sp Gijon,post,1
+14/11/2026,17:30,Almeria,Andorra,post,1
+14/11/2026,17:30,Mallorca,Cordoba,post,1
+14/11/2026,20:00,Oviedo,Girona,post,1
+15/11/2026,13:00,Tenerife,Ceuta,post,1
+15/11/2026,15:15,Granada,Las Palmas,post,1
+15/11/2026,17:30,Eibar,Cadiz,post,1
+15/11/2026,17:30,Eldense,Sabadell,post,1
+16/11/2026,19:30,Albacete,Celta B,post,1
+20/11/2026,19:30,Andorra,Leganes,post,1
+21/11/2026,13:00,Sabadell,Granada,post,1
+21/11/2026,15:15,Sociedad B,Cadiz,post,1
+21/11/2026,17:30,Castellon,Eldense,post,1
+21/11/2026,20:00,Tenerife,Mallorca,post,1
+22/11/2026,13:00,Cordoba,Oviedo,post,1
+22/11/2026,15:15,Sp Gijon,Las Palmas,post,1
+22/11/2026,17:30,Celta B,Valladolid,post,1
+22/11/2026,17:30,Girona,Eibar,post,1
+22/11/2026,20:00,Burgos,Albacete,post,1
+23/11/2026,19:30,Ceuta,Almeria,post,1
+27/11/2026,19:30,Leganes,Sabadell,post,1
+28/11/2026,13:00,Las Palmas,Andorra,post,1
+28/11/2026,15:15,Albacete,Tenerife,post,1
+28/11/2026,15:15,Eldense,Girona,post,1
+28/11/2026,17:30,Eibar,Burgos,post,1
+28/11/2026,20:00,Valladolid,Sociedad B,post,1
+29/11/2026,13:00,Granada,Ceuta,post,1
+29/11/2026,15:15,Mallorca,Castellon,post,1
+29/11/2026,17:30,Cadiz,Cordoba,post,1
+29/11/2026,20:00,Almeria,Sp Gijon,post,1
+30/11/2026,19:30,Oviedo,Celta B,post,1
+05/12/2026,13:00,Sociedad B,Leganes,pre,1
+05/12/2026,15:15,Sabadell,Eibar,pre,1
+05/12/2026,17:30,Andorra,Oviedo,pre,1
 05/12/2026,20:00,Tenerife,Eldense,pre,1
-06/12/2026,13:00,RC Celta Fortuna,Mallorca,pre,1
-06/12/2026,15:15,Castellón,Almería,pre,1
+06/12/2026,13:00,Celta B,Mallorca,pre,1
+06/12/2026,15:15,Castellon,Almeria,pre,1
 06/12/2026,17:30,Ceuta,Albacete,pre,1
-06/12/2026,17:30,Sporting Gijón,Granada,pre,1
-06/12/2026,20:00,Girona,Real Valladolid,pre,1
-07/12/2026,15:15,Burgos,Cádiz,pre,1
-07/12/2026,17:30,Córdoba,Las Palmas,pre,1
-09/12/2026,20:00,Castellón,Eibar,pre,1
-09/12/2026,20:00,FC Andorra,Mallorca,pre,1
+06/12/2026,17:30,Sp Gijon,Granada,pre,1
+06/12/2026,20:00,Girona,Valladolid,pre,1
+07/12/2026,15:15,Burgos,Cadiz,pre,1
+07/12/2026,17:30,Cordoba,Las Palmas,pre,1
+09/12/2026,20:00,Andorra,Mallorca,pre,1
+09/12/2026,20:00,Castellon,Eibar,pre,1
 09/12/2026,20:00,Granada,Tenerife,pre,1
-11/12/2026,19:30,Almería,Albacete,pre,1
-12/12/2026,13:00,Leganés,Ceuta,pre,1
-12/12/2026,15:15,Cádiz,CD Sabadell,pre,1
-12/12/2026,17:30,Real Oviedo,Real Sociedad II,pre,1
-12/12/2026,20:00,Las Palmas,RC Celta Fortuna,pre,1
-13/12/2026,13:00,Eibar,Sporting Gijón,pre,1
-13/12/2026,15:15,Granada,Girona,pre,1
-13/12/2026,17:30,Córdoba,Castellón,pre,1
-13/12/2026,17:30,Mallorca,Burgos,pre,1
-13/12/2026,20:00,Real Valladolid,Tenerife,pre,1
-14/12/2026,19:30,Eldense,FC Andorra,pre,1
+13/12/2026,16:00,Almeria,Albacete,pre,1
+13/12/2026,16:00,Cadiz,Sabadell,pre,1
+13/12/2026,16:00,Cordoba,Castellon,pre,1
+13/12/2026,16:00,Eibar,Sp Gijon,pre,1
+13/12/2026,16:00,Eldense,Andorra,pre,1
+13/12/2026,16:00,Granada,Girona,pre,1
+13/12/2026,16:00,Las Palmas,Celta B,pre,1
+13/12/2026,16:00,Leganes,Ceuta,pre,1
+13/12/2026,16:00,Mallorca,Burgos,pre,1
+13/12/2026,16:00,Oviedo,Sociedad B,pre,1
+13/12/2026,16:00,Valladolid,Tenerife,pre,1
+20/12/2026,16:00,Albacete,Mallorca,pre,1
+20/12/2026,16:00,Almeria,Valladolid,pre,1
+20/12/2026,16:00,Andorra,Cadiz,pre,1
+20/12/2026,16:00,Burgos,Girona,pre,1
+20/12/2026,16:00,Castellon,Granada,pre,1
+20/12/2026,16:00,Celta B,Eldense,pre,1
+20/12/2026,16:00,Ceuta,Eibar,pre,1
+20/12/2026,16:00,Sp Gijon,Leganes,pre,1
+20/12/2026,16:00,Sociedad B,Cordoba,pre,1
+20/12/2026,16:00,Sabadell,Las Palmas,pre,1
+20/12/2026,16:00,Tenerife,Oviedo,pre,1
+03/01/2027,16:00,Cadiz,Albacete,pre,1
+03/01/2027,16:00,Cordoba,Andorra,pre,1
+03/01/2027,16:00,Eibar,Sociedad B,pre,1
+03/01/2027,16:00,Eldense,Ceuta,pre,1
+03/01/2027,16:00,Girona,Sabadell,pre,1
+03/01/2027,16:00,Granada,Almeria,pre,1
+03/01/2027,16:00,Las Palmas,Tenerife,pre,1
+03/01/2027,16:00,Leganes,Celta B,pre,1
+03/01/2027,16:00,Mallorca,Sp Gijon,pre,1
+03/01/2027,16:00,Oviedo,Castellon,pre,1
+03/01/2027,16:00,Valladolid,Burgos,pre,1
+10/01/2027,16:00,Albacete,Andorra,pre,1
+10/01/2027,16:00,Almeria,Las Palmas,pre,1
+10/01/2027,16:00,Castellon,Cadiz,pre,1
+10/01/2027,16:00,Celta B,Granada,pre,1
+10/01/2027,16:00,Ceuta,Girona,pre,1
+10/01/2027,16:00,Sp Gijon,Cordoba,pre,1
+10/01/2027,16:00,Leganes,Eibar,pre,1
+10/01/2027,16:00,Mallorca,Oviedo,pre,1
+10/01/2027,16:00,Sociedad B,Eldense,pre,1
+10/01/2027,16:00,Sabadell,Valladolid,pre,1
+10/01/2027,16:00,Tenerife,Burgos,pre,1
+17/01/2027,16:00,Andorra,Tenerife,pre,1
+17/01/2027,16:00,Burgos,Sp Gijon,pre,1
+17/01/2027,16:00,Cadiz,Mallorca,pre,1
+17/01/2027,16:00,Castellon,Leganes,pre,1
+17/01/2027,16:00,Cordoba,Sabadell,pre,1
+17/01/2027,16:00,Eibar,Celta B,pre,1
+17/01/2027,16:00,Eldense,Albacete,pre,1
+17/01/2027,16:00,Granada,Sociedad B,pre,1
+17/01/2027,16:00,Las Palmas,Girona,pre,1
+17/01/2027,16:00,Oviedo,Almeria,pre,1
+17/01/2027,16:00,Valladolid,Ceuta,pre,1
+24/01/2027,16:00,Albacete,Granada,pre,1
+24/01/2027,16:00,Almeria,Cordoba,pre,1
+24/01/2027,16:00,Cadiz,Eldense,pre,1
+24/01/2027,16:00,Celta B,Burgos,pre,1
+24/01/2027,16:00,Sp Gijon,Castellon,pre,1
+24/01/2027,16:00,Girona,Oviedo,pre,1
+24/01/2027,16:00,Leganes,Valladolid,pre,1
+24/01/2027,16:00,Mallorca,Andorra,pre,1
+24/01/2027,16:00,Sociedad B,Las Palmas,pre,1
+24/01/2027,16:00,Sabadell,Ceuta,pre,1
+24/01/2027,16:00,Tenerife,Eibar,pre,1
+31/01/2027,16:00,Andorra,Almeria,pre,1
+31/01/2027,16:00,Burgos,Leganes,pre,1
+31/01/2027,16:00,Ceuta,Tenerife,pre,1
+31/01/2027,16:00,Cordoba,Mallorca,pre,1
+31/01/2027,16:00,Eibar,Albacete,pre,1
+31/01/2027,16:00,Eldense,Castellon,pre,1
+31/01/2027,16:00,Girona,Sociedad B,pre,1
+31/01/2027,16:00,Granada,Sabadell,pre,1
+31/01/2027,16:00,Las Palmas,Sp Gijon,pre,1
+31/01/2027,16:00,Oviedo,Cadiz,pre,1
+31/01/2027,16:00,Valladolid,Celta B,pre,1
+07/02/2027,16:00,Albacete,Valladolid,pre,1
+07/02/2027,16:00,Almeria,Eibar,pre,1
+07/02/2027,16:00,Castellon,Las Palmas,pre,1
+07/02/2027,16:00,Celta B,Girona,pre,1
+07/02/2027,16:00,Cordoba,Cadiz,pre,1
+07/02/2027,16:00,Sp Gijon,Ceuta,pre,1
+07/02/2027,16:00,Leganes,Oviedo,pre,1
+07/02/2027,16:00,Mallorca,Eldense,pre,1
+07/02/2027,16:00,Sociedad B,Andorra,pre,1
+07/02/2027,16:00,Sabadell,Burgos,pre,1
+07/02/2027,16:00,Tenerife,Granada,pre,1
+14/02/2027,16:00,Albacete,Castellon,pre,1
+14/02/2027,16:00,Andorra,Celta B,pre,1
+14/02/2027,16:00,Burgos,Almeria,pre,1
+14/02/2027,16:00,Cadiz,Sociedad B,pre,1
+14/02/2027,16:00,Ceuta,Mallorca,pre,1
+14/02/2027,16:00,Eldense,Tenerife,pre,1
+14/02/2027,16:00,Girona,Cordoba,pre,1
+14/02/2027,16:00,Granada,Leganes,pre,1
+14/02/2027,16:00,Las Palmas,Eibar,pre,1
+14/02/2027,16:00,Oviedo,Sabadell,pre,1
+14/02/2027,16:00,Valladolid,Sp Gijon,pre,1
+21/02/2027,16:00,Almeria,Ceuta,pre,1
+21/02/2027,16:00,Castellon,Girona,pre,1
+21/02/2027,16:00,Celta B,Las Palmas,pre,1
+21/02/2027,16:00,Cordoba,Burgos,pre,1
+21/02/2027,16:00,Eibar,Oviedo,pre,1
+21/02/2027,16:00,Sp Gijon,Andorra,pre,1
+21/02/2027,16:00,Leganes,Cadiz,pre,1
+21/02/2027,16:00,Mallorca,Granada,pre,1
+21/02/2027,16:00,Sociedad B,Valladolid,pre,1
+21/02/2027,16:00,Sabadell,Eldense,pre,1
+21/02/2027,16:00,Tenerife,Albacete,pre,1
+28/02/2027,16:00,Albacete,Burgos,pre,1
+28/02/2027,16:00,Cadiz,Almeria,pre,1
+28/02/2027,16:00,Castellon,Andorra,pre,1
+28/02/2027,16:00,Ceuta,Leganes,pre,1
+28/02/2027,16:00,Eldense,Celta B,pre,1
+28/02/2027,16:00,Girona,Sp Gijon,pre,1
+28/02/2027,16:00,Granada,Cordoba,pre,1
+28/02/2027,16:00,Las Palmas,Sabadell,pre,1
+28/02/2027,16:00,Mallorca,Sociedad B,pre,1
+28/02/2027,16:00,Oviedo,Tenerife,pre,1
+28/02/2027,16:00,Valladolid,Eibar,pre,1
+07/03/2027,16:00,Almeria,Castellon,pre,1
+07/03/2027,16:00,Andorra,Girona,pre,1
+07/03/2027,16:00,Burgos,Mallorca,pre,1
+07/03/2027,16:00,Celta B,Oviedo,pre,1
+07/03/2027,16:00,Cordoba,Valladolid,pre,1
+07/03/2027,16:00,Eibar,Eldense,pre,1
+07/03/2027,16:00,Sp Gijon,Cadiz,pre,1
+07/03/2027,16:00,Las Palmas,Granada,pre,1
+07/03/2027,16:00,Leganes,Tenerife,pre,1
+07/03/2027,16:00,Sociedad B,Ceuta,pre,1
+07/03/2027,16:00,Sabadell,Albacete,pre,1
+14/03/2027,16:00,Albacete,Las Palmas,pre,1
+14/03/2027,16:00,Cadiz,Granada,pre,1
+14/03/2027,16:00,Castellon,Celta B,pre,1
+14/03/2027,16:00,Ceuta,Andorra,pre,1
+14/03/2027,16:00,Eldense,Sp Gijon,pre,1
+14/03/2027,16:00,Girona,Burgos,pre,1
+14/03/2027,16:00,Mallorca,Leganes,pre,1
+14/03/2027,16:00,Oviedo,Cordoba,pre,1
+14/03/2027,16:00,Sociedad B,Eibar,pre,1
+14/03/2027,16:00,Tenerife,Sabadell,pre,1
+14/03/2027,16:00,Valladolid,Almeria,pre,1
+21/03/2027,16:00,Almeria,Sociedad B,pre,1
+21/03/2027,16:00,Andorra,Albacete,pre,1
+21/03/2027,16:00,Burgos,Tenerife,pre,1
+21/03/2027,16:00,Cordoba,Eldense,pre,1
+21/03/2027,16:00,Eibar,Ceuta,pre,1
+21/03/2027,16:00,Sp Gijon,Mallorca,pre,1
+21/03/2027,16:00,Granada,Castellon,pre,1
+21/03/2027,16:00,Las Palmas,Oviedo,pre,1
+21/03/2027,16:00,Leganes,Girona,pre,1
+21/03/2027,16:00,Sabadell,Celta B,pre,1
+21/03/2027,16:00,Valladolid,Cadiz,pre,1
+28/03/2027,16:00,Albacete,Almeria,pre,1
+28/03/2027,16:00,Castellon,Cordoba,pre,1
+28/03/2027,16:00,Celta B,Sp Gijon,pre,1
+28/03/2027,16:00,Ceuta,Granada,pre,1
+28/03/2027,16:00,Eibar,Andorra,pre,1
+28/03/2027,16:00,Eldense,Leganes,pre,1
+28/03/2027,16:00,Girona,Cadiz,pre,1
+28/03/2027,16:00,Oviedo,Valladolid,pre,1
+28/03/2027,16:00,Sociedad B,Burgos,pre,1
+28/03/2027,16:00,Sabadell,Mallorca,pre,1
+28/03/2027,16:00,Tenerife,Las Palmas,pre,1
+04/04/2027,16:00,Andorra,Eldense,pre,1
+04/04/2027,16:00,Burgos,Oviedo,pre,1
+04/04/2027,16:00,Cadiz,Castellon,pre,1
+04/04/2027,16:00,Cordoba,Celta B,pre,1
+04/04/2027,16:00,Sp Gijon,Tenerife,pre,1
+04/04/2027,16:00,Granada,Eibar,pre,1
+04/04/2027,16:00,Las Palmas,Ceuta,pre,1
+04/04/2027,16:00,Leganes,Almeria,pre,1
+04/04/2027,16:00,Mallorca,Girona,pre,1
+04/04/2027,16:00,Sociedad B,Albacete,pre,1
+04/04/2027,16:00,Valladolid,Sabadell,pre,1
+11/04/2027,16:00,Albacete,Ceuta,pre,1
+11/04/2027,16:00,Almeria,Tenerife,pre,1
+11/04/2027,16:00,Andorra,Valladolid,pre,1
+11/04/2027,16:00,Castellon,Burgos,pre,1
+11/04/2027,16:00,Celta B,Cadiz,pre,1
+11/04/2027,16:00,Eibar,Cordoba,pre,1
+11/04/2027,16:00,Sp Gijon,Sociedad B,pre,1
+11/04/2027,16:00,Girona,Granada,pre,1
+11/04/2027,16:00,Las Palmas,Mallorca,pre,1
+11/04/2027,16:00,Oviedo,Eldense,pre,1
+11/04/2027,16:00,Sabadell,Leganes,pre,1
+18/04/2027,16:00,Cadiz,Andorra,pre,1
+18/04/2027,16:00,Celta B,Almeria,pre,1
+18/04/2027,16:00,Ceuta,Castellon,pre,1
+18/04/2027,16:00,Cordoba,Albacete,pre,1
+18/04/2027,16:00,Eldense,Burgos,pre,1
+18/04/2027,16:00,Granada,Oviedo,pre,1
+18/04/2027,16:00,Leganes,Las Palmas,pre,1
+18/04/2027,16:00,Mallorca,Eibar,pre,1
+18/04/2027,16:00,Sabadell,Sp Gijon,pre,1
+18/04/2027,16:00,Tenerife,Sociedad B,pre,1
+18/04/2027,16:00,Valladolid,Girona,pre,1
+25/04/2027,16:00,Albacete,Leganes,pre,1
+25/04/2027,16:00,Almeria,Granada,pre,1
+25/04/2027,16:00,Andorra,Cordoba,pre,1
+25/04/2027,16:00,Burgos,Valladolid,pre,1
+25/04/2027,16:00,Castellon,Mallorca,pre,1
+25/04/2027,16:00,Ceuta,Eldense,pre,1
+25/04/2027,16:00,Eibar,Sabadell,pre,1
+25/04/2027,16:00,Sp Gijon,Oviedo,pre,1
+25/04/2027,16:00,Girona,Tenerife,pre,1
+25/04/2027,16:00,Las Palmas,Cadiz,pre,1
+25/04/2027,16:00,Sociedad B,Celta B,pre,1
+02/05/2027,16:00,Andorra,Las Palmas,pre,1
+02/05/2027,16:00,Cadiz,Eibar,pre,1
+02/05/2027,16:00,Celta B,Ceuta,pre,1
+02/05/2027,16:00,Cordoba,Sociedad B,pre,1
+02/05/2027,16:00,Eldense,Almeria,pre,1
+02/05/2027,16:00,Granada,Burgos,pre,1
+02/05/2027,16:00,Leganes,Sp Gijon,pre,1
+02/05/2027,16:00,Oviedo,Albacete,pre,1
+02/05/2027,16:00,Sabadell,Girona,pre,1
+02/05/2027,16:00,Tenerife,Castellon,pre,1
+02/05/2027,16:00,Valladolid,Mallorca,pre,1
+09/05/2027,16:00,Albacete,Girona,pre,1
+09/05/2027,16:00,Almeria,Sabadell,pre,1
+09/05/2027,16:00,Burgos,Andorra,pre,1
+09/05/2027,16:00,Castellon,Valladolid,pre,1
+09/05/2027,16:00,Ceuta,Cadiz,pre,1
+09/05/2027,16:00,Eibar,Leganes,pre,1
+09/05/2027,16:00,Eldense,Las Palmas,pre,1
+09/05/2027,16:00,Granada,Sp Gijon,pre,1
+09/05/2027,16:00,Mallorca,Celta B,pre,1
+09/05/2027,16:00,Sociedad B,Oviedo,pre,1
+09/05/2027,16:00,Tenerife,Cordoba,pre,1
+16/05/2027,16:00,Andorra,Sabadell,pre,1
+16/05/2027,16:00,Cadiz,Burgos,pre,1
+16/05/2027,16:00,Castellon,Sociedad B,pre,1
+16/05/2027,16:00,Celta B,Albacete,pre,1
+16/05/2027,16:00,Cordoba,Leganes,pre,1
+16/05/2027,16:00,Sp Gijon,Eibar,pre,1
+16/05/2027,16:00,Girona,Eldense,pre,1
+16/05/2027,16:00,Las Palmas,Almeria,pre,1
+16/05/2027,16:00,Mallorca,Tenerife,pre,1
+16/05/2027,16:00,Oviedo,Ceuta,pre,1
+16/05/2027,16:00,Valladolid,Granada,pre,1
+23/05/2027,16:00,Albacete,Sp Gijon,pre,1
+23/05/2027,16:00,Almeria,Girona,pre,1
+23/05/2027,16:00,Burgos,Las Palmas,pre,1
+23/05/2027,16:00,Ceuta,Cordoba,pre,1
+23/05/2027,16:00,Eibar,Castellon,pre,1
+23/05/2027,16:00,Eldense,Sociedad B,pre,1
+23/05/2027,16:00,Granada,Celta B,pre,1
+23/05/2027,16:00,Leganes,Andorra,pre,1
+23/05/2027,16:00,Oviedo,Mallorca,pre,1
+23/05/2027,16:00,Sabadell,Cadiz,pre,1
+23/05/2027,16:00,Tenerife,Valladolid,pre,1
+30/05/2027,16:00,Andorra,Granada,pre,1
+30/05/2027,16:00,Burgos,Eibar,pre,1
+30/05/2027,16:00,Cadiz,Tenerife,pre,1
+30/05/2027,16:00,Castellon,Oviedo,pre,1
+30/05/2027,16:00,Celta B,Leganes,pre,1
+30/05/2027,16:00,Eldense,Valladolid,pre,1
+30/05/2027,16:00,Sp Gijon,Almeria,pre,1
+30/05/2027,16:00,Girona,Ceuta,pre,1
+30/05/2027,16:00,Las Palmas,Cordoba,pre,1
+30/05/2027,16:00,Mallorca,Albacete,pre,1
+30/05/2027,16:00,Sociedad B,Sabadell,pre,1
+06/06/2027,16:00,Albacete,Cadiz,pre,1
+06/06/2027,16:00,Almeria,Mallorca,pre,1
+06/06/2027,16:00,Ceuta,Burgos,pre,1
+06/06/2027,16:00,Cordoba,Sp Gijon,pre,1
+06/06/2027,16:00,Eibar,Girona,pre,1
+06/06/2027,16:00,Granada,Eldense,pre,1
+06/06/2027,16:00,Leganes,Sociedad B,pre,1
+06/06/2027,16:00,Oviedo,Andorra,pre,1
+06/06/2027,16:00,Sabadell,Castellon,pre,1
+06/06/2027,16:00,Tenerife,Celta B,pre,1
+06/06/2027,16:00,Valladolid,Las Palmas,pre,1

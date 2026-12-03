@@ -1,170 +1,171 @@
 Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
-401933098,CDF,04/11/2026,22:00,Sporting Club Baie-Mahault,Siroco Les Abymes,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134140,134141
-401933097,CDF,06/11/2026,19:00,Olympique De Cayenne,AS Etoile Matoury,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134139,134137
-401932846,CDF,12/11/2026,18:00,Chambéry Savoie,Grenoble,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134117,6994
-401932838,CDF,13/11/2026,19:00,Dijon FCO,Orléans,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,3170,17483
-401932841,CDF,13/11/2026,19:00,Neuvillette-Jamin,Valenciennes,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Valenciennes win 3-0 on penalties,0,,,,4,134079,6732
-401932845,CDF,13/11/2026,19:00,US Saint-Philbert-de-Grand-Lieu,La Roche-sur-Yon,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,22476,16917
-401932858,CDF,14/11/2026,13:00,Balagne,Montpellier,0,5,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134128,274
-401932857,CDF,14/11/2026,13:00,Le Puy,Diables Noirs,4,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,18906,21804
-401932840,CDF,14/11/2026,13:00,Tourcoing,Stade de Reims,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134109,3243
-401932856,CDF,14/11/2026,13:00,Versailles 78,Rodez Aveyron,3,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,10675,7719
-401932843,CDF,14/11/2026,13:30,CA Boulay,Sochaux,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Sochaux win 5-3 on penalties,0,,,,4,134069,272
-401932776,CDF,14/11/2026,14:00,Rhone Crussol Foot,Frejus,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134153,9021
-401932836,CDF,14/11/2026,15:00,Chalon-sur-Saone,Hauts Lyonnais,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134147,18101
-401932777,CDF,14/11/2026,15:00,Choisy Au Bac,Caen,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134091,2927
-401932833,CDF,14/11/2026,15:00,Fontenay Foot,Clermont Foot,0,5,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,11313,3171
-401932778,CDF,14/11/2026,16:00,Firminy,Annecy,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Annecy win 5-3 on penalties,0,,,,4,134108,18066
-401932832,CDF,14/11/2026,16:00,IC Croix,ES Thaon,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,16916,21303
-401932803,CDF,14/11/2026,16:00,Le Poire SV,Vertou,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,9024,11303
-401932834,CDF,14/11/2026,16:00,Pont-de-Cheruy,Bourg-Peronnas,1,5,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134146,11895
-401932758,CDF,14/11/2026,16:00,Saint Sebastien,La Baule-Le Pouliguen,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134152,134121
-401932844,CDF,14/11/2026,16:00,Tinteniac St Domineuc,Concarneau,1,4,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134125,7718
-401932757,CDF,14/11/2026,16:30,Koetzingue,Biesheim,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134088,18901
-401932802,CDF,14/11/2026,17:00,Amneville,Sundhoffen,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,7725,134097
-401932822,CDF,14/11/2026,17:00,Asptt Dijon,Selongey,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134090,9011
-401932768,CDF,14/11/2026,17:00,Caen,FC Chambly,2,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,2927,11880
-401933060,CDF,14/11/2026,17:00,Chateaubriant,Horizon Patho,5,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,7729,134074
-401932808,CDF,14/11/2026,17:00,Contres,ESA Linas-Montlhery,0,4,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134080,20275
-401932738,CDF,14/11/2026,17:00,Cournon,Chassieu Declines FC,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Chassieu Declines FC win 4-1 on penalties,0,,,,4,134134,134063
-401932839,CDF,14/11/2026,17:00,Dunkerque,US Quevilly,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,7732,7721
-401932737,CDF,14/11/2026,17:00,Grau-Du-Roi,Riviera,2,4,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134127,134135
-401932835,CDF,14/11/2026,17:00,GSI Pontivy,Rennes TA,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Rennes TA win 4-2 on penalties,0,,,,4,19393,10677
-401932829,CDF,14/11/2026,17:00,Le Touquet,Avranches,2,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134126,9017
-401932740,CDF,14/11/2026,17:00,Lyon-la-Duchere,US Feurs,1,4,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134150,22138
-401932812,CDF,14/11/2026,17:00,Pays de Saint-Omer,AF Virois,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,Pays de Saint-Omer win 5-4 on penalties,0,,,,4,134101,21817
-401932814,CDF,14/11/2026,17:00,Racing Besancon,Am. du Personnel Municipal Metz,4,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,18064,18120
-401932818,CDF,14/11/2026,17:00,Sag Cestas,Bayonne,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134082,7733
-401932831,CDF,14/11/2026,17:00,Saint-Brieuc,Rouen,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Rouen win 4-3 on penalties,0,,,,4,18068,9009
-401932830,CDF,14/11/2026,17:00,St-Ouen L'Aumone,Boulogne,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,10689,7869
-401932813,CDF,14/11/2026,17:00,Stade Béthunois,AS Nancy Lorraine,3,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,AS Nancy Lorraine win 4-3 on penalties,0,,,,4,131572,3267
-401932801,CDF,14/11/2026,17:00,Strasbourg Koenigshoffen,Oberlauterbach,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,21773,134120
-401932811,CDF,14/11/2026,17:00,US Cheminots Paray-Foot,Villefranche,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134142,10235
-401932842,CDF,14/11/2026,17:00,Vesoul,FC Fleury 91,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,FC Fleury 91 win 5-3 on penalties,0,,,,4,7296,18400
-401932765,CDF,14/11/2026,17:00,Vitre,Saint-Pierre Milizac,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,10232,134087
-401932806,CDF,14/11/2026,17:30,Balma,Castanet,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Castanet win 3-0 on penalties,0,,,,4,10680,134106
-401932760,CDF,14/11/2026,18:00,Avenir Foot Lozere,Entente Crest-Aouste,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,14381,134067
-401932809,CDF,14/11/2026,18:00,Boulazac,Anglet Genets,3,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Anglet Genets win 3-1 on penalties,0,,,,4,134107,17621
-401932804,CDF,14/11/2026,18:00,Bressuire,FC Challans,3,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,16925,20272
-401932817,CDF,14/11/2026,18:00,Brive,Angouleme,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134149,7720
-401932825,CDF,14/11/2026,18:00,Cercle Paul Bert Brequigny Football,Montlucon Football,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134068,134071
-401932827,CDF,14/11/2026,18:00,Chauny,Le Pays Du Valois,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,10225,134113
-401932810,CDF,14/11/2026,18:00,Claira / St Laurent,Puissalicon Magalas,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Puissalicon Magalas win 4-3 on penalties,0,,,,4,134130,134144
-401932815,CDF,14/11/2026,18:00,ES Buxerolles,Sablé FC,0,7,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134118,12957
-401932837,CDF,14/11/2026,18:00,FC Lourdes,Pau,0,4,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134122,10678
-401932828,CDF,14/11/2026,18:00,Lannion,Guingamp,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,Lannion win 4-3 on penalties,0,,,,4,21772,171
-401932826,CDF,14/11/2026,18:00,St Andre St Macaire,Nueillaubiers,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134132,134103
-401932816,CDF,14/11/2026,18:00,Stade Bordelais,Mazeres Uzos Rontignon,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,Stade Bordelais win 5-4 on penalties,0,,,,4,134148,134105
-401932824,CDF,14/11/2026,19:00,Olympique des Membres de Cambrai Amerique,SC Amiens,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134065,3335
-401933039,CDF,15/11/2026,04:00,AS Tefana,Thionville,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134076,10683
-401932823,CDF,15/11/2026,13:00,Chatou,Les Ulis,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Les Ulis win 3-1 on penalties,0,,,,4,134123,134085
-401932773,CDF,15/11/2026,13:00,ESAP Metz,Reipertswiller,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134066,134129
-401932755,CDF,15/11/2026,13:00,Massay,Montlouis,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,Massay win 7-6 on penalties,0,,,,4,134102,134098
-401932772,CDF,15/11/2026,13:00,Montigny-Les-Metz,Pontarlier,0,5,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134131,14439
-401932767,CDF,15/11/2026,13:00,Montreuil FC,Loon Plage FC,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,131576,20876
-401932770,CDF,15/11/2026,13:00,Neslois,Furiani-Agliani,1,4,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,16735,134119
-401932800,CDF,15/11/2026,13:00,Olympique Charleville Prix AM,Olympique Marcquois,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,134064,16913
-401932797,CDF,15/11/2026,13:00,Paris 13 Atletico,Red Star FC 93,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,132434,11884
-401932759,CDF,15/11/2026,13:00,Racing Chambery,Chamois Niortais FC,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,Racing Chambery win 4-3 on penalties,0,,,,4,134078,3200
-401932741,CDF,15/11/2026,13:00,Riom,FC Limonest,0,4,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134133,19388
-401932819,CDF,15/11/2026,13:00,Rives 82,Trelissac FC,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,134115,10685
-401932805,CDF,15/11/2026,13:00,Rochefort FC,Juventus Papus,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,Rochefort FC win 5-4 on penalties,0,,,,4,134070,134093
-401932859,CDF,15/11/2026,13:00,Saint-Die Kellermann,Metz,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,134114,177
-401932860,CDF,15/11/2026,13:00,Saint-Renan,Stade Laval,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134151,3266
-401932798,CDF,15/11/2026,13:00,Sedan,Bourges Foot,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,168,18085
-401932807,CDF,15/11/2026,13:00,Senlis,Saint-Pryvé Saint Hilaire,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,18907,19386
-401932821,CDF,15/11/2026,13:00,Seyssinet,Nimes,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134072,7730
-401933040,CDF,15/11/2026,13:00,St Martin Tatinghem,Racing Club de France,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134124,22139
-401932855,CDF,15/11/2026,13:00,Stade Castelbourgeois,Nantes,1,9,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134111,165
-401932795,CDF,15/11/2026,13:00,Stade Pontivy,Plabennec,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,Stade Pontivy win 8-7 on penalties,0,,,,4,19390,10693
-401932775,CDF,15/11/2026,13:00,Talange,Baume-Les-Dames,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,134116,134110
-401932796,CDF,15/11/2026,13:00,Tremblay,Maisons-Alfort,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,134086,134077
-401932820,CDF,15/11/2026,13:00,US Marseille Endoume,SC Toulon,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,4,17623,132785
-401932766,CDF,15/11/2026,13:00,Val Yerres Crosne,Union Cosnoise,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Union Cosnoise win 4-3 on penalties,0,,,,4,134094,134092
-401932771,CDF,15/11/2026,13:00,Vandruvre,Epinal,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134084,9010
-401932739,CDF,15/11/2026,13:00,Veauche,St Paul en Jarez,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134081,134089
-401932769,CDF,15/11/2026,13:00,Verson,Calais,1,5,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134075,4744
-401932756,CDF,15/11/2026,13:00,Violaines,Vermelles,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134112,134145
-401932774,CDF,15/11/2026,13:30,Perros-Louannec,Vannes OC,0,7,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134083,7574
-401932799,CDF,15/11/2026,13:30,Stade Sotteville,USF Fecamp,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,Stade Sotteville win 4-1 on penalties,0,,,,4,134099,134104
-401932736,CDF,15/11/2026,14:00,Atlas Paillade,AS Cannes,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134096,21306
-401932735,CDF,15/11/2026,14:00,Rumilly Vallières,Saint-Étienne,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,20871,178
-401933096,CDF,15/11/2026,14:45,Saint-Pauloise FC,La Tamponnaise,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,4,134138,21769
-401934489,CDF,27/11/2026,18:00,AS Cannes,Le Puy,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,AS Cannes win 4-3 on penalties,0,,,,4,21306,18906
-401934500,CDF,27/11/2026,19:00,Le Pays Du Valois,Valenciennes,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,134113,6732
-401934495,CDF,27/11/2026,19:00,Pays de Saint-Omer,Caen,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,134101,2927
-401934478,CDF,28/11/2026,12:30,Olympique Charleville Prix AM,Stade de Reims,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,134064,3243
-401934487,CDF,28/11/2026,12:30,Rives 82,Versailles 78,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,134115,10675
-401934493,CDF,28/11/2026,13:00,Tremblay,Red Star FC 93,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,134086,11884
-401934480,CDF,28/11/2026,14:00,Epinal,SC Amiens,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,9010,3335
-401934502,CDF,28/11/2026,14:00,Pontarlier,Siroco Les Abymes,6,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,14439,134141
-401934511,CDF,28/11/2026,15:00,Bayonne,Club Franciscain,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,7733,17657
-401934508,CDF,28/11/2026,16:00,La Roche-sur-Yon,Chateaubriant,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,Chateaubriant win 5-4 on penalties,0,,,,4,16917,7729
-401934496,CDF,28/11/2026,16:00,Loon Plage FC,Racing Club de France,1,4,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,20876,22139
-401934505,CDF,28/11/2026,16:00,Reipertswiller,Sundhoffen,5,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,134129,134097
-401934494,CDF,28/11/2026,16:00,Union Cosnoise,Sedan,3,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,134092,168
-401934518,CDF,28/11/2026,16:00,US Feurs,Annecy,2,3,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,22138,18066
-401934535,CDF,28/11/2026,17:00,Bourg-Peronnas,Thionville,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,11895,10683
-401934497,CDF,28/11/2026,17:00,FC Chambly,Avranches,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,11880,9017
-401934536,CDF,28/11/2026,17:00,Le Poire SV,Sablé FC,3,5,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,9024,12957
-401934514,CDF,28/11/2026,17:00,Nimes,Grenoble,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,7730,6994
-401934482,CDF,28/11/2026,17:00,Saint-Pierre Milizac,Stade Pontivy,3,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,134087,19390
-401934515,CDF,28/11/2026,17:00,Saint-Pryvé Saint Hilaire,Selongey,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,19386,9011
-401934477,CDF,28/11/2026,17:00,St-Ouen L'Aumone,Calais,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,10689,4744
-401934498,CDF,28/11/2026,17:00,Stade Sotteville,US Quevilly,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,134099,7721
-401934479,CDF,28/11/2026,17:00,Vermelles,ES Thaon,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,134145,21303
-401934490,CDF,28/11/2026,17:30,Avenir Foot Lozere,Montpellier,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,14381,274
-401934512,CDF,28/11/2026,17:30,Castanet,Pau,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,Castanet win 4-3 on penalties,0,,,,4,134106,10678
-401934485,CDF,28/11/2026,18:00,Bressuire,La Baule-Le Pouliguen,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,16925,134121
-401934499,CDF,28/11/2026,18:00,Furiani-Agliani,AS Nancy Lorraine,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,134119,3267
-401934507,CDF,28/11/2026,18:00,Lannion,Stade Laval,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,Lannion win 5-4 on penalties,0,,,,4,21772,3266
-401934516,CDF,28/11/2026,18:00,Massay,Orléans,0,4,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,134102,17483
-401934484,CDF,28/11/2026,18:00,Montlucon Football,Clermont Foot,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,134071,3171
-401934491,CDF,28/11/2026,18:00,Puissalicon Magalas,Riviera,1,4,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,134144,134135
-401934483,CDF,28/11/2026,18:00,Rennes TA,Rouen,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,10677,9009
-401934520,CDF,28/11/2026,18:00,Saint-Étienne,Villefranche,5,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,178,10235
-401934501,CDF,28/11/2026,18:30,AS Etoile Matoury,FC Fleury 91,2,6,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,134137,18400
-401934506,CDF,28/11/2026,19:00,Vannes OC,Concarneau,1,4,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,7574,7718
-401934492,CDF,29/11/2026,12:30,Les Ulis,ESA Linas-Montlhery,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,134085,20275
-401934513,CDF,29/11/2026,12:30,Racing Chambery,Anglet Genets,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,134078,17621
-401934509,CDF,29/11/2026,12:30,Rochefort FC,Stade Bordelais,1,4,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,134070,134148
-401934517,CDF,29/11/2026,12:30,St Paul en Jarez,Chassieu Declines FC,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,134089,134063
-401934481,CDF,29/11/2026,12:30,Talange,Oberlauterbach,0,4,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,4,134116,134120
-401934503,CDF,29/11/2026,13:00,Saint-Die Kellermann,Sochaux,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,Sochaux win 3-1 on penalties,0,,,,4,134114,272
-401934504,CDF,29/11/2026,14:00,Biesheim,Racing Besancon,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,Racing Besancon win 5-4 on penalties,0,,,,4,18901,18064
-401934519,CDF,29/11/2026,14:00,FC Limonest,Hauts Lyonnais,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,19388,18101
-401934488,CDF,29/11/2026,14:00,US Marseille Endoume,Frejus,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,17623,9021
-401934510,CDF,29/11/2026,14:45,La Tamponnaise,Angouleme,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,21769,7720
-401934486,CDF,29/11/2026,15:00,Nantes,Nueillaubiers,3,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,4,165,134103
-401937569,CDF,18/12/2026,19:45,Bayonne,Angers,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,7733,7868
-401937571,CDF,18/12/2026,19:45,Clermont Foot,Red Star FC 93,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,3171,11884
-401937563,CDF,18/12/2026,19:45,Pontarlier,Saint-Étienne,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,14439,178
-401937579,CDF,18/12/2026,19:45,Stade Bordelais,Lorient,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,134148,273
-401937593,CDF,18/12/2026,19:45,Versailles 78,Nantes,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,10675,165
-401937581,CDF,18/12/2026,20:00,Oberlauterbach,Strasbourg,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,134120,180
-401937598,CDF,19/12/2026,12:00,Les Ulis,St-Ouen L'Aumone,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,134085,10689
-401937595,CDF,19/12/2026,14:30,FC Chambly,Epinal,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,11880,9010
-401937575,CDF,19/12/2026,14:30,FC Limonest,Annecy,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,19388,18066
-401937561,CDF,19/12/2026,14:30,Montpellier,La Tamponnaise,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,274,21769
-401937562,CDF,19/12/2026,14:30,Nimes,AS Cannes,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,7730,21306
-401937567,CDF,19/12/2026,14:30,Saint-Pryvé Saint Hilaire,Orléans,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,19386,17483
-401937597,CDF,19/12/2026,14:30,Stade de Reims,Rouen,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,3243,9009
-401937572,CDF,19/12/2026,17:00,Chateaubriant,Brest,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,7729,6997
-401937576,CDF,19/12/2026,17:00,Lannion,Le Mans,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,21772,2697
-401937565,CDF,19/12/2026,17:00,Nice,Toulouse,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,2502,179
-401937582,CDF,19/12/2026,17:00,Racing Club de France,Le Havre AC,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,22139,3236
-401937560,CDF,19/12/2026,17:00,St Paul en Jarez,Troyes,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,134089,170
-401937564,CDF,19/12/2026,17:00,Union Cosnoise,AJ Auxerre,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,134092,172
-401937577,CDF,19/12/2026,20:00,Saint-Pierre Milizac,Paris Saint-Germain,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,134087,160
-401937566,CDF,20/12/2026,13:45,Castanet,Marseille,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,134106,176
-401937584,CDF,20/12/2026,13:45,Lyon,AS Nancy Lorraine,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,167,3267
-401937599,CDF,20/12/2026,13:45,Paris FC,Sochaux,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,6851,272
-401937568,CDF,20/12/2026,13:45,Sablé FC,Stade Rennais,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,12957,169
-401937596,CDF,20/12/2026,13:45,Valenciennes,Lille,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,6732,166
-401937570,CDF,20/12/2026,16:30,Bressuire,Anglet Genets,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,16925,17621
-401937594,CDF,20/12/2026,16:30,ES Thaon,US Quevilly,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,21303,7721
-401937578,CDF,20/12/2026,16:30,FC Fleury 91,Concarneau,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,18400,7718
-401937583,CDF,20/12/2026,16:30,Pays de Saint-Omer,Racing Besancon,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,134101,18064
-401937573,CDF,20/12/2026,16:30,Riviera,AS Monaco,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,134135,174
-401937574,CDF,20/12/2026,16:30,US Marseille Endoume,Bourg-Peronnas,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,17623,11895
-401937580,CDF,20/12/2026,20:00,Lens,Reipertswiller,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,,175,134129
+1647921,CDF,31/10/2026,23:00,Club Franciscain,Aiglon,4,0,2,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3258,3008
+1648408,CDF,05/11/2026,00:00,Sporting Club Baie-Mahault,Siroco Les Abymes,0,1,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,18187,4397
+1648409,CDF,06/11/2026,23:00,Olympique De Cayenne,AS Etoile Matoury,1,3,0,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,16591,3048
+1647938,CDF,12/11/2026,18:00,Chambéry Savoie,Grenoble,0,2,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9969,101
+1647948,CDF,13/11/2026,19:00,Dijon FCO,Orléans,1,2,0,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,89,103
+1647959,CDF,13/11/2026,19:00,Neuvillette-Jamin,Valenciennes,2,2,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,Penaltılar 0-3,0,,,,api1,28629,105
+1647986,CDF,13/11/2026,19:00,US Saint-Philbert-de-Grand-Lieu,La Roche-sur-Yon,1,3,0,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,15110,9915
+1647927,CDF,14/11/2026,13:00,Balagne,Montpellier,0,5,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9931,82
+1647962,CDF,14/11/2026,13:00,Le Puy,Diables Noirs,4,0,1,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3069,3170
+1647999,CDF,14/11/2026,13:00,Tourcoing,Stade de Reims,0,1,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9314,93
+1648004,CDF,14/11/2026,13:00,Versailles 78,Rodez Aveyron,3,2,1,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3131,1301
+1647931,CDF,14/11/2026,13:30,CA Boulay,Sochaux,2,2,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9267,115
+1647981,CDF,14/11/2026,14:00,Rhone-Crussol,Fréjus St-Raphaël,0,3,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28644,3051
+1647937,CDF,14/11/2026,15:00,Chalon-sur-Saone,Hauts Lyonnais,0,3,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,27020,3187
+1647943,CDF,14/11/2026,15:00,Choisy Au Bac,Caen,0,2,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3166,88
+1647953,CDF,14/11/2026,15:00,Fontenay Foot,Clermont Foot,0,5,0,3,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3130,99
+1647942,CDF,14/11/2026,16:00,Pont-de-Cheruy,Bourg-Peronnas,1,5,0,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28622,430
+1647952,CDF,14/11/2026,16:00,Firminy,Annecy,1,1,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,Penaltılar 3-5,0,,,,api1,28626,3012
+1647956,CDF,14/11/2026,16:00,IC Croix,ES Thaon,1,2,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3043,3123
+1647961,CDF,14/11/2026,16:00,Le Poire SV,Vertou,2,1,1,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3068,3127
+1647994,CDF,14/11/2026,16:00,St Sebastien,La Baule-Le Pouliguen,0,2,0,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28648,9283
+1647998,CDF,14/11/2026,16:00,Tinteniac St Domineuc,Concarneau,1,4,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28633,1300
+1647958,CDF,14/11/2026,16:30,Koetzingue,Biesheim,1,3,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13691,3025
+1647922,CDF,14/11/2026,17:00,Amnéville,Siroco Les Abymes,0,1,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3144,9312
+1647923,CDF,14/11/2026,17:00,Caen,FC Chambly,2,3,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3158,1291
+1647924,CDF,14/11/2026,17:00,ASPTT Dijon,Selongey,0,2,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,22040,3300
+1647929,CDF,14/11/2026,17:00,Racing Besancon,Am. du Personnel Municipal Metz,4,1,2,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,9974,3245
+1647930,CDF,14/11/2026,17:00,Stade Béthunois,AS Nancy Lorraine,3,3,1,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,18153,102
+1647939,CDF,14/11/2026,17:00,Chateaubriant,Horizon Patho,5,0,2,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,9272,28627
+1647945,CDF,14/11/2026,17:00,Saint-Brieuc,Rouen,0,0,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13710,3221
+1647946,CDF,14/11/2026,17:00,Contres,Linas-Montlhery,0,4,0,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28625,9288
+1647949,CDF,14/11/2026,17:00,Dunkerque,US Quevilly,0,3,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,1304,431
+1647951,CDF,14/11/2026,17:00,Cournon,Chassieu Declines FC,2,2,1,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9273,3036
+1647955,CDF,14/11/2026,17:00,Grau-Du-Roi,Riviera,2,4,2,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,25358,28647
+1647963,CDF,14/11/2026,17:00,Le Touquet,Avranches,2,3,1,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9287,1303
+1647965,CDF,14/11/2026,17:00,Lyon-Duchère,US Feurs,1,4,0,3,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,1295,3177
+1647975,CDF,14/11/2026,17:00,US Cheminots Paray-Foot,Villefranche,0,3,0,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3039,1302
+1647978,CDF,14/11/2026,17:00,GSI Pontivy,Rennes TA,2,2,1,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3098,3310
+1647984,CDF,14/11/2026,17:00,SAG Cestas,Bayonne,0,1,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,18147,10166
+1647985,CDF,14/11/2026,17:00,Saint-Omer,Vire,2,2,2,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3109,3243
+1647991,CDF,14/11/2026,17:00,St-Ouen L'Aumone,Boulogne,1,0,1,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13630,1299
+1647992,CDF,14/11/2026,17:00,Strasbourg Koenigshoffen,Oberlauterbach,1,2,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,16416,3279
+1648006,CDF,14/11/2026,17:00,Vesoul,FC Fleury 91,2,2,0,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,Penaltılar 3-5,0,,,,api1,13803,3179
+1648008,CDF,14/11/2026,17:00,Vitre,Saint-Pierre Milizac,1,2,1,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3138,9309
+1647928,CDF,14/11/2026,17:30,Balma,Castanet,1,1,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,Penaltılar 0-3,0,,,,api1,3152,15115
+1647926,CDF,14/11/2026,18:00,Avenir Foot Lozere,Entente Crest-Aouste,1,0,1,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3016,3046
+1647932,CDF,14/11/2026,18:00,Boulazac,Anglet Genets,3,3,1,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28618,3010
+1647933,CDF,14/11/2026,18:00,Bressuire,FC Challans,3,1,1,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3155,3032
+1647934,CDF,14/11/2026,18:00,Brive,Angoulême,0,3,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13641,3011
+1647935,CDF,14/11/2026,18:00,ES Buxerolles,Sablé FC,0,7,0,3,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28619,9304
+1647941,CDF,14/11/2026,18:00,Chauny,Le Pays Du Valois,0,2,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3256,20601
+1647944,CDF,14/11/2026,18:00,Claira/Laurent,Puissalicon Magalas,2,2,1,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28623,28641
+1647947,CDF,14/11/2026,18:00,CPB Brequigny,Montlucon Football,0,1,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28620,3083
+1647960,CDF,14/11/2026,18:00,Lannion,Guingamp,0,0,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3067,90
+1647964,CDF,14/11/2026,18:00,Lourdes,Pau,0,4,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9852,1297
+1647966,CDF,14/11/2026,18:00,St Andre St Macaire,Nueillaubiers,0,2,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28630,9297
+1647990,CDF,14/11/2026,18:00,Stade Bordelais,Mazeres Uzos Rontignon,1,1,1,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,Penaltılar 4-2,0,,,,api1,3228,27035
+1647974,CDF,14/11/2026,19:00,Olympique des Membres de Cambrai Amerique,SC Amiens,0,3,0,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28640,87
+1647997,CDF,15/11/2026,04:00,Riom,Thionville,0,4,0,3,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3237,22039
+1647936,CDF,15/11/2026,13:00,Stade Castelbourgeois,Nantes,1,9,0,5,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28621,83
+1647940,CDF,15/11/2026,13:00,Chatou,Les Ulis,0,0,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,18126,3196
+1647950,CDF,15/11/2026,13:00,Rives 82,Trelissac FC,2,1,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,27026,9246
+1647957,CDF,15/11/2026,13:00,Saint-Die Kellermann,Metz,1,0,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,28628,112
+1647967,CDF,15/11/2026,13:00,Marseille Endoume,Toulon,2,1,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3199,3125
+1647968,CDF,15/11/2026,13:00,Massay,Montlouis,2,2,1,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,28638,9293
+1647969,CDF,15/11/2026,13:00,Metz ESAP,Pontarlier,0,1,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28642,3101
+1647970,CDF,15/11/2026,13:00,Montigny-Les-Metz,Pontarlier,0,5,0,3,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,16977,3214
+1647971,CDF,15/11/2026,13:00,US Montreuil-sur-Mer,Loon Plage FC,0,3,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28654,13654
+1647972,CDF,15/11/2026,13:00,Neslois,Furiani-Agliani,1,4,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3095,3181
+1647973,CDF,15/11/2026,13:00,Olympique Charleville Prix AM,Olympique Marcquois,2,0,1,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,24546,3090
+1647976,CDF,15/11/2026,13:00,Gobelins,Red Star,0,2,0,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9238,104
+1647979,CDF,15/11/2026,13:00,Stade Pontivy,Plabennec,0,0,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3119,9311
+1647980,CDF,15/11/2026,13:00,Racing Chambery,Chamois Niortais FC,2,2,2,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,28643,113
+1647982,CDF,15/11/2026,13:00,Riom,FC Limonest,0,4,0,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3102,3071
+1647983,CDF,15/11/2026,13:00,Rochefort FC,Juventus Papus,2,2,1,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,5914,13688
+1647987,CDF,15/11/2026,13:00,Sedan,Bourges Foot,2,0,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,1310,17360
+1647988,CDF,15/11/2026,13:00,Seyssinet-Pariset,Nimes,0,2,0,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3227,92
+1647993,CDF,15/11/2026,13:00,Saint-Renan,Stade Laval,1,2,0,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13626,433
+1647995,CDF,15/11/2026,13:00,Talange,Baume-Les-Dames,2,0,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,28645,28617
+1648000,CDF,15/11/2026,13:00,Tremblay,Maisons Alfort,2,0,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13714,28636
+1648001,CDF,15/11/2026,13:00,Senlis,St-Pryvé St-Hilaire,0,2,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3226,3117
+1648002,CDF,15/11/2026,13:00,Vandœuvre,Epinal,0,3,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9316,1309
+1648003,CDF,15/11/2026,13:00,Veauche,St Paul en Jarez,1,3,1,2,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28639,28646
+1648005,CDF,15/11/2026,13:00,Verson,Calais,1,5,0,3,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28635,22744
+1648007,CDF,15/11/2026,13:00,Violaines,Vermelles,0,1,0,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28632,28631
+1648009,CDF,15/11/2026,13:00,Val Yerres Crosne,Union Cosnoise,2,2,1,1,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28634,16417
+1648410,CDF,15/11/2026,13:00,St Martin Tatinghem,Racing Club de France,1,2,1,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,28653,3218
+1647977,CDF,15/11/2026,13:30,Perros-Louannec,Vannes OC,0,7,0,3,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,18145,3129
+1647989,CDF,15/11/2026,13:30,Stade Sotteville,USF Fecamp,0,0,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,28637,28624
+1647925,CDF,15/11/2026,14:00,Atlas Paillade,AS Cannes,0,2,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,27016,9932
+1647954,CDF,15/11/2026,14:00,Rumilly Vallières,Saint-Étienne,1,2,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9973,1063
+1647996,CDF,15/11/2026,14:45,Saint-Pauloise,La Tamponnaise,1,2,0,0,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13748,20573
+1650265,CDF,27/11/2026,18:00,AS Cannes,Le Puy,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,Penaltılar 4-3,0,,,,api1,9932,3069
+1650292,CDF,27/11/2026,19:00,Saint-Omer,Caen,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3109,88
+1650303,CDF,27/11/2026,19:00,Le Pays Du Valois,Valenciennes,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,20601,105
+1650270,CDF,28/11/2026,12:30,Rives 82,Versailles 78,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,27026,3131
+1650286,CDF,28/11/2026,12:30,Olympique Charleville Prix AM,Stade de Reims,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,24546,93
+1650301,CDF,28/11/2026,13:00,Tremblay,Red Star,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13714,104
+1650268,CDF,28/11/2026,14:00,Epinal,SC Amiens,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,1309,87
+1650287,CDF,28/11/2026,14:00,Pontarlier,Siroco Les Abymes,6,1,3,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3214,4397
+1650261,CDF,28/11/2026,15:00,Bayonne,Club Franciscain,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,10166,3258
+1650267,CDF,28/11/2026,16:00,Union Cosnoise,Sedan,3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,16417,1310
+1650271,CDF,28/11/2026,16:00,US Feurs,Annecy,2,3,1,3,,,,,,,0,0,2,1,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3177,3012
+1650275,CDF,28/11/2026,16:00,La Roche-sur-Yon,Chateaubriant,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,Penaltılar 4-5,0,,,,api1,9915,9272
+1650279,CDF,28/11/2026,16:00,Loon Plage FC,Racing Club de France,1,4,0,3,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13654,3218
+1650290,CDF,28/11/2026,16:00,Pontarlier,Siroco Les Abymes,6,1,4,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3101,9312
+1650263,CDF,28/11/2026,17:00,Bourg-Peronnas,Thionville,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,430,22039
+1650266,CDF,28/11/2026,17:00,FC Chambly,Avranches,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,1291,1303
+1650276,CDF,28/11/2026,17:00,Le Poire SV,Sablé FC,3,5,0,3,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3068,9304
+1650282,CDF,28/11/2026,17:00,Saint-Pierre Milizac,Stade Pontivy,3,2,3,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,9309,3119
+1650284,CDF,28/11/2026,17:00,Nimes,Grenoble,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,92,101
+1650294,CDF,28/11/2026,17:00,St-Pryvé St-Hilaire,Selongey,3,0,0,0,,,,,,,0,0,0,1,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3117,3300
+1650295,CDF,28/11/2026,17:00,Stade Sotteville,US Quevilly,1,3,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,28637,431
+1650297,CDF,28/11/2026,17:00,St-Ouen L'Aumone,Calais,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,13630,22744
+1650304,CDF,28/11/2026,17:00,Vermelles,ES Thaon,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,28631,3123
+1650260,CDF,28/11/2026,17:30,Avenir Foot Lozere,Montpellier,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3016,82
+1650302,CDF,28/11/2026,17:30,Castanet,Pau,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,Penaltılar 4-3,0,,,,api1,15115,1297
+1650264,CDF,28/11/2026,18:00,Bressuire,La Baule-Le Pouliguen,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3155,9283
+1650272,CDF,28/11/2026,18:00,Furiani-Agliani,AS Nancy Lorraine,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3181,102
+1650274,CDF,28/11/2026,18:00,Lannion,Stade Laval,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3067,433
+1650281,CDF,28/11/2026,18:00,Massay,Orléans,0,4,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,28638,103
+1650283,CDF,28/11/2026,18:00,Montlucon Football,Clermont Foot,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3083,99
+1650288,CDF,28/11/2026,18:00,Puissalicon Magalas,Riviera,1,4,0,3,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,28641,28647
+1650296,CDF,28/11/2026,18:00,Saint-Étienne,Villefranche,5,0,2,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,1063,1302
+1650300,CDF,28/11/2026,18:00,Rennes TA,Rouen,1,2,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3310,3221
+1650269,CDF,28/11/2026,18:30,AS Etoile Matoury,FC Fleury 91,2,6,2,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3048,3179
+1650305,CDF,28/11/2026,19:00,Vannes OC,Concarneau,1,4,0,3,,,,,,,0,0,0,1,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3129,1300
+1650299,CDF,29/11/2026,11:45,La Tamponnaise,Angoulême,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,20573,3011
+1650277,CDF,29/11/2026,12:30,Les Ulis,Linas-Montlhery,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3196,9288
+1650289,CDF,29/11/2026,12:30,Racing Chambery,Anglet Genets,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,28643,3010
+1650291,CDF,29/11/2026,12:30,Rochefort FC,Stade Bordelais,1,4,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,5914,3228
+1650293,CDF,29/11/2026,12:30,St Paul en Jarez,Chassieu Declines FC,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,28646,3036
+1650298,CDF,29/11/2026,12:30,Talange,Oberlauterbach,0,4,0,3,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,28645,3279
+1650273,CDF,29/11/2026,13:00,Saint-Die Kellermann,Sochaux,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,28628,115
+1650262,CDF,29/11/2026,14:00,Biesheim,Racing Besancon,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3025,9974
+1650278,CDF,29/11/2026,14:00,FC Limonest,Hauts Lyonnais,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3071,3187
+1650280,CDF,29/11/2026,14:00,Marseille Endoume,Fréjus St-Raphaël,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3199,3051
+1650285,CDF,29/11/2026,15:00,Nantes,Nueillaubiers,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,83,9297
+1653649,CDF,19/12/2026,13:00,Bayonne,Angers,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,10166,77
+1653650,CDF,19/12/2026,13:00,Bressuire,Anglet Genets,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3155,3010
+1653651,CDF,19/12/2026,13:00,FC Chambly,Epinal,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,1291,1309
+1653652,CDF,19/12/2026,13:00,Chateaubriant,Brest,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,9272,106
+1653653,CDF,19/12/2026,13:00,Clermont Foot,Red Star,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,99,104
+1653654,CDF,19/12/2026,13:00,Union Cosnoise,AJ Auxerre,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,16417,108
+1653655,CDF,19/12/2026,13:00,FC Fleury 91,Concarneau,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3179,1300
+1653656,CDF,19/12/2026,13:00,Lannion,Le Mans,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3067,1298
+1653657,CDF,19/12/2026,13:00,Les Ulis,St-Ouen L'Aumone,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3196,13630
+1653658,CDF,19/12/2026,13:00,FC Limonest,Annecy,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3071,3012
+1653659,CDF,19/12/2026,13:00,Lyon,AS Nancy Lorraine,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,80,102
+1653660,CDF,19/12/2026,13:00,Marseille Endoume,Bourg-Peronnas,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3199,430
+1653661,CDF,19/12/2026,13:00,Saint-Pierre Milizac,Paris Saint-Germain,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,9309,85
+1653662,CDF,19/12/2026,13:00,Nice,Toulouse,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,84,96
+1653663,CDF,19/12/2026,13:00,Nimes,AS Cannes,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,92,9932
+1653664,CDF,19/12/2026,13:00,Oberlauterbach,Strasbourg,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3279,95
+1653665,CDF,19/12/2026,13:00,Paris FC,Sochaux,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,114,115
+1653666,CDF,19/12/2026,13:00,Pontarlier,Saint-Étienne,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3214,1063
+1653667,CDF,19/12/2026,13:00,Racing Club de France,Le Havre AC,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3218,111
+1653668,CDF,19/12/2026,13:00,Stade de Reims,Rouen,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,93,3221
+1653669,CDF,19/12/2026,13:00,Pontarlier,Lens,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3101,116
+1653670,CDF,19/12/2026,13:00,Riviera,AS Monaco,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,28647,91
+1653671,CDF,19/12/2026,13:00,Sablé FC,Stade Rennais,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,9304,94
+1653672,CDF,19/12/2026,13:00,Saint-Omer,Racing Besancon,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3109,9974
+1653673,CDF,19/12/2026,13:00,St Paul en Jarez,Troyes,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,28646,110
+1653674,CDF,19/12/2026,13:00,St-Pryvé St-Hilaire,Orléans,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3117,103
+1653675,CDF,19/12/2026,13:00,Stade Bordelais,Lorient,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3228,97
+1653676,CDF,19/12/2026,13:00,La Tamponnaise,Montpellier,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,20573,82
+1653677,CDF,19/12/2026,13:00,ES Thaon,US Quevilly,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3123,431
+1653678,CDF,19/12/2026,13:00,Castanet,Marseille,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,15115,81
+1653679,CDF,19/12/2026,13:00,Valenciennes,Lille,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,105,79
+1653680,CDF,19/12/2026,13:00,Versailles 78,Nantes,,,,,,,,,,,,,,,pre,,,,,,,round-of-64,,,,,,0,,,,api1,3131,83

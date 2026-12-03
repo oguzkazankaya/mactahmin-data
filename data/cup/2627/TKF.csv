@@ -1,115 +1,115 @@
 Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
-tff321615,TKF,15/09/2026,15:00,1923 Afyonkarahisar,Ürgüpspor,2,1,,,,,,,,,,,,,post,,,,,,,first-round,,,,H,,0,,,,1,,
-tff321613,TKF,15/09/2026,18:00,Altay,Söke 1970,2,4,,,,,,,,,,,,,post,,,,,,,first-round,,,,A,,0,,,,1,,
-tff321624,TKF,16/09/2026,12:00,Adanaspor,Yeni Malatyaspor,,,,,,,,,,,,,,,postponed,,,,,,,first-round,,,,,,0,,,,1,,
-tff321629,TKF,16/09/2026,12:00,Bayburtspor,Borçka Spor,3,0,,,,,,,,,,,,,post,,,,,,,first-round,,,,H,,0,,,,1,,
-tff321627,TKF,16/09/2026,12:00,Cizre Belediyespor,Hakkari Zap,,,,,,,,,,,,,,,postponed,,,,,,,first-round,,,,,,0,,,,1,,
-tff321626,TKF,16/09/2026,12:00,Dersim Spor,Siirt,0,3,,,,,,,,,,,,,post,,,,,,,first-round,,,,A,,0,,,,1,,
-tff321628,TKF,16/09/2026,12:00,Göle Spor,Kars 36 Spor,0,5,,,,,,,,,,,,,post,,,,,,,first-round,,,,A,,0,,,,1,,
-tff321618,TKF,16/09/2026,12:00,Karaman,Kepez Spor,2,3,,,,,,,,,,,,,post,,,,,,,first-round,,,,A,,0,,,,1,,
-tff321625,TKF,16/09/2026,12:00,Kilis Birlikgücü,Kahta 02 Spor,0,2,,,,,,,,,,,,,post,,,,,,,first-round,,,,A,,0,,,,1,,
-tff321620,TKF,16/09/2026,12:00,Osmaneli,Eskişehir Anadolu,0,1,,,,,,,,,,,,,post,,,,,,,first-round,,,,A,,0,,,,1,,
-tff321622,TKF,16/09/2026,12:00,Sinopspor,Arıt Kayadibi,0,3,,,,,,,,,,,,,post,,,,,,,first-round,,,,A,,0,,,,1,,
-tff321623,TKF,16/09/2026,12:00,Tokat Belediye,Keşap,3,0,,,,,,,,,,,,,post,,,,,,,first-round,,,,H,,0,,,,1,,
-tff321612,TKF,16/09/2026,13:00,Galata,Yalova FK 77,2,1,,,,,,,,,,,,,post,,,,,,,first-round,,,,H,,0,1,1,1,1,,
-tff321616,TKF,16/09/2026,13:00,Uzunköprüspor,Kartalimen Spor,1,5,,,,,,,,,,,,,post,,,,,,,first-round,,,,A,,0,,,,1,,
-tff321614,TKF,16/09/2026,13:00,İnkılap,Tuzlaspor,1,3,,,,,,,,,,,,,post,,,,,,,first-round,,,,A,,0,,,,1,,
-tff321617,TKF,16/09/2026,15:00,Bucaspor 1928,Gaziemir,0,4,,,,,,,,,,,,,post,,,,,,,first-round,,,,A,,0,,,,1,,
-tff321621,TKF,16/09/2026,17:00,Kırıkkale FK,Kırşehirspor,0,3,,,,,,,,,,,,,post,,,,,,,first-round,,,,A,,0,,,,1,,
-tff321619,TKF,16/09/2026,18:00,Yeni Mersin İdmanyurdu,Bucak Oğuzhanspor,5,1,,,,,,,,,,,,,post,,,,,,,first-round,,,,H,,0,,,,1,,
-tff321630,TKF,17/09/2026,12:30,Amasyaspor FK,Çankırıgücü,10,0,,,,,,,,,,,,,post,,,,,,,first-round,,,,H,,0,,,,1,,
-tff321631,TKF,17/09/2026,17:00,Orduspor 1967,Torul Belediye,10,0,,,,,,,,,,,,,post,,,,,,,first-round,,,,H,,0,,,,1,,
-tff372465,TKF,06/10/2026,12:00,Bitlis 1916,1964 Silifke,6,0,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372437,TKF,06/10/2026,12:00,Kırklarelispor,Bayburtspor,1,0,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,1,0,0,1,,
-tff372439,TKF,06/10/2026,15:00,Sakaryaspor,Arıt Kayadibi,2,0,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372447,TKF,06/10/2026,17:00,Karşıyaka,1923 Afyonkarahisar,3,1,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372460,TKF,07/10/2026,12:00,Adanaspor,Adana Adaletgücü,0,2,,,,,,,,,,,,,post,,,,,,,second-round,,,,A,,0,,,,1,,
-tff372463,TKF,07/10/2026,12:00,Hakkari Zap,Ad. Demirspor,6,1,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372456,TKF,07/10/2026,12:00,Hatayspor,Karaköprü Belediyespor,1,2,,,,,,,,,,,,,post,,,,,,,second-round,,,,A,,0,,,,1,,
-tff372444,TKF,07/10/2026,12:00,Kars 36 Spor,Fatsa Belediyespor,1,0,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372459,TKF,07/10/2026,12:00,Mazıdağı Fosfatspor,Kırşehirspor,1,0,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372458,TKF,07/10/2026,12:00,Niğde Belediyespor,Ağrı 1970,0,2,,,,,,,,,,,,,post,,,,,,,second-round,,,,A,,0,,,,1,,
-tff372462,TKF,07/10/2026,12:00,Osmaniyespor,Yeni Mersin İdmanyurdu,0,3,,,,,,,,,,,,,post,,,,,,,second-round,,,,A,,0,,,,1,,
-tff372434,TKF,07/10/2026,12:00,Pazarspor,Erbaaspor,3,1,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372455,TKF,07/10/2026,12:00,Somaspor,Alanya 1221,4,2,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372438,TKF,07/10/2026,12:00,Tokat Belediye,Etimesgut,1,5,,,,,,,,,,,,,post,,,,,,,second-round,,,,A,,0,,,,1,,
-tff372442,TKF,07/10/2026,12:00,Zonguldak Spor,Düzcespor,0,1,,,,,,,,,,,,,post,,,,,,,second-round,,,,A,,0,,,,1,,
-tff372453,TKF,07/10/2026,12:30,Bigaspor,Balıkesirspor,0,3,,,,,,,,,,,,,post,,,,,,,second-round,,,,A,,0,,,,1,,
-tff372440,TKF,07/10/2026,12:30,Bursa Yıldırım,Amasyaspor FK,2,0,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372454,TKF,07/10/2026,12:30,Eskişehir Anadolu,Kepez Spor,4,2,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372450,TKF,07/10/2026,12:30,Gemlik Sümerbey,Uşak Spor,2,0,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372443,TKF,07/10/2026,12:30,Gölcükspor,Yozgat Bozokspor,2,0,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372446,TKF,07/10/2026,12:30,Karacabey Belediyespor,Galata,1,1,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,Penaltılar 7-5,0,1,1,1,1,,
-tff372436,TKF,07/10/2026,12:30,Küçükçekmece Sinopspor,Büyükçekmece Gücü,5,1,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372435,TKF,07/10/2026,12:30,Silivrispor,Kartalimen Spor,3,2,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372452,TKF,07/10/2026,12:30,Söke 1970,Ayvalıkgücü Belediyespor,1,2,,,,,,,,,,,,,post,,,,,,,second-round,,,,A,,0,1,1,1,1,,
-tff372448,TKF,07/10/2026,13:00,Gaziemir,Fethiyespor,0,2,,,,,,,,,,,,,post,,,,,,,second-round,,,,A,,0,,,,1,,
-tff372445,TKF,07/10/2026,13:00,Karabük İdmanyurdu Spor,Tuzlaspor,1,0,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372464,TKF,07/10/2026,15:00,Malatya Yeşilyurt,Siirt,3,1,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372449,TKF,07/10/2026,18:00,Eskişehirspor,1922 Akşehir,4,1,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372457,TKF,08/10/2026,12:00,Erciyes 38,Kahta 02 Spor,2,0,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff372451,TKF,08/10/2026,15:00,Denizli İdmanyurdu 1959,Serik Belediyespor,0,1,,,,,,,,,,,,,post,,,,,,,second-round,,,,A,,0,,,,1,,
-tff372441,TKF,08/10/2026,18:00,Orduspor 1967,Karadeniz Ereğli 1980,4,1,,,,,,,,,,,,,post,,,,,,,second-round,,,,H,,0,,,,1,,
-tff373117,TKF,27/10/2026,10:00,Ağrı 1970,Istanbulspor,1,2,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373118,TKF,27/10/2026,10:30,Etimesgut,Gaziantep,0,4,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373129,TKF,27/10/2026,10:30,Pazarspor,Aliağa,0,1,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373119,TKF,27/10/2026,10:30,İnegöl Kafkas,Kahramanmaraş İstiklal,1,4,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373149,TKF,27/10/2026,12:00,Adana Adaletgücü,Ankaragucu,1,2,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373121,TKF,27/10/2026,12:00,Elazığspor,Erciyes 38,0,2,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373122,TKF,27/10/2026,12:00,Orduspor 1967,Vanspor,2,0,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,,,,1,,
-tff373123,TKF,27/10/2026,12:00,Sarıyer,Ayvalıkgücü Belediyespor,1,0,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,,,,1,,
-tff373124,TKF,27/10/2026,12:30,Boluspor,Karşıyaka,1,3,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,1,1,1,1,,
-tff373125,TKF,27/10/2026,15:00,Kocaelispor,Mazıdağı Fosfatspor,3,0,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,,,,1,,
-tff373120,TKF,27/10/2026,16:00,Yeni Mersin İdmanyurdu,Muş Spor,1,2,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373126,TKF,27/10/2026,17:30,Alanyaspor,12 Bingöl Spor,4,1,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,,,,1,,
-tff373127,TKF,28/10/2026,10:00,Kars 36 Spor,Antalyaspor,0,2,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373128,TKF,28/10/2026,10:30,Ankara Demirspor,Gemlik Sümerbey,0,1,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373130,TKF,28/10/2026,10:30,Ankaraspor,Kırklarelispor,3,2,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,1,2,2,1,,
-tff373132,TKF,28/10/2026,10:30,Düzcespor,Isparta 32,0,2,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373137,TKF,28/10/2026,10:30,Eskişehir Anadolu,68 Aksaray Belediyespor,3,1,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,,,,1,,
-tff373133,TKF,28/10/2026,10:30,Güzide Gebze,Malatya Yeşilyurt,0,4,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373131,TKF,28/10/2026,10:30,Kastamonuspor,Erzincanspor,1,4,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373141,TKF,28/10/2026,10:30,Menemen,Karacabey Belediyespor,0,1,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373135,TKF,28/10/2026,10:30,Serik Belediyespor,Hakkari Zap,1,1,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,Penaltılar 6-5,0,1,1,1,1,,
-tff373134,TKF,28/10/2026,10:30,Silivrispor,Beyoğlu Yeni Çarşı,3,2,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,,,,1,,
-tff373136,TKF,28/10/2026,10:30,İnegölspor,Sebat,1,4,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373138,TKF,28/10/2026,12:00,Adana 01 FK,Kütahyaspor,2,1,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,1,1,1,1,,
-tff373139,TKF,28/10/2026,12:00,Balıkesirspor,Arnavutköy Belediyespor,1,0,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,,,,1,,
-tff373140,TKF,28/10/2026,12:00,Karabük İdmanyurdu Spor,İskenderunspor,,,,,,,,,,,,,,,postponed,,,,,,,third-round,,,,,,0,,,,1,,
-tff373144,TKF,28/10/2026,12:00,Karagumruk,Somaspor,0,0,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,Penaltılar 3-1,0,1,0,0,1,,
-tff373142,TKF,28/10/2026,12:00,Ümraniyespor,Küçükçekmece Sinopspor,2,1,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,1,1,1,1,,
-tff373143,TKF,28/10/2026,12:00,Şanlıurfaspor,Gölcükspor,3,1,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,,,,1,,
-tff373146,TKF,28/10/2026,15:00,Sakaryaspor,Bursa Yıldırım,2,3,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373147,TKF,28/10/2026,17:30,52 Orduspor FK,1461 Trabzon FK,0,2,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff373148,TKF,29/10/2026,10:30,Bitlis 1916,Kayserispor,4,1,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,,,,1,,
-tff373150,TKF,29/10/2026,12:30,Genclerbirligi,Karaköprü Belediyespor,5,0,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,,,,1,,
-tff373151,TKF,29/10/2026,15:00,Kasimpasa,Çorlu Spor 1947,3,1,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,,,,1,,
-tff373152,TKF,29/10/2026,17:30,Eskişehirspor,Iğdır FK,1,0,,,,,,,,,,,,,post,,,,,,,third-round,,,,H,,0,,,,1,,
-tff375021,TKF,04/11/2026,10:00,Fethiyespor,Eyupspor,1,2,,,,,,,,,,,,,post,,,,,,,third-round,,,,A,,0,,,,1,,
-tff375033,TKF,01/12/2026,10:00,Gemlik Sümerbey,Rizespor,1,2,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,,,,1,,
-tff375051,TKF,01/12/2026,10:30,Bandırmaspor,Ankaraspor,2,0,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,H,,0,,,,1,,
-tff375044,TKF,01/12/2026,10:30,Manisa FK,Sebat,1,2,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,,,,1,,
-tff375037,TKF,01/12/2026,10:30,Şanlıurfaspor,Ümraniyespor,0,7,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,,,,1,,
-tff375049,TKF,01/12/2026,12:00,Balıkesirspor,Istanbulspor,3,1,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,H,,0,,,,1,,
-tff375055,TKF,01/12/2026,12:30,Gaziantep,Aliağa,6,0,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,H,,0,,,,1,,
-tff375042,TKF,01/12/2026,15:00,Isparta 32,Alanyaspor,0,2,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,,,,1,,
-tff375059,TKF,01/12/2026,17:30,Karabük İdmanyurdu Spor,Konyaspor,0,2,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,,,,1,,
-tff375040,TKF,02/12/2026,10:00,Kahramanmaraş İstiklal,Erzurumspor,1,3,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,1,1,1,1,,
-tff375045,TKF,02/12/2026,10:30,1461 Trabzon FK,Sarıyer,2,0,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,H,,0,,,,1,,
-tff375048,TKF,02/12/2026,10:30,Adana 01 FK,Esenler Erokspor,3,1,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,H,,0,,,,1,,
-tff375053,TKF,02/12/2026,10:30,Batman Petrolspor,Malatya Yeşilyurt,1,2,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,1,1,1,1,,
-tff375054,TKF,02/12/2026,10:30,Erzincanspor,Pendikspor,3,1,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,H,,0,,,,1,,
-tff375035,TKF,02/12/2026,10:30,Keçiörengücü,Mardin 1969,4,1,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,H,,0,,,,1,,
-tff375046,TKF,02/12/2026,10:30,Silivrispor,Bursaspor,2,7,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,,,,1,,
-tff375050,TKF,02/12/2026,10:30,Sivasspor,Muğlaspor,1,0,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,H,,0,,,,1,,
-tff375038,TKF,02/12/2026,11:00,Eskişehir Anadolu,Samsunspor,0,3,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,,,,1,,
-tff375036,TKF,02/12/2026,12:00,Antalyaspor,Bursa Yıldırım,3,2,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,H,,0,,,,1,,
-tff375041,TKF,02/12/2026,12:00,Bodrumspor,Eskişehirspor,1,2,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,,,,1,,
-tff375032,TKF,02/12/2026,12:00,Orduspor 1967,Karagumruk,2,5,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,,,,1,,
-tff375034,TKF,02/12/2026,12:30,Karacabey Belediyespor,Corum,0,3,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,,,,1,,
-tff375047,TKF,02/12/2026,15:00,Kocaelispor,Serik Belediyespor,5,0,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,H,,0,,,,1,,
-tff375057,TKF,02/12/2026,17:30,Amedspor,Karşıyaka,3,0,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,H,,0,,,,1,,
-tff375058,TKF,03/12/2026,10:00,Bitlis 1916,Kasimpasa,0,3,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,,,,1,,
-tff375056,TKF,03/12/2026,12:30,Eyupspor,Muş Spor,1,2,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,,,,1,,
-tff375043,TKF,03/12/2026,15:00,Ankaragucu,Genclerbirligi,1,3,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,A,,0,,,,1,,
-tff375052,TKF,03/12/2026,17:30,Goztep,Erciyes 38,3,2,,,,,,,,,,,,,post,,,,,,,fourth-round,,,,H,,0,,,,1,,
+1637559,TKF,15/09/2026,15:00,1923 Afyonkarahisar,Ürgüpspor,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,13442,28380
+1637560,TKF,15/09/2026,18:00,Altay,Söke 1970,2,4,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,3566,19303
+1637558,TKF,16/09/2026,12:00,Adanaspor,Yeni Malatyaspor,,,,,,,,,,,,,,,postponed,,,,,,,first-round,,,,,,0,,,,api1,3564,999
+1637562,TKF,16/09/2026,12:00,Bayburtspor,Borçka Spor,3,0,1,0,,,,,,,0,0,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,28378,28381
+1637564,TKF,16/09/2026,12:00,Cizre Belediyesi,Hakkari Zap,,,,,,,,,,,,,,,postponed,,,,,,,first-round,,,,,,0,,,,api1,28386,13446
+1637565,TKF,16/09/2026,12:00,Dersim Spor,Siirt,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,6518,28389
+1637567,TKF,16/09/2026,12:00,Göle Spor,Kars 36 Spor,0,5,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,28390,6527
+1637569,TKF,16/09/2026,12:00,Karaman,Kepez Spor,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,6526,6529
+1637570,TKF,16/09/2026,12:00,Kilis Birlikgücü,Kahta 02 Spor,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,28385,6525
+1637573,TKF,16/09/2026,12:00,Osmaneli,Eskişehir Anadolu,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,28383,21997
+1637574,TKF,16/09/2026,12:00,Sinopspor,Arıt Kayadibi,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,13374,28377
+1637575,TKF,16/09/2026,12:00,Tokat Belediye,Keşap,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,21035,28387
+1637566,TKF,16/09/2026,13:00,Galata,Yalova FK 77,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,api1,26465,24957
+1637568,TKF,16/09/2026,13:00,İnkılap,Tuzlaspor,1,3,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,26467,3609
+1637576,TKF,16/09/2026,13:00,Uzunköprüspor,Kartalimen Spor,1,5,1,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,28379,19301
+1637563,TKF,16/09/2026,15:00,Bucaspor 1928,Gaziemir,0,4,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,7396,28388
+1637571,TKF,16/09/2026,17:00,Kırıkkale FK,Kırşehirspor,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,6531,6341
+1637577,TKF,16/09/2026,18:00,Yeni Mersin İdmanyurdu,Bucak Oğuzhanspor,5,1,2,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,6546,6516
+1637561,TKF,17/09/2026,12:30,Amasyaspor FK,Cankirigucu,10,0,7,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,19299,28382
+1637572,TKF,17/09/2026,17:00,Orduspor 1967,Torul Belediye,10,0,6,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,17261,28384
+1640677,TKF,06/10/2026,12:00,Bitlis 1916,1964 Silifke,6,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,6513,21998
+1640692,TKF,06/10/2026,12:00,Kırklarelispor,Bayburtspor,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,0,0,api1,3596,28378
+1640700,TKF,06/10/2026,15:00,Sakaryaspor,Arıt Kayadibi,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,3602,28377
+1640691,TKF,06/10/2026,17:00,Karşıyaka,1923 Afyonkarahisar,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,7409,13442
+1640675,TKF,07/10/2026,12:00,Adanaspor,Adana Adaletgücü,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,3564,27999
+1640686,TKF,07/10/2026,12:00,Hakkari Zap,Ad. Demirspor,6,1,3,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,13446,3563
+1640687,TKF,07/10/2026,12:00,Hatayspor,Karaköprü Belediyespor,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,3575,7408
+1640690,TKF,07/10/2026,12:00,Kars 36 Spor,Fatsa Belediyespor,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,6527,7404
+1640695,TKF,07/10/2026,12:00,Mazıdağı Fosfatspor,Kırşehirspor,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,20295,6341
+1640696,TKF,07/10/2026,12:00,Niğde Belediyespor,Ağrı 1970,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,22445,6509
+1640698,TKF,07/10/2026,12:00,Osmaniyespor,Yeni Mersin İdmanyurdu,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,7418,6546
+1640699,TKF,07/10/2026,12:00,Pazarspor,Erbaaspor,3,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,7420,7401
+1640703,TKF,07/10/2026,12:00,Somaspor,Alanya 1221,4,2,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,6538,15361
+1640704,TKF,07/10/2026,12:00,Tokat Belediye,Etimesgut,1,5,1,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,21035,3587
+1640705,TKF,07/10/2026,12:00,Zonguldak Spor,Düzcespor,0,1,0,0,,,,,,,0,0,1,0,post,,,,,,,second-round,,,,A,,0,,,,api1,3611,7399
+1640676,TKF,07/10/2026,12:30,Bigaspor,Balıkesirspor,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,6512,3568
+1640678,TKF,07/10/2026,12:30,Bursa Yıldırım,Amasyaspor FK,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,6517,19299
+1640681,TKF,07/10/2026,12:30,Eskişehir Anadolu,Kepez Spor,4,2,2,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,21997,6529
+1640684,TKF,07/10/2026,12:30,Gemlik Sümerbey,Uşak Spor,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,24602,3610
+1640685,TKF,07/10/2026,12:30,Gölcükspor,Yozgat Bozokspor,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,7405,22448
+1640689,TKF,07/10/2026,12:30,Karacabey Belediyespor,Galata,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 5-3,0,1,1,1,api1,7407,26465
+1640693,TKF,07/10/2026,12:30,Küçükçekmece Sinopspor,Büyükçekmece Gücü,5,1,1,1,,,,,,,0,0,0,1,post,,,,,,,second-round,,,,H,,0,,,,api1,21994,24603
+1640701,TKF,07/10/2026,12:30,Silivrispor,Kartalimen Spor,3,2,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,7422,19301
+1640702,TKF,07/10/2026,12:30,Söke 1970,Ayvalıkgücü Belediyespor,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,api1,19303,13407
+1640683,TKF,07/10/2026,13:00,Gaziemir,Fethiyespor,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,28388,3590
+1640688,TKF,07/10/2026,13:00,Karabük İdmanyurdu Spor,Tuzlaspor,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,20294,3609
+1640694,TKF,07/10/2026,15:00,Malatya Yeşilyurt,Siirt,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,6541,28389
+1640682,TKF,07/10/2026,18:00,Eskişehirspor,1922 Akşehir,4,1,2,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,3572,6508
+1640680,TKF,08/10/2026,12:00,Erciyes 38,Kahta 02 Spor,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,21995,6525
+1640679,TKF,08/10/2026,15:00,Denizli İdmanyurdu 1959,Serik Belediyespor,0,1,0,1,,,,,,,0,0,0,1,post,,,,,,,second-round,,,,A,,0,,,,api1,26470,7421
+1640697,TKF,08/10/2026,18:00,Orduspor 1967,Karadeniz Ereğli 1980,4,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,17261,13369
+1645417,TKF,27/10/2026,10:00,Ağrı 1970,Istanbulspor,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,6509,3578
+1645428,TKF,27/10/2026,10:30,Etimesgut,Gaziantep,0,4,0,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,3587,3573
+1645432,TKF,27/10/2026,10:30,İnegöl Kafkas,Kahramanmaraş İstiklal,1,4,0,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,21996,24601
+1645442,TKF,27/10/2026,10:30,Pazarspor,Aliağa,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,7420,21993
+1645416,TKF,27/10/2026,12:00,Adana Adaletgücü,Ankaragucu,1,2,1,0,,,,,,,0,0,0,1,post,,,,,,,third-round,,,,A,,0,,,,api1,27999,1010
+1645425,TKF,27/10/2026,12:00,Elazığspor,Erciyes 38,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,3571,21995
+1645441,TKF,27/10/2026,12:00,Orduspor 1967,Vanspor,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,17261,6342
+1645445,TKF,27/10/2026,12:00,Sarıyer,Ayvalıkgücü Belediyespor,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3605,13407
+1645423,TKF,27/10/2026,12:30,Boluspor,Karşıyaka,1,3,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,1,1,1,api1,3569,7409
+1645439,TKF,27/10/2026,15:00,Kocaelispor,Mazıdağı Fosfatspor,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,7411,20295
+1645449,TKF,27/10/2026,16:00,Yeni Mersin İdmanyurdu,Muş Spor,1,2,0,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,6546,6536
+1645418,TKF,27/10/2026,17:30,Alanyaspor,12 Bingöl Spor,4,1,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,996,6504
+1645436,TKF,28/10/2026,10:00,Kars 36 Spor,Antalyaspor,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,6527,1005
+1645419,TKF,28/10/2026,10:30,Ankara Demirspor,Gemlik Sümerbey,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,3581,24602
+1645420,TKF,28/10/2026,10:30,Ankaraspor,Kırklarelispor,3,2,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,1,2,2,api1,780,3596
+1645424,TKF,28/10/2026,10:30,Düzcespor,Isparta 32,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,7399,6523
+1645426,TKF,28/10/2026,10:30,Eskişehir Anadolu,68 Aksaray Belediyespor,3,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,21997,6507
+1645431,TKF,28/10/2026,10:30,Güzide Gebze,Malatya Yeşilyurt,0,4,0,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,6511,6541
+1645433,TKF,28/10/2026,10:30,İnegölspor,Sebat,1,4,1,3,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,3612,22010
+1645438,TKF,28/10/2026,10:30,Kastamonuspor,Erzincanspor,1,4,1,3,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,3594,7392
+1645440,TKF,28/10/2026,10:30,Menemen,Karacabey Belediyespor,0,1,0,0,,,,,,,0,0,2,0,post,,,,,,,third-round,,,,A,,0,,,,api1,3599,7407
+1645446,TKF,28/10/2026,10:30,Serik Belediyespor,Hakkari Zap,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,Penaltılar 5-4,0,1,1,1,api1,7421,13446
+1645447,TKF,28/10/2026,10:30,Silivrispor,Beyoğlu Yeni Çarşı,3,2,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,7422,7406
+1645415,TKF,28/10/2026,12:00,Adana 01 FK,Kütahyaspor,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,1,1,1,api1,22009,11092
+1645421,TKF,28/10/2026,12:00,Balıkesirspor,Arnavutköy Belediyespor,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3568,15101
+1645434,TKF,28/10/2026,12:00,Karabük İdmanyurdu Spor,İskenderunspor,,,,,,,,,,,,,,,postponed,,,,,,,third-round,,,,,,0,,,,api1,20294,7403
+1645435,TKF,28/10/2026,12:00,Karagumruk,Somaspor,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,Penaltılar 3-1,0,1,0,0,api1,3589,6538
+1645444,TKF,28/10/2026,12:00,Şanlıurfaspor,Gölcükspor,3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3613,7405
+1645448,TKF,28/10/2026,12:00,Ümraniyespor,Küçükçekmece Sinopspor,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,1,1,1,api1,3577,21994
+1645443,TKF,28/10/2026,15:00,Sakaryaspor,Bursa Yıldırım,2,3,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,3602,6517
+1645414,TKF,28/10/2026,17:30,52 Orduspor FK,1461 Trabzon FK,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,7426,6340
+1645422,TKF,29/10/2026,10:30,Bitlis 1916,Kayserispor,4,1,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,6513,1001
+1645430,TKF,29/10/2026,12:30,Genclerbirligi,Karaköprü Belediyespor,5,0,3,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,997,7408
+1645437,TKF,29/10/2026,15:00,Kasimpasa,Çorlu Spor 1947,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1004,22451
+1645427,TKF,29/10/2026,17:30,Eskişehirspor,Iğdır FK,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3572,17259
+1645429,TKF,04/11/2026,10:00,Fethiyespor,Eyupspor,2,4,1,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,3590,3588
+1649096,TKF,01/12/2026,10:00,Gemlik Sümerbey,Rizespor,1,2,0,2,,,,,,,2,2,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,24602,1007
+1649089,TKF,01/12/2026,10:30,Bandırmaspor,Ankaraspor,2,0,0,0,,,,,,,1,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,3584,780
+1649104,TKF,01/12/2026,10:30,Manisa FK,Sebat,1,2,1,0,,,,,,,5,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,3597,22010
+1649106,TKF,01/12/2026,10:30,Şanlıurfaspor,Ümraniyespor,0,7,0,3,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,3613,3577
+1649088,TKF,01/12/2026,12:00,Balıkesirspor,Istanbulspor,3,1,2,1,,,,,,,3,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,3568,3578
+1649095,TKF,01/12/2026,12:30,Gaziantep,Aliağa,6,0,3,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,3573,21993
+1649098,TKF,01/12/2026,15:00,Isparta 32,Alanyaspor,0,2,0,0,,,,,,,2,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,6523,996
+1649099,TKF,01/12/2026,17:30,Karabük İdmanyurdu Spor,Konyaspor,0,2,0,0,,,,,,,0,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,20294,607
+1649102,TKF,02/12/2026,10:00,Kahramanmaraş İstiklal,Erzurumspor,1,3,1,1,,,,,,,7,2,0,0,post,,,,,,,fourth-round,,,,A,,0,1,1,1,api1,24601,1009
+1649083,TKF,02/12/2026,10:30,Erzincanspor,Pendikspor,3,1,2,0,,,,,,,2,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,7392,3601
+1649084,TKF,02/12/2026,10:30,Adana 01 FK,Esenler Erokspor,3,1,1,0,,,,,,,1,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,22009,7402
+1649090,TKF,02/12/2026,10:30,Batman Petrolspor,Malatya Yeşilyurt,1,2,0,0,,,,,,,3,2,0,0,post,,,,,,,fourth-round,,,,A,,0,1,1,1,api1,7395,6541
+1649101,TKF,02/12/2026,10:30,Keçiörengücü,Mardin 1969,4,1,1,1,,,,,,,0,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,3595,6533
+1649107,TKF,02/12/2026,10:30,Silivrispor,Bursaspor,2,7,1,5,,,,,,,2,2,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,7422,1003
+1649108,TKF,02/12/2026,10:30,Sivasspor,Muğlaspor,1,0,1,0,,,,,,,1,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,1002,7414
+1649109,TKF,02/12/2026,10:30,1461 Trabzon FK,Sarıyer,2,0,1,0,,,,,,,7,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,6340,3605
+1649093,TKF,02/12/2026,11:00,Eskişehir Anadolu,Samsunspor,0,3,0,1,,,,,,,1,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,21997,3603
+1649087,TKF,02/12/2026,12:00,Antalyaspor,Bursa Yıldırım,3,2,1,2,,,,,,,2,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,1005,6517
+1649092,TKF,02/12/2026,12:00,Bodrumspor,Eskişehirspor,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,3583,3572
+1649105,TKF,02/12/2026,12:00,Orduspor 1967,Karagumruk,2,5,1,3,,,,,,,0,3,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,17261,3589
+1649100,TKF,02/12/2026,12:30,Karacabey Belediyespor,Corum,0,3,0,2,,,,,,,0,2,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,7407,6343
+1649103,TKF,02/12/2026,15:00,Kocaelispor,Serik Belediyespor,5,0,2,0,,,,,,,1,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,7411,7421
+1649085,TKF,02/12/2026,17:30,Amedspor,Karşıyaka,3,0,1,0,,,,,,,1,0,0,1,post,,,,,,,fourth-round,,,,H,,0,,,,api1,3579,7409
+1649091,TKF,03/12/2026,10:00,Bitlis 1916,Kasimpasa,0,3,0,3,,,,,,,1,2,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,6513,1004
+1649094,TKF,03/12/2026,12:30,Eyupspor,Muş Spor,1,2,0,2,,,,,,,0,4,0,1,post,,,,,,,fourth-round,,,,A,,0,,,,api1,3588,6536
+1649086,TKF,03/12/2026,15:00,Ankaragucu,Genclerbirligi,1,3,0,1,,,,,,,1,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1010,997
+1649097,TKF,03/12/2026,17:30,Goztep,Erciyes 38,3,2,2,0,,,,,,,1,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,994,21995

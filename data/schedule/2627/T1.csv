@@ -1,190 +1,307 @@
 Date,Time,HomeTeam,AwayTeam,Status,TimeValid
-04/12/2026,17:00,Galatasaray,Caykur Rizespor,pre,1
-05/12/2026,10:30,Konyaspor,Gaziantep FK,pre,1
-05/12/2026,13:00,Amed SFK,Alanyaspor,pre,1
-05/12/2026,16:00,Istanbul Basaksehir,Fenerbahce,pre,1
-06/12/2026,10:30,Erzurum BB,Kocaelispor,pre,1
+14/08/2026,19:30,Galatasaray,Corum,post,1
+15/08/2026,17:00,Kasimpasa,Trabzonspor,post,1
+15/08/2026,17:00,Konyaspor,Rizespor,post,1
+15/08/2026,19:30,Gaziantep,Alanyaspor,post,1
+15/08/2026,19:30,Genclerbirligi,Fenerbahce,post,1
+16/08/2026,17:00,Buyuksehyr,Kocaelispor,post,1
+16/08/2026,19:30,Amedspor,Erzurumspor,post,1
+16/08/2026,19:30,Besiktas,Eyupspor,post,1
+17/08/2026,19:30,Samsunspor,Goztep,post,1
+21/08/2026,19:30,Erzurumspor,Galatasaray,post,1
+22/08/2026,17:00,Corum,Kasimpasa,post,1
+22/08/2026,17:00,Rizespor,Samsunspor,post,1
+22/08/2026,19:30,Fenerbahce,Konyaspor,post,1
+23/08/2026,17:00,Eyupspor,Gaziantep,post,1
+23/08/2026,17:00,Trabzonspor,Buyuksehyr,post,1
+23/08/2026,19:30,Alanyaspor,Besiktas,post,1
+23/08/2026,19:30,Goztep,Genclerbirligi,post,1
+24/08/2026,19:30,Kocaelispor,Amedspor,post,1
+28/08/2026,19:30,Genclerbirligi,Erzurumspor,post,1
+29/08/2026,17:00,Konyaspor,Kocaelispor,post,1
+29/08/2026,19:30,Galatasaray,Goztep,post,1
+29/08/2026,19:30,Gaziantep,Rizespor,post,1
+30/08/2026,17:00,Eyupspor,Alanyaspor,post,1
+30/08/2026,19:30,Buyuksehyr,Kasimpasa,post,1
+30/08/2026,19:30,Samsunspor,Fenerbahce,post,1
+31/08/2026,19:30,Amedspor,Trabzonspor,post,1
+31/08/2026,19:30,Besiktas,Corum,post,1
+04/09/2026,18:00,Buyuksehyr,Galatasaray,post,1
+05/09/2026,15:00,Erzurumspor,Konyaspor,post,1
+05/09/2026,18:00,Fenerbahce,Besiktas,post,1
+06/09/2026,15:00,Corum,Eyupspor,post,1
+06/09/2026,15:00,Kasimpasa,Amedspor,post,1
+06/09/2026,18:00,Kocaelispor,Samsunspor,post,1
+06/09/2026,18:00,Trabzonspor,Genclerbirligi,post,1
+07/09/2026,18:00,Goztep,Gaziantep,post,1
+07/09/2026,18:00,Rizespor,Alanyaspor,post,1
+11/09/2026,18:00,Besiktas,Erzurumspor,post,1
+12/09/2026,15:00,Eyupspor,Rizespor,post,1
+12/09/2026,15:00,Samsunspor,Corum,post,1
+12/09/2026,18:00,Alanyaspor,Goztep,post,1
+12/09/2026,18:00,Konyaspor,Trabzonspor,post,1
+13/09/2026,15:00,Genclerbirligi,Kasimpasa,post,1
+13/09/2026,18:00,Amedspor,Buyuksehyr,post,1
+13/09/2026,18:00,Galatasaray,Kocaelispor,post,1
+14/09/2026,18:00,Gaziantep,Fenerbahce,post,1
+18/09/2026,18:00,Kasimpasa,Konyaspor,post,1
+19/09/2026,15:00,Corum,Alanyaspor,post,1
+19/09/2026,15:00,Kocaelispor,Gaziantep,post,1
+19/09/2026,18:00,Buyuksehyr,Genclerbirligi,post,1
+19/09/2026,18:00,Trabzonspor,Galatasaray,post,1
+20/09/2026,15:00,Erzurumspor,Samsunspor,post,1
+20/09/2026,15:00,Fenerbahce,Eyupspor,post,1
+20/09/2026,18:00,Amedspor,Besiktas,post,1
+20/09/2026,18:00,Goztep,Rizespor,post,1
+09/10/2026,18:00,Galatasaray,Kasimpasa,post,1
+10/10/2026,11:30,Genclerbirligi,Amedspor,post,1
+10/10/2026,14:00,Alanyaspor,Erzurumspor,post,1
+10/10/2026,14:00,Samsunspor,Trabzonspor,post,1
+10/10/2026,17:00,Rizespor,Fenerbahce,post,1
+11/10/2026,11:30,Konyaspor,Buyuksehyr,post,1
+11/10/2026,14:00,Gaziantep,Corum,post,1
+11/10/2026,17:00,Besiktas,Kocaelispor,post,1
+12/10/2026,18:00,Eyupspor,Goztep,post,1
+16/10/2026,18:00,Corum,Rizespor,post,1
+17/10/2026,11:30,Erzurumspor,Eyupspor,post,1
+17/10/2026,14:00,Amedspor,Konyaspor,post,1
+17/10/2026,14:00,Genclerbirligi,Galatasaray,post,1
+17/10/2026,17:00,Fenerbahce,Alanyaspor,post,1
+18/10/2026,11:30,Kasimpasa,Samsunspor,post,1
+18/10/2026,14:00,Kocaelispor,Goztep,post,1
+18/10/2026,17:00,Buyuksehyr,Gaziantep,post,1
+19/10/2026,18:00,Trabzonspor,Besiktas,post,1
+23/10/2026,18:00,Alanyaspor,Kocaelispor,post,1
+24/10/2026,11:30,Eyupspor,Kasimpasa,post,1
+24/10/2026,14:00,Gaziantep,Erzurumspor,post,1
+24/10/2026,17:00,Samsunspor,Amedspor,post,1
+25/10/2026,13:00,Konyaspor,Genclerbirligi,post,1
+25/10/2026,16:00,Goztep,Corum,post,1
+26/10/2026,16:00,Besiktas,Buyuksehyr,post,1
+26/10/2026,16:00,Rizespor,Trabzonspor,post,1
+26/10/2026,18:30,Galatasaray,Fenerbahce,post,1
+30/10/2026,17:00,Konyaspor,Galatasaray,post,1
+31/10/2026,10:30,Erzurumspor,Corum,post,1
+31/10/2026,13:00,Kocaelispor,Rizespor,post,1
+31/10/2026,16:00,Fenerbahce,Goztep,post,1
+01/11/2026,10:30,Amedspor,Eyupspor,post,1
+01/11/2026,13:00,Buyuksehyr,Samsunspor,post,1
+01/11/2026,13:00,Trabzonspor,Gaziantep,post,1
+01/11/2026,16:00,Kasimpasa,Besiktas,post,1
+02/11/2026,17:00,Genclerbirligi,Alanyaspor,post,1
+06/11/2026,17:00,Gaziantep,Kasimpasa,post,1
+07/11/2026,10:30,Eyupspor,Kocaelispor,post,1
+07/11/2026,13:00,Samsunspor,Konyaspor,post,1
+07/11/2026,16:00,Galatasaray,Amedspor,post,1
+07/11/2026,16:00,Goztep,Buyuksehyr,post,1
+08/11/2026,10:30,Rizespor,Erzurumspor,post,1
+08/11/2026,13:00,Corum,Fenerbahce,post,1
+08/11/2026,15:30,Alanyaspor,Trabzonspor,post,1
+08/11/2026,18:00,Besiktas,Genclerbirligi,post,1
+21/11/2026,10:30,Genclerbirligi,Gaziantep,post,1
+21/11/2026,13:00,Amedspor,Rizespor,post,1
+21/11/2026,13:00,Galatasaray,Samsunspor,post,1
+21/11/2026,16:00,Kocaelispor,Fenerbahce,post,1
+22/11/2026,10:30,Erzurumspor,Goztep,post,1
+22/11/2026,13:00,Kasimpasa,Alanyaspor,post,1
+22/11/2026,13:00,Konyaspor,Besiktas,post,1
+22/11/2026,16:00,Trabzonspor,Eyupspor,post,1
+23/11/2026,17:00,Buyuksehyr,Corum,post,1
+27/11/2026,17:00,Alanyaspor,Konyaspor,post,1
+27/11/2026,17:00,Rizespor,Kasimpasa,post,1
+28/11/2026,13:00,Samsunspor,Genclerbirligi,post,1
+28/11/2026,16:00,Gaziantep,Amedspor,post,1
+29/11/2026,10:30,Corum,Kocaelispor,post,1
+29/11/2026,13:00,Eyupspor,Buyuksehyr,post,1
+29/11/2026,16:00,Fenerbahce,Erzurumspor,post,1
+30/11/2026,16:00,Goztep,Trabzonspor,post,1
+30/11/2026,18:00,Besiktas,Galatasaray,post,1
+04/12/2026,17:00,Galatasaray,Rizespor,pre,1
+05/12/2026,10:30,Konyaspor,Gaziantep,pre,1
+05/12/2026,13:00,Amedspor,Alanyaspor,pre,1
+05/12/2026,16:00,Buyuksehyr,Fenerbahce,pre,1
+06/12/2026,10:30,Erzurumspor,Kocaelispor,pre,1
 06/12/2026,13:00,Besiktas,Samsunspor,pre,1
 06/12/2026,13:00,Genclerbirligi,Eyupspor,pre,1
-06/12/2026,16:00,Trabzonspor,Çorum FK,pre,1
-07/12/2026,17:00,Kasimpasa,Goztepe,pre,1
-11/12/2026,17:00,Çorum FK,Amed SFK,pre,1
-12/12/2026,10:30,Erzurum BB,Kasimpasa,pre,1
+06/12/2026,16:00,Trabzonspor,Corum,pre,1
+07/12/2026,17:00,Kasimpasa,Goztep,pre,1
+11/12/2026,17:00,Corum,Amedspor,pre,1
+12/12/2026,10:30,Erzurumspor,Kasimpasa,pre,1
 12/12/2026,13:00,Alanyaspor,Samsunspor,pre,1
 12/12/2026,16:00,Eyupspor,Galatasaray,pre,1
 13/12/2026,10:30,Kocaelispor,Genclerbirligi,pre,1
-13/12/2026,13:00,Caykur Rizespor,Istanbul Basaksehir,pre,1
-13/12/2026,13:00,Goztepe,Konyaspor,pre,1
+13/12/2026,13:00,Goztep,Konyaspor,pre,1
+13/12/2026,13:00,Rizespor,Buyuksehyr,pre,1
 13/12/2026,16:00,Fenerbahce,Trabzonspor,pre,1
-14/12/2026,17:00,Gaziantep FK,Besiktas,pre,1
-18/12/2026,17:00,Amed SFK,Goztepe,pre,1
+14/12/2026,17:00,Gaziantep,Besiktas,pre,1
+18/12/2026,17:00,Amedspor,Goztep,pre,1
 18/12/2026,17:00,Kasimpasa,Fenerbahce,pre,1
 19/12/2026,10:30,Konyaspor,Eyupspor,pre,1
-19/12/2026,13:00,Istanbul Basaksehir,Erzurum BB,pre,1
+19/12/2026,13:00,Buyuksehyr,Erzurumspor,pre,1
 19/12/2026,16:00,Galatasaray,Alanyaspor,pre,1
-20/12/2026,10:30,Genclerbirligi,Çorum FK,pre,1
-20/12/2026,13:00,Samsunspor,Gaziantep FK,pre,1
-20/12/2026,16:00,Besiktas,Caykur Rizespor,pre,1
+20/12/2026,10:30,Genclerbirligi,Corum,pre,1
+20/12/2026,13:00,Samsunspor,Gaziantep,pre,1
+20/12/2026,16:00,Besiktas,Rizespor,pre,1
 21/12/2026,17:00,Trabzonspor,Kocaelispor,pre,1
-17/01/2027,20:00,Alanyaspor,Istanbul Basaksehir,pre,0
-17/01/2027,20:00,Caykur Rizespor,Genclerbirligi,pre,0
-17/01/2027,20:00,Çorum FK,Konyaspor,pre,0
-17/01/2027,20:00,Erzurum BB,Trabzonspor,pre,0
-17/01/2027,20:00,Eyupspor,Samsunspor,pre,0
-17/01/2027,20:00,Fenerbahce,Amed SFK,pre,0
-17/01/2027,20:00,Gaziantep FK,Galatasaray,pre,0
-17/01/2027,20:00,Goztepe,Besiktas,pre,0
-17/01/2027,20:00,Kocaelispor,Kasimpasa,pre,0
-24/01/2027,20:00,Alanyaspor,Gaziantep FK,pre,0
-24/01/2027,20:00,Caykur Rizespor,Konyaspor,pre,0
-24/01/2027,20:00,Çorum FK,Galatasaray,pre,0
-24/01/2027,20:00,Erzurum BB,Amed SFK,pre,0
-24/01/2027,20:00,Eyupspor,Besiktas,pre,0
-24/01/2027,20:00,Fenerbahce,Genclerbirligi,pre,0
-24/01/2027,20:00,Goztepe,Samsunspor,pre,0
-24/01/2027,20:00,Kocaelispor,Istanbul Basaksehir,pre,0
-24/01/2027,20:00,Trabzonspor,Kasimpasa,pre,0
-31/01/2027,20:00,Amed SFK,Kocaelispor,pre,0
-31/01/2027,20:00,Besiktas,Alanyaspor,pre,0
-31/01/2027,20:00,Galatasaray,Erzurum BB,pre,0
-31/01/2027,20:00,Gaziantep FK,Eyupspor,pre,0
-31/01/2027,20:00,Genclerbirligi,Goztepe,pre,0
-31/01/2027,20:00,Istanbul Basaksehir,Trabzonspor,pre,0
-31/01/2027,20:00,Kasimpasa,Çorum FK,pre,0
-31/01/2027,20:00,Konyaspor,Fenerbahce,pre,0
-31/01/2027,20:00,Samsunspor,Caykur Rizespor,pre,0
-07/02/2027,20:00,Alanyaspor,Eyupspor,pre,0
-07/02/2027,20:00,Caykur Rizespor,Gaziantep FK,pre,0
-07/02/2027,20:00,Çorum FK,Besiktas,pre,0
-07/02/2027,20:00,Erzurum BB,Genclerbirligi,pre,0
-07/02/2027,20:00,Fenerbahce,Samsunspor,pre,0
-07/02/2027,20:00,Goztepe,Galatasaray,pre,0
-07/02/2027,20:00,Kasimpasa,Istanbul Basaksehir,pre,0
-07/02/2027,20:00,Kocaelispor,Konyaspor,pre,0
-07/02/2027,20:00,Trabzonspor,Amed SFK,pre,0
-14/02/2027,20:00,Alanyaspor,Caykur Rizespor,pre,0
-14/02/2027,20:00,Amed SFK,Kasimpasa,pre,0
-14/02/2027,20:00,Besiktas,Fenerbahce,pre,0
-14/02/2027,20:00,Eyupspor,Çorum FK,pre,0
-14/02/2027,20:00,Galatasaray,Istanbul Basaksehir,pre,0
-14/02/2027,20:00,Gaziantep FK,Goztepe,pre,0
-14/02/2027,20:00,Genclerbirligi,Trabzonspor,pre,0
-14/02/2027,20:00,Konyaspor,Erzurum BB,pre,0
-14/02/2027,20:00,Samsunspor,Kocaelispor,pre,0
-21/02/2027,20:00,Caykur Rizespor,Eyupspor,pre,0
-21/02/2027,20:00,Çorum FK,Samsunspor,pre,0
-21/02/2027,20:00,Erzurum BB,Besiktas,pre,0
-21/02/2027,20:00,Fenerbahce,Gaziantep FK,pre,0
-21/02/2027,20:00,Goztepe,Alanyaspor,pre,0
-21/02/2027,20:00,Istanbul Basaksehir,Amed SFK,pre,0
-21/02/2027,20:00,Kasimpasa,Genclerbirligi,pre,0
-21/02/2027,20:00,Kocaelispor,Galatasaray,pre,0
-21/02/2027,20:00,Trabzonspor,Konyaspor,pre,0
-28/02/2027,20:00,Alanyaspor,Çorum FK,pre,0
-28/02/2027,20:00,Besiktas,Amed SFK,pre,0
-28/02/2027,20:00,Caykur Rizespor,Goztepe,pre,0
-28/02/2027,20:00,Eyupspor,Fenerbahce,pre,0
-28/02/2027,20:00,Galatasaray,Trabzonspor,pre,0
-28/02/2027,20:00,Gaziantep FK,Kocaelispor,pre,0
-28/02/2027,20:00,Genclerbirligi,Istanbul Basaksehir,pre,0
-28/02/2027,20:00,Konyaspor,Kasimpasa,pre,0
-28/02/2027,20:00,Samsunspor,Erzurum BB,pre,0
-07/03/2027,20:00,Amed SFK,Genclerbirligi,pre,0
-07/03/2027,20:00,Çorum FK,Gaziantep FK,pre,0
-07/03/2027,20:00,Erzurum BB,Alanyaspor,pre,0
-07/03/2027,20:00,Fenerbahce,Caykur Rizespor,pre,0
-07/03/2027,20:00,Goztepe,Eyupspor,pre,0
-07/03/2027,20:00,Istanbul Basaksehir,Konyaspor,pre,0
-07/03/2027,20:00,Kasimpasa,Galatasaray,pre,0
-07/03/2027,20:00,Kocaelispor,Besiktas,pre,0
-07/03/2027,20:00,Trabzonspor,Samsunspor,pre,0
-14/03/2027,18:00,Alanyaspor,Fenerbahce,pre,0
-14/03/2027,18:00,Besiktas,Trabzonspor,pre,0
-14/03/2027,18:00,Caykur Rizespor,Çorum FK,pre,0
-14/03/2027,18:00,Eyupspor,Erzurum BB,pre,0
-14/03/2027,18:00,Galatasaray,Genclerbirligi,pre,0
-14/03/2027,18:00,Gaziantep FK,Istanbul Basaksehir,pre,0
-14/03/2027,18:00,Goztepe,Kocaelispor,pre,0
-14/03/2027,18:00,Konyaspor,Amed SFK,pre,0
-14/03/2027,18:00,Samsunspor,Kasimpasa,pre,0
-21/03/2027,18:00,Amed SFK,Samsunspor,pre,0
-21/03/2027,18:00,Çorum FK,Goztepe,pre,0
-21/03/2027,18:00,Erzurum BB,Gaziantep FK,pre,0
-21/03/2027,18:00,Fenerbahce,Galatasaray,pre,0
-21/03/2027,18:00,Genclerbirligi,Konyaspor,pre,0
-21/03/2027,18:00,Istanbul Basaksehir,Besiktas,pre,0
-21/03/2027,18:00,Kasimpasa,Eyupspor,pre,0
-21/03/2027,18:00,Kocaelispor,Alanyaspor,pre,0
-21/03/2027,18:00,Trabzonspor,Caykur Rizespor,pre,0
-04/04/2027,19:00,Alanyaspor,Genclerbirligi,pre,0
-04/04/2027,19:00,Besiktas,Kasimpasa,pre,0
-04/04/2027,19:00,Caykur Rizespor,Kocaelispor,pre,0
-04/04/2027,19:00,Çorum FK,Erzurum BB,pre,0
-04/04/2027,19:00,Eyupspor,Amed SFK,pre,0
-04/04/2027,19:00,Galatasaray,Konyaspor,pre,0
-04/04/2027,19:00,Gaziantep FK,Trabzonspor,pre,0
-04/04/2027,19:00,Goztepe,Fenerbahce,pre,0
-04/04/2027,19:00,Samsunspor,Istanbul Basaksehir,pre,0
-11/04/2027,19:00,Amed SFK,Galatasaray,pre,0
-11/04/2027,19:00,Erzurum BB,Caykur Rizespor,pre,0
-11/04/2027,19:00,Fenerbahce,Çorum FK,pre,0
-11/04/2027,19:00,Genclerbirligi,Besiktas,pre,0
-11/04/2027,19:00,Istanbul Basaksehir,Goztepe,pre,0
-11/04/2027,19:00,Kasimpasa,Gaziantep FK,pre,0
-11/04/2027,19:00,Kocaelispor,Eyupspor,pre,0
-11/04/2027,19:00,Konyaspor,Samsunspor,pre,0
-11/04/2027,19:00,Trabzonspor,Alanyaspor,pre,0
-18/04/2027,19:00,Alanyaspor,Kasimpasa,pre,0
-18/04/2027,19:00,Besiktas,Konyaspor,pre,0
-18/04/2027,19:00,Caykur Rizespor,Amed SFK,pre,0
-18/04/2027,19:00,Çorum FK,Istanbul Basaksehir,pre,0
-18/04/2027,19:00,Eyupspor,Trabzonspor,pre,0
-18/04/2027,19:00,Fenerbahce,Kocaelispor,pre,0
-18/04/2027,19:00,Gaziantep FK,Genclerbirligi,pre,0
-18/04/2027,19:00,Goztepe,Erzurum BB,pre,0
-18/04/2027,19:00,Samsunspor,Galatasaray,pre,0
-25/04/2027,19:00,Amed SFK,Gaziantep FK,pre,0
-25/04/2027,19:00,Erzurum BB,Fenerbahce,pre,0
-25/04/2027,19:00,Galatasaray,Besiktas,pre,0
-25/04/2027,19:00,Genclerbirligi,Samsunspor,pre,0
-25/04/2027,19:00,Istanbul Basaksehir,Eyupspor,pre,0
-25/04/2027,19:00,Kasimpasa,Caykur Rizespor,pre,0
-25/04/2027,19:00,Kocaelispor,Çorum FK,pre,0
-25/04/2027,19:00,Konyaspor,Alanyaspor,pre,0
-25/04/2027,19:00,Trabzonspor,Goztepe,pre,0
-02/05/2027,19:00,Alanyaspor,Amed SFK,pre,0
-02/05/2027,19:00,Caykur Rizespor,Galatasaray,pre,0
-02/05/2027,19:00,Çorum FK,Trabzonspor,pre,0
-02/05/2027,19:00,Eyupspor,Genclerbirligi,pre,0
-02/05/2027,19:00,Fenerbahce,Istanbul Basaksehir,pre,0
-02/05/2027,19:00,Gaziantep FK,Konyaspor,pre,0
-02/05/2027,19:00,Goztepe,Kasimpasa,pre,0
-02/05/2027,19:00,Kocaelispor,Erzurum BB,pre,0
-02/05/2027,19:00,Samsunspor,Besiktas,pre,0
-09/05/2027,19:00,Amed SFK,Çorum FK,pre,0
-09/05/2027,19:00,Besiktas,Gaziantep FK,pre,0
-09/05/2027,19:00,Galatasaray,Eyupspor,pre,0
-09/05/2027,19:00,Genclerbirligi,Kocaelispor,pre,0
-09/05/2027,19:00,Istanbul Basaksehir,Caykur Rizespor,pre,0
-09/05/2027,19:00,Kasimpasa,Erzurum BB,pre,0
-09/05/2027,19:00,Konyaspor,Goztepe,pre,0
-09/05/2027,19:00,Samsunspor,Alanyaspor,pre,0
-09/05/2027,19:00,Trabzonspor,Fenerbahce,pre,0
-16/05/2027,19:00,Alanyaspor,Galatasaray,pre,0
-16/05/2027,19:00,Caykur Rizespor,Besiktas,pre,0
-16/05/2027,19:00,Çorum FK,Genclerbirligi,pre,0
-16/05/2027,19:00,Erzurum BB,Istanbul Basaksehir,pre,0
-16/05/2027,19:00,Eyupspor,Konyaspor,pre,0
-16/05/2027,19:00,Fenerbahce,Kasimpasa,pre,0
-16/05/2027,19:00,Gaziantep FK,Samsunspor,pre,0
-16/05/2027,19:00,Goztepe,Amed SFK,pre,0
-16/05/2027,19:00,Kocaelispor,Trabzonspor,pre,0
-23/05/2027,19:00,Amed SFK,Fenerbahce,pre,0
-23/05/2027,19:00,Besiktas,Goztepe,pre,0
-23/05/2027,19:00,Galatasaray,Gaziantep FK,pre,0
-23/05/2027,19:00,Genclerbirligi,Caykur Rizespor,pre,0
-23/05/2027,19:00,Istanbul Basaksehir,Alanyaspor,pre,0
-23/05/2027,19:00,Kasimpasa,Kocaelispor,pre,0
-23/05/2027,19:00,Konyaspor,Çorum FK,pre,0
-23/05/2027,19:00,Samsunspor,Eyupspor,pre,0
-23/05/2027,19:00,Trabzonspor,Erzurum BB,pre,0
+17/01/2027,12:00,Alanyaspor,Buyuksehyr,pre,1
+17/01/2027,12:00,Corum,Konyaspor,pre,1
+17/01/2027,12:00,Erzurumspor,Trabzonspor,pre,1
+17/01/2027,12:00,Eyupspor,Samsunspor,pre,1
+17/01/2027,12:00,Fenerbahce,Amedspor,pre,1
+17/01/2027,12:00,Gaziantep,Galatasaray,pre,1
+17/01/2027,12:00,Goztep,Besiktas,pre,1
+17/01/2027,12:00,Kocaelispor,Kasimpasa,pre,1
+17/01/2027,12:00,Rizespor,Genclerbirligi,pre,1
+24/01/2027,12:00,Alanyaspor,Gaziantep,pre,1
+24/01/2027,12:00,Corum,Galatasaray,pre,1
+24/01/2027,12:00,Erzurumspor,Amedspor,pre,1
+24/01/2027,12:00,Eyupspor,Besiktas,pre,1
+24/01/2027,12:00,Fenerbahce,Genclerbirligi,pre,1
+24/01/2027,12:00,Goztep,Samsunspor,pre,1
+24/01/2027,12:00,Kocaelispor,Buyuksehyr,pre,1
+24/01/2027,12:00,Rizespor,Konyaspor,pre,1
+24/01/2027,12:00,Trabzonspor,Kasimpasa,pre,1
+31/01/2027,12:00,Amedspor,Kocaelispor,pre,1
+31/01/2027,12:00,Buyuksehyr,Trabzonspor,pre,1
+31/01/2027,12:00,Besiktas,Alanyaspor,pre,1
+31/01/2027,12:00,Galatasaray,Erzurumspor,pre,1
+31/01/2027,12:00,Gaziantep,Eyupspor,pre,1
+31/01/2027,12:00,Genclerbirligi,Goztep,pre,1
+31/01/2027,12:00,Kasimpasa,Corum,pre,1
+31/01/2027,12:00,Konyaspor,Fenerbahce,pre,1
+31/01/2027,12:00,Samsunspor,Rizespor,pre,1
+07/02/2027,12:00,Alanyaspor,Eyupspor,pre,1
+07/02/2027,12:00,Corum,Besiktas,pre,1
+07/02/2027,12:00,Erzurumspor,Genclerbirligi,pre,1
+07/02/2027,12:00,Fenerbahce,Samsunspor,pre,1
+07/02/2027,12:00,Goztep,Galatasaray,pre,1
+07/02/2027,12:00,Kasimpasa,Buyuksehyr,pre,1
+07/02/2027,12:00,Kocaelispor,Konyaspor,pre,1
+07/02/2027,12:00,Rizespor,Gaziantep,pre,1
+07/02/2027,12:00,Trabzonspor,Amedspor,pre,1
+14/02/2027,12:00,Alanyaspor,Rizespor,pre,1
+14/02/2027,12:00,Amedspor,Kasimpasa,pre,1
+14/02/2027,12:00,Besiktas,Fenerbahce,pre,1
+14/02/2027,12:00,Eyupspor,Corum,pre,1
+14/02/2027,12:00,Galatasaray,Buyuksehyr,pre,1
+14/02/2027,12:00,Gaziantep,Goztep,pre,1
+14/02/2027,12:00,Genclerbirligi,Trabzonspor,pre,1
+14/02/2027,12:00,Konyaspor,Erzurumspor,pre,1
+14/02/2027,12:00,Samsunspor,Kocaelispor,pre,1
+21/02/2027,12:00,Buyuksehyr,Amedspor,pre,1
+21/02/2027,12:00,Corum,Samsunspor,pre,1
+21/02/2027,12:00,Erzurumspor,Besiktas,pre,1
+21/02/2027,12:00,Fenerbahce,Gaziantep,pre,1
+21/02/2027,12:00,Goztep,Alanyaspor,pre,1
+21/02/2027,12:00,Kasimpasa,Genclerbirligi,pre,1
+21/02/2027,12:00,Kocaelispor,Galatasaray,pre,1
+21/02/2027,12:00,Rizespor,Eyupspor,pre,1
+21/02/2027,12:00,Trabzonspor,Konyaspor,pre,1
+28/02/2027,12:00,Alanyaspor,Corum,pre,1
+28/02/2027,12:00,Besiktas,Amedspor,pre,1
+28/02/2027,12:00,Eyupspor,Fenerbahce,pre,1
+28/02/2027,12:00,Galatasaray,Trabzonspor,pre,1
+28/02/2027,12:00,Gaziantep,Kocaelispor,pre,1
+28/02/2027,12:00,Genclerbirligi,Buyuksehyr,pre,1
+28/02/2027,12:00,Konyaspor,Kasimpasa,pre,1
+28/02/2027,12:00,Rizespor,Goztep,pre,1
+28/02/2027,12:00,Samsunspor,Erzurumspor,pre,1
+07/03/2027,12:00,Amedspor,Genclerbirligi,pre,1
+07/03/2027,12:00,Buyuksehyr,Konyaspor,pre,1
+07/03/2027,12:00,Corum,Gaziantep,pre,1
+07/03/2027,12:00,Erzurumspor,Alanyaspor,pre,1
+07/03/2027,12:00,Fenerbahce,Rizespor,pre,1
+07/03/2027,12:00,Goztep,Eyupspor,pre,1
+07/03/2027,12:00,Kasimpasa,Galatasaray,pre,1
+07/03/2027,12:00,Kocaelispor,Besiktas,pre,1
+07/03/2027,12:00,Trabzonspor,Samsunspor,pre,1
+14/03/2027,12:00,Alanyaspor,Fenerbahce,pre,1
+14/03/2027,12:00,Besiktas,Trabzonspor,pre,1
+14/03/2027,12:00,Eyupspor,Erzurumspor,pre,1
+14/03/2027,12:00,Galatasaray,Genclerbirligi,pre,1
+14/03/2027,12:00,Gaziantep,Buyuksehyr,pre,1
+14/03/2027,12:00,Goztep,Kocaelispor,pre,1
+14/03/2027,12:00,Konyaspor,Amedspor,pre,1
+14/03/2027,12:00,Rizespor,Corum,pre,1
+14/03/2027,12:00,Samsunspor,Kasimpasa,pre,1
+21/03/2027,12:00,Amedspor,Samsunspor,pre,1
+21/03/2027,12:00,Buyuksehyr,Besiktas,pre,1
+21/03/2027,12:00,Corum,Goztep,pre,1
+21/03/2027,12:00,Erzurumspor,Gaziantep,pre,1
+21/03/2027,12:00,Fenerbahce,Galatasaray,pre,1
+21/03/2027,12:00,Genclerbirligi,Konyaspor,pre,1
+21/03/2027,12:00,Kasimpasa,Eyupspor,pre,1
+21/03/2027,12:00,Kocaelispor,Alanyaspor,pre,1
+21/03/2027,12:00,Trabzonspor,Rizespor,pre,1
+04/04/2027,13:00,Alanyaspor,Genclerbirligi,pre,1
+04/04/2027,13:00,Besiktas,Kasimpasa,pre,1
+04/04/2027,13:00,Corum,Erzurumspor,pre,1
+04/04/2027,13:00,Eyupspor,Amedspor,pre,1
+04/04/2027,13:00,Galatasaray,Konyaspor,pre,1
+04/04/2027,13:00,Gaziantep,Trabzonspor,pre,1
+04/04/2027,13:00,Goztep,Fenerbahce,pre,1
+04/04/2027,13:00,Rizespor,Kocaelispor,pre,1
+04/04/2027,13:00,Samsunspor,Buyuksehyr,pre,1
+11/04/2027,13:00,Amedspor,Galatasaray,pre,1
+11/04/2027,13:00,Buyuksehyr,Goztep,pre,1
+11/04/2027,13:00,Erzurumspor,Rizespor,pre,1
+11/04/2027,13:00,Fenerbahce,Corum,pre,1
+11/04/2027,13:00,Genclerbirligi,Besiktas,pre,1
+11/04/2027,13:00,Kasimpasa,Gaziantep,pre,1
+11/04/2027,13:00,Kocaelispor,Eyupspor,pre,1
+11/04/2027,13:00,Konyaspor,Samsunspor,pre,1
+11/04/2027,13:00,Trabzonspor,Alanyaspor,pre,1
+18/04/2027,13:00,Alanyaspor,Kasimpasa,pre,1
+18/04/2027,13:00,Besiktas,Konyaspor,pre,1
+18/04/2027,13:00,Corum,Buyuksehyr,pre,1
+18/04/2027,13:00,Eyupspor,Trabzonspor,pre,1
+18/04/2027,13:00,Fenerbahce,Kocaelispor,pre,1
+18/04/2027,13:00,Gaziantep,Genclerbirligi,pre,1
+18/04/2027,13:00,Goztep,Erzurumspor,pre,1
+18/04/2027,13:00,Rizespor,Amedspor,pre,1
+18/04/2027,13:00,Samsunspor,Galatasaray,pre,1
+25/04/2027,13:00,Amedspor,Gaziantep,pre,1
+25/04/2027,13:00,Buyuksehyr,Eyupspor,pre,1
+25/04/2027,13:00,Erzurumspor,Fenerbahce,pre,1
+25/04/2027,13:00,Galatasaray,Besiktas,pre,1
+25/04/2027,13:00,Genclerbirligi,Samsunspor,pre,1
+25/04/2027,13:00,Kasimpasa,Rizespor,pre,1
+25/04/2027,13:00,Kocaelispor,Corum,pre,1
+25/04/2027,13:00,Konyaspor,Alanyaspor,pre,1
+25/04/2027,13:00,Trabzonspor,Goztep,pre,1
+02/05/2027,13:00,Alanyaspor,Amedspor,pre,1
+02/05/2027,13:00,Corum,Trabzonspor,pre,1
+02/05/2027,13:00,Eyupspor,Genclerbirligi,pre,1
+02/05/2027,13:00,Fenerbahce,Buyuksehyr,pre,1
+02/05/2027,13:00,Gaziantep,Konyaspor,pre,1
+02/05/2027,13:00,Goztep,Kasimpasa,pre,1
+02/05/2027,13:00,Kocaelispor,Erzurumspor,pre,1
+02/05/2027,13:00,Rizespor,Galatasaray,pre,1
+02/05/2027,13:00,Samsunspor,Besiktas,pre,1
+09/05/2027,13:00,Amedspor,Corum,pre,1
+09/05/2027,13:00,Buyuksehyr,Rizespor,pre,1
+09/05/2027,13:00,Besiktas,Gaziantep,pre,1
+09/05/2027,13:00,Galatasaray,Eyupspor,pre,1
+09/05/2027,13:00,Genclerbirligi,Kocaelispor,pre,1
+09/05/2027,13:00,Kasimpasa,Erzurumspor,pre,1
+09/05/2027,13:00,Konyaspor,Goztep,pre,1
+09/05/2027,13:00,Samsunspor,Alanyaspor,pre,1
+09/05/2027,13:00,Trabzonspor,Fenerbahce,pre,1
+16/05/2027,13:00,Alanyaspor,Galatasaray,pre,1
+16/05/2027,13:00,Corum,Genclerbirligi,pre,1
+16/05/2027,13:00,Erzurumspor,Buyuksehyr,pre,1
+16/05/2027,13:00,Eyupspor,Konyaspor,pre,1
+16/05/2027,13:00,Fenerbahce,Kasimpasa,pre,1
+16/05/2027,13:00,Gaziantep,Samsunspor,pre,1
+16/05/2027,13:00,Goztep,Amedspor,pre,1
+16/05/2027,13:00,Kocaelispor,Trabzonspor,pre,1
+16/05/2027,13:00,Rizespor,Besiktas,pre,1
+23/05/2027,13:00,Amedspor,Fenerbahce,pre,1
+23/05/2027,13:00,Buyuksehyr,Alanyaspor,pre,1
+23/05/2027,13:00,Besiktas,Goztep,pre,1
+23/05/2027,13:00,Galatasaray,Gaziantep,pre,1
+23/05/2027,13:00,Genclerbirligi,Rizespor,pre,1
+23/05/2027,13:00,Kasimpasa,Kocaelispor,pre,1
+23/05/2027,13:00,Konyaspor,Corum,pre,1
+23/05/2027,13:00,Samsunspor,Eyupspor,pre,1
+23/05/2027,13:00,Trabzonspor,Erzurumspor,pre,1

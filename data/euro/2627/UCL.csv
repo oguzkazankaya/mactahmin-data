@@ -1,145 +1,145 @@
 Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
-401915452,UCL,08/09/2026,17:45,AEK Athens,LASK Linz,1,0,1,0,18,11,4,3,7,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,887,4411
-401915426,UCL,08/09/2026,17:45,Club Brugge,Aston Villa,2,3,1,3,14,21,7,9,4,5,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,570,362
-401915449,UCL,08/09/2026,20:00,Borussia Dortmund,Villarreal,3,2,0,0,18,13,6,6,9,7,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,124,102
-401915425,UCL,08/09/2026,20:00,FC Porto,Manchester City,0,2,0,0,5,20,0,10,2,5,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,437,382
-401915450,UCL,08/09/2026,20:00,Lille,Real Betis,2,3,2,1,6,20,2,5,5,5,1,3,1,0,post,,,,,,,league-phase,,,,,,0,,,,4,166,244
-401915451,UCL,08/09/2026,20:00,Real Madrid,Internazionale,2,1,2,0,16,21,8,7,4,11,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,86,110
-401915424,UCL,09/09/2026,17:45,Barcelona,Feyenoord Rotterdam,5,1,2,0,24,4,9,2,4,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,83,142
-401915448,UCL,09/09/2026,17:45,VfB Stuttgart,Viking FK,3,1,3,1,17,9,3,3,4,5,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,134,510
-401915446,UCL,09/09/2026,20:00,Liverpool,Atlético Madrid,2,1,1,1,14,9,5,4,7,5,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,364,1068
-401915423,UCL,09/09/2026,20:00,Napoli,Arsenal,0,1,0,0,5,26,3,8,0,6,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,114,359
-401915445,UCL,09/09/2026,20:00,Paris Saint-Germain,Slovan Bratislava,6,1,3,0,35,9,14,4,7,2,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,160,521
-401915447,UCL,09/09/2026,20:00,Sporting CP,Galatasaray,3,1,1,1,8,10,5,3,1,4,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,2250,432
-401915444,UCL,10/09/2026,17:45,Fenerbahce,AS Roma,1,1,0,1,11,8,5,3,1,3,4,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,436,104
-401915422,UCL,10/09/2026,17:45,PSV Eindhoven,Shakhtar Donetsk,1,1,0,1,10,8,2,2,3,3,3,7,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,148,493
-401915443,UCL,10/09/2026,20:00,Bayern Munich,Bodo/Glimt,5,0,0,0,25,3,12,0,6,3,0,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,4,132,2980
-401915441,UCL,10/09/2026,20:00,Como,RB Leipzig,4,1,2,0,14,14,6,4,1,5,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,2572,11420
-401915442,UCL,10/09/2026,20:00,Manchester United,Sabah FK,4,0,3,0,21,11,10,0,7,2,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,360,21922
-401915440,UCL,10/09/2026,20:00,Slavia Prague,Lens,2,3,0,0,18,26,5,8,6,9,0,1,1,0,post,,,,,,,league-phase,,,,,,0,,,,4,494,175
-401915418,UCL,13/10/2026,17:45,Lens,Sporting CP,0,2,0,1,21,11,6,5,6,3,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,175,2250
-401915436,UCL,13/10/2026,17:45,Sabah FK,Slavia Prague,2,0,0,0,13,18,6,8,4,6,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,21922,494
-401915417,UCL,13/10/2026,20:00,Arsenal,Lille,3,0,0,0,16,4,8,0,7,0,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,359,166
-401915412,UCL,13/10/2026,20:00,Atlético Madrid,Manchester United,2,0,1,0,11,9,5,4,2,5,2,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,4,1068,360
-401915435,UCL,13/10/2026,20:00,Galatasaray,Barcelona,1,4,1,1,5,22,3,11,1,6,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,432,83
-401915413,UCL,13/10/2026,20:00,Internazionale,Club Brugge,3,4,1,1,30,18,12,8,4,4,2,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,110,570
-401915434,UCL,13/10/2026,20:00,RB Leipzig,PSV Eindhoven,1,0,0,0,19,11,7,5,6,13,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,11420,148
-401915411,UCL,13/10/2026,20:00,Viking FK,Bayern Munich,3,3,2,0,8,25,5,8,7,15,2,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,4,510,132
-401915410,UCL,13/10/2026,20:00,Villarreal,Napoli,3,1,2,1,17,11,4,3,4,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,102,114
-401915416,UCL,14/10/2026,17:45,Feyenoord Rotterdam,Como,3,2,1,1,13,11,5,5,5,1,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,142,2572
-401915415,UCL,14/10/2026,17:45,LASK Linz,Liverpool,3,6,0,3,12,26,4,9,3,11,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,4411,364
-401915414,UCL,14/10/2026,20:00,AS Roma,Real Madrid,3,4,1,1,14,16,7,8,5,9,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,104,86
-401915409,UCL,14/10/2026,20:00,Aston Villa,Fenerbahce,6,0,3,0,20,15,11,4,9,7,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,362,436
-401915393,UCL,14/10/2026,20:00,Bodo/Glimt,Borussia Dortmund,1,0,0,0,11,9,3,4,4,10,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,2980,124
-401915407,UCL,14/10/2026,20:00,Manchester City,Paris Saint-Germain,2,4,0,3,27,15,9,10,11,2,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,382,160
-401915408,UCL,14/10/2026,20:00,Real Betis,FC Porto,3,2,0,0,17,11,7,5,5,1,4,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,244,437
-401915406,UCL,14/10/2026,20:00,Shakhtar Donetsk,AEK Athens,3,1,1,1,12,13,4,3,5,2,1,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,493,887
-401915405,UCL,14/10/2026,20:00,Slovan Bratislava,VfB Stuttgart,0,3,0,1,15,16,1,8,1,8,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,521,134
-401915403,UCL,20/10/2026,17:45,Fenerbahce,Slavia Prague,2,2,2,1,15,15,4,4,3,5,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,436,494
-401915404,UCL,20/10/2026,17:45,Sabah FK,Borussia Dortmund,1,2,1,1,13,22,4,9,4,9,4,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,21922,124
-401915402,UCL,20/10/2026,20:00,AS Roma,Slovan Bratislava,4,0,2,0,26,1,10,0,8,1,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,104,521
-401915398,UCL,20/10/2026,20:00,FC Porto,PSV Eindhoven,0,1,0,0,14,18,4,3,2,3,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,437,148
-401915397,UCL,20/10/2026,20:00,Liverpool,Villarreal,4,3,2,2,22,14,7,5,8,2,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,364,102
-401915401,UCL,20/10/2026,20:00,Manchester City,AEK Athens,5,1,2,0,17,11,7,3,8,3,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,382,887
-401915400,UCL,20/10/2026,20:00,Napoli,Bodo/Glimt,4,3,2,1,17,15,8,6,2,5,3,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,114,2980
-401915399,UCL,20/10/2026,20:00,Paris Saint-Germain,Barcelona,4,2,1,0,22,18,14,5,2,3,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,160,83
-401915392,UCL,20/10/2026,20:00,VfB Stuttgart,Atlético Madrid,1,1,1,0,18,10,5,3,9,4,1,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,4,134,1068
-401915395,UCL,21/10/2026,17:45,Como,Manchester United,4,1,1,0,11,13,8,4,1,4,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,2572,360
-401915396,UCL,21/10/2026,17:45,Lille,Galatasaray,2,4,2,2,15,10,5,4,3,3,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,166,432
-401915394,UCL,21/10/2026,20:00,Aston Villa,Viking FK,3,1,2,0,21,10,10,3,8,6,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,362,510
-401915312,UCL,21/10/2026,20:00,Bayern Munich,Arsenal,2,2,1,1,13,14,5,5,3,5,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,132,359
-401915388,UCL,21/10/2026,20:00,Club Brugge,Lens,3,0,1,0,11,19,5,7,1,5,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,570,175
-401915390,UCL,21/10/2026,20:00,Internazionale,Shakhtar Donetsk,1,0,0,0,13,12,5,4,5,4,2,2,1,0,post,,,,,,,league-phase,,,,,,0,,,,4,110,493
-401915389,UCL,21/10/2026,20:00,Real Betis,Feyenoord Rotterdam,1,0,0,0,23,12,10,2,4,4,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,244,142
-401915313,UCL,21/10/2026,20:00,Real Madrid,RB Leipzig,4,1,1,0,18,11,11,6,7,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,86,11420
-401915391,UCL,21/10/2026,20:00,Sporting CP,LASK Linz,2,3,1,1,16,11,4,7,7,4,2,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,2250,4411
-401915311,UCL,03/11/2026,17:45,Galatasaray,VfB Stuttgart,2,0,2,0,13,13,4,5,6,4,3,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,432,134
-401915310,UCL,03/11/2026,17:45,Shakhtar Donetsk,Sporting CP,0,1,0,0,14,11,4,3,7,2,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,493,2250
-401915386,UCL,03/11/2026,20:00,Atlético Madrid,Bayern Munich,0,2,0,0,9,19,3,5,4,4,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,1068,132
-401915387,UCL,03/11/2026,20:00,Barcelona,Aston Villa,3,0,1,0,16,9,8,1,4,8,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,83,362
-401915384,UCL,03/11/2026,20:00,Bodo/Glimt,Lille,0,0,0,0,4,9,4,2,3,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,2980,166
-401915307,UCL,03/11/2026,20:00,Feyenoord Rotterdam,Internazionale,0,3,0,2,11,11,2,6,5,4,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,142,110
-401915385,UCL,03/11/2026,20:00,LASK Linz,Slovan Bratislava,4,0,3,0,29,7,10,5,8,2,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,4411,521
-401915308,UCL,03/11/2026,20:00,Manchester United,AS Roma,3,2,0,2,15,7,6,4,3,1,3,3,1,0,post,,,,,,,league-phase,,,,,,0,,,,4,360,104
-401915309,UCL,03/11/2026,20:00,Villarreal,Paris Saint-Germain,0,6,0,4,14,22,2,12,4,8,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,102,160
-401915383,UCL,04/11/2026,17:45,AEK Athens,Real Madrid,2,3,1,1,9,24,5,8,0,7,1,1,1,0,post,,,,,,,league-phase,,,,,,0,,,,4,887,86
-401915382,UCL,04/11/2026,17:45,Fenerbahce,Liverpool,3,2,1,1,17,22,6,6,4,12,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,436,364
-401915304,UCL,04/11/2026,20:00,Borussia Dortmund,Real Betis,2,1,0,0,15,11,6,4,2,5,4,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,124,244
-401915301,UCL,04/11/2026,20:00,FC Porto,Napoli,4,1,1,1,19,11,8,6,6,5,1,4,0,1,post,,,,,,,league-phase,,,,,,0,,,,4,437,114
-401915305,UCL,04/11/2026,20:00,Lens,Como,1,9,0,3,11,18,3,12,5,5,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,175,2572
-401915303,UCL,04/11/2026,20:00,PSV Eindhoven,Club Brugge,1,2,0,1,27,10,9,3,8,5,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,148,570
-401915306,UCL,04/11/2026,20:00,RB Leipzig,Manchester City,2,3,0,1,14,12,6,5,5,3,4,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,11420,382
-401915381,UCL,04/11/2026,20:00,Slavia Prague,Arsenal,1,2,0,2,18,12,6,5,4,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,494,359
-401915302,UCL,04/11/2026,20:00,Viking FK,Sabah FK,4,1,1,1,21,16,8,4,10,6,2,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,4,510,21922
-401915380,UCL,24/11/2026,17:45,Bodo/Glimt,LASK Linz,1,0,0,0,9,5,2,0,4,0,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,2980,4411
-401915300,UCL,24/11/2026,17:45,Galatasaray,Aston Villa,1,0,0,0,9,4,2,0,5,1,2,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,432,362
-401915295,UCL,24/11/2026,20:00,Arsenal,Borussia Dortmund,1,1,1,0,30,13,4,4,8,5,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,359,124
-401915296,UCL,24/11/2026,20:00,Como,AEK Athens,1,0,0,0,19,7,4,3,2,1,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,2572,887
-401915294,UCL,24/11/2026,20:00,Feyenoord Rotterdam,FC Porto,0,1,0,1,21,9,7,3,8,4,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,142,437
-401915379,UCL,24/11/2026,20:00,Manchester City,Napoli,2,2,0,0,18,9,7,3,9,3,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,382,114
-401915299,UCL,24/11/2026,20:00,RB Leipzig,Lens,3,1,2,0,16,11,7,3,10,4,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,11420,175
-401915298,UCL,24/11/2026,20:00,Real Madrid,PSV Eindhoven,5,1,0,1,24,10,9,1,4,1,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,86,148
-401915297,UCL,24/11/2026,20:00,Slovan Bratislava,Real Betis,0,2,0,1,12,18,2,6,1,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,521,244
-401915378,UCL,25/11/2026,17:45,Sabah FK,Barcelona,1,4,0,1,8,25,3,14,4,6,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,21922,83
-401915293,UCL,25/11/2026,17:45,Slavia Prague,Villarreal,0,1,0,0,13,7,1,5,13,0,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,494,102
-401915291,UCL,25/11/2026,20:00,Atlético Madrid,Viking FK,2,0,2,0,20,9,9,1,6,1,0,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,4,1068,510
-401915292,UCL,25/11/2026,20:00,Club Brugge,Liverpool,0,3,0,1,17,13,5,4,8,4,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,570,364
-401915376,UCL,25/11/2026,20:00,Internazionale,VfB Stuttgart,2,0,0,0,20,13,5,2,11,6,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,110,134
-401915377,UCL,25/11/2026,20:00,Lille,Bayern Munich,2,1,0,1,15,12,3,7,3,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,166,132
-401915374,UCL,25/11/2026,20:00,Paris Saint-Germain,AS Roma,2,2,1,1,15,13,4,4,3,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,160,104
-401915375,UCL,25/11/2026,20:00,Shakhtar Donetsk,Fenerbahce,0,1,0,0,8,13,2,5,3,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,493,436
-401915373,UCL,25/11/2026,20:00,Sporting CP,Manchester United,2,2,1,0,11,7,4,2,3,2,2,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,4,2250,360
-401915290,UCL,08/12/2026,17:45,Viking FK,Feyenoord Rotterdam,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,510,142
-401915372,UCL,08/12/2026,17:45,Villarreal,Sabah FK,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,102,21922
-401915289,UCL,08/12/2026,20:00,AEK Athens,Galatasaray,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,887,432
-401915288,UCL,08/12/2026,20:00,AS Roma,Sporting CP,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,104,2250
-401915286,UCL,08/12/2026,20:00,Aston Villa,Paris Saint-Germain,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,362,160
-401915285,UCL,08/12/2026,20:00,Barcelona,Manchester City,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,83,382
-401915284,UCL,08/12/2026,20:00,Bayern Munich,Slavia Prague,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,132,494
-401915371,UCL,08/12/2026,20:00,Manchester United,RB Leipzig,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,360,11420
-401915287,UCL,08/12/2026,20:00,Napoli,Club Brugge,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,114,570
-401915283,UCL,09/12/2026,17:45,Real Betis,Como,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,244,2572
-401915282,UCL,09/12/2026,17:45,Slovan Bratislava,Shakhtar Donetsk,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,521,493
-401915367,UCL,09/12/2026,20:00,Arsenal,Real Madrid,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,359,86
-401915368,UCL,09/12/2026,20:00,Borussia Dortmund,Internazionale,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,124,110
-401915281,UCL,09/12/2026,20:00,LASK Linz,Fenerbahce,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,4411,436
-401915370,UCL,09/12/2026,20:00,Lens,Bodo/Glimt,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,175,2980
-401915369,UCL,09/12/2026,20:00,Liverpool,FC Porto,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,364,437
-401915366,UCL,09/12/2026,20:00,PSV Eindhoven,Atlético Madrid,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,148,1068
-401915365,UCL,09/12/2026,20:00,VfB Stuttgart,Lille,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,134,166
-401915364,UCL,19/01/2027,17:45,Bodo/Glimt,Atlético Madrid,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915363,UCL,19/01/2027,17:45,Galatasaray,Feyenoord Rotterdam,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915362,UCL,19/01/2027,20:00,AEK Athens,AS Roma,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915279,UCL,19/01/2027,20:00,Aston Villa,Borussia Dortmund,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915278,UCL,19/01/2027,20:00,FC Porto,Slavia Prague,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915360,UCL,19/01/2027,20:00,Internazionale,Liverpool,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915361,UCL,19/01/2027,20:00,Lille,Slovan Bratislava,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915280,UCL,19/01/2027,20:00,Real Madrid,LASK Linz,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915359,UCL,19/01/2027,20:00,VfB Stuttgart,Club Brugge,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915277,UCL,20/01/2027,17:45,Fenerbahce,Villarreal,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915358,UCL,20/01/2027,17:45,Sabah FK,Napoli,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915273,UCL,20/01/2027,20:00,Como,Paris Saint-Germain,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915274,UCL,20/01/2027,20:00,Lens,Manchester City,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915357,UCL,20/01/2027,20:00,Manchester United,Bayern Munich,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915276,UCL,20/01/2027,20:00,RB Leipzig,Shakhtar Donetsk,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915275,UCL,20/01/2027,20:00,Real Betis,Arsenal,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915356,UCL,20/01/2027,20:00,Sporting CP,Barcelona,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915272,UCL,20/01/2027,20:00,Viking FK,PSV Eindhoven,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915346,UCL,27/01/2027,20:00,Arsenal,Sabah FK,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915354,UCL,27/01/2027,20:00,AS Roma,Lille,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915347,UCL,27/01/2027,20:00,Atlético Madrid,Fenerbahce,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915264,UCL,27/01/2027,20:00,Barcelona,Como,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915348,UCL,27/01/2027,20:00,Bayern Munich,Real Betis,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915265,UCL,27/01/2027,20:00,Borussia Dortmund,AEK Athens,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915266,UCL,27/01/2027,20:00,Club Brugge,Bodo/Glimt,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915271,UCL,27/01/2027,20:00,Feyenoord Rotterdam,RB Leipzig,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915355,UCL,27/01/2027,20:00,LASK Linz,FC Porto,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915353,UCL,27/01/2027,20:00,Liverpool,Lens,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915352,UCL,27/01/2027,20:00,Manchester City,Sporting CP,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915268,UCL,27/01/2027,20:00,Napoli,Viking FK,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915267,UCL,27/01/2027,20:00,Paris Saint-Germain,Galatasaray,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915350,UCL,27/01/2027,20:00,PSV Eindhoven,VfB Stuttgart,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915270,UCL,27/01/2027,20:00,Shakhtar Donetsk,Real Madrid,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915351,UCL,27/01/2027,20:00,Slavia Prague,Aston Villa,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915269,UCL,27/01/2027,20:00,Slovan Bratislava,Internazionale,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
-401915349,UCL,27/01/2027,20:00,Villarreal,Manchester United,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,,
+1635609,UCL,08/09/2026,17:45,AEK Athens,LASK Linz,1,0,1,0,18,11,4,3,7,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,575,1026
+1635643,UCL,08/09/2026,17:45,Club Brugge,Aston Villa,2,3,1,3,14,21,7,9,4,5,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,569,66
+1635652,UCL,08/09/2026,20:00,Borussia Dortmund,Villarreal,3,2,0,0,18,13,6,6,9,7,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,165,533
+1635654,UCL,08/09/2026,20:00,FC Porto,Manchester City,0,2,0,0,5,20,0,10,2,5,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,212,50
+1635683,UCL,08/09/2026,20:00,Lille,Real Betis,2,3,2,1,6,20,2,5,5,5,1,3,1,0,post,,,,,,,league-phase,,,,,,0,,,,api1,79,543
+1635714,UCL,08/09/2026,20:00,Real Madrid,Internazionale,2,1,2,0,16,21,8,7,4,11,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,541,505
+1635628,UCL,09/09/2026,17:45,Barcelona,Feyenoord Rotterdam,5,1,2,0,24,4,9,2,4,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,529,209
+1635741,UCL,09/09/2026,17:45,VfB Stuttgart,Viking FK,3,1,3,1,17,9,3,3,3,5,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,172,759
+1635686,UCL,09/09/2026,20:00,Liverpool,Atlético Madrid,2,1,1,1,14,9,5,4,7,5,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,40,530
+1635698,UCL,09/09/2026,20:00,Napoli,Arsenal,0,1,0,0,5,26,3,8,0,6,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,492,42
+1635705,UCL,09/09/2026,20:00,Paris Saint-Germain,Slovan Bratislava,6,1,3,0,35,9,14,4,7,2,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,85,656
+1635736,UCL,09/09/2026,20:00,Sporting CP,Galatasaray,3,1,1,1,8,10,5,3,1,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,228,645
+1635659,UCL,10/09/2026,17:45,Fenerbahce,AS Roma,1,1,0,1,11,8,5,3,1,3,4,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,611,497
+1635708,UCL,10/09/2026,17:45,PSV Eindhoven,Shakhtar Donetsk,1,1,0,1,10,8,2,2,3,3,3,6,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,197,550
+1635632,UCL,10/09/2026,20:00,Bayern Munich,Bodo/Glimt,5,0,0,0,25,3,12,0,6,3,0,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,api1,157,327
+1635648,UCL,10/09/2026,20:00,Como,RB Leipzig,4,1,2,0,14,14,6,4,1,5,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,895,173
+1635697,UCL,10/09/2026,20:00,Manchester United,Sabah FK,4,0,3,0,21,11,10,0,7,2,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,33,13976
+1635729,UCL,10/09/2026,20:00,Slavia Prague,Lens,2,3,0,0,17,26,5,8,6,9,0,1,1,0,post,,,,,,,league-phase,,,,,,0,,,,api1,560,116
+1635679,UCL,13/10/2026,17:45,Lens,Sporting CP,0,2,0,1,21,11,6,5,6,3,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,116,228
+1635721,UCL,13/10/2026,17:45,Sabah FK,Slavia Prague,2,0,0,0,13,18,6,8,3,6,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,13976,560
+1635612,UCL,13/10/2026,20:00,Arsenal,Lille,3,0,0,0,16,4,8,0,7,0,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,42,79
+1635623,UCL,13/10/2026,20:00,Atlético Madrid,Manchester United,2,0,1,0,11,9,5,4,2,5,1,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,api1,530,33
+1635666,UCL,13/10/2026,20:00,Galatasaray,Barcelona,1,4,1,1,5,22,3,11,1,6,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,645,529
+1635671,UCL,13/10/2026,20:00,Internazionale,Club Brugge,3,4,1,1,30,18,12,8,4,4,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,505,569
+1635711,UCL,13/10/2026,20:00,RB Leipzig,PSV Eindhoven,1,0,0,0,19,11,7,5,6,12,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,173,197
+1635742,UCL,13/10/2026,20:00,Viking FK,Bayern Munich,3,3,2,0,8,25,5,8,7,15,2,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,api1,759,157
+1635748,UCL,13/10/2026,20:00,Villarreal,Napoli,3,1,2,1,16,11,4,3,4,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,533,492
+1635665,UCL,14/10/2026,17:45,Feyenoord Rotterdam,Como,3,2,1,1,13,11,5,5,4,1,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,209,895
+1635674,UCL,14/10/2026,17:45,LASK Linz,Liverpool,3,6,0,3,12,26,4,9,3,11,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,1026,40
+1635614,UCL,14/10/2026,20:00,AS Roma,Real Madrid,3,4,1,1,14,16,7,8,5,9,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,497,541
+1635620,UCL,14/10/2026,20:00,Aston Villa,Fenerbahce,6,0,3,0,20,15,11,4,9,7,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,66,611
+1635635,UCL,14/10/2026,20:00,Real Betis,FC Porto,3,2,0,0,17,11,7,5,5,1,4,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,543,212
+1635639,UCL,14/10/2026,20:00,Bodo/Glimt,Borussia Dortmund,1,0,0,0,11,9,3,4,4,9,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,327,165
+1635690,UCL,14/10/2026,20:00,Manchester City,Paris Saint-Germain,2,4,0,3,27,15,9,10,11,2,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,50,85
+1635725,UCL,14/10/2026,20:00,Shakhtar Donetsk,AEK Athens,3,1,1,1,12,13,4,3,5,2,1,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,550,575
+1635733,UCL,14/10/2026,20:00,Slovan Bratislava,VfB Stuttgart,0,3,0,1,15,16,1,8,1,8,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,656,172
+1635661,UCL,20/10/2026,17:45,Fenerbahce,Slavia Prague,2,2,2,1,15,15,4,4,3,5,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,611,560
+1635719,UCL,20/10/2026,17:45,Sabah FK,Borussia Dortmund,1,2,1,1,13,22,4,9,4,9,4,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,13976,165
+1635617,UCL,20/10/2026,20:00,AS Roma,Slovan Bratislava,4,0,2,0,26,1,10,0,8,1,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,497,656
+1635655,UCL,20/10/2026,20:00,FC Porto,PSV Eindhoven,0,1,0,0,14,18,4,3,2,3,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,212,197
+1635688,UCL,20/10/2026,20:00,Liverpool,Villarreal,4,3,2,2,22,14,7,5,7,2,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,40,533
+1635693,UCL,20/10/2026,20:00,Manchester City,AEK Athens,5,1,2,0,17,11,7,3,8,3,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,50,575
+1635700,UCL,20/10/2026,20:00,Napoli,Bodo/Glimt,4,3,2,1,17,15,8,6,2,5,3,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,492,327
+1635702,UCL,20/10/2026,20:00,Paris Saint-Germain,Barcelona,4,2,1,0,22,18,14,5,2,3,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,85,529
+1635738,UCL,20/10/2026,20:00,VfB Stuttgart,Atlético Madrid,1,1,1,0,18,10,5,3,9,4,1,0,0,1,post,,,,,,,league-phase,,,,,,0,,,,api1,172,530
+1635647,UCL,21/10/2026,17:45,Como,Manchester United,4,1,1,0,11,13,8,4,1,4,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,895,33
+1635684,UCL,21/10/2026,17:45,Lille,Galatasaray,2,4,2,2,15,10,5,4,3,3,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,79,645
+1635621,UCL,21/10/2026,20:00,Aston Villa,Viking FK,3,1,2,0,21,10,10,3,8,6,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,66,759
+1635630,UCL,21/10/2026,20:00,Bayern Munich,Arsenal,2,2,1,1,13,14,5,5,3,5,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,157,42
+1635636,UCL,21/10/2026,20:00,Real Betis,Feyenoord Rotterdam,1,0,0,0,23,12,10,2,4,4,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,543,209
+1635645,UCL,21/10/2026,20:00,Club Brugge,Lens,3,0,1,0,11,19,5,7,1,5,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,569,116
+1635672,UCL,21/10/2026,20:00,Internazionale,Shakhtar Donetsk,1,0,0,0,13,12,5,4,5,4,3,2,1,0,post,,,,,,,league-phase,,,,,,0,,,,api1,505,550
+1635716,UCL,21/10/2026,20:00,Real Madrid,RB Leipzig,4,1,1,0,18,11,11,6,7,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,541,173
+1635737,UCL,21/10/2026,20:00,Sporting CP,LASK Linz,2,3,1,1,16,11,4,7,7,4,2,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,228,1026
+1635669,UCL,03/11/2026,17:45,Galatasaray,VfB Stuttgart,2,0,2,0,13,13,4,5,6,4,3,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,645,172
+1635723,UCL,03/11/2026,17:45,Shakhtar Donetsk,Sporting CP,0,1,0,0,14,11,4,3,7,2,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,550,228
+1635622,UCL,03/11/2026,20:00,Atlético Madrid,Bayern Munich,0,2,0,0,9,19,3,5,4,4,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,530,157
+1635627,UCL,03/11/2026,20:00,Barcelona,Aston Villa,3,0,1,0,16,9,8,1,4,8,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,529,66
+1635640,UCL,03/11/2026,20:00,Bodo/Glimt,Lille,0,0,0,0,4,9,4,2,3,4,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,327,79
+1635662,UCL,03/11/2026,20:00,Feyenoord Rotterdam,Internazionale,0,3,0,2,11,11,2,6,5,4,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,209,505
+1635677,UCL,03/11/2026,20:00,LASK Linz,Slovan Bratislava,4,0,3,0,29,7,10,5,8,2,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,1026,656
+1635695,UCL,03/11/2026,20:00,Manchester United,AS Roma,3,2,0,2,15,7,6,4,3,1,4,3,1,0,post,,,,,,,league-phase,,,,,,0,,,,api1,33,497
+1635746,UCL,03/11/2026,20:00,Villarreal,Paris Saint-Germain,0,6,0,4,14,22,2,12,4,8,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,533,85
+1635606,UCL,04/11/2026,17:45,AEK Athens,Real Madrid,2,3,1,1,9,24,5,8,0,7,1,1,1,0,post,,,,,,,league-phase,,,,,,0,,,,api1,575,541
+1635658,UCL,04/11/2026,17:45,Fenerbahce,Liverpool,3,2,1,1,17,22,6,6,4,12,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,611,40
+1635651,UCL,04/11/2026,20:00,Borussia Dortmund,Real Betis,2,1,0,0,15,11,6,4,2,5,4,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,165,543
+1635656,UCL,04/11/2026,20:00,FC Porto,Napoli,4,1,1,1,19,11,8,6,5,5,1,4,0,1,post,,,,,,,league-phase,,,,,,0,,,,api1,212,492
+1635681,UCL,04/11/2026,20:00,Lens,Como,1,9,0,3,11,18,3,12,5,5,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,116,895
+1635707,UCL,04/11/2026,20:00,PSV Eindhoven,Club Brugge,1,2,0,1,27,10,9,3,8,5,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,197,569
+1635710,UCL,04/11/2026,20:00,RB Leipzig,Manchester City,2,3,0,1,14,12,6,5,5,3,4,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,173,50
+1635726,UCL,04/11/2026,20:00,Slavia Prague,Arsenal,1,2,0,2,18,12,6,5,4,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,560,42
+1635745,UCL,04/11/2026,20:00,Viking FK,Sabah FK,4,1,1,1,21,16,8,4,10,6,2,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,api1,759,13976
+1635641,UCL,24/11/2026,17:45,Bodo/Glimt,LASK Linz,1,0,0,0,9,5,2,0,4,0,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,327,1026
+1635667,UCL,24/11/2026,17:45,Galatasaray,Aston Villa,1,0,0,0,9,4,2,0,5,1,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,645,66
+1635611,UCL,24/11/2026,20:00,Arsenal,Borussia Dortmund,1,1,1,0,30,13,4,4,8,5,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,42,165
+1635649,UCL,24/11/2026,20:00,Como,AEK Athens,1,0,0,0,19,7,4,3,2,1,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,895,575
+1635663,UCL,24/11/2026,20:00,Feyenoord Rotterdam,FC Porto,0,1,0,1,21,9,7,3,8,4,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,209,212
+1635692,UCL,24/11/2026,20:00,Manchester City,Napoli,2,2,0,0,18,9,7,3,9,3,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,50,492
+1635713,UCL,24/11/2026,20:00,RB Leipzig,Lens,3,1,2,0,16,11,7,3,10,4,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,173,116
+1635715,UCL,24/11/2026,20:00,Real Madrid,PSV Eindhoven,5,1,0,1,24,10,9,1,4,1,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,541,197
+1635731,UCL,24/11/2026,20:00,Slovan Bratislava,Real Betis,0,2,0,1,12,18,2,6,1,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,656,543
+1635718,UCL,25/11/2026,17:45,Sabah FK,Barcelona,1,4,0,1,8,25,3,14,4,6,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,13976,529
+1635728,UCL,25/11/2026,17:45,Slavia Prague,Villarreal,0,1,0,0,13,7,1,5,13,0,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,560,533
+1635625,UCL,25/11/2026,20:00,Atlético Madrid,Viking FK,2,0,2,0,20,9,9,1,6,1,0,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,api1,530,759
+1635642,UCL,25/11/2026,20:00,Club Brugge,Liverpool,0,3,0,1,17,13,5,4,8,4,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,569,40
+1635673,UCL,25/11/2026,20:00,Internazionale,VfB Stuttgart,2,0,0,0,20,13,5,2,11,6,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,505,172
+1635682,UCL,25/11/2026,20:00,Lille,Bayern Munich,2,1,0,1,15,12,3,7,3,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,79,157
+1635703,UCL,25/11/2026,20:00,Paris Saint-Germain,AS Roma,2,2,1,1,15,13,4,4,3,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,85,497
+1635724,UCL,25/11/2026,20:00,Shakhtar Donetsk,Fenerbahce,0,1,0,0,8,13,2,5,3,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,api1,550,611
+1635735,UCL,25/11/2026,20:00,Sporting CP,Manchester United,2,2,1,0,11,7,4,2,3,2,2,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,api1,228,33
+1635744,UCL,08/12/2026,17:45,Viking FK,Feyenoord Rotterdam,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,759,209
+1635749,UCL,08/12/2026,17:45,Villarreal,Sabah FK,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,533,13976
+1635608,UCL,08/12/2026,20:00,AEK Athens,Galatasaray,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,575,645
+1635615,UCL,08/12/2026,20:00,AS Roma,Sporting CP,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,497,228
+1635618,UCL,08/12/2026,20:00,Aston Villa,Paris Saint-Germain,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,66,85
+1635626,UCL,08/12/2026,20:00,Barcelona,Manchester City,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,529,50
+1635633,UCL,08/12/2026,20:00,Bayern Munich,Slavia Prague,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,157,560
+1635696,UCL,08/12/2026,20:00,Manchester United,RB Leipzig,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,33,173
+1635699,UCL,08/12/2026,20:00,Napoli,Club Brugge,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,492,569
+1635637,UCL,09/12/2026,17:45,Real Betis,Como,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,543,895
+1635732,UCL,09/12/2026,17:45,Slovan Bratislava,Shakhtar Donetsk,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,656,550
+1635610,UCL,09/12/2026,20:00,Arsenal,Real Madrid,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,42,541
+1635650,UCL,09/12/2026,20:00,Borussia Dortmund,Internazionale,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,165,505
+1635676,UCL,09/12/2026,20:00,LASK Linz,Fenerbahce,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,1026,611
+1635680,UCL,09/12/2026,20:00,Lens,Bodo/Glimt,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,116,327
+1635687,UCL,09/12/2026,20:00,Liverpool,FC Porto,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,40,212
+1635706,UCL,09/12/2026,20:00,PSV Eindhoven,Atlético Madrid,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,197,530
+1635740,UCL,09/12/2026,20:00,VfB Stuttgart,Lille,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,172,79
+1635638,UCL,19/01/2027,17:45,Bodo/Glimt,Atlético Madrid,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,327,530
+1635668,UCL,19/01/2027,17:45,Galatasaray,Feyenoord Rotterdam,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,645,209
+1635607,UCL,19/01/2027,20:00,AEK Athens,AS Roma,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,575,497
+1635619,UCL,19/01/2027,20:00,Aston Villa,Borussia Dortmund,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,66,165
+1635657,UCL,19/01/2027,20:00,FC Porto,Slavia Prague,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,212,560
+1635670,UCL,19/01/2027,20:00,Internazionale,Liverpool,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,505,40
+1635685,UCL,19/01/2027,20:00,Lille,Slovan Bratislava,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,79,656
+1635717,UCL,19/01/2027,20:00,Real Madrid,LASK Linz,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,541,1026
+1635739,UCL,19/01/2027,20:00,VfB Stuttgart,Club Brugge,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,172,569
+1635660,UCL,20/01/2027,17:45,Fenerbahce,Villarreal,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,611,533
+1635720,UCL,20/01/2027,17:45,Sabah FK,Napoli,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,13976,492
+1635634,UCL,20/01/2027,20:00,Real Betis,Arsenal,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,543,42
+1635646,UCL,20/01/2027,20:00,Como,Paris Saint-Germain,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,895,85
+1635678,UCL,20/01/2027,20:00,Lens,Manchester City,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,116,50
+1635694,UCL,20/01/2027,20:00,Manchester United,Bayern Munich,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,33,157
+1635712,UCL,20/01/2027,20:00,RB Leipzig,Shakhtar Donetsk,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,173,550
+1635734,UCL,20/01/2027,20:00,Sporting CP,Barcelona,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,228,529
+1635743,UCL,20/01/2027,20:00,Viking FK,PSV Eindhoven,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,759,197
+1635613,UCL,27/01/2027,20:00,Arsenal,Sabah FK,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,42,13976
+1635616,UCL,27/01/2027,20:00,AS Roma,Lille,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,497,79
+1635624,UCL,27/01/2027,20:00,Atlético Madrid,Fenerbahce,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,530,611
+1635629,UCL,27/01/2027,20:00,Barcelona,Como,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,529,895
+1635631,UCL,27/01/2027,20:00,Bayern Munich,Real Betis,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,157,543
+1635644,UCL,27/01/2027,20:00,Club Brugge,Bodo/Glimt,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,569,327
+1635653,UCL,27/01/2027,20:00,Borussia Dortmund,AEK Athens,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,165,575
+1635664,UCL,27/01/2027,20:00,Feyenoord Rotterdam,RB Leipzig,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,209,173
+1635675,UCL,27/01/2027,20:00,LASK Linz,FC Porto,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,1026,212
+1635689,UCL,27/01/2027,20:00,Liverpool,Lens,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,40,116
+1635691,UCL,27/01/2027,20:00,Manchester City,Sporting CP,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,50,228
+1635701,UCL,27/01/2027,20:00,Napoli,Viking FK,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,492,759
+1635704,UCL,27/01/2027,20:00,Paris Saint-Germain,Galatasaray,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,85,645
+1635709,UCL,27/01/2027,20:00,PSV Eindhoven,VfB Stuttgart,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,197,172
+1635722,UCL,27/01/2027,20:00,Shakhtar Donetsk,Real Madrid,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,550,541
+1635727,UCL,27/01/2027,20:00,Slavia Prague,Aston Villa,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,560,66
+1635730,UCL,27/01/2027,20:00,Slovan Bratislava,Internazionale,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,656,505
+1635747,UCL,27/01/2027,20:00,Villarreal,Manchester United,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,api1,533,33

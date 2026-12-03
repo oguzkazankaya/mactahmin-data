@@ -1,46 +1,37 @@
 Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
-401881688,CIT,08/08/2026,19:00,Vicenza,Catania,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,preliminary-round,,,,A,Catania win 4-3 on penalties,0,,,,4,120,3258
-401881689,CIT,08/08/2026,19:30,Ascoli,Potenza,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,4,3346,4002
-401881690,CIT,09/08/2026,18:45,Arezzo,Union Brescia,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,4,3345,131836
-401881687,CIT,09/08/2026,20:00,Benevento,Ravenna,5,3,2,2,,,,,,,0,0,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,4,4059,4347
-401906746,CIT,14/08/2026,17:00,Parma,Catania,2,0,2,0,12,6,8,2,3,5,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,115,3258
-401907271,CIT,14/08/2026,17:30,Cagliari,Arezzo,1,0,1,0,15,18,3,3,3,4,2,2,1,0,post,,,,,,,first-round,,,,H,,0,,,,4,2925,3345
-401881686,CIT,14/08/2026,19:45,Monza,US Avellino,3,0,2,0,22,6,5,2,5,1,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,4007,4055
-401907272,CIT,14/08/2026,20:15,Fiorentina,Benevento,4,1,2,0,14,15,7,4,4,5,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,109,4059
-401881685,CIT,15/08/2026,17:00,Catanzaro,Sudtirol,2,2,1,1,13,11,4,3,0,4,2,2,0,0,post,,,,,,,first-round,,,,A,Sudtirol win 4-3 on penalties,0,,,,4,3257,11139
-401881684,CIT,15/08/2026,17:30,Udinese,Padova,1,0,1,0,10,8,2,0,1,6,3,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,118,3952
-401881683,CIT,15/08/2026,19:45,Venezia,Modena,3,2,1,2,23,11,10,4,10,3,1,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,17530,2573
-401881682,CIT,15/08/2026,20:15,Torino,Carrarese,1,0,1,0,11,8,3,3,4,3,0,0,0,1,post,,,,,,,first-round,,,,H,,0,,,,4,239,3988
-401881681,CIT,16/08/2026,17:00,Frosinone,Juve Stabia,4,1,3,0,22,17,7,7,4,2,1,3,0,1,post,,,,,,,first-round,,,,H,,0,,,,4,4057,3975
-401906734,CIT,16/08/2026,17:30,Genoa,Ascoli,4,1,2,1,24,9,10,2,8,2,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,3263,3346
-401881680,CIT,16/08/2026,19:45,Hellas Verona,Virtus Entella,2,2,2,1,15,14,4,4,6,7,0,3,0,0,post,,,,,,,first-round,,,,H,Hellas Verona win 3-2 on penalties,0,,,,4,119,11137
-401881679,CIT,16/08/2026,20:15,Lazio,Mantova,0,2,0,0,21,12,3,7,7,3,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,112,3991
-401881678,CIT,17/08/2026,17:00,Pisa,Empoli,1,1,1,0,13,8,5,3,4,4,0,3,0,0,post,,,,,,,first-round,,,,H,Pisa win 4-3 on penalties,0,,,,4,3956,2574
-401881677,CIT,17/08/2026,17:30,Sassuolo,Cesena,3,0,2,0,18,9,8,5,4,5,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,3997,3337
-401881676,CIT,17/08/2026,19:45,Cremonese,Sampdoria,2,0,1,0,7,6,3,3,2,4,4,1,1,0,post,,,,,,,first-round,,,,H,,0,,,,4,4050,2734
-401881675,CIT,17/08/2026,20:15,Palermo,Lecce,2,0,2,0,12,18,5,4,2,8,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,2923,113
-401911808,CIT,01/09/2026,17:00,Parma,Cremonese,0,2,0,2,9,13,2,6,10,10,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,115,4050
-401909664,CIT,01/09/2026,20:00,Torino,Monza,0,1,0,1,16,19,0,8,8,8,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,239,4007
-401911806,CIT,02/09/2026,14:00,Sassuolo,Frosinone,1,1,1,1,7,15,3,7,6,5,2,3,0,0,post,,,,,,,second-round,,,,H,Sassuolo win 4-3 on penalties,0,,,,4,3997,4057
-401911531,CIT,02/09/2026,17:00,Udinese,Venezia,2,1,1,1,16,11,8,4,8,2,1,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,118,17530
-401911809,CIT,03/09/2026,17:00,Palermo,Mantova,5,2,2,0,13,13,9,8,3,2,1,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,2923,3991
-401911655,CIT,03/09/2026,20:00,Cagliari,Hellas Verona,1,2,0,1,14,9,4,5,6,2,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,2925,119
-401911654,CIT,15/09/2026,17:00,Genoa,Sudtirol,1,0,0,0,27,5,6,2,10,3,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,3263,11139
-401911785,CIT,15/09/2026,20:00,Fiorentina,Pisa,3,0,1,0,13,6,7,0,3,0,2,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,109,3956
-401912257,CIT,01/12/2026,20:00,Internazionale,Genoa,1,0,1,0,14,10,2,3,5,4,1,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,110,3263
-401912495,CIT,02/12/2026,20:00,Como,Cremonese,0,2,0,0,21,10,3,5,11,4,1,2,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,2572,4050
-401912261,CIT,03/12/2026,20:00,Juventus,Sassuolo,,,,,,,,,,,,,,,in,,,,,,,round-of-16,,,,,,0,,,,,111,3997
-401912258,CIT,15/12/2026,20:00,Bologna,Palermo,,,,,,,,,,,,,,,pre,,,,,,,round-of-16,,,,,,0,,,,,107,2923
-401912251,CIT,16/12/2026,20:00,Napoli,Fiorentina,,,,,,,,,,,,,,,pre,,,,,,,round-of-16,,,,,,0,,,,,114,109
-401912496,CIT,12/01/2027,20:00,AS Roma,Hellas Verona,,,,,,,,,,,,,,,pre,,,,,,,round-of-16,,,,,,0,,,,,104,119
-401912252,CIT,13/01/2027,20:00,AC Milan,Monza,,,,,,,,,,,,,,,pre,,,,,,,round-of-16,,,,,,0,,,,,103,4007
-401912239,CIT,26/01/2027,20:00,Atalanta,Udinese,,,,,,,,,,,,,,,pre,,,,,,,round-of-16,,,,,,0,,,,,105,118
-401912498,CIT,03/02/2027,20:00,Internazionale,TBD Away,,,,,,,,,,,,,,,pre,,,,,,,quarterfinals,,,,,,0,,,,,110,131554
-401912254,CIT,03/02/2027,20:00,TBD Home,TBD Away,,,,,,,,,,,,,,,pre,,,,,,,quarterfinals,,,,,,0,,,,,131556,131554
-401912259,CIT,03/02/2027,20:00,TBD Home,TBD Away,,,,,,,,,,,,,,,pre,,,,,,,quarterfinals,,,,,,0,,,,,131556,131554
-401912499,CIT,03/02/2027,20:00,TBD Home,Cremonese,,,,,,,,,,,,,,,pre,,,,,,,quarterfinals,,,,,,0,,,,,131556,4050
-401912253,CIT,03/03/2027,20:00,TBD Home,TBD Away,,,,,,,,,,,,,,,pre,,,,,,,semifinals,1,,,,1st Leg,0,,,,,131556,131554
-401912256,CIT,03/03/2027,20:00,TBD Home,TBD Away,,,,,,,,,,,,,,,pre,,,,,,,semifinals,1,,,,1st Leg,0,,,,,131556,131554
-401912255,CIT,21/04/2027,19:00,TBD Home,TBD Away,,,,,,,,,,,,,,,pre,,,,,,,semifinals,2,0,0,,2nd Leg - Tied on aggregate,0,,,,,131556,131554
-401912260,CIT,21/04/2027,19:00,TBD Home,TBD Away,,,,,,,,,,,,,,,pre,,,,,,,semifinals,2,0,0,,2nd Leg - Tied on aggregate,0,,,,,131556,131554
-401912497,CIT,19/05/2027,19:00,TBD Home,TBD Away,,,,,,,,,,,,,,,pre,,,,,,,final,,,,,,1,,,,,131556,131554
+1564793,CIT,08/08/2026,19:00,Vicenza,Catania,1,1,1,1,21,17,10,9,3,5,0,0,0,0,post,,,,,,,preliminary-round,,,,A,Penaltılar 3-4,0,,,,api1,1584,1580
+1564791,CIT,08/08/2026,19:30,Ascoli,Potenza,3,1,1,1,15,10,6,5,3,3,0,0,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,api1,507,1710
+1564790,CIT,09/08/2026,18:45,Arezzo,Union Brescia,2,0,1,0,9,10,6,4,4,6,1,2,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,api1,876,26356
+1564792,CIT,09/08/2026,20:00,Benevento,Ravenna,5,3,2,2,18,11,9,7,7,6,1,2,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,api1,506,1705
+1619314,CIT,14/08/2026,17:00,Parma,Catania,2,0,2,0,12,6,8,2,3,5,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,523,1580
+1619650,CIT,14/08/2026,17:30,Cagliari,Arezzo,1,0,1,0,15,18,3,3,3,4,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,490,876
+1564794,CIT,14/08/2026,19:45,Monza,US Avellino,3,0,2,0,22,6,5,2,5,1,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1579,528
+1619651,CIT,14/08/2026,20:15,Fiorentina,Benevento,4,1,2,0,14,15,7,4,4,5,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,502,506
+1564795,CIT,15/08/2026,17:00,Catanzaro,Sudtirol,2,2,1,1,13,11,4,3,0,4,2,2,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,,,,api1,1687,1578
+1564796,CIT,15/08/2026,17:30,Udinese,Padova,1,0,1,0,10,8,2,0,0,6,3,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,494,870
+1564797,CIT,15/08/2026,19:45,Venezia,Modena,3,2,1,2,23,11,10,4,10,3,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,517,899
+1564798,CIT,15/08/2026,20:15,Torino,Carrarese,1,0,1,0,11,8,3,3,4,3,0,1,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,503,1581
+1564799,CIT,16/08/2026,17:00,Frosinone,Juve Stabia,4,1,3,0,22,17,7,7,4,2,1,3,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,512,863
+1619315,CIT,16/08/2026,17:30,Genoa,Ascoli,4,1,2,1,24,9,10,2,8,2,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,495,507
+1564800,CIT,16/08/2026,19:45,Hellas Verona,Virtus Entella,2,2,2,1,15,14,4,4,6,7,0,3,0,0,post,,,,,,,first-round,,,,H,Penaltılar 3-2,0,,,,api1,504,527
+1564801,CIT,16/08/2026,20:15,Lazio,Mantova,0,2,0,0,21,12,3,7,7,3,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,487,1693
+1564802,CIT,17/08/2026,17:00,Pisa,Empoli,1,1,1,0,13,8,5,3,4,4,0,3,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-3,0,,,,api1,801,511
+1564803,CIT,17/08/2026,17:30,Sassuolo,Cesena,3,0,2,0,18,9,8,5,4,5,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,488,509
+1564804,CIT,17/08/2026,19:45,Cremonese,Sampdoria,2,0,1,0,7,6,3,3,2,4,3,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,520,498
+1564805,CIT,17/08/2026,20:15,Palermo,Lecce,2,0,2,0,12,18,5,4,2,8,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,522,867
+1629056,CIT,01/09/2026,17:00,Parma,Cremonese,0,2,0,2,9,13,2,6,10,10,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,523,520
+1628894,CIT,01/09/2026,20:00,Torino,Monza,0,1,0,1,16,19,0,8,8,8,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,503,1579
+1629059,CIT,02/09/2026,14:00,Sassuolo,Frosinone,1,1,1,1,7,15,3,7,6,5,2,2,0,0,post,,,,,,,second-round,,,,H,Penaltılar 4-3,0,,,,api1,488,512
+1628895,CIT,02/09/2026,17:00,Udinese,Venezia,2,1,1,1,16,11,8,4,8,2,1,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,494,517
+1629057,CIT,03/09/2026,17:00,Palermo,Mantova,5,2,2,0,13,13,9,8,3,2,1,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,522,1693
+1628956,CIT,03/09/2026,20:00,Cagliari,Hellas Verona,1,2,0,1,14,9,4,5,6,2,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,490,504
+1628957,CIT,15/09/2026,17:00,Genoa,Sudtirol,1,0,0,0,27,5,6,2,10,3,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,495,1578
+1629058,CIT,15/09/2026,20:00,Fiorentina,Pisa,3,0,1,0,13,6,7,0,3,0,2,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,502,801
+1639884,CIT,01/12/2026,20:00,Internazionale,Genoa,1,0,1,0,14,10,2,3,5,4,1,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,505,495
+1637926,CIT,02/12/2026,20:00,Como,Cremonese,0,2,0,0,21,10,3,5,11,4,1,2,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,895,520
+1638134,CIT,03/12/2026,20:00,Juventus,Sassuolo,,,,,,,,,,,,,,,in,,,,,,,round-of-16,,,,,,0,,,,api1,496,488
+1638207,CIT,15/12/2026,20:00,Bologna,Palermo,,,,,,,,,,,,,,,postponed,,,,,,,round-of-16,,,,,,0,,,,api1,500,522
+1639883,CIT,16/12/2026,20:00,Napoli,Fiorentina,,,,,,,,,,,,,,,postponed,,,,,,,round-of-16,,,,,,0,,,,api1,492,502
+1638206,CIT,12/01/2027,20:00,AS Roma,Hellas Verona,,,,,,,,,,,,,,,postponed,,,,,,,round-of-16,,,,,,0,,,,api1,497,504
+1637927,CIT,13/01/2027,20:00,AC Milan,Monza,,,,,,,,,,,,,,,postponed,,,,,,,round-of-16,,,,,,0,,,,api1,489,1579
+1638135,CIT,26/01/2027,20:00,Atalanta,Udinese,,,,,,,,,,,,,,,postponed,,,,,,,round-of-16,,,,,,0,,,,api1,499,494

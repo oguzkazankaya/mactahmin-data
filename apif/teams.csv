@@ -57,6 +57,7 @@ ApiId,ApiName,League,Cup
 89,Dijon,Dijon,Dijon FCO
 90,Guingamp,Guingamp,Guingamp
 91,Monaco,Monaco,AS Monaco
+92,Nimes,,Nimes
 93,Reims,Reims,Stade de Reims
 94,Rennes,Rennes,Stade Rennais
 95,Strasbourg,Strasbourg,Strasbourg
@@ -75,6 +76,7 @@ ApiId,ApiName,League,Cup
 110,Estac Troyes,Troyes,Troyes
 111,Le Havre,Le Havre,Le Havre AC
 112,Metz,Metz,Metz
+113,Niort,,Chamois Niortais FC
 114,Paris FC,Paris FC,Paris FC
 115,Sochaux,Sochaux,Sochaux
 116,Lens,Lens,Lens
@@ -126,6 +128,7 @@ ApiId,ApiName,League,Cup
 228,Sporting CP,,Sporting CP
 247,Celtic,,Celtic
 252,Aberdeen,,Aberdeen
+254,Heart Of Midlothian,,Heart of Midlothian
 257,Rangers,,Rangers
 276,Breidablik,,Breidablik
 278,Vikingur Reykjavik,,Vikingur Reykjavik
@@ -151,6 +154,7 @@ ApiId,ApiName,League,Cup
 415,Twente,,FC Twente
 430,Bourg-en-bresse 01,,Bourg-Peronnas
 431,Quevilly,Quevilly Rouen,US Quevilly
+432,Tours,,Tours
 433,Laval,Laval,Stade Laval
 487,Lazio,Lazio,Lazio
 488,Sassuolo,Sassuolo,Sassuolo
@@ -261,6 +265,7 @@ ApiId,ApiName,League,Cup
 713,Cordoba,Cordoba,Córdoba
 714,Gimnastic,,Gimnàstic de Tarragona
 715,Granada CF,Granada,Granada
+716,Lugo,,Lugo
 717,Numancia,,Numancia
 718,Oviedo,Oviedo,Real Oviedo
 719,Tenerife,Tenerife,Tenerife
@@ -274,6 +279,7 @@ ApiId,ApiName,League,Cup
 728,Rayo Vallecano,Vallecano,Rayo Vallecano
 731,Sporting Gijon,Sp Gijon,Sporting Gijón
 732,Zaragoza,Zaragoza,Real Zaragoza
+735,St. Truiden,,Sint-Truidense
 740,Antwerp,,Antwerp
 741,Cercle Brugge,,Cercle Brugge KSV
 742,Genk,,Racing Genk
@@ -287,9 +293,11 @@ ApiId,ApiName,League,Cup
 781,Rapid Vienna,,Rapid Vienna
 784,Würzburger Kickers,,Würzburger Kickers
 785,Karlsruher SC,Karlsruhe,Karlsruher SC
+786,TSV 1860 München,,TSV 1860 Munich
 797,Elche,Elche,Elche
 798,Mallorca,Mallorca,Mallorca
 799,Mirandes,Mirandes,Mirandés
+800,Ucam Murcia,,UCAM Murcia
 801,Pisa,Pisa,Pisa
 853,CSKA Sofia,,CSKA Sofia
 861,Rayo Majadahonda,,Rayo Majadahonda
@@ -302,6 +310,7 @@ ApiId,ApiName,League,Cup
 895,Como,Como,Como
 899,Modena,Modena,Modena
 994,Göztepe,Goztep,Goztep
+995,Akhisarspor,,Akhisarspor
 996,Alanyaspor,Alanyaspor,Alanyaspor
 997,Gençlerbirliği S.K.,Genclerbirligi,Genclerbirligi
 998,Trabzonspor,Trabzonspor,Trabzonspor
@@ -315,6 +324,7 @@ ApiId,ApiName,League,Cup
 1009,Erzurumspor FK,Erzurumspor,Erzurumspor
 1010,Ankaragücü,Ankaragucu,Ankaragucu
 1011,FC ST. Gallen,,St. Gallen
+1012,FC Thun,,FC Thun
 1014,Lausanne,,Lausanne Sports
 1026,Lask Linz,,LASK Linz
 1063,Saint Etienne,St Etienne,Saint-Étienne
@@ -336,6 +346,7 @@ ApiId,ApiName,League,Cup
 1304,Dunkerque,Dunkerque,Dunkerque
 1305,Bastia,Bastia,Bastia
 1308,Les Herbiers,,Les Herbiers
+1309,Epinal,,Epinal
 1310,Sedan,,Sedan
 1313,Preussen Munster,Preußen Münster,Preußen Münster
 1314,SpVgg Unterhaching,,SpVgg Unterhaching
@@ -348,6 +359,7 @@ ApiId,ApiName,League,Cup
 1323,Sportfreunde Lotte,,Sportfreunde Lotte
 1324,VfL Osnabruck,Osnabruck,VfL Osnabruck
 1325,FC Carl Zeiss Jena,,FC Carl Zeiss Jena
+1327,VfR Aalen,,VfR Aalen
 1332,FSV Frankfurt,,FSV Frankfurt
 1333,AFC Wimbledon,,AFC Wimbledon
 1334,Bristol Rovers,,Bristol Rovers
@@ -357,6 +369,7 @@ ApiId,ApiName,League,Cup
 1338,Oxford United,Oxford,Oxford United
 1339,Rochdale,,Rochdale
 1340,Scunthorpe,,Scunthorpe United
+1341,Southend,,Southend United
 1342,Walsall,,Walsall
 1343,Bradford,,Bradford City
 1345,Chesterfield,,Chesterfield
@@ -401,6 +414,7 @@ ApiId,ApiName,League,Cup
 1580,Catania,,Catania
 1581,Carrarese,Carrarese,Carrarese
 1584,Vicenza Virtus,Vicenza,Vicenza
+1619,FC 08 Villingen,,FC 08 Villingen
 1620,FC Viktoria Koln,,Viktoria Köln
 1621,Rot-weiss Essen,,Rot-Weiss Essen
 1625,VfB Lubeck,,VfB Lübeck
@@ -422,6 +436,7 @@ ApiId,ApiName,League,Cup
 1687,Catanzaro,Catanzaro,Catanzaro
 1693,Mantova,Mantova,Mantova
 1705,Ravenna,,Ravenna
+1709,Rimini,,Rimini
 1710,Potenza,,Potenza
 1818,Aldershot Town,,Aldershot Town
 1819,Barrow,,Barrow
@@ -432,28 +447,42 @@ ApiId,ApiName,League,Cup
 1824,Guiseley AFC,,Guiseley
 1825,Maidstone Utd,,Maidstone United
 1828,York,,York City
+1829,Dover,,Dover Athletic
 1830,Boreham Wood,,Boreham Wood
 1831,Braintree,,Braintree Town
 1832,Bromley,,Bromley
 1834,Solihull Moors,,Solihull Moors
 1835,Sutton Utd,,Sutton United
+1836,Woking,,Woking
 1837,Wrexham,Wrexham,Wrexham
+1838,Maidenhead,,Maidenhead United
 1839,AFC Fylde,,AFC Fylde
+1840,Ebbsfleet United,,Ebbsfleet United
+1841,FC Halifax Town,,FC Halifax Town
 1842,Harrogate Town,,Harrogate Town
 1844,Salford City,,Salford City
 2184,Servette FC,,Servette
+2240,Mjallby AIF,,Mjällby AIF
 2247,Apoel Nicosia,,Apoel Nicosia
 2250,Sigma Olomouc,,Sigma Olomouc
 2271,Petrocub,,Petrocub
 2646,TSC Backa Topola,,FK TSC
 2656,Cukaricki,,Cukaricki Belgrade
+3008,Aiglon,,Aiglon
 3010,Anglet Genets,,Anglet Genets
 3012,Annecy,Annecy,Annecy
+3016,Avenir Foot Lozère,,Avenir Foot Lozere
 3022,Bergerac,,Bergerac Périgord FC
 3025,Biesheim,,Biesheim
 3026,Blois,,Blois Foot 41
+3027,Bobigny,,Bobigny AC
+3030,Canet Roussillon,,Canet Roussillon FC
 3032,Challans,,FC Challans
+3036,Chassieu Décines,,Chassieu Declines FC
+3038,Chauvigny,,US Chauvigny
+3039,Cheminots Paray,,US Cheminots Paray-Foot
 3043,Croix Football IC,,IC Croix
+3046,Entente Crest-Aouste,,Entente Crest-Aouste
 3048,Etoile Matoury,,AS Etoile Matoury
 3053,Golden Lion,,Golden Lion
 3058,Haguenau,,FCSR Haguenau
@@ -461,21 +490,32 @@ ApiId,ApiName,League,Cup
 3068,Le Poiré sur Vie,,Le Poire SV
 3069,Le Puy Foot,,Le Puy
 3071,Limonest,,FC Limonest
+3073,Louhans-Cuiseaux,,Louhans-Cuiseaux
+3083,Montluçon,,Montlucon Football
 3090,Olympique Marcquois,,Olympique Marcquois
+3093,Olympique d'Alès,,"Olympique d""Alès"
 3095,Pays Neslois,,Neslois
+3098,Pontivy GSI,,GSI Pontivy
+3100,Raon l'Etape,,Raon-l'Etape
 3101,Reipertswiller,,Pontarlier
 3102,Riom,,Riom
 3109,Saint-Omer,,Saint-Omer
 3113,Sarreguemines,,Sarreguemines
+3115,St Maur Lusitanos,,US Lusitanos Saint-Maur
 3119,Stade Pontivy,,Stade Pontivy
 3123,Thaon,,ES Thaon
 3127,USSA Vertou,,Vertou
 3129,Vannes,,Vannes OC
 3130,Vendée Fontenay,,Fontenay Foot
 3131,Versailles,,Versailles 78
+3138,Vitré,,Vitre
+3144,Amnéville,,Amnéville
 3151,Avoine OCC,,Avoine OCC
+3152,Balma,,Balma
 3155,Bressuire,,Bressuire
+3158,Caen PTT,,Caen
 3162,Chantilly,,Chantilly
+3166,Choisy au Bac,,Choisy Au Bac
 3170,Diables Noirs,,Diables Noirs
 3175,Fabrègues,,AS Fabregues
 3176,Feignies-Aulnoye,,Feignies
@@ -483,27 +523,35 @@ ApiId,ApiName,League,Cup
 3179,Fleury 91,,FC Fleury 91
 3181,Furiani-Agliani,,Furiani-Agliani
 3187,Hauts Lyonnais,,Hauts Lyonnais
+3195,Les Sables-d'Olonne,,Les Sables
 3200,Martigues,Martigues,Martigues
 3203,Moulien,,CS Moulien
 3214,Pontarlier,,Pontarlier
 3218,Racing Colombes 92,,Racing Club de France
 3220,Romorantin,,Romorantin
 3221,Rouen,,Rouen
+3227,Seyssinet-Pariset,,Seyssinet-Pariset
 3228,Stade Bordelais,,Stade Bordelais
 3229,Stade Briochin,,Stade Briochin
 3237,Tefana,,Riom
+3243,Vire,,Vire
 3245,APM Metz,,Am. du Personnel Municipal Metz
 3249,Bassin d'Arcachon Sud,,Arcachon
+3256,Chauny,,Chauny
+3258,Club Franciscain,,Club Franciscain
 3261,Dives-Cabourg,,SU Dives-Cabourg
 3267,Istres,,FC Istres
 3279,Oberlauterbach,,Oberlauterbach
 3296,Saint-Priest,,Saint-Priest
+3310,TA Rennes,,Rennes TA
+3327,Egnatia Rrogozhinë,,Egnatia
 3342,Inter Club d'Escaldes,,Inter D'Escaldes
 3364,Borac Banja Luka,,Borac Banja Luka
 3402,Omonia Nicosia,,Omonia Nicosia
 3403,Pafos,,Pafos
 3408,Aris,,Aris Limassol
 3491,Raków Częstochowa,,Raków Czestochowa
+3502,FC Iberia 1999,,Iberia 1999
 3563,Adana Demirspor,Ad. Demirspor,Ad. Demirspor
 3564,Adanaspor,Adanaspor,Adanaspor
 3565,Afjet Afyonspor,,Afyonspor
@@ -524,10 +572,12 @@ ApiId,ApiName,League,Cup
 3581,Ankara Demirspor,,Ankara Demirspor
 3583,Bodrum FK,Bodrumspor,Bodrumspor
 3584,Bandırmaspor,Bandırmaspor,Bandırmaspor
+3586,Darıca Gençlerbirliği,,Darıca Gençlerbirliği
 3587,Etimesgut SK,,Etimesgut
 3588,Eyüpspor,Eyupspor,Eyupspor
 3589,Fatih Karagümrük,Karagumruk,Karagumruk
 3590,Fethiyespor,,Fethiyespor
+3591,Gümüşhanespor,,Gümüşhane
 3593,Kahramanmaraşspor,,Kahramanmaraşspor
 3594,Kastamonuspor,,Kastamonuspor
 3595,Keçiörengücü,Keçiörengücü,Keçiörengücü
@@ -568,32 +618,42 @@ ApiId,ApiName,League,Cup
 4685,Slough Town,,Slough Town
 4686,Stockport County,,Stockport County
 4687,Weston-super-Mare,,Weston-super-Mare
+4688,AFC Telford United,,AFC Telford United
 4689,Chelmsford City,,Chelmsford
 4691,Gainsborough Trinity,,Gainsborough Trinity
+4692,Hereford,,Hereford F.C.
 4695,Kidderminster Harriers,,Kidderminster Harriers
 4700,Altrincham,,Altrincham
 4701,Brackley Town,,Brackley Town
 4702,Chesham United,,Chesham United
 4703,Curzon Ashton,,Curzon Ashton
+4707,Spennymoor Town,,Spennymoor Town
 4708,St Albans City,,St Albans City
 4799,Torreense,,Torreense
 4907,Ponferradina,,Ponferradina
+5250,Badalona,,Badalona
 5251,Barakaldo,,Barakaldo
+5253,CF Talavera,,Talavera
 5254,Castellón,Castellon,Castellón
 5256,Compostela,,SD Compostela
+5257,Conquense,,Conquense
 5259,Don Benito,,Don Benito
 5261,Ebro,,CD Ebro
 5262,FC Cartagena,Cartagena,FC Cartagena
+5263,Gernika,,Gernika Club
 5264,Gimnástica Torrelavega,,Gimnástica Torrelavega
 5265,Langreo,,Langreo
 5266,Lleida Esportiu,,Lleida
 5267,Marbella,,Marbella FC
 5268,Melilla,,Melilla
+5269,Mensajero,,Mensajero
+5270,Mutilvera,,Mutilvera
 5271,Navalcarnero,,CD Artistico Navalcarnero
 5273,Poblense,,Poblense
 5274,Real Jaén,,Real Jaen CF
 5275,Real Murcia,,Real Murcia
 5277,Sant Andreu,,Sant Andreu
+5278,Teruel,,Teruel
 5279,Tudelano,,CD Tudelano
 5280,UD Logroñés,,UD Logroñés
 5281,Unionistas de Salamanca,,Unionistas de Salamanca
@@ -611,12 +671,14 @@ ApiId,ApiName,League,Cup
 6503,1074 Çankırıspor,,Çankırı
 6504,12 Bingölspor,,12 Bingöl Spor
 6506,1954 Kelkit Belediyespor,,Kelkit Hürriyet
+6507,68 Aksaray Belediyespor,,68 Aksaray Belediyespor
 6508,Akşehirspor,,1922 Akşehir
 6509,Ağrı 1970,,Ağrı 1970
 6510,Bartınspor,,Bartınspor
 6511,Güzide Gebzespor,,Güzide Gebze
 6512,Bigaspor,,Bigaspor
 6513,Bitlis Özgüzelderespor,,Bitlis 1916
+6514,Boyabat 1868 Spor,,Boyabat 1868 Spor
 6515,Bozüyük Vitraspor,,Bozüyük Vitraspor
 6516,Bucak Oğuzhanspor,,Bucak Oğuzhanspor
 6517,Bursa Yıldırımspor,,Bursa Yıldırım
@@ -631,11 +693,13 @@ ApiId,ApiName,League,Cup
 6531,Kırıkkale Büyük Anadolu,,Kırıkkale FK
 6533,Mardin 1969,Mardin 1969,Mardin 1969
 6536,Muş Sport Klübü,,Muş Spor
+6537,Siirt İl Özel İdaresi,,Siirt İl Özel İdaresi Spor
 6538,Somaspor,,Somaspor
 6541,Yeşilyurt Belediyespor,,Malatya Yeşilyurt
 6544,Çarşambaspor,,Çarşambaspor
 6546,Yeni Mersin Idmanyurdu,,Yeni Mersin İdmanyurdu
 7214,Berkhamsted,,Berkhamsted
+7266,Worksop Town,,Worksop Town
 7392,24 Erzincanspor,,Erzincanspor
 7393,Altındağ Belediyesispor,,Hacettepe 1945
 7394,Artvin Hopaspor,,Artvin Hopaspor
@@ -656,25 +720,34 @@ ApiId,ApiName,League,Cup
 7411,Kocaelispor,Kocaelispor,Kocaelispor
 7414,Muğlaspor,Muğlaspor,Muğlaspor
 7415,Nazilli Spor,,Nazillispor
+7416,Nevşehir Belediyespor,,Nevşehir Belediyespor
 7418,Osmaniyespor,,Osmaniyespor
 7420,Pazarspor,,Pazarspor
 7421,Serik Spor,Serik Belediyespor,Serik Belediyespor
 7422,Silivrispor,,Silivrispor
+7423,Sultanbeyli Belediyespor,,Sultanbeyli Belediye Spor
 7424,Tepecikspor,,Büyükçekmece Tepecik
 7425,Turgutluspor,,Turgutlu 1984
 7426,Yeni Orduspor,,52 Orduspor FK
 7428,Çankaya FK,,Çankaya FK
+7429,Çatalcaspor,,Çatalcaspor
+7522,Antoniano,,Club Atlético Antoniano
 7524,Melilla CD,,Melilla
 7612,AFC Totton,,AFC Totton
+7619,Bracknell Town,,Bracknell Town
 7636,Cray Valley PM,,Cray Valley Paper Mills
 7654,Maldon & Tiptree,,Maldon & Tiptree
 7656,Marine,,Marine
 7665,Ramsgate,,Ramsgate
 7668,Sholing,,Sholing
+7690,AFC Hornchurch,,AFC Hornchurch
+7691,AFC Rushden & Diamonds,,AFC Rushden & Diamonds
+7692,Alvechurch,,Alvechurch
 7706,Buxton,,Buxton
 7711,Cray Wanderers,,Cray Wanderers
 7721,Hednesford Town,,Hednesford
 7723,Horsham,,Horsham
+7743,Rushall Olympic,,Rushall Olympic
 7744,Salisbury,,Salisbury FC
 7745,Scarborough Athletic,,Scarborough Athletic
 7746,South Shields,,South Shields
@@ -682,36 +755,57 @@ ApiId,ApiName,League,Cup
 7752,Tamworth,,Tamworth
 7757,Whitby Town,,Whitby Town
 7758,Wimborne Town,,Wimborne Town
+7761,Worthing,,Worthing
 8151,Andratx,,Andratx
 8157,FC Andorra,Andorra,FC Andorra
+8654,Kettering Town,,Kettering Town
+8660,Hemel Hempstead Town,,Hemel Hempstead Town
 8662,Tonbridge Angels,,Tonbridge Angels
 8663,Wealdstone,,Wealdstone
+8737,Chatham Town,,Chatham Town
 8812,Harborough Town,,Harborough Town
 8899,Plymouth Parkway,,Plymouth Parkway
 8928,Sheppey United,,Sheppey United
+9010,Worcester City,,Worcester City
 9246,Trélissac,,Trelissac FC
 9254,Chasselay MDA,,GOAL FC
+9267,Boulay,,CA Boulay
 9268,Bourgoin-Jallieu,,FC Bourgoin-Jallieu
 9272,Châteaubriant,,Chateaubriant
+9273,Cournon,,Cournon
 9274,Dieppe,,Dieppe
+9275,Dinan Léhon,,Dinan Lehon
+9283,La Baule-Le Pouliguen,,La Baule-Le Pouliguen
+9287,Le Touquet,,Le Touquet
+9293,Montlouis,,Montlouis
 9297,Nueillaubiers,,Nueillaubiers
 9304,Sablé,,Sablé FC
 9309,Saint-Pierre Milizac,,Saint-Pierre Milizac
+9311,Stade Plabennec,,Plabennec
 9312,Sundhoffen,,Siroco Les Abymes
+9314,Tourcoing,,Tourcoing
+9315,Union Saint-Jean,,Union Saint-Jean FC
+9316,Vandœuvre,,Vandœuvre
 9330,Illertissen,,FV Illertissen
 9349,Altglienicke,,VSG Altglienicke
+9355,Lokomotive Leipzig,,1. FC Lokomotive Leipzig
+9358,ZFC Meuselwitz,,ZFC Meuselwitz
 9359,Bahlinger SC,,Bahlinger SC 1929
 9360,Balingen,,TSG Balingen
+9365,Pirmasens,,FK Pirmasens
 9380,Amorebieta,Amorebieta,Amorebieta
 9381,Atlético Baleares,,Atlético Baleares
 9382,Badajoz,,Badajoz
+9383,Bergantiños,,Bergantiños
 9384,Cacereño,,Cacereno
+9385,Coruxo,,Coruxo
 9386,Escobedo,,Escobedo
 9387,Gimnástica Segoviana,,Gimnastica Segoviana
 9388,Guijuelo,,Guijuelo
 9390,Ibiza,,UD Ibiza
 9392,L'Hospitalet,,Hospitalet
 9394,Laredo,,CD Laredo
+9395,Las Rozas,,Las Rozas CF
 9398,Linares Deportivo,,Linares Deportivo
 9400,Lorca Deportiva,,Lorca Deportiva
 9403,Olot,,Olot
@@ -722,10 +816,13 @@ ApiId,ApiName,League,Cup
 9408,Portugalete,,Portugalete
 9409,Racing Ferrol,Ferrol,Racing Ferrol
 9410,Recreativo Huelva,,Recreativo Huelva
+9411,SD Logroñés,,SD Logroñés
+9412,SS Reyes,,San Sebastián de los Reyes
 9413,Sestao River,,Sestao
 9416,Tarazona,,Tarazona
 9418,Zamora,,Zamora CF
 9534,Torres,,ASD Torres
+9539,Audace Cerignola,,Audace Cerignola
 9571,Celta de Vigo II,Celta B,
 9578,Arenas Getxo,,Arenas Club
 9580,Burgos,Burgos,Burgos
@@ -736,30 +833,45 @@ ApiId,ApiName,League,Cup
 9592,Prat,,AE Prat
 9593,Sabadell,Sabadell,CD Sabadell
 9595,Villarreal II,Villarreal B,
+9600,San Fernando CD,,UD San Fernando
 9601,Sanluqueño,,Atlético Sanluqueño CF
 9604,Arenteiro,,Arenteiro
 9605,Arosa,,Arosa
 9612,Ourense CF,,Ourense CF
 9617,UD Ourense,,UD Ourense
+9619,Caudal,,Caudal Deportivo
+9623,Covadonga,,Covadonga
 9627,Llanera,,Llanera
+9632,Real Avilés,,Real Aviles Industrial
+9645,Selaya,,Selaya FC
+9648,Sámano,,Sámano
 9649,Textil Escudo,,Textil Escudo
+9651,Tropezón,,Tropezón
+9657,Beasain,,Beasain
+9664,Santurtzi,,Santurtzi
 9675,Manresa,,Manresa
+9681,Terrassa,,Terrassa
 9684,Roda,,Roda
 9686,Alcoyano,,Alcoyano
 9688,Atzeneta,,Atzeneta
 9692,Eldense,Eldense,Eldense
 9694,Jove Español,,Jove Español
 9712,Móstoles,,Móstoles URJC
+9714,RSD Alcalá,,Alcalá
 9718,Trival Valderas,,Trival Valderas
 9722,Arandina,,Arandina
+9723,Atlético Astorga,,Atletico Astorga
 9724,Atlético Tordesillas,,Atlético Tordesillas
 9736,Real Ávila,,Real Ávila
 9742,Antequera,,Antequera CF
 9750,Maracena,,Maracena
 9756,Ciudad de Lucena,,Lucena CF
 9761,Lebrijana,,UB Lebrijana
+9764,Puente Genil,,Puente Genil
+9767,San Roque Lepe,,San Roque de Lepe
 9770,Xerez,,Xerez
 9776,Constància,,Constancia
+9781,Ibiza Islas Pitiusas,,Ibiza Islas Pitiusas
 9784,Manacor,,Manacor
 9787,San Rafael,,CF San Rafael
 9791,Atlético Paso,,Atlético Paso
@@ -769,33 +881,49 @@ ApiId,ApiName,League,Cup
 9814,Los Garres,,Unión Deportiva Los Garres
 9823,Águilas,,Aguilas
 9826,Azuaga,,Azuaga
+9827,CD Coria,,Coria
+9833,Llerenense,,Llerenense
 9843,Baztán,,CD Baztán
+9849,Cortes,,CD Cortes
 9852,Lourdes,,Lourdes
 9854,Pamplona,,CD Pamplona
 9858,Valle Egüés,,Egüés
 9859,Alberite,,Alberite
+9860,Alfaro,,Alfaro
 9868,Náxara,,Naxara
 9870,Pradejón,,CD Pradejón
+9873,Varea,,CD Varea
 9879,Barbastro,,Barbastro
+9885,Calamocha,,CF Calamocha
 9886,Cuarte,,CD Cuarte
 9891,Utebo,,Utebo
 9899,Calvo Sotelo,,CS Puertollano
 9900,Guadalajara,,CD Guadalajara
+9905,Manchego,,Manchego
 9906,Quintanar del Rey,,Quintanar del Rey
 9907,Tarancón,,CD Tarancon
+9908,Toledo,,Toledo
 9915,La Roche VF,,La Roche-sur-Yon
+9931,Balagne,,Balagne
 9932,Cannes,,AS Cannes
 9969,Chambéry,,Chambéry Savoie
+9973,Rumilly Vallières,,Rumilly Vallières
 9974,Racing Besançon,,Racing Besancon
+10124,Riga,,Riga FC
 10137,Cosenza,Cosenza,Cosenza
 10139,AD Ceuta FC,Ceuta,Ceuta
+10140,Mérida AD,,Mérida
+10166,Bayonne,,Bayonne
+11085,Gebzespor,,Gebzespor
 11087,İzmir Çoruhlu FK,,İzmir Çoruhlu
 11092,Kütahyaspor,,Kütahyaspor
 11095,Adıyaman 1954,,Adıyaman
 12733,Ballkani,,Ballkani
 12742,Borussia Hildesheim,,VfV Hildesheim
+12767,FV Engers 07,,FV Engers 07
 12783,Hemelingen,,Hemelingen
 12822,Oberachern,,Oberachern
+12831,Phönix Lübeck,,1. FC Phönix Lübeck
 12878,Teutonia Ottensen,,Teutonia Ottensen
 13365,Altınova Belediyespor,,Altınova Belediyespor
 13369,Karadeniz Ereğli BSK,,Karadeniz Ereğli 1980
@@ -806,15 +934,22 @@ ApiId,ApiName,League,Cup
 13442,Afyonkarahisarspor,,1923 Afyonkarahisar
 13446,Hakkari Zapspor,,Hakkari Zap
 13601,Espaly-Saint-Marcel,,Espaly
+13609,Libourne,,Libourne
+13626,Saint-Renan,,Saint-Renan
 13630,St Ouen l'Aumône,,St-Ouen L'Aumone
+13654,Loon-Plage,,Loon Plage FC
+13688,Juventus Papus,,Juventus Papus
 13691,Koetzingue,,Koetzingue
+13710,Saint-Brieuc,,Saint-Brieuc
 13723,Corte,,Corte
 13736,Marmande,,Marmande
 13744,Périgny,,FC Périgny
+13803,Vesoul,,Vesoul
 13976,Sabah FA,,Sabah FK
 14281,Drita,,Drita Gjilan
 14485,FC Gutersloh,,FC Gütersloh 2000
 14524,Schott Mainz,,Schott
+14629,BW Lohne,,Lohne
 14635,Bersenbrück,,TuS Bersenbrück
 14713,Krieschow,,VFB Krieschow
 14722,Makkabi,,TuS Makkabi
@@ -823,7 +958,10 @@ ApiId,ApiName,League,Cup
 14826,Westfalia Rhynern,,Westfalia Rhynern
 15101,Arnavutköy Belediyespor,,Arnavutköy Belediyespor
 15110,St-Philbert Gd Lieu,,US Saint-Philbert-de-Grand-Lieu
+15115,Castanet,,Castanet
 15116,Bayeux,,Bayeux
+15315,La Unión Atlético,,La Unión Atlético
+15318,Campanario,,Campanario
 15325,Tedeón,,CD Tedeón
 15339,Cayón,,Cayón
 15340,Anaitasuna,,Anaitasuna
@@ -834,22 +972,30 @@ ApiId,ApiName,League,Cup
 15524,Buñol,,Bunñol
 16078,HEBC,,HEBC Hamburg
 16118,Greifswalder FC,,Greifswalder SC
+16416,Strasbourg Koenigshoffen,,Strasbourg Koenigshoffen
 16417,Union Cosnoise,,Union Cosnoise
 16591,Olympique Cayenne,,Olympique De Cayenne
 16977,Montigny,,Montigny-Les-Metz
 17020,Burdur MAKÜ Spor,,Burdur Mehmet Akif Ersoy Üniv. G.S.K.
 17259,Iğdır FK,Iğdır FK,Iğdır FK
+17260,Kuşadasıspor,,Kuşadasıspor
 17261,Orduspor 1967,,Orduspor 1967
+17360,Bourges Foot 18,,Bourges Foot
 17535,Noja,,SD Noja
 17562,UD San Pedro,,UD San Pedro
+17591,Ursaria,,Ursaria
 17600,Rotlet Molinar,,Rotlet Molinar
 18090,Ceuta 6 de Junio,,CD 6 de Junio
 18145,Perros-Louannec,,Perros-Louannec
+18147,SAG Cestas,,SAG Cestas
+18148,Saint-Cyr Collonges,,Saint-Cyr Collonges
 18149,Saint-Denis,,Saint Denis FC
 18153,Stade Béthunois,,Stade Béthunois
 18187,Sporting Baie-Mahault,,Sporting Club Baie-Mahault
+19299,Amasyaspor 1968,,Amasyaspor FK
 19300,Eynesil Belediyespor,,Amber Çay Eynesil Belediye Spor
 19301,Kartal Bulvarspor,,Kartalimen Spor
+19302,Arguvan Belediyespor,,Malatya Arguvan
 19303,Söke 1970,,Söke 1970
 19304,Sapanca Gençlikspor,,Sapanca Gençlikspor
 19466,SC St. Tönis,,SC St. Tönis
@@ -859,6 +1005,8 @@ ApiId,ApiName,League,Cup
 20294,Karabük İdman Yurdu,,Karabük İdmanyurdu Spor
 20295,Mazıdağı Fosfatspor,,Mazıdağı Fosfatspor
 20440,Atlético Lugones,,Atlético Lugones
+20449,Turégano,,Turégano
+20450,Universitario FC,,Universitario FC
 20581,SA Mérignac,,Sport Athlétique Mérignacais
 20601,Le Pays du Valois,,Le Pays Du Valois
 21035,Tokat Bld Plevnespor,,Tokat Belediye
@@ -881,8 +1029,10 @@ ApiId,ApiName,League,Cup
 22444,Kumluca Belediyespor,,Kumluca Belediye Spor
 22445,Niğde Belediyesispor,,Niğde Belediyespor
 22446,Sincan Belediyespor,,Sincan Belediyespor
+22447,Sökespor,,Söke
 22448,Yozgat Bld Bozokspor,,Yozgat Bozokspor
 22449,Yunus Emre Belediyespor,,Yunus Emre Belediye Spor
+22450,Çankırı Saray 18,,Çankırı Saray 18
 22451,Çorluspor 1947,,Çorlu Spor 1947
 22452,Şırnak İdmanyurdu,,Şırnak Petrol
 22566,Boiro,,CD Boiro
@@ -892,17 +1042,22 @@ ApiId,ApiName,League,Cup
 22570,Monte,,Monte Azul
 22571,Quintanar,,Quintanar del Rey
 22572,Rubí,,Rubi
+22573,Sauzal,,Sauzal
 22574,Tardienta,,Tardienta
 22575,Unión Zona Norte,,Unión Zona Norte
 22576,Zirauki,,Zirauki
 22744,RC Calais,,Calais
 22745,Revel,,Revel
+24546,OCPAM,,Olympique Charleville Prix AM
 24574,Atlètic Lleida,,Atlètic Lleida
 24600,1926 Polatlı Belediye,,Polatlı 1926
 24601, Kahramanmaraş İstiklal Spor,,Kahramanmaraş İstiklal
 24602,Nilüfer Belediye,,Gemlik Sümerbey
 24603,Beykoz İshaklıspor,,Büyükçekmece Gücü
+24604,Tire 2021 FK,,Gaziemir
 24605,Türk Metal 1963,,Tokat Metal 1963
+24606,Çayelispor,,Çayelispor
+24607,Viranşehir Belediyespor,,Viranşehir Belediyespor
 24612,Extremadura 1924,,CD Extremadura
 24957,Yalova Yeşilovaspor,,Yalova FK 77
 24958,Yeni Çanspor,,Yeni Çanspor
@@ -912,19 +1067,27 @@ ApiId,ApiName,League,Cup
 25033,Manises,,Manises CF
 25034,Ontiñena,,Ontiñena CF
 25035,Parla Escuela,,CP Parla Escuela
+25036,Playas Sotavento,,UD Playas de Sotavento
 25037,Promesas EDF,,Promesas EDF
 25038,San Tirso,,San Tirso SD
 25039,Sonseca,,CD Sonseca
+25040,Sporting Mahón,,CF Sporting de Mahón
+25041,Vic,,UE Vic
 25042,Villamuriel,,CD Villamuriel
 25324,ASS Still Mutzig,,Association Still-Mutzig
+25336,Freyming,,FC Freyming
 25358,Grau-du-Roi,,Grau-Du-Roi
 25370,RC Saint Joseph,,RC Saint-Joseph
 26356,Union Brescia,,Union Brescia
 26465,Galata,,Galata
+26466,Kestel Çilek,,Kestel Çilek
 26467,İnkılapspor,,İnkılap
+26468,Kapadokyaspor,,Kapadokya Spor
 26469,1926 Bulancak,,1926 Bulancakspor
 26470,Denizli İYG,,Denizli İdmanyurdu 1959
+26491,Ezinespor,,Ezinespor
 26493,Bilecik Sogut,,Söğütspor
+26494,Şiran,,Şiran Yıldız
 26727,Atletico Calatayud,,Atlético Calatayud
 26728,Betis Valladolid,,Betis CF
 26729,CD Sant Jordi,,CE Sant Jordi
@@ -935,14 +1098,25 @@ ApiId,ApiName,League,Cup
 26734,Puerto de Vega,,Puerto De Vega
 26735,SD Negreira,,Negreira
 26736,Sant Just,,Atlètic Sant Just
+26737,Sporting Ceuta,,Sporting Ceuta
+27016,Atlas Paillade,,Atlas Paillade
+27020,Chalon,,Chalon-sur-Saone
+27026,FC 2 Rives 82,,Rives 82
+27035,Mazeres,,Mazeres Uzos Rontignon
 27037,Montreuil,,Montreuil FC
+27999,Adana Adaletgucu,,Adana Adaletgücü
 28377,Arit Kayadibi,,Arıt Kayadibi
 28378,Bayburtspor,,Bayburtspor
 28379,Uzunkopruspor,,Uzunköprüspor
 28380,Urgupspor,,Ürgüpspor
+28381,Borcka Spor,,Borçka Spor
+28382,Cankirigucu,,Cankirigucu
 28383,Osmaneli Belediyespor,,Osmaneli
+28384,Torul Belediye Genclik,,Torul Belediye
 28385,Kilis Birlikgucu,,Kilis Birlikgücü
+28387,Kesap,,Keşap
 28388,Gaziemirspor,,Gaziemir
+28389,Gelecek Siirt,,Siirt
 28390,Gole Spor,,Göle Spor
 28409,Alcazar,,Sporting de Alcázar
 28410,Auriense,,Auriense Cented Academy
@@ -952,17 +1126,34 @@ ApiId,ApiName,League,Cup
 28414,Talayuela,,CP Talayuela
 28415,Tavernes,,Tavernes de la Valldigna
 28423,CD San Jose,,CD San José
+28617,Baume Dames,,Baume-Les-Dames
+28618,Boulazac,,Boulazac
 28619,Buxerolles,,ES Buxerolles
+28620,CPB Brequigny,,CPB Brequigny
 28621,Castelbourgeois,,Stade Castelbourgeois
 28622,Cheruy,,Pont-de-Cheruy
+28623,Claira/Laurent,,Claira/Laurent
+28624,Fecamp,,USF Fecamp
+28626,Firminy,,Firminy
 28627,Horizon Patho,,Horizon Patho
 28628,Kellermann,,Saint-Die Kellermann
 28629,La Neuvillette,,Neuvillette-Jamin
+28630,Macaire,,St Andre St Macaire
+28631,US Vermelles,,Vermelles
+28632,Violaines,,Violaines
+28633,Tinteniac,,Tinteniac St Domineuc
+28634,Yerres Crosne,,Val Yerres Crosne
 28635,Verson,,Verson
 28637,Sottevillais,,Stade Sotteville
 28638,Massay,,Massay
 28639,Veauche,,Veauche
+28640,OM Cambrai,,Olympique des Membres de Cambrai Amerique
+28641,Puissalicon,,Puissalicon Magalas
+28642,Metz ESAP,,Metz ESAP
 28643,RC Chambery,,Racing Chambery
 28645,Talange,,Talange
 28646,Saint Paul en Jarez,,St Paul en Jarez
 28647,Riviera,,Riviera
+28648,St Sebastien,,St Sebastien
+28653,Tatinghem,,St Martin Tatinghem
+28654,US Montreuil-sur-Mer,,US Montreuil-sur-Mer

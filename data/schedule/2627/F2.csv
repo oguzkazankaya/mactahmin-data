@@ -1,19 +1,307 @@
 Date,Time,HomeTeam,AwayTeam,Status,TimeValid
-04/12/2026,19:00,Annecy,Stade Laval,pre,1
-04/12/2026,19:00,Boulogne,Pau,pre,1
-04/12/2026,19:00,Clermont Foot,Metz,pre,1
-04/12/2026,19:00,Dijon FCO,Sochaux,pre,1
+08/08/2026,19:45,Boulogne,Nancy,post,1
+08/08/2026,19:45,Clermont,Reims,post,1
+08/08/2026,19:45,Dunkerque,Grenoble,post,1
+08/08/2026,19:45,Metz,Guingamp,post,1
+08/08/2026,19:45,Montpellier,Dijon,post,1
+08/08/2026,19:45,Nantes,Red Star,post,1
+08/08/2026,19:45,Pau FC,Annecy,post,1
+08/08/2026,19:45,Rodez,Laval,post,1
+08/08/2026,19:45,Sochaux,St Etienne,post,1
+14/08/2026,19:45,Annecy,Rodez,post,1
+14/08/2026,19:45,Dijon,Pau FC,post,1
+14/08/2026,19:45,Grenoble,Metz,post,1
+14/08/2026,19:45,Guingamp,Boulogne,post,1
+14/08/2026,19:45,Laval,Nantes,post,1
+14/08/2026,19:45,Nancy,Montpellier,post,1
+14/08/2026,19:45,Red Star,Sochaux,post,1
+14/08/2026,19:45,Reims,Dunkerque,post,1
+14/08/2026,19:45,St Etienne,Clermont,post,1
+21/08/2026,19:00,Boulogne,Red Star,post,1
+21/08/2026,19:00,Clermont,Dijon,post,1
+21/08/2026,19:00,Dunkerque,Montpellier,post,1
+21/08/2026,19:00,Pau FC,Nancy,post,1
+21/08/2026,19:00,Sochaux,Guingamp,post,1
+22/08/2026,13:00,Metz,Laval,post,1
+22/08/2026,13:00,Nantes,Rodez,post,1
+22/08/2026,19:00,St Etienne,Grenoble,post,1
+24/08/2026,19:45,Reims,Annecy,post,1
+28/08/2026,19:00,Clermont,Sochaux,post,1
+28/08/2026,19:00,Laval,Grenoble,post,1
+28/08/2026,19:00,Montpellier,Boulogne,post,1
+28/08/2026,19:00,Nancy,Dunkerque,post,1
+28/08/2026,19:00,Rodez,Pau FC,post,1
+29/08/2026,13:00,Annecy,Metz,post,1
+29/08/2026,13:00,Red Star,Reims,post,1
+29/08/2026,19:00,Guingamp,Nantes,post,1
+31/08/2026,19:45,Dijon,St Etienne,post,1
+04/09/2026,19:00,Boulogne,Dijon,post,1
+04/09/2026,19:00,Dunkerque,Clermont,post,1
+04/09/2026,19:00,Grenoble,Annecy,post,1
+04/09/2026,19:00,Laval,Red Star,post,1
+04/09/2026,19:00,Pau FC,Sochaux,post,1
+05/09/2026,13:00,Metz,Rodez,post,1
+05/09/2026,13:00,Reims,Guingamp,post,1
+05/09/2026,19:00,St Etienne,Montpellier,post,1
+07/09/2026,19:45,Nantes,Nancy,post,1
+11/09/2026,19:00,Clermont,Boulogne,post,1
+11/09/2026,19:00,Dijon,Laval,post,1
+11/09/2026,19:00,Montpellier,Pau FC,post,1
+11/09/2026,19:00,Nancy,Reims,post,1
+11/09/2026,19:00,Rodez,Grenoble,post,1
+12/09/2026,13:00,Guingamp,Annecy,post,1
+12/09/2026,13:00,Sochaux,Nantes,post,1
+12/09/2026,19:00,Dunkerque,St Etienne,post,1
+14/09/2026,19:45,Red Star,Metz,post,1
+18/09/2026,19:00,Annecy,Dijon,post,1
+18/09/2026,19:00,Grenoble,Clermont,post,1
+18/09/2026,19:00,Laval,Sochaux,post,1
+18/09/2026,19:00,Pau FC,Dunkerque,post,1
+18/09/2026,19:00,Reims,Montpellier,post,1
+18/09/2026,19:00,Rodez,Nancy,post,1
+19/09/2026,13:00,Boulogne,Nantes,post,1
+19/09/2026,13:00,Guingamp,Red Star,post,1
+19/09/2026,19:00,Metz,St Etienne,post,1
+09/10/2026,19:00,Dunkerque,Annecy,post,1
+09/10/2026,19:00,Montpellier,Grenoble,post,1
+09/10/2026,19:00,Nancy,Guingamp,post,1
+09/10/2026,19:00,Pau FC,Laval,post,1
+09/10/2026,19:00,Sochaux,Boulogne,post,1
+10/10/2026,13:00,Clermont,Red Star,post,1
+10/10/2026,13:00,Nantes,Reims,post,1
+10/10/2026,19:00,St Etienne,Rodez,post,1
+12/10/2026,19:45,Dijon,Metz,post,1
+16/10/2026,19:00,Annecy,Nancy,post,1
+16/10/2026,19:00,Grenoble,Boulogne,post,1
+16/10/2026,19:00,Guingamp,Pau FC,post,1
+16/10/2026,19:00,Laval,Clermont,post,1
+16/10/2026,19:00,Reims,Dijon,post,1
+17/10/2026,13:00,Metz,Sochaux,post,1
+17/10/2026,13:00,Nantes,Dunkerque,post,1
+17/10/2026,19:00,Red Star,St Etienne,post,1
+19/10/2026,19:45,Rodez,Montpellier,post,1
+23/10/2026,19:00,Clermont,Guingamp,post,1
+23/10/2026,19:00,Dunkerque,Metz,post,1
+23/10/2026,19:00,Nancy,Laval,post,1
+23/10/2026,19:00,Pau FC,Grenoble,post,1
+23/10/2026,19:00,Sochaux,Annecy,post,1
+24/10/2026,13:00,Dijon,Rodez,post,1
+24/10/2026,19:45,St Etienne,Nantes,post,1
+26/10/2026,19:45,Boulogne,Reims,post,1
+26/10/2026,19:45,Montpellier,Red Star,post,1
+30/10/2026,19:00,Grenoble,Dijon,post,1
+30/10/2026,19:00,Laval,Boulogne,post,1
+30/10/2026,19:00,Metz,Pau FC,post,1
+30/10/2026,19:00,Nantes,Clermont,post,1
+30/10/2026,19:00,Rodez,Dunkerque,post,1
+31/10/2026,13:00,Annecy,Montpellier,post,1
+31/10/2026,19:00,Guingamp,St Etienne,post,1
+02/11/2026,19:45,Red Star,Nancy,post,1
+02/11/2026,19:45,Reims,Sochaux,post,1
+06/11/2026,19:00,Boulogne,Annecy,post,1
+06/11/2026,19:00,Dijon,Red Star,post,1
+06/11/2026,19:00,Dunkerque,Guingamp,post,1
+06/11/2026,19:00,Grenoble,Reims,post,1
+06/11/2026,19:00,Montpellier,Metz,post,1
+06/11/2026,19:00,Nancy,Sochaux,post,1
+07/11/2026,13:00,Clermont,Rodez,post,1
+07/11/2026,19:00,Pau FC,Nantes,post,1
+07/11/2026,19:00,St Etienne,Laval,post,1
+20/11/2026,19:00,Annecy,Clermont,post,1
+20/11/2026,19:00,Guingamp,Rodez,post,1
+20/11/2026,19:00,Metz,Boulogne,post,1
+20/11/2026,19:00,Nancy,Dijon,post,1
+20/11/2026,19:00,Red Star,Pau FC,post,1
+21/11/2026,13:00,Laval,Montpellier,post,1
+21/11/2026,19:00,Reims,St Etienne,post,1
+23/11/2026,19:45,Nantes,Grenoble,post,1
+23/11/2026,19:45,Sochaux,Dunkerque,post,1
+04/12/2026,19:00,Annecy,Laval,pre,1
+04/12/2026,19:00,Boulogne,Pau FC,pre,1
+04/12/2026,19:00,Clermont,Metz,pre,1
+04/12/2026,19:00,Dijon,Sochaux,pre,1
 04/12/2026,19:00,Grenoble,Guingamp,pre,1
 04/12/2026,19:00,Montpellier,Nantes,pre,1
-05/12/2026,13:00,Dunkerque,Red Star FC 93,pre,1
-05/12/2026,19:45,Saint-Étienne,AS Nancy Lorraine,pre,1
-07/12/2026,19:45,Rodez Aveyron,Stade de Reims,pre,1
-11/12/2026,19:00,AS Nancy Lorraine,Clermont Foot,pre,1
-11/12/2026,19:00,Boulogne,Rodez Aveyron,pre,1
-11/12/2026,19:00,Guingamp,Dijon FCO,pre,1
+05/12/2026,13:00,Dunkerque,Red Star,pre,1
+05/12/2026,19:45,St Etienne,Nancy,pre,1
+07/12/2026,19:45,Rodez,Reims,pre,1
+11/12/2026,19:00,Boulogne,Rodez,pre,1
+11/12/2026,19:00,Guingamp,Dijon,pre,1
+11/12/2026,19:00,Laval,Dunkerque,pre,1
+11/12/2026,19:00,Nancy,Clermont,pre,1
 11/12/2026,19:00,Nantes,Annecy,pre,1
-11/12/2026,19:00,Stade Laval,Dunkerque,pre,1
-12/12/2026,13:00,Pau,Saint-Étienne,pre,1
-12/12/2026,13:00,Red Star FC 93,Grenoble,pre,1
-12/12/2026,19:00,Metz,Stade de Reims,pre,1
+12/12/2026,13:00,Pau FC,St Etienne,pre,1
+12/12/2026,13:00,Red Star,Grenoble,pre,1
+12/12/2026,19:00,Metz,Reims,pre,1
 14/12/2026,19:45,Sochaux,Montpellier,pre,1
+02/01/2027,13:00,Metz,Nancy,pre,1
+02/01/2027,18:00,Clermont,Pau FC,pre,1
+02/01/2027,18:00,Dijon,Nantes,pre,1
+02/01/2027,18:00,Dunkerque,Boulogne,pre,1
+02/01/2027,18:00,Grenoble,Sochaux,pre,1
+02/01/2027,18:00,Montpellier,Guingamp,pre,1
+02/01/2027,18:00,Reims,Laval,pre,1
+02/01/2027,18:00,Rodez,Red Star,pre,1
+04/01/2027,19:45,Annecy,St Etienne,pre,1
+15/01/2027,19:00,Dijon,Dunkerque,pre,1
+15/01/2027,19:00,Laval,Guingamp,pre,1
+15/01/2027,19:00,Montpellier,Clermont,pre,1
+15/01/2027,19:00,Nancy,Grenoble,pre,1
+15/01/2027,19:00,Sochaux,Rodez,pre,1
+16/01/2027,13:00,Nantes,Metz,pre,1
+16/01/2027,13:00,Red Star,Annecy,pre,1
+16/01/2027,19:00,St Etienne,Boulogne,pre,1
+18/01/2027,19:45,Pau FC,Reims,pre,1
+22/01/2027,19:00,Boulogne,Sochaux,pre,1
+22/01/2027,19:00,Dunkerque,Nantes,pre,1
+22/01/2027,19:00,Grenoble,Montpellier,pre,1
+22/01/2027,19:00,Laval,Pau FC,pre,1
+22/01/2027,19:00,Rodez,Annecy,pre,1
+23/01/2027,13:00,Metz,Dijon,pre,1
+23/01/2027,13:00,Reims,Red Star,pre,1
+23/01/2027,19:00,Clermont,St Etienne,pre,1
+25/01/2027,19:45,Guingamp,Nancy,pre,1
+29/01/2027,19:00,Annecy,Grenoble,pre,1
+29/01/2027,19:00,Dijon,Clermont,pre,1
+29/01/2027,19:00,Montpellier,Rodez,pre,1
+29/01/2027,19:00,Nancy,Boulogne,pre,1
+29/01/2027,19:00,Nantes,Guingamp,pre,1
+29/01/2027,19:00,Pau FC,Metz,pre,1
+29/01/2027,19:00,Red Star,Laval,pre,1
+29/01/2027,19:00,Sochaux,Reims,pre,1
+29/01/2027,19:00,St Etienne,Dunkerque,pre,1
+05/02/2027,19:00,Boulogne,Clermont,pre,1
+05/02/2027,19:00,Grenoble,St Etienne,pre,1
+05/02/2027,19:00,Guingamp,Dunkerque,pre,1
+05/02/2027,19:00,Laval,Dijon,pre,1
+05/02/2027,19:00,Metz,Annecy,pre,1
+05/02/2027,19:00,Red Star,Montpellier,pre,1
+05/02/2027,19:00,Reims,Nancy,pre,1
+05/02/2027,19:00,Rodez,Nantes,pre,1
+05/02/2027,19:00,Sochaux,Pau FC,pre,1
+12/02/2027,19:00,Annecy,Sochaux,pre,1
+12/02/2027,19:00,Clermont,Laval,pre,1
+12/02/2027,19:00,Dijon,Grenoble,pre,1
+12/02/2027,19:00,Dunkerque,Pau FC,pre,1
+12/02/2027,19:00,Montpellier,Reims,pre,1
+12/02/2027,19:00,Nancy,Red Star,pre,1
+12/02/2027,19:00,Nantes,Boulogne,pre,1
+12/02/2027,19:00,Rodez,Guingamp,pre,1
+12/02/2027,19:00,St Etienne,Metz,pre,1
+19/02/2027,19:00,Boulogne,St Etienne,pre,1
+19/02/2027,19:00,Dunkerque,Nancy,pre,1
+19/02/2027,19:00,Grenoble,Rodez,pre,1
+19/02/2027,19:00,Guingamp,Clermont,pre,1
+19/02/2027,19:00,Laval,Annecy,pre,1
+19/02/2027,19:00,Metz,Montpellier,pre,1
+19/02/2027,19:00,Pau FC,Red Star,pre,1
+19/02/2027,19:00,Reims,Nantes,pre,1
+19/02/2027,19:00,Sochaux,Dijon,pre,1
+26/02/2027,19:00,Annecy,Reims,pre,1
+26/02/2027,19:00,Clermont,Dunkerque,pre,1
+26/02/2027,19:00,Dijon,Nancy,pre,1
+26/02/2027,19:00,Metz,Grenoble,pre,1
+26/02/2027,19:00,Montpellier,Laval,pre,1
+26/02/2027,19:00,Nantes,Pau FC,pre,1
+26/02/2027,19:00,Red Star,Guingamp,pre,1
+26/02/2027,19:00,Rodez,Boulogne,pre,1
+26/02/2027,19:00,St Etienne,Sochaux,pre,1
+05/03/2027,19:00,Boulogne,Laval,pre,1
+05/03/2027,19:00,Dunkerque,Dijon,pre,1
+05/03/2027,19:00,Grenoble,Red Star,pre,1
+05/03/2027,19:00,Montpellier,Annecy,pre,1
+05/03/2027,19:00,Nancy,Nantes,pre,1
+05/03/2027,19:00,Pau FC,Clermont,pre,1
+05/03/2027,19:00,Reims,Rodez,pre,1
+05/03/2027,19:00,Sochaux,Metz,pre,1
+05/03/2027,19:00,St Etienne,Guingamp,pre,1
+12/03/2027,19:00,Annecy,Boulogne,pre,1
+12/03/2027,19:00,Clermont,Montpellier,pre,1
+12/03/2027,19:00,Guingamp,Grenoble,pre,1
+12/03/2027,19:00,Laval,Reims,pre,1
+12/03/2027,19:00,Metz,Dunkerque,pre,1
+12/03/2027,19:00,Nancy,Pau FC,pre,1
+12/03/2027,19:00,Nantes,St Etienne,pre,1
+12/03/2027,19:00,Red Star,Dijon,pre,1
+12/03/2027,19:00,Rodez,Sochaux,pre,1
+19/03/2027,19:00,Boulogne,Metz,pre,1
+19/03/2027,19:00,Dijon,Annecy,pre,1
+19/03/2027,19:00,Dunkerque,Rodez,pre,1
+19/03/2027,19:00,Grenoble,Nantes,pre,1
+19/03/2027,19:00,Guingamp,Laval,pre,1
+19/03/2027,19:00,Pau FC,Montpellier,pre,1
+19/03/2027,19:00,Reims,Clermont,pre,1
+19/03/2027,19:00,Sochaux,Nancy,pre,1
+19/03/2027,19:00,St Etienne,Red Star,pre,1
+02/04/2027,19:00,Annecy,Guingamp,pre,1
+02/04/2027,19:00,Clermont,Grenoble,pre,1
+02/04/2027,19:00,Laval,Metz,pre,1
+02/04/2027,19:00,Montpellier,Dunkerque,pre,1
+02/04/2027,19:00,Nancy,St Etienne,pre,1
+02/04/2027,19:00,Nantes,Sochaux,pre,1
+02/04/2027,19:00,Red Star,Boulogne,pre,1
+02/04/2027,19:00,Reims,Pau FC,pre,1
+02/04/2027,19:00,Rodez,Dijon,pre,1
+09/04/2027,19:00,Boulogne,Grenoble,pre,1
+09/04/2027,19:00,Clermont,Nancy,pre,1
+09/04/2027,19:00,Dijon,Reims,pre,1
+09/04/2027,19:00,Dunkerque,Laval,pre,1
+09/04/2027,19:00,Guingamp,Montpellier,pre,1
+09/04/2027,19:00,Metz,Nantes,pre,1
+09/04/2027,19:00,Pau FC,Rodez,pre,1
+09/04/2027,19:00,Sochaux,Red Star,pre,1
+09/04/2027,19:00,St Etienne,Annecy,pre,1
+16/04/2027,19:00,Annecy,Dunkerque,pre,1
+16/04/2027,19:00,Dijon,Guingamp,pre,1
+16/04/2027,19:00,Grenoble,Nancy,pre,1
+16/04/2027,19:00,Laval,St Etienne,pre,1
+16/04/2027,19:00,Montpellier,Sochaux,pre,1
+16/04/2027,19:00,Pau FC,Boulogne,pre,1
+16/04/2027,19:00,Red Star,Nantes,pre,1
+16/04/2027,19:00,Reims,Metz,pre,1
+16/04/2027,19:00,Rodez,Clermont,pre,1
+23/04/2027,19:00,Boulogne,Dunkerque,pre,1
+23/04/2027,19:00,Grenoble,Pau FC,pre,1
+23/04/2027,19:00,Guingamp,Reims,pre,1
+23/04/2027,19:00,Metz,Clermont,pre,1
+23/04/2027,19:00,Nancy,Annecy,pre,1
+23/04/2027,19:00,Nantes,Montpellier,pre,1
+23/04/2027,19:00,Red Star,Rodez,pre,1
+23/04/2027,19:00,Sochaux,Laval,pre,1
+23/04/2027,19:00,St Etienne,Dijon,pre,1
+30/04/2027,19:00,Annecy,Red Star,pre,1
+30/04/2027,19:00,Clermont,Nantes,pre,1
+30/04/2027,19:00,Dijon,Boulogne,pre,1
+30/04/2027,19:00,Dunkerque,Sochaux,pre,1
+30/04/2027,19:00,Laval,Nancy,pre,1
+30/04/2027,19:00,Montpellier,St Etienne,pre,1
+30/04/2027,19:00,Pau FC,Guingamp,pre,1
+30/04/2027,19:00,Reims,Grenoble,pre,1
+30/04/2027,19:00,Rodez,Metz,pre,1
+07/05/2027,19:00,Annecy,Pau FC,pre,1
+07/05/2027,19:00,Boulogne,Montpellier,pre,1
+07/05/2027,19:00,Grenoble,Laval,pre,1
+07/05/2027,19:00,Guingamp,Metz,pre,1
+07/05/2027,19:00,Nancy,Rodez,pre,1
+07/05/2027,19:00,Nantes,Dijon,pre,1
+07/05/2027,19:00,Red Star,Dunkerque,pre,1
+07/05/2027,19:00,Sochaux,Clermont,pre,1
+07/05/2027,19:00,St Etienne,Reims,pre,1
+14/05/2027,19:00,Boulogne,Guingamp,pre,1
+14/05/2027,19:00,Clermont,Annecy,pre,1
+14/05/2027,19:00,Dunkerque,Reims,pre,1
+14/05/2027,19:00,Metz,Red Star,pre,1
+14/05/2027,19:00,Montpellier,Nancy,pre,1
+14/05/2027,19:00,Nantes,Laval,pre,1
+14/05/2027,19:00,Pau FC,Dijon,pre,1
+14/05/2027,19:00,Rodez,St Etienne,pre,1
+14/05/2027,19:00,Sochaux,Grenoble,pre,1
+22/05/2027,19:00,Annecy,Nantes,pre,1
+22/05/2027,19:00,Dijon,Montpellier,pre,1
+22/05/2027,19:00,Grenoble,Dunkerque,pre,1
+22/05/2027,19:00,Guingamp,Sochaux,pre,1
+22/05/2027,19:00,Laval,Rodez,pre,1
+22/05/2027,19:00,Nancy,Metz,pre,1
+22/05/2027,19:00,Red Star,Clermont,pre,1
+22/05/2027,19:00,Reims,Boulogne,pre,1
+22/05/2027,19:00,St Etienne,Pau FC,pre,1

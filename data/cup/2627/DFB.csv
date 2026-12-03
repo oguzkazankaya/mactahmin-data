@@ -1,57 +1,57 @@
 Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
-401874895,DFB,21/08/2026,17:00,Preußen Münster,Karlsruher SC,1,2,1,0,8,15,3,6,3,8,0,1,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,9867,4471
-401875189,DFB,21/08/2026,17:00,SC St. Tönis,Eintracht Frankfurt,0,11,0,10,3,29,0,19,2,8,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,131787,125
-401875179,DFB,21/08/2026,17:00,SV Waldhof Mannheim,Kaiserslautern,0,1,0,0,18,22,5,5,,,6,5,0,0,post,,,,,,,first-round,,,,A,,0,1,0,0,4,6610,130
-401875187,DFB,21/08/2026,19:45,Hansa Rostock,VfB Stuttgart,0,4,0,2,9,21,6,8,4,8,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,128,134
-401875177,DFB,22/08/2026,12:00,Energie Cottbus,FC Augsburg,0,2,0,0,21,20,6,7,8,6,2,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,123,3841
-401874891,DFB,22/08/2026,12:00,SV Wehen Wiesbaden,Bayer Leverkusen,0,4,0,1,7,19,1,8,4,3,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,3769,131
-401875184,DFB,22/08/2026,14:30,FC Erzgebirge Aue,TSG Hoffenheim,0,4,0,3,5,28,1,12,2,15,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,3849,7911
-401874899,DFB,22/08/2026,14:30,Hemelingen,Hannover 96,1,9,0,6,7,48,1,24,0,14,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,131218,2428
-401875176,DFB,22/08/2026,14:30,Lüneburger SK Hansa,Werder Bremen,0,3,0,1,2,24,0,8,1,10,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,18747,137
-401875178,DFB,22/08/2026,14:30,MSV Duisburg,SV Elversberg,1,3,0,1,13,15,3,6,3,3,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,3308,10388
-401875181,DFB,22/08/2026,14:30,Saarbrücken,Hertha Berlin,1,1,0,0,7,33,2,9,,,1,2,0,0,post,,,,,,,first-round,,,,A,Hertha Berlin win 4-2 on penalties,0,1,1,1,4,18741,129
-401875180,DFB,22/08/2026,14:30,Viktoria Köln,1. FC Nürnberg,1,1,0,0,21,11,6,5,,,1,1,0,0,post,,,,,,,first-round,,,,A,1. FC Nürnberg win 5-4 on penalties,0,1,1,1,4,17492,269
-401874893,DFB,22/08/2026,17:00,Eintracht Trier,RB Leipzig,0,6,0,3,7,28,2,11,2,11,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,7891,11420
-401875186,DFB,22/08/2026,17:00,SG Sonnenhof Großaspch,Arminia Bielefeld,2,2,1,2,21,13,7,5,,,3,2,0,1,post,,,,,,,first-round,,,,H,SG Sonnenhof Großaspch win 3-0 on penalties,0,1,2,2,4,6631,2506
-401874892,DFB,22/08/2026,17:00,TSV 1860 Munich,Holstein Kiel,0,2,0,1,10,15,3,4,6,5,1,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,135,7884
-401874902,DFB,23/08/2026,12:00,SpVgg Greuther Fürth,VfL Bochum,1,2,0,1,22,6,4,3,11,1,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,3070,121
-401875182,DFB,23/08/2026,12:00,SSV Jeddeloh II,1. FC Heidenheim 1846,5,2,3,1,9,26,5,8,2,11,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,19233,6418
-401875183,DFB,23/08/2026,14:30,Bahlinger SC 1929,1. FC Magdeburg,0,4,0,3,7,18,2,9,2,4,4,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,7277,10382
-401875185,DFB,23/08/2026,14:30,FC Carl Zeiss Jena,SV Darmstadt 98,1,2,1,2,10,13,5,5,5,5,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,9865,3812
-401874889,DFB,23/08/2026,14:30,Schott,Borussia Mönchengladbach,0,5,0,2,4,30,1,13,1,8,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21508,268
-401875218,DFB,23/08/2026,14:30,TSV Eintracht Braunschweig,1. FC Union Berlin,2,4,1,1,16,17,6,10,7,9,1,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,3067,598
-401875190,DFB,23/08/2026,14:30,VFB Krieschow,Mainz,0,9,0,5,10,30,2,12,3,9,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,131786,2950
-401875175,DFB,23/08/2026,14:30,Westfalia Rhynern,Dynamo Dresden,0,6,0,5,3,19,1,8,1,11,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21957,7017
-401874900,DFB,23/08/2026,17:00,1. FC Phönix Lübeck,SC Paderborn 07,2,4,1,2,15,24,8,10,8,9,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22272,3307
-401874901,DFB,23/08/2026,17:00,Fortuna Düsseldorf,SC Freiburg,1,5,0,1,5,17,2,10,3,9,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,9707,126
-401875188,DFB,23/08/2026,17:00,Rot-Weiss Essen,St. Pauli,2,0,1,0,19,7,7,2,7,1,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,9705,270
-401874898,DFB,24/08/2026,17:00,SC Verl 1924,Hamburg SV,0,3,0,1,13,10,4,6,2,1,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,6325,127
-401874897,DFB,24/08/2026,17:00,VSG Altglienicke,VfL Wolfsburg,3,3,1,0,9,32,5,16,,,2,1,0,0,post,,,,,,,first-round,,,,A,VfL Wolfsburg win 6-5 on penalties,0,1,2,2,4,20735,138
-401874896,DFB,24/08/2026,17:00,Würzburger Kickers,FC Cologne,1,2,1,0,10,14,2,6,5,5,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,17491,122
-401874890,DFB,24/08/2026,19:45,Hallescher FC,Schalke 04,2,5,1,0,10,26,5,12,,,4,2,0,0,post,,,,,,,first-round,,,,A,,0,1,2,2,4,6318,133
-401875201,DFB,01/09/2026,19:45,HEBC Hamburg,Borussia Dortmund,0,5,0,4,2,36,1,12,2,17,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,131785,124
-401875174,DFB,02/09/2026,19:45,VfL Osnabruck,Bayern Munich,1,4,1,2,5,22,2,9,0,8,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,7013,132
-401916920,DFB,27/10/2026,17:00,Hamburg SV,Eintracht Frankfurt,1,3,0,0,15,12,6,5,5,3,0,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,127,125
-401917027,DFB,27/10/2026,17:00,Rot-Weiss Essen,RB Leipzig,1,2,1,0,9,11,1,2,5,7,2,4,0,1,post,,,,,,,second-round,,,,A,,0,,,,4,9705,11420
-401917028,DFB,27/10/2026,17:00,SG Sonnenhof Großaspch,FC Augsburg,2,4,1,2,11,19,4,9,2,5,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,6631,3841
-401917029,DFB,27/10/2026,17:00,VfL Bochum,Mainz,2,0,0,0,8,9,3,5,5,6,3,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,121,2950
-401917030,DFB,27/10/2026,19:45,Borussia Dortmund,Werder Bremen,3,2,2,0,12,12,4,6,4,3,2,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,124,137
-401917031,DFB,27/10/2026,19:45,Borussia Mönchengladbach,Karlsruher SC,2,0,1,0,4,15,3,4,1,6,0,0,1,0,post,,,,,,,second-round,,,,H,,0,,,,4,268,4471
-401917026,DFB,27/10/2026,19:45,FC Cologne,1. FC Union Berlin,5,0,1,0,14,17,8,4,3,4,1,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,122,598
-401916923,DFB,27/10/2026,19:45,SV Elversberg,SV Darmstadt 98,0,2,0,1,26,7,6,2,18,2,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,10388,3812
-401916921,DFB,28/10/2026,17:00,Dynamo Dresden,Schalke 04,2,0,0,0,10,8,2,4,2,4,2,5,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,7017,133
-401917036,DFB,28/10/2026,17:00,SC Freiburg,VfL Wolfsburg,3,2,1,2,17,6,3,2,7,2,2,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,126,138
-401917032,DFB,28/10/2026,17:00,SC Paderborn 07,VfB Stuttgart,0,1,0,0,17,19,5,5,4,6,1,2,1,0,post,,,,,,,second-round,,,,A,,0,,,,4,3307,134
-401916919,DFB,28/10/2026,17:00,SSV Jeddeloh II,Hertha Berlin,0,2,0,0,6,33,0,4,1,14,1,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,19233,129
-401917033,DFB,28/10/2026,19:45,Bayer Leverkusen,1. FC Nürnberg,5,2,1,2,25,5,10,3,13,3,2,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,131,269
-401917035,DFB,28/10/2026,19:45,Bayern Munich,1. FC Magdeburg,6,1,2,1,19,9,8,2,6,0,2,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,132,10382
-401916922,DFB,28/10/2026,19:45,Hannover 96,Kaiserslautern,0,2,0,1,24,5,8,3,15,3,4,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,2428,130
-401917034,DFB,28/10/2026,19:45,Holstein Kiel,TSG Hoffenheim,1,1,1,1,16,13,5,4,,,2,4,0,0,post,,,,,,,second-round,,,,H,Holstein Kiel win 4-3 on penalties,0,1,1,1,4,7884,7911
-401932919,DFB,01/12/2026,17:00,Holstein Kiel,FC Cologne,5,2,2,1,13,13,8,2,4,9,3,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,7884,122
-401932937,DFB,01/12/2026,17:00,VfB Stuttgart,Dynamo Dresden,2,1,1,1,26,15,8,4,9,7,0,3,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,134,7017
-401932935,DFB,01/12/2026,19:45,Bayern Munich,Hertha Berlin,6,1,3,1,33,12,20,5,5,3,1,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,132,129
-401932915,DFB,01/12/2026,19:45,Borussia Mönchengladbach,SV Darmstadt 98,1,2,0,0,20,7,2,5,6,3,1,1,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,268,3812
-401932936,DFB,02/12/2026,17:00,Bayer Leverkusen,RB Leipzig,4,5,1,2,21,18,4,7,,,4,1,0,0,post,,,,,,,round-of-16,,,,A,,0,1,3,3,4,131,11420
-401932917,DFB,02/12/2026,17:00,Kaiserslautern,SC Freiburg,1,2,0,1,8,17,3,6,6,4,4,2,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,130,126
-401932916,DFB,02/12/2026,19:45,Eintracht Frankfurt,Borussia Dortmund,5,2,1,0,16,17,9,6,4,9,2,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,125,124
-401932918,DFB,02/12/2026,19:45,VfL Bochum,FC Augsburg,1,2,1,0,7,15,1,5,2,4,3,4,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,121,3841
+1550691,DFB,21/08/2026,17:00,SV Waldhof Mannheim,Kaiserslautern,0,1,0,0,18,22,5,5,,,6,5,0,0,post,,,,,,,first-round,,,,A,,0,1,0,0,api1,4268,745
+1550694,DFB,21/08/2026,17:00,Preußen Münster,Karlsruher SC,1,2,1,0,8,15,3,6,3,8,0,1,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1313,785
+1550698,DFB,21/08/2026,17:00,SC St. Tönis,Eintracht Frankfurt,0,11,0,10,3,29,0,19,2,8,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,19466,169
+1550685,DFB,21/08/2026,19:45,Hansa Rostock,VfB Stuttgart,0,4,0,2,9,21,6,8,4,8,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1321,172
+1550678,DFB,22/08/2026,12:00,Energie Cottbus,FC Augsburg,0,2,0,0,21,20,6,7,8,6,2,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1320,170
+1550701,DFB,22/08/2026,12:00,SV Wehen Wiesbaden,Bayer Leverkusen,0,4,0,1,7,19,1,8,4,3,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1319,168
+1550675,DFB,22/08/2026,14:30,FC Erzgebirge Aue,TSG Hoffenheim,0,4,0,3,5,28,1,12,2,15,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,190,167
+1550679,DFB,22/08/2026,14:30,MSV Duisburg,SV Elversberg,1,3,0,1,13,15,3,6,3,3,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,187,1660
+1550686,DFB,22/08/2026,14:30,Hemelingen,Hannover 96,1,9,0,6,7,48,1,24,0,14,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,12783,166
+1550690,DFB,22/08/2026,14:30,Lüneburger SK Hansa,Werder Bremen,0,3,0,1,2,24,0,8,1,10,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1645,162
+1550696,DFB,22/08/2026,14:30,Saarbrücken,Hertha Berlin,1,1,0,0,7,33,2,9,,,1,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 2-4,0,1,1,1,api1,1639,159
+1550700,DFB,22/08/2026,14:30,Viktoria Köln,1. FC Nürnberg,1,1,0,0,21,11,6,5,,,1,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 4-5,0,1,1,1,api1,1620,171
+1550681,DFB,22/08/2026,17:00,Eintracht Trier,RB Leipzig,0,6,0,3,7,28,2,11,2,11,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1627,173
+1550683,DFB,22/08/2026,17:00,SG Sonnenhof Großaspch,Arminia Bielefeld,2,2,1,2,21,13,7,5,,,3,3,0,1,post,,,,,,,first-round,,,,H,Penaltılar 3-0,0,1,2,2,api1,1317,188
+1550692,DFB,22/08/2026,17:00,TSV 1860 Munich,Holstein Kiel,0,2,0,1,10,15,3,4,6,5,1,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,786,191
+1550682,DFB,23/08/2026,12:00,SpVgg Greuther Fürth,VfL Bochum,1,2,0,1,22,6,4,3,11,1,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,178,176
+1550687,DFB,23/08/2026,12:00,SSV Jeddeloh II,1. FC Heidenheim 1846,5,2,3,1,9,26,5,8,2,11,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1655,180
+1550676,DFB,23/08/2026,14:30,Bahlinger SC 1929,1. FC Magdeburg,0,4,0,3,7,18,2,9,2,4,3,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9359,179
+1550677,DFB,23/08/2026,14:30,TSV Eintracht Braunschweig,1. FC Union Berlin,2,4,1,1,16,17,6,10,7,9,1,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,744,182
+1550688,DFB,23/08/2026,14:30,FC Carl Zeiss Jena,SV Darmstadt 98,1,2,1,2,10,13,5,5,5,5,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1325,181
+1550689,DFB,23/08/2026,14:30,VFB Krieschow,Mainz,0,9,0,5,10,30,2,12,3,9,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,14713,164
+1550697,DFB,23/08/2026,14:30,Schott,Borussia Mönchengladbach,0,5,0,2,4,30,1,13,1,8,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,14524,163
+1550702,DFB,23/08/2026,14:30,Westfalia Rhynern,Dynamo Dresden,0,6,0,5,3,19,1,8,1,11,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,14826,183
+1550680,DFB,23/08/2026,17:00,Fortuna Düsseldorf,SC Freiburg,1,5,0,1,5,17,2,10,3,9,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,158,160
+1550693,DFB,23/08/2026,17:00,1. FC Phönix Lübeck,SC Paderborn 07,2,4,1,2,15,24,7,10,8,9,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,12831,185
+1550695,DFB,23/08/2026,17:00,Rot-Weiss Essen,St. Pauli,2,0,1,0,19,7,7,2,7,1,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1621,186
+1550674,DFB,24/08/2026,17:00,VSG Altglienicke,VfL Wolfsburg,3,3,1,0,9,35,5,17,,,2,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 5-6,0,1,2,2,api1,9349,161
+1550699,DFB,24/08/2026,17:00,SC Verl 1924,Hamburg SV,0,3,0,1,13,10,4,6,2,1,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4265,175
+1550703,DFB,24/08/2026,17:00,Würzburger Kickers,FC Cologne,1,2,1,0,10,14,2,6,5,5,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,784,192
+1550684,DFB,24/08/2026,19:45,Hallescher FC,Schalke 04,2,5,1,0,10,26,5,12,,,4,2,0,0,post,,,,,,,first-round,,,,A,,0,1,2,2,api1,1316,174
+1550704,DFB,01/09/2026,19:45,HEBC Hamburg,Borussia Dortmund,0,5,0,4,2,36,1,12,2,17,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,16078,165
+1550705,DFB,02/09/2026,19:45,VfL Osnabruck,Bayern Munich,1,4,1,2,5,22,2,9,0,8,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1324,157
+1638560,DFB,27/10/2026,17:00,VfL Bochum,Mainz,2,0,0,0,8,9,3,5,5,6,3,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,176,164
+1638565,DFB,27/10/2026,17:00,SG Sonnenhof Großaspch,FC Augsburg,2,4,1,2,11,19,4,9,2,5,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1317,170
+1638566,DFB,27/10/2026,17:00,Hamburg SV,Eintracht Frankfurt,1,3,0,0,15,12,6,5,5,3,0,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,175,169
+1638571,DFB,27/10/2026,17:00,Rot-Weiss Essen,RB Leipzig,1,2,1,0,9,11,1,2,5,7,3,4,0,1,post,,,,,,,second-round,,,,A,,0,,,,api1,1621,173
+1638559,DFB,27/10/2026,19:45,Borussia Mönchengladbach,Karlsruher SC,2,0,1,0,4,15,3,4,1,6,0,0,1,0,post,,,,,,,second-round,,,,H,,0,,,,api1,163,785
+1638561,DFB,27/10/2026,19:45,Borussia Dortmund,Werder Bremen,3,2,2,0,12,12,4,6,4,3,2,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,165,162
+1638562,DFB,27/10/2026,19:45,SV Elversberg,SV Darmstadt 98,0,2,0,1,26,7,6,2,18,2,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1660,181
+1638563,DFB,27/10/2026,19:45,FC Cologne,1. FC Union Berlin,5,0,1,0,14,17,8,4,3,4,1,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,192,182
+1638564,DFB,28/10/2026,17:00,SC Freiburg,VfL Wolfsburg,3,2,1,2,17,6,3,2,7,2,2,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,160,161
+1638569,DFB,28/10/2026,17:00,SSV Jeddeloh II,Hertha Berlin,0,2,0,0,6,33,0,4,1,14,1,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1655,159
+1638570,DFB,28/10/2026,17:00,SC Paderborn 07,VfB Stuttgart,0,1,0,0,17,19,5,5,4,6,1,2,1,0,post,,,,,,,second-round,,,,A,,0,,,,api1,185,172
+1638572,DFB,28/10/2026,17:00,Dynamo Dresden,Schalke 04,2,0,0,0,10,8,2,4,2,4,2,6,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,183,174
+1638557,DFB,28/10/2026,19:45,Bayer Leverkusen,1. FC Nürnberg,5,2,1,2,25,5,10,3,13,3,2,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,168,171
+1638558,DFB,28/10/2026,19:45,Bayern Munich,1. FC Magdeburg,6,1,2,1,19,9,8,2,6,0,2,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,157,179
+1638567,DFB,28/10/2026,19:45,Hannover 96,Kaiserslautern,0,2,0,1,24,5,8,3,15,3,4,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,166,745
+1638568,DFB,28/10/2026,19:45,Holstein Kiel,TSG Hoffenheim,1,1,1,1,16,13,5,4,,,2,4,0,0,post,,,,,,,second-round,,,,H,Penaltılar 4-3,0,1,1,1,api1,191,167
+1648356,DFB,01/12/2026,17:00,Holstein Kiel,FC Cologne,5,2,2,1,13,13,8,2,4,9,3,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,191,192
+1648358,DFB,01/12/2026,17:00,VfB Stuttgart,Dynamo Dresden,2,1,1,1,26,14,8,3,9,7,0,3,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,172,183
+1648352,DFB,01/12/2026,19:45,Bayern Munich,Hertha Berlin,6,1,3,1,33,12,20,5,5,3,1,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,157,159
+1648353,DFB,01/12/2026,19:45,Borussia Mönchengladbach,SV Darmstadt 98,1,2,0,0,20,7,2,5,6,3,1,1,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,163,181
+1648351,DFB,02/12/2026,17:00,Bayer Leverkusen,RB Leipzig,4,5,1,2,21,18,4,7,,,4,1,0,0,post,,,,,,,round-of-16,,,,A,,0,1,3,3,api1,168,173
+1648357,DFB,02/12/2026,17:00,Kaiserslautern,SC Freiburg,1,2,0,1,8,17,3,6,6,4,4,2,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,745,160
+1648354,DFB,02/12/2026,19:45,VfL Bochum,FC Augsburg,1,2,1,0,8,15,1,5,2,4,3,4,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,176,170
+1648355,DFB,02/12/2026,19:45,Eintracht Frankfurt,Borussia Dortmund,5,2,1,0,16,18,9,6,4,9,2,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,169,165

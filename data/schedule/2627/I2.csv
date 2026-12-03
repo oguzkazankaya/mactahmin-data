@@ -1,31 +1,381 @@
 Date,Time,HomeTeam,AwayTeam,Status,TimeValid
+21/08/2026,19:30,Vicenza,Catanzaro,post,1
+22/08/2026,18:00,Carrarese,Mantova,post,1
+22/08/2026,18:00,Sudtirol,Virtus Entella,post,1
+22/08/2026,20:00,Avellino,Arezzo,post,1
+22/08/2026,20:00,Benevento,Modena,post,1
+22/08/2026,20:00,Empoli,Cremonese,post,1
+23/08/2026,18:00,Pisa,Padova,post,1
+23/08/2026,18:00,Verona,Ascoli,post,1
+23/08/2026,20:00,Cesena,Sampdoria,post,1
+23/08/2026,20:00,Palermo,Juve Stabia,post,1
+28/08/2026,19:30,Cremonese,Modena,post,1
+29/08/2026,18:00,Virtus Entella,Cesena,post,1
+29/08/2026,18:00,Sampdoria,Juve Stabia,post,1
+29/08/2026,20:00,Ascoli,Carrarese,post,1
+29/08/2026,20:00,Avellino,Vicenza,post,1
+29/08/2026,20:00,Padova,Verona,post,1
+30/08/2026,18:00,Arezzo,Palermo,post,1
+30/08/2026,18:00,Mantova,Empoli,post,1
+30/08/2026,20:00,Benevento,Sudtirol,post,1
+30/08/2026,20:00,Pisa,Catanzaro,post,1
+05/09/2026,14:00,Sudtirol,Catanzaro,post,1
+05/09/2026,16:15,Ascoli,Benevento,post,1
+05/09/2026,18:30,Carrarese,Empoli,post,1
+06/09/2026,14:00,Cesena,Mantova,post,1
+06/09/2026,14:00,Virtus Entella,Vicenza,post,1
+06/09/2026,14:00,Juve Stabia,Pisa,post,1
+06/09/2026,14:00,Modena,Avellino,post,1
+06/09/2026,16:15,Verona,Arezzo,post,1
+06/09/2026,18:30,Cremonese,Padova,post,1
+07/09/2026,19:30,Palermo,Sampdoria,post,1
+11/09/2026,18:00,Empoli,Arezzo,post,1
+11/09/2026,20:00,Benevento,Verona,post,1
+11/09/2026,20:00,Pisa,Virtus Entella,post,1
+12/09/2026,14:00,Vicenza,Juve Stabia,post,1
+12/09/2026,14:00,Padova,Ascoli,post,1
+12/09/2026,14:00,Sudtirol,Modena,post,1
+12/09/2026,16:15,Catanzaro,Carrarese,post,1
+12/09/2026,18:30,Cesena,Cremonese,post,1
+13/09/2026,16:15,Avellino,Palermo,post,1
+13/09/2026,16:15,Mantova,Sampdoria,post,1
+18/09/2026,19:30,Juve Stabia,Cesena,post,1
+19/09/2026,14:00,Carrarese,Benevento,post,1
+19/09/2026,14:00,Cremonese,Virtus Entella,post,1
+19/09/2026,14:00,Palermo,Padova,post,1
+19/09/2026,16:15,Sampdoria,Catanzaro,post,1
+19/09/2026,18:30,Ascoli,Avellino,post,1
+20/09/2026,14:00,Arezzo,Sudtirol,post,1
+20/09/2026,14:00,Verona,Vicenza,post,1
+20/09/2026,16:15,Mantova,Pisa,post,1
+20/09/2026,18:30,Modena,Empoli,post,1
+09/10/2026,19:30,Avellino,Sampdoria,post,1
+10/10/2026,14:00,Benevento,Cesena,post,1
+10/10/2026,14:00,Empoli,Palermo,post,1
+10/10/2026,14:00,Virtus Entella,Juve Stabia,post,1
+10/10/2026,14:00,Sudtirol,Ascoli,post,1
+10/10/2026,16:15,Vicenza,Pisa,post,1
+10/10/2026,18:30,Arezzo,Cremonese,post,1
+11/10/2026,14:00,Catanzaro,Mantova,post,1
+11/10/2026,16:15,Padova,Carrarese,post,1
+11/10/2026,18:30,Modena,Verona,post,1
+16/10/2026,19:30,Verona,Catanzaro,post,1
+17/10/2026,14:00,Ascoli,Empoli,post,1
+17/10/2026,14:00,Benevento,Vicenza,post,1
+17/10/2026,14:00,Carrarese,Modena,post,1
+17/10/2026,14:00,Padova,Virtus Entella,post,1
+17/10/2026,16:15,Mantova,Palermo,post,1
+17/10/2026,18:30,Pisa,Cremonese,post,1
+18/10/2026,14:00,Juve Stabia,Sudtirol,post,1
+18/10/2026,16:15,Cesena,Avellino,post,1
+18/10/2026,18:30,Sampdoria,Arezzo,post,1
+23/10/2026,19:30,Empoli,Vicenza,post,1
+24/10/2026,14:00,Avellino,Padova,post,1
+24/10/2026,14:00,Cremonese,Juve Stabia,post,1
+24/10/2026,14:00,Virtus Entella,Mantova,post,1
+24/10/2026,14:00,Modena,Cesena,post,1
+24/10/2026,14:00,Sudtirol,Sampdoria,post,1
+24/10/2026,16:15,Catanzaro,Ascoli,post,1
+24/10/2026,18:30,Arezzo,Benevento,post,1
+25/10/2026,14:00,Palermo,Carrarese,post,1
+25/10/2026,16:15,Verona,Pisa,post,1
+27/10/2026,18:00,Benevento,Catanzaro,post,1
+27/10/2026,19:00,Ascoli,Sampdoria,post,1
+27/10/2026,19:00,Cesena,Empoli,post,1
+27/10/2026,19:00,Virtus Entella,Avellino,post,1
+27/10/2026,19:00,Vicenza,Modena,post,1
+27/10/2026,19:00,Mantova,Cremonese,post,1
+27/10/2026,19:00,Padova,Sudtirol,post,1
+28/10/2026,18:00,Pisa,Palermo,post,1
+28/10/2026,19:00,Carrarese,Arezzo,post,1
+28/10/2026,19:00,Juve Stabia,Verona,post,1
+31/10/2026,14:00,Cremonese,Benevento,post,1
+31/10/2026,14:00,Modena,Mantova,post,1
+31/10/2026,14:00,Sudtirol,Cesena,post,1
+31/10/2026,16:15,Catanzaro,Padova,post,1
+31/10/2026,18:30,Sampdoria,Virtus Entella,post,1
+01/11/2026,14:00,Arezzo,Ascoli,post,1
+01/11/2026,14:00,Avellino,Pisa,post,1
+01/11/2026,14:00,Empoli,Juve Stabia,post,1
+01/11/2026,16:15,Verona,Carrarese,post,1
+01/11/2026,18:30,Palermo,Vicenza,post,1
+06/11/2026,19:30,Ascoli,Palermo,post,1
+07/11/2026,14:00,Cesena,Catanzaro,post,1
+07/11/2026,14:00,Juve Stabia,Arezzo,post,1
+07/11/2026,14:00,Padova,Empoli,post,1
+07/11/2026,14:00,Pisa,Sudtirol,post,1
+07/11/2026,16:15,Mantova,Verona,post,1
+07/11/2026,18:30,Benevento,Avellino,post,1
+08/11/2026,14:00,Virtus Entella,Modena,post,1
+08/11/2026,16:15,Carrarese,Sampdoria,post,1
+08/11/2026,18:30,Vicenza,Cremonese,post,1
+20/11/2026,19:30,Verona,Cesena,post,1
+21/11/2026,14:00,Ascoli,Vicenza,post,1
+21/11/2026,14:00,Carrarese,Virtus Entella,post,1
+21/11/2026,14:00,Modena,Juve Stabia,post,1
+21/11/2026,14:00,Sampdoria,Benevento,post,1
+21/11/2026,14:00,Sudtirol,Cremonese,post,1
+21/11/2026,16:15,Catanzaro,Palermo,post,1
+21/11/2026,18:30,Empoli,Pisa,post,1
+22/11/2026,14:00,Avellino,Mantova,post,1
+22/11/2026,16:15,Arezzo,Padova,post,1
+24/11/2026,18:00,Juve Stabia,Catanzaro,post,1
+24/11/2026,19:00,Benevento,Empoli,post,1
+24/11/2026,19:00,Cesena,Ascoli,post,1
+24/11/2026,19:00,Virtus Entella,Verona,post,1
+24/11/2026,19:00,Vicenza,Carrarese,post,1
+24/11/2026,19:00,Palermo,Sudtirol,post,1
+25/11/2026,18:00,Cremonese,Avellino,post,1
+25/11/2026,19:00,Mantova,Arezzo,post,1
+25/11/2026,19:00,Padova,Sampdoria,post,1
+25/11/2026,19:00,Pisa,Modena,post,1
+28/11/2026,14:00,Ascoli,Virtus Entella,post,1
+28/11/2026,14:00,Carrarese,Juve Stabia,post,1
+28/11/2026,14:00,Empoli,Verona,post,1
+28/11/2026,16:15,Vicenza,Cesena,post,1
+28/11/2026,18:30,Palermo,Benevento,post,1
+29/11/2026,14:00,Modena,Padova,post,1
+29/11/2026,14:00,Sudtirol,Mantova,post,1
+29/11/2026,16:15,Sampdoria,Cremonese,post,1
+29/11/2026,18:30,Arezzo,Pisa,post,1
+30/11/2026,19:30,Catanzaro,Avellino,post,1
 04/12/2026,19:30,Pisa,Sampdoria,pre,1
 05/12/2026,14:00,Cesena,Carrarese,pre,1
 05/12/2026,14:00,Mantova,Ascoli,pre,1
 05/12/2026,14:00,Modena,Arezzo,pre,1
 05/12/2026,16:15,Padova,Vicenza,pre,1
 05/12/2026,18:30,Juve Stabia,Benevento,pre,1
+06/12/2026,14:00,Avellino,Sudtirol,pre,1
 06/12/2026,14:00,Cremonese,Catanzaro,pre,1
-06/12/2026,14:00,US Avellino,Sudtirol,pre,1
-06/12/2026,16:15,Hellas Verona,Palermo,pre,1
+06/12/2026,16:15,Verona,Palermo,pre,1
 06/12/2026,18:30,Virtus Entella,Empoli,pre,1
-08/12/2026,11:30,Benevento,Padova,pre,1
+08/12/2026,14:00,Arezzo,Cesena,pre,1
+08/12/2026,14:00,Ascoli,Juve Stabia,pre,1
+08/12/2026,14:00,Benevento,Padova,pre,1
 08/12/2026,14:00,Carrarese,Pisa,pre,1
+08/12/2026,14:00,Catanzaro,Virtus Entella,pre,1
+08/12/2026,14:00,Empoli,Sudtirol,pre,1
 08/12/2026,14:00,Vicenza,Mantova,pre,1
-08/12/2026,16:15,Ascoli,Juve Stabia,pre,1
-08/12/2026,18:30,Sampdoria,Modena,pre,1
-09/12/2026,18:00,Hellas Verona,US Avellino,pre,1
-09/12/2026,19:00,Arezzo,Cesena,pre,1
-09/12/2026,19:00,Catanzaro,Virtus Entella,pre,1
-09/12/2026,19:00,Empoli,Sudtirol,pre,1
-09/12/2026,19:00,Palermo,Cremonese,pre,1
+08/12/2026,14:00,Palermo,Cremonese,pre,1
+08/12/2026,14:00,Sampdoria,Modena,pre,1
+08/12/2026,14:00,Verona,Avellino,pre,1
+12/12/2026,14:00,Avellino,Empoli,pre,1
+12/12/2026,14:00,Cesena,Palermo,pre,1
+12/12/2026,14:00,Cremonese,Carrarese,pre,1
+12/12/2026,14:00,Virtus Entella,Arezzo,pre,1
 12/12/2026,14:00,Juve Stabia,Padova,pre,1
 12/12/2026,14:00,Mantova,Benevento,pre,1
+12/12/2026,14:00,Modena,Catanzaro,pre,1
 12/12/2026,14:00,Pisa,Ascoli,pre,1
-12/12/2026,16:15,Cesena,Palermo,pre,1
-12/12/2026,18:30,Sampdoria,Vicenza,pre,1
-13/12/2026,14:00,Cremonese,Carrarese,pre,1
-13/12/2026,14:00,Sudtirol,Hellas Verona,pre,1
-13/12/2026,14:00,Virtus Entella,Arezzo,pre,1
-13/12/2026,16:15,US Avellino,Empoli,pre,1
-13/12/2026,18:30,Modena,Catanzaro,pre,1
+12/12/2026,14:00,Sampdoria,Vicenza,pre,1
+12/12/2026,14:00,Sudtirol,Verona,pre,1
+19/12/2026,14:00,Ascoli,Modena,pre,1
+19/12/2026,14:00,Benevento,Pisa,pre,1
+19/12/2026,14:00,Carrarese,Avellino,pre,1
+19/12/2026,14:00,Catanzaro,Arezzo,pre,1
+19/12/2026,14:00,Empoli,Sampdoria,pre,1
+19/12/2026,14:00,Juve Stabia,Mantova,pre,1
+19/12/2026,14:00,Vicenza,Sudtirol,pre,1
+19/12/2026,14:00,Padova,Cesena,pre,1
+19/12/2026,14:00,Palermo,Virtus Entella,pre,1
+19/12/2026,14:00,Verona,Cremonese,pre,1
+27/12/2026,14:00,Arezzo,Vicenza,pre,1
+27/12/2026,14:00,Avellino,Juve Stabia,pre,1
+27/12/2026,14:00,Catanzaro,Empoli,pre,1
+27/12/2026,14:00,Cesena,Pisa,pre,1
+27/12/2026,14:00,Cremonese,Ascoli,pre,1
+27/12/2026,14:00,Virtus Entella,Benevento,pre,1
+27/12/2026,14:00,Mantova,Padova,pre,1
+27/12/2026,14:00,Modena,Palermo,pre,1
+27/12/2026,14:00,Sampdoria,Verona,pre,1
+27/12/2026,14:00,Sudtirol,Carrarese,pre,1
+09/01/2027,14:00,Arezzo,Verona,pre,1
+09/01/2027,14:00,Ascoli,Catanzaro,pre,1
+09/01/2027,14:00,Cesena,Modena,pre,1
+09/01/2027,14:00,Juve Stabia,Sampdoria,pre,1
+09/01/2027,14:00,Vicenza,Virtus Entella,pre,1
+09/01/2027,14:00,Mantova,Carrarese,pre,1
+09/01/2027,14:00,Padova,Cremonese,pre,1
+09/01/2027,14:00,Palermo,Empoli,pre,1
+09/01/2027,14:00,Pisa,Avellino,pre,1
+09/01/2027,14:00,Sudtirol,Benevento,pre,1
+16/01/2027,14:00,Ascoli,Sudtirol,pre,1
+16/01/2027,14:00,Avellino,Virtus Entella,pre,1
+16/01/2027,14:00,Benevento,Arezzo,pre,1
+16/01/2027,14:00,Carrarese,Padova,pre,1
+16/01/2027,14:00,Catanzaro,Cesena,pre,1
+16/01/2027,14:00,Cremonese,Vicenza,pre,1
+16/01/2027,14:00,Empoli,Modena,pre,1
+16/01/2027,14:00,Palermo,Pisa,pre,1
+16/01/2027,14:00,Sampdoria,Mantova,pre,1
+16/01/2027,14:00,Verona,Juve Stabia,pre,1
+23/01/2027,14:00,Arezzo,Empoli,pre,1
+23/01/2027,14:00,Cesena,Benevento,pre,1
+23/01/2027,14:00,Virtus Entella,Sampdoria,pre,1
+23/01/2027,14:00,Juve Stabia,Cremonese,pre,1
+23/01/2027,14:00,Vicenza,Ascoli,pre,1
+23/01/2027,14:00,Mantova,Avellino,pre,1
+23/01/2027,14:00,Modena,Carrarese,pre,1
+23/01/2027,14:00,Padova,Catanzaro,pre,1
+23/01/2027,14:00,Pisa,Verona,pre,1
+23/01/2027,14:00,Sudtirol,Palermo,pre,1
+30/01/2027,14:00,Ascoli,Padova,pre,1
+30/01/2027,14:00,Avellino,Cesena,pre,1
+30/01/2027,14:00,Benevento,Sampdoria,pre,1
+30/01/2027,14:00,Carrarese,Vicenza,pre,1
+30/01/2027,14:00,Catanzaro,Juve Stabia,pre,1
+30/01/2027,14:00,Cremonese,Pisa,pre,1
+30/01/2027,14:00,Empoli,Mantova,pre,1
+30/01/2027,14:00,Virtus Entella,Sudtirol,pre,1
+30/01/2027,14:00,Palermo,Arezzo,pre,1
+30/01/2027,14:00,Verona,Modena,pre,1
+06/02/2027,14:00,Benevento,Cremonese,pre,1
+06/02/2027,14:00,Cesena,Verona,pre,1
+06/02/2027,14:00,Juve Stabia,Carrarese,pre,1
+06/02/2027,14:00,Vicenza,Palermo,pre,1
+06/02/2027,14:00,Mantova,Catanzaro,pre,1
+06/02/2027,14:00,Modena,Virtus Entella,pre,1
+06/02/2027,14:00,Padova,Arezzo,pre,1
+06/02/2027,14:00,Pisa,Empoli,pre,1
+06/02/2027,14:00,Sampdoria,Ascoli,pre,1
+06/02/2027,14:00,Sudtirol,Avellino,pre,1
+13/02/2027,14:00,Arezzo,Sampdoria,pre,1
+13/02/2027,14:00,Avellino,Ascoli,pre,1
+13/02/2027,14:00,Catanzaro,Verona,pre,1
+13/02/2027,14:00,Cremonese,Cesena,pre,1
+13/02/2027,14:00,Empoli,Benevento,pre,1
+13/02/2027,14:00,Virtus Entella,Carrarese,pre,1
+13/02/2027,14:00,Vicenza,Padova,pre,1
+13/02/2027,14:00,Modena,Sudtirol,pre,1
+13/02/2027,14:00,Palermo,Mantova,pre,1
+13/02/2027,14:00,Pisa,Juve Stabia,pre,1
+20/02/2027,14:00,Ascoli,Pisa,pre,1
+20/02/2027,14:00,Benevento,Mantova,pre,1
+20/02/2027,14:00,Carrarese,Catanzaro,pre,1
+20/02/2027,14:00,Cesena,Vicenza,pre,1
+20/02/2027,14:00,Cremonese,Palermo,pre,1
+20/02/2027,14:00,Juve Stabia,Empoli,pre,1
+20/02/2027,14:00,Padova,Modena,pre,1
+20/02/2027,14:00,Sampdoria,Avellino,pre,1
+20/02/2027,14:00,Sudtirol,Arezzo,pre,1
+20/02/2027,14:00,Verona,Virtus Entella,pre,1
+27/02/2027,14:00,Arezzo,Carrarese,pre,1
+27/02/2027,14:00,Catanzaro,Sudtirol,pre,1
+27/02/2027,14:00,Empoli,Ascoli,pre,1
+27/02/2027,14:00,Virtus Entella,Cremonese,pre,1
+27/02/2027,14:00,Juve Stabia,Modena,pre,1
+27/02/2027,14:00,Vicenza,Avellino,pre,1
+27/02/2027,14:00,Mantova,Cesena,pre,1
+27/02/2027,14:00,Palermo,Verona,pre,1
+27/02/2027,14:00,Pisa,Benevento,pre,1
+27/02/2027,14:00,Sampdoria,Padova,pre,1
+02/03/2027,14:00,Ascoli,Arezzo,pre,1
+02/03/2027,14:00,Avellino,Catanzaro,pre,1
+02/03/2027,14:00,Benevento,Juve Stabia,pre,1
+02/03/2027,14:00,Carrarese,Palermo,pre,1
+02/03/2027,14:00,Cesena,Virtus Entella,pre,1
+02/03/2027,14:00,Cremonese,Sampdoria,pre,1
+02/03/2027,14:00,Modena,Pisa,pre,1
+02/03/2027,14:00,Padova,Mantova,pre,1
+02/03/2027,14:00,Sudtirol,Vicenza,pre,1
+02/03/2027,14:00,Verona,Empoli,pre,1
+06/03/2027,14:00,Arezzo,Juve Stabia,pre,1
+06/03/2027,14:00,Avellino,Verona,pre,1
+06/03/2027,14:00,Catanzaro,Cremonese,pre,1
+06/03/2027,14:00,Empoli,Carrarese,pre,1
+06/03/2027,14:00,Virtus Entella,Ascoli,pre,1
+06/03/2027,14:00,Mantova,Sudtirol,pre,1
+06/03/2027,14:00,Padova,Benevento,pre,1
+06/03/2027,14:00,Palermo,Modena,pre,1
+06/03/2027,14:00,Pisa,Vicenza,pre,1
+06/03/2027,14:00,Sampdoria,Cesena,pre,1
+13/03/2027,14:00,Benevento,Virtus Entella,pre,1
+13/03/2027,14:00,Carrarese,Sudtirol,pre,1
+13/03/2027,14:00,Catanzaro,Pisa,pre,1
+13/03/2027,14:00,Cesena,Padova,pre,1
+13/03/2027,14:00,Cremonese,Mantova,pre,1
+13/03/2027,14:00,Empoli,Avellino,pre,1
+13/03/2027,14:00,Juve Stabia,Palermo,pre,1
+13/03/2027,14:00,Vicenza,Arezzo,pre,1
+13/03/2027,14:00,Modena,Ascoli,pre,1
+13/03/2027,14:00,Verona,Sampdoria,pre,1
+20/03/2027,14:00,Arezzo,Modena,pre,1
+20/03/2027,14:00,Ascoli,Cremonese,pre,1
+20/03/2027,14:00,Avellino,Benevento,pre,1
+20/03/2027,14:00,Carrarese,Cesena,pre,1
+20/03/2027,14:00,Virtus Entella,Catanzaro,pre,1
+20/03/2027,14:00,Vicenza,Verona,pre,1
+20/03/2027,14:00,Mantova,Juve Stabia,pre,1
+20/03/2027,14:00,Padova,Palermo,pre,1
+20/03/2027,14:00,Sampdoria,Empoli,pre,1
+20/03/2027,14:00,Sudtirol,Pisa,pre,1
+03/04/2027,14:00,Benevento,Ascoli,pre,1
+03/04/2027,14:00,Catanzaro,Vicenza,pre,1
+03/04/2027,14:00,Cesena,Sudtirol,pre,1
+03/04/2027,14:00,Cremonese,Arezzo,pre,1
+03/04/2027,14:00,Empoli,Padova,pre,1
+03/04/2027,14:00,Juve Stabia,Virtus Entella,pre,1
+03/04/2027,14:00,Modena,Sampdoria,pre,1
+03/04/2027,14:00,Palermo,Avellino,pre,1
+03/04/2027,14:00,Pisa,Carrarese,pre,1
+03/04/2027,14:00,Verona,Mantova,pre,1
+10/04/2027,14:00,Arezzo,Catanzaro,pre,1
+10/04/2027,14:00,Ascoli,Cesena,pre,1
+10/04/2027,14:00,Avellino,Cremonese,pre,1
+10/04/2027,14:00,Carrarese,Verona,pre,1
+10/04/2027,14:00,Virtus Entella,Pisa,pre,1
+10/04/2027,14:00,Vicenza,Benevento,pre,1
+10/04/2027,14:00,Mantova,Modena,pre,1
+10/04/2027,14:00,Padova,Juve Stabia,pre,1
+10/04/2027,14:00,Sampdoria,Palermo,pre,1
+10/04/2027,14:00,Sudtirol,Empoli,pre,1
+17/04/2027,14:00,Arezzo,Mantova,pre,1
+17/04/2027,14:00,Catanzaro,Benevento,pre,1
+17/04/2027,14:00,Cremonese,Sudtirol,pre,1
+17/04/2027,14:00,Empoli,Virtus Entella,pre,1
+17/04/2027,14:00,Juve Stabia,Avellino,pre,1
+17/04/2027,14:00,Modena,Vicenza,pre,1
+17/04/2027,14:00,Palermo,Ascoli,pre,1
+17/04/2027,14:00,Pisa,Cesena,pre,1
+17/04/2027,14:00,Sampdoria,Carrarese,pre,1
+17/04/2027,14:00,Verona,Padova,pre,1
+24/04/2027,14:00,Ascoli,Mantova,pre,1
+24/04/2027,14:00,Avellino,Modena,pre,1
+24/04/2027,14:00,Benevento,Carrarese,pre,1
+24/04/2027,14:00,Catanzaro,Sampdoria,pre,1
+24/04/2027,14:00,Cesena,Juve Stabia,pre,1
+24/04/2027,14:00,Cremonese,Verona,pre,1
+24/04/2027,14:00,Virtus Entella,Palermo,pre,1
+24/04/2027,14:00,Vicenza,Empoli,pre,1
+24/04/2027,14:00,Pisa,Arezzo,pre,1
+24/04/2027,14:00,Sudtirol,Padova,pre,1
+01/05/2027,14:00,Arezzo,Avellino,pre,1
+01/05/2027,14:00,Carrarese,Ascoli,pre,1
+01/05/2027,14:00,Empoli,Cesena,pre,1
+01/05/2027,14:00,Juve Stabia,Vicenza,pre,1
+01/05/2027,14:00,Mantova,Virtus Entella,pre,1
+01/05/2027,14:00,Modena,Cremonese,pre,1
+01/05/2027,14:00,Padova,Pisa,pre,1
+01/05/2027,14:00,Palermo,Catanzaro,pre,1
+01/05/2027,14:00,Sampdoria,Sudtirol,pre,1
+01/05/2027,14:00,Verona,Benevento,pre,1
+08/05/2027,14:00,Ascoli,Verona,pre,1
+08/05/2027,14:00,Avellino,Carrarese,pre,1
+08/05/2027,14:00,Benevento,Palermo,pre,1
+08/05/2027,14:00,Catanzaro,Modena,pre,1
+08/05/2027,14:00,Cesena,Arezzo,pre,1
+08/05/2027,14:00,Cremonese,Empoli,pre,1
+08/05/2027,14:00,Virtus Entella,Padova,pre,1
+08/05/2027,14:00,Vicenza,Sampdoria,pre,1
+08/05/2027,14:00,Pisa,Mantova,pre,1
+08/05/2027,14:00,Sudtirol,Juve Stabia,pre,1
+14/05/2027,14:00,Arezzo,Virtus Entella,pre,1
+14/05/2027,14:00,Carrarese,Cremonese,pre,1
+14/05/2027,14:00,Empoli,Catanzaro,pre,1
+14/05/2027,14:00,Juve Stabia,Ascoli,pre,1
+14/05/2027,14:00,Mantova,Vicenza,pre,1
+14/05/2027,14:00,Modena,Benevento,pre,1
+14/05/2027,14:00,Padova,Avellino,pre,1
+14/05/2027,14:00,Palermo,Cesena,pre,1
+14/05/2027,14:00,Sampdoria,Pisa,pre,1
+14/05/2027,14:00,Verona,Sudtirol,pre,1

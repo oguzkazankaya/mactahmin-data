@@ -1,242 +1,381 @@
 Date,Time,HomeTeam,AwayTeam,Status,TimeValid
-02/12/2026,18:00,Real Sociedad,Real Madrid,post,1
-02/12/2026,20:30,Barcelona,Atlético Madrid,post,1
-04/12/2026,20:00,Alavés,Espanyol,pre,1
-05/12/2026,13:00,Racing Santander,Deportivo,pre,1
-05/12/2026,15:15,Rayo Vallecano,Levante,pre,1
-05/12/2026,17:30,Villarreal,Real Sociedad,pre,1
-05/12/2026,20:00,Barcelona,Celta Vigo,pre,1
+15/08/2026,18:30,Alaves,Getafe,post,1
+15/08/2026,20:30,Sevilla,Vallecano,post,1
+16/08/2026,16:00,Santander,Villarreal,post,1
+16/08/2026,18:00,Espanol,Levante,post,1
+17/08/2026,20:00,La Coruna,Elche,post,1
+19/08/2026,20:00,Ath Madrid,Malaga,post,1
+20/08/2026,20:00,Vallecano,Alaves,post,1
+21/08/2026,20:00,Betis,Sociedad,post,1
+22/08/2026,16:00,Ath Bilbao,Sevilla,post,1
+22/08/2026,18:30,Valencia,Celta,post,1
+22/08/2026,20:30,Espanol,Real Madrid,post,1
+23/08/2026,16:00,Ath Madrid,Villarreal,post,1
+23/08/2026,18:30,Getafe,Santander,post,1
+23/08/2026,20:30,Elche,Barcelona,post,1
+24/08/2026,18:30,Osasuna,Levante,post,1
+24/08/2026,20:30,Malaga,La Coruna,post,1
+25/08/2026,20:00,Valencia,Betis,post,1
+26/08/2026,20:00,Real Madrid,Sociedad,post,1
+27/08/2026,19:30,Celta,Osasuna,post,1
+27/08/2026,20:00,Barcelona,Ath Bilbao,post,1
+28/08/2026,18:00,Santander,Elche,post,1
+28/08/2026,20:30,Alaves,Villarreal,post,1
+29/08/2026,16:00,Levante,Betis,post,1
+29/08/2026,18:00,Sociedad,Espanol,post,1
+29/08/2026,20:30,Sevilla,Ath Madrid,post,1
+30/08/2026,16:00,Real Madrid,Malaga,post,1
+30/08/2026,18:30,La Coruna,Valencia,post,1
+30/08/2026,20:30,Celta,Ath Bilbao,post,1
+31/08/2026,18:30,Osasuna,Getafe,post,1
+31/08/2026,20:30,Barcelona,Vallecano,post,1
+03/09/2026,20:00,Sociedad,Celta,post,1
+04/09/2026,20:00,Betis,Real Madrid,post,1
+05/09/2026,15:15,Ath Bilbao,Ath Madrid,post,1
+05/09/2026,17:30,Vallecano,Santander,post,1
+05/09/2026,20:00,Villarreal,La Coruna,post,1
+06/09/2026,15:15,Valencia,Barcelona,post,1
+06/09/2026,17:30,Alaves,Osasuna,post,1
+06/09/2026,17:30,Malaga,Levante,post,1
+06/09/2026,20:00,Espanol,Sevilla,post,1
+07/09/2026,18:00,Getafe,Celta,post,1
+07/09/2026,20:30,Elche,Sociedad,post,1
+11/09/2026,20:00,Sevilla,Valencia,post,1
+12/09/2026,13:00,Santander,Alaves,post,1
+12/09/2026,15:15,Osasuna,Espanol,post,1
+12/09/2026,17:30,Ath Bilbao,Elche,post,1
+12/09/2026,20:00,Real Madrid,Vallecano,post,1
+13/09/2026,13:00,Celta,Malaga,post,1
+13/09/2026,15:15,Levante,Barcelona,post,1
+13/09/2026,17:30,Getafe,La Coruna,post,1
+13/09/2026,20:00,Sociedad,Ath Madrid,post,1
+14/09/2026,20:00,Villarreal,Betis,post,1
+15/09/2026,18:00,Vallecano,Espanol,post,1
+15/09/2026,19:00,Alaves,Valencia,post,1
+15/09/2026,20:30,Elche,Real Madrid,post,1
+16/09/2026,18:00,Ath Madrid,Osasuna,post,1
+16/09/2026,18:00,La Coruna,Sevilla,post,1
+16/09/2026,20:30,Barcelona,Santander,post,1
+17/09/2026,18:00,Betis,Getafe,post,1
+17/09/2026,20:30,Malaga,Villarreal,post,1
+18/09/2026,20:00,Espanol,Elche,post,1
+19/09/2026,13:00,Osasuna,Vallecano,post,1
+19/09/2026,15:15,Ath Bilbao,Alaves,post,1
+19/09/2026,17:30,Celta,Santander,post,1
+19/09/2026,20:00,Sevilla,Barcelona,post,1
+20/09/2026,13:00,Getafe,Malaga,post,1
+20/09/2026,15:15,Ath Madrid,Real Madrid,post,1
+20/09/2026,17:30,La Coruna,Betis,post,1
+20/09/2026,17:30,Villarreal,Levante,post,1
+20/09/2026,20:00,Valencia,Sociedad,post,1
+09/10/2026,20:00,Malaga,Espanol,post,1
+10/10/2026,13:00,Vallecano,Ath Bilbao,postponed,1
+10/10/2026,15:15,Alaves,Ath Madrid,post,1
+10/10/2026,17:30,Barcelona,Getafe,post,1
+10/10/2026,20:00,Real Madrid,Villarreal,post,1
+11/10/2026,13:00,Elche,Celta,post,1
+11/10/2026,15:15,Sociedad,La Coruna,post,1
+11/10/2026,17:30,Betis,Osasuna,post,1
+11/10/2026,20:00,Santander,Valencia,post,1
+12/10/2026,20:00,Levante,Sevilla,post,1
+16/10/2026,20:00,La Coruna,Levante,post,1
+17/10/2026,13:00,Espanol,Ath Madrid,post,1
+17/10/2026,15:15,Villarreal,Elche,post,1
+17/10/2026,17:30,Betis,Barcelona,post,1
+17/10/2026,20:00,Valencia,Ath Bilbao,post,1
+18/10/2026,13:00,Osasuna,Santander,post,1
+18/10/2026,15:15,Celta,Alaves,post,1
+18/10/2026,17:30,Malaga,Sociedad,post,1
+18/10/2026,20:00,Real Madrid,Sevilla,post,1
+19/10/2026,20:00,Getafe,Vallecano,post,1
+21/10/2026,19:00,Levante,Ath Bilbao,post,1
+23/10/2026,20:00,Alaves,Malaga,post,1
+24/10/2026,13:00,Vallecano,Elche,post,1
+24/10/2026,15:15,Santander,Espanol,post,1
+24/10/2026,17:30,Valencia,Villarreal,post,1
+24/10/2026,20:00,Ath Madrid,La Coruna,post,1
+25/10/2026,13:00,Ath Bilbao,Getafe,post,1
+25/10/2026,15:15,Celta,Betis,post,1
+25/10/2026,17:30,Sociedad,Levante,post,1
+25/10/2026,20:00,Barcelona,Real Madrid,post,1
+26/10/2026,20:00,Sevilla,Osasuna,post,1
+30/10/2026,20:00,Villarreal,Espanol,post,1
+31/10/2026,13:00,Levante,Ath Madrid,post,1
+31/10/2026,15:15,Vallecano,Celta,post,1
+31/10/2026,17:30,Betis,Malaga,post,1
+31/10/2026,20:00,Barcelona,Alaves,post,1
+01/11/2026,13:00,Getafe,Sevilla,post,1
+01/11/2026,15:15,Santander,Real Madrid,post,1
+01/11/2026,17:30,Elche,Valencia,post,1
+01/11/2026,20:00,Ath Bilbao,Sociedad,post,1
+02/11/2026,20:00,La Coruna,Osasuna,post,1
+06/11/2026,20:00,Sevilla,Alaves,post,1
+07/11/2026,13:00,Malaga,Santander,post,1
+07/11/2026,15:15,Espanol,La Coruna,post,1
+07/11/2026,17:30,Osasuna,Ath Bilbao,post,1
+07/11/2026,20:00,Valencia,Real Madrid,post,1
+08/11/2026,13:00,Elche,Betis,post,1
+08/11/2026,15:15,Sociedad,Vallecano,post,1
+08/11/2026,17:30,Celta,Levante,post,1
+08/11/2026,17:30,Villarreal,Getafe,post,1
+08/11/2026,20:00,Ath Madrid,Barcelona,post,1
+20/11/2026,20:00,Ath Bilbao,Espanol,post,1
+21/11/2026,13:00,Alaves,La Coruna,post,1
+21/11/2026,15:15,Vallecano,Valencia,post,1
+21/11/2026,17:30,Sevilla,Betis,post,1
+21/11/2026,20:00,Real Madrid,Celta,post,1
+22/11/2026,13:00,Barcelona,Villarreal,post,1
+22/11/2026,15:15,Santander,Sociedad,post,1
+22/11/2026,17:30,Osasuna,Malaga,post,1
+22/11/2026,20:00,Getafe,Ath Madrid,post,1
+23/11/2026,20:00,Levante,Elche,post,1
+27/11/2026,20:00,Levante,Santander,post,1
+28/11/2026,13:00,Betis,Vallecano,post,1
+28/11/2026,15:15,Malaga,Ath Bilbao,post,1
+28/11/2026,17:30,Elche,Ath Madrid,post,1
+28/11/2026,20:00,Real Madrid,Alaves,post,1
+29/11/2026,13:00,Valencia,Osasuna,post,1
+29/11/2026,15:15,La Coruna,Barcelona,post,1
+29/11/2026,17:30,Celta,Villarreal,post,1
+29/11/2026,20:00,Sociedad,Sevilla,post,1
+30/11/2026,20:00,Espanol,Getafe,post,1
+02/12/2026,18:00,Sociedad,Real Madrid,post,1
+02/12/2026,20:30,Barcelona,Ath Madrid,post,1
+04/12/2026,20:00,Alaves,Espanol,pre,1
+05/12/2026,13:00,Santander,La Coruna,pre,1
+05/12/2026,15:15,Vallecano,Levante,pre,1
+05/12/2026,17:30,Villarreal,Sociedad,pre,1
+05/12/2026,20:00,Barcelona,Celta,pre,1
 06/12/2026,13:00,Osasuna,Elche,pre,1
-06/12/2026,15:15,Athletic Club,Real Madrid,pre,1
+06/12/2026,15:15,Ath Bilbao,Real Madrid,pre,1
 06/12/2026,17:30,Getafe,Valencia,pre,1
-06/12/2026,20:00,Atlético Madrid,Real Betis,pre,1
-07/12/2026,20:00,Sevilla,Málaga,pre,1
-09/12/2026,19:00,Rayo Vallecano,Athletic Club,pre,1
-11/12/2026,20:00,Elche,Sevilla,pre,1
-12/12/2026,13:00,Levante,Alavés,pre,1
-12/12/2026,15:15,Villarreal,Rayo Vallecano,pre,1
-12/12/2026,17:30,Málaga,Barcelona,pre,1
-12/12/2026,20:00,Real Betis,Racing Santander,pre,1
-13/12/2026,13:00,Atlético Madrid,Valencia,pre,1
-13/12/2026,15:15,Deportivo,Athletic Club,pre,1
-13/12/2026,17:30,Real Sociedad,Getafe,pre,1
-13/12/2026,20:00,Real Madrid,Osasuna,pre,1
-14/12/2026,20:00,Espanyol,Celta Vigo,pre,1
-19/12/2026,13:00,Sevilla,Racing Santander,pre,1
-19/12/2026,15:15,Valencia,Espanyol,pre,1
-19/12/2026,17:30,Osasuna,Villarreal,pre,1
-19/12/2026,20:00,Barcelona,Real Sociedad,pre,1
-20/12/2026,13:00,Rayo Vallecano,Málaga,pre,1
-20/12/2026,15:15,Celta Vigo,Atlético Madrid,pre,1
-20/12/2026,17:30,Alavés,Elche,pre,1
-20/12/2026,20:00,Deportivo,Real Madrid,pre,1
-20/12/2026,20:00,Getafe,Levante,pre,0
-21/12/2026,20:00,Athletic Club,Real Betis,pre,1
-03/01/2027,20:00,Celta Vigo,Deportivo,pre,0
-03/01/2027,20:00,Espanyol,Barcelona,pre,0
-03/01/2027,20:00,Levante,Valencia,pre,0
-03/01/2027,20:00,Málaga,Elche,pre,0
-03/01/2027,20:00,Racing Santander,Athletic Club,pre,0
-03/01/2027,20:00,Rayo Vallecano,Atlético Madrid,pre,0
-03/01/2027,20:00,Real Betis,Alavés,pre,0
-03/01/2027,20:00,Real Madrid,Getafe,pre,0
-03/01/2027,20:00,Real Sociedad,Osasuna,pre,0
-03/01/2027,20:00,Villarreal,Sevilla,pre,0
-10/01/2027,20:00,Alavés,Real Sociedad,pre,0
-10/01/2027,20:00,Athletic Club,Villarreal,pre,0
-10/01/2027,20:00,Atlético Madrid,Racing Santander,pre,0
-10/01/2027,20:00,Deportivo,Rayo Vallecano,pre,0
-10/01/2027,20:00,Elche,Getafe,pre,0
-10/01/2027,20:00,Espanyol,Real Betis,pre,0
-10/01/2027,20:00,Osasuna,Barcelona,pre,0
-10/01/2027,20:00,Real Madrid,Levante,pre,0
-10/01/2027,20:00,Sevilla,Celta Vigo,pre,0
-10/01/2027,20:00,Valencia,Málaga,pre,0
-17/01/2027,20:00,Atlético Madrid,Real Sociedad,pre,0
-17/01/2027,20:00,Barcelona,Elche,pre,0
-17/01/2027,20:00,Celta Vigo,Valencia,pre,0
-17/01/2027,20:00,Getafe,Athletic Club,pre,0
-17/01/2027,20:00,Levante,Espanyol,pre,0
-17/01/2027,20:00,Málaga,Real Madrid,pre,0
-17/01/2027,20:00,Racing Santander,Osasuna,pre,0
-17/01/2027,20:00,Rayo Vallecano,Sevilla,pre,0
-17/01/2027,20:00,Real Betis,Deportivo,pre,0
-17/01/2027,20:00,Villarreal,Alavés,pre,0
-24/01/2027,20:00,Alavés,Barcelona,pre,0
-24/01/2027,20:00,Athletic Club,Levante,pre,0
-24/01/2027,20:00,Deportivo,Atlético Madrid,pre,0
-24/01/2027,20:00,Elche,Rayo Vallecano,pre,0
-24/01/2027,20:00,Espanyol,Villarreal,pre,0
-24/01/2027,20:00,Getafe,Osasuna,pre,0
-24/01/2027,20:00,Racing Santander,Celta Vigo,pre,0
-24/01/2027,20:00,Real Madrid,Real Betis,pre,0
-24/01/2027,20:00,Real Sociedad,Málaga,pre,0
-24/01/2027,20:00,Valencia,Sevilla,pre,0
-31/01/2027,20:00,Atlético Madrid,Espanyol,pre,0
-31/01/2027,20:00,Barcelona,Valencia,pre,0
-31/01/2027,20:00,Celta Vigo,Getafe,pre,0
-31/01/2027,20:00,Levante,Real Sociedad,pre,0
-31/01/2027,20:00,Málaga,Alavés,pre,0
-31/01/2027,20:00,Osasuna,Deportivo,pre,0
-31/01/2027,20:00,Rayo Vallecano,Real Madrid,pre,0
-31/01/2027,20:00,Real Betis,Elche,pre,0
-31/01/2027,20:00,Sevilla,Athletic Club,pre,0
-31/01/2027,20:00,Villarreal,Racing Santander,pre,0
-07/02/2027,20:00,Alavés,Celta Vigo,pre,0
-07/02/2027,20:00,Athletic Club,Osasuna,pre,0
-07/02/2027,20:00,Deportivo,Málaga,pre,0
-07/02/2027,20:00,Elche,Levante,pre,0
-07/02/2027,20:00,Espanyol,Rayo Vallecano,pre,0
-07/02/2027,20:00,Getafe,Villarreal,pre,0
-07/02/2027,20:00,Real Betis,Sevilla,pre,0
-07/02/2027,20:00,Valencia,Racing Santander,pre,0
-14/02/2027,20:00,Celta Vigo,Rayo Vallecano,pre,0
-14/02/2027,20:00,Elche,Deportivo,pre,0
-14/02/2027,20:00,Levante,Málaga,pre,0
-14/02/2027,20:00,Osasuna,Atlético Madrid,pre,0
-14/02/2027,20:00,Racing Santander,Getafe,pre,0
-14/02/2027,20:00,Real Madrid,Athletic Club,pre,0
-14/02/2027,20:00,Real Sociedad,Real Betis,pre,0
-14/02/2027,20:00,Sevilla,Espanyol,pre,0
-14/02/2027,20:00,Valencia,Alavés,pre,0
-14/02/2027,20:00,Villarreal,Barcelona,pre,0
-21/02/2027,20:00,Alavés,Racing Santander,pre,0
-21/02/2027,20:00,Athletic Club,Celta Vigo,pre,0
-21/02/2027,20:00,Atlético Madrid,Elche,pre,0
-21/02/2027,20:00,Barcelona,Levante,pre,0
-21/02/2027,20:00,Deportivo,Real Sociedad,pre,0
-21/02/2027,20:00,Espanyol,Osasuna,pre,0
-21/02/2027,20:00,Málaga,Real Betis,pre,0
-21/02/2027,20:00,Rayo Vallecano,Getafe,pre,0
-21/02/2027,20:00,Sevilla,Real Madrid,pre,0
-21/02/2027,20:00,Villarreal,Valencia,pre,0
-28/02/2027,20:00,Athletic Club,Barcelona,pre,0
-28/02/2027,20:00,Celta Vigo,Espanyol,pre,0
-28/02/2027,20:00,Getafe,Alavés,pre,0
-28/02/2027,20:00,Levante,Deportivo,pre,0
-28/02/2027,20:00,Málaga,Atlético Madrid,pre,0
-28/02/2027,20:00,Osasuna,Sevilla,pre,0
-28/02/2027,20:00,Racing Santander,Rayo Vallecano,pre,0
-28/02/2027,20:00,Real Betis,Villarreal,pre,0
-28/02/2027,20:00,Real Madrid,Valencia,pre,0
-28/02/2027,20:00,Real Sociedad,Elche,pre,0
-07/03/2027,20:00,Alavés,Athletic Club,pre,0
-07/03/2027,20:00,Atlético Madrid,Celta Vigo,pre,0
-07/03/2027,20:00,Barcelona,Real Betis,pre,0
-07/03/2027,20:00,Deportivo,Getafe,pre,0
-07/03/2027,20:00,Elche,Málaga,pre,0
-07/03/2027,20:00,Espanyol,Racing Santander,pre,0
-07/03/2027,20:00,Rayo Vallecano,Osasuna,pre,0
-07/03/2027,20:00,Sevilla,Real Sociedad,pre,0
-07/03/2027,20:00,Valencia,Levante,pre,0
-07/03/2027,20:00,Villarreal,Real Madrid,pre,0
-14/03/2027,18:00,Alavés,Sevilla,pre,0
-14/03/2027,18:00,Athletic Club,Valencia,pre,0
-14/03/2027,18:00,Barcelona,Deportivo,pre,0
-14/03/2027,18:00,Elche,Villarreal,pre,0
-14/03/2027,18:00,Getafe,Real Sociedad,pre,0
-14/03/2027,18:00,Málaga,Rayo Vallecano,pre,0
-14/03/2027,18:00,Osasuna,Celta Vigo,pre,0
-14/03/2027,18:00,Racing Santander,Atlético Madrid,pre,0
-14/03/2027,18:00,Real Betis,Levante,pre,0
-14/03/2027,18:00,Real Madrid,Espanyol,pre,0
-21/03/2027,18:00,Atlético Madrid,Getafe,pre,0
-21/03/2027,18:00,Celta Vigo,Real Madrid,pre,0
-21/03/2027,18:00,Espanyol,Athletic Club,pre,0
-21/03/2027,18:00,Levante,Osasuna,pre,0
-21/03/2027,18:00,Racing Santander,Real Betis,pre,0
-21/03/2027,18:00,Rayo Vallecano,Barcelona,pre,0
-21/03/2027,18:00,Real Sociedad,Alavés,pre,0
-21/03/2027,18:00,Sevilla,Elche,pre,0
-21/03/2027,18:00,Valencia,Deportivo,pre,0
-21/03/2027,18:00,Villarreal,Málaga,pre,0
-04/04/2027,19:00,Athletic Club,Racing Santander,pre,0
-04/04/2027,19:00,Barcelona,Sevilla,pre,0
-04/04/2027,19:00,Deportivo,Villarreal,pre,0
-04/04/2027,19:00,Elche,Alavés,pre,0
-04/04/2027,19:00,Getafe,Espanyol,pre,0
-04/04/2027,19:00,Levante,Rayo Vallecano,pre,0
-04/04/2027,19:00,Málaga,Osasuna,pre,0
-04/04/2027,19:00,Real Betis,Celta Vigo,pre,0
-04/04/2027,19:00,Real Madrid,Atlético Madrid,pre,0
-04/04/2027,19:00,Real Sociedad,Valencia,pre,0
-11/04/2027,19:00,Alavés,Real Betis,pre,0
-11/04/2027,19:00,Atlético Madrid,Levante,pre,0
-11/04/2027,19:00,Celta Vigo,Elche,pre,0
-11/04/2027,19:00,Espanyol,Málaga,pre,0
-11/04/2027,19:00,Osasuna,Real Madrid,pre,0
-11/04/2027,19:00,Racing Santander,Barcelona,pre,0
-11/04/2027,19:00,Rayo Vallecano,Real Sociedad,pre,0
-11/04/2027,19:00,Sevilla,Deportivo,pre,0
-11/04/2027,19:00,Valencia,Getafe,pre,0
-11/04/2027,19:00,Villarreal,Athletic Club,pre,0
-18/04/2027,19:00,Alavés,Rayo Vallecano,pre,0
-18/04/2027,19:00,Atlético Madrid,Sevilla,pre,0
-18/04/2027,19:00,Barcelona,Espanyol,pre,0
-18/04/2027,19:00,Deportivo,Celta Vigo,pre,0
-18/04/2027,19:00,Elche,Osasuna,pre,0
-18/04/2027,19:00,Getafe,Real Madrid,pre,0
-18/04/2027,19:00,Levante,Villarreal,pre,0
-18/04/2027,19:00,Málaga,Valencia,pre,0
-18/04/2027,19:00,Real Betis,Athletic Club,pre,0
-18/04/2027,19:00,Real Sociedad,Racing Santander,pre,0
-21/04/2027,19:00,Athletic Club,Deportivo,pre,0
-21/04/2027,19:00,Celta Vigo,Barcelona,pre,0
-21/04/2027,19:00,Espanyol,Real Sociedad,pre,0
-21/04/2027,19:00,Getafe,Real Betis,pre,0
-21/04/2027,19:00,Osasuna,Alavés,pre,0
-21/04/2027,19:00,Racing Santander,Málaga,pre,0
-21/04/2027,19:00,Real Madrid,Elche,pre,0
-21/04/2027,19:00,Sevilla,Levante,pre,0
-21/04/2027,19:00,Valencia,Rayo Vallecano,pre,0
-21/04/2027,19:00,Villarreal,Atlético Madrid,pre,0
-02/05/2027,19:00,Atlético Madrid,Alavés,pre,0
-02/05/2027,19:00,Barcelona,Osasuna,pre,0
-02/05/2027,19:00,Celta Vigo,Sevilla,pre,0
-02/05/2027,19:00,Deportivo,Racing Santander,pre,0
-02/05/2027,19:00,Elche,Espanyol,pre,0
-02/05/2027,19:00,Levante,Real Madrid,pre,0
-02/05/2027,19:00,Málaga,Getafe,pre,0
-02/05/2027,19:00,Rayo Vallecano,Villarreal,pre,0
-02/05/2027,19:00,Real Betis,Valencia,pre,0
-02/05/2027,19:00,Real Sociedad,Athletic Club,pre,0
-09/05/2027,19:00,Alavés,Levante,pre,0
-09/05/2027,19:00,Athletic Club,Málaga,pre,0
-09/05/2027,19:00,Getafe,Elche,pre,0
-09/05/2027,19:00,Osasuna,Real Sociedad,pre,0
-09/05/2027,19:00,Racing Santander,Sevilla,pre,0
-09/05/2027,19:00,Rayo Vallecano,Deportivo,pre,0
-09/05/2027,19:00,Real Betis,Espanyol,pre,0
-09/05/2027,19:00,Real Madrid,Barcelona,pre,0
-09/05/2027,19:00,Valencia,Atlético Madrid,pre,0
-09/05/2027,19:00,Villarreal,Celta Vigo,pre,0
-16/05/2027,19:00,Atlético Madrid,Rayo Vallecano,pre,0
-16/05/2027,19:00,Deportivo,Alavés,pre,0
-16/05/2027,19:00,Elche,Athletic Club,pre,0
-16/05/2027,19:00,Espanyol,Valencia,pre,0
-16/05/2027,19:00,Levante,Getafe,pre,0
-16/05/2027,19:00,Málaga,Celta Vigo,pre,0
-16/05/2027,19:00,Osasuna,Real Betis,pre,0
-16/05/2027,19:00,Real Madrid,Racing Santander,pre,0
-16/05/2027,19:00,Real Sociedad,Barcelona,pre,0
-16/05/2027,19:00,Sevilla,Villarreal,pre,0
-23/05/2027,19:00,Alavés,Real Madrid,pre,0
-23/05/2027,19:00,Atlético Madrid,Athletic Club,pre,0
-23/05/2027,19:00,Barcelona,Málaga,pre,0
-23/05/2027,19:00,Celta Vigo,Real Sociedad,pre,0
-23/05/2027,19:00,Deportivo,Espanyol,pre,0
-23/05/2027,19:00,Racing Santander,Levante,pre,0
-23/05/2027,19:00,Rayo Vallecano,Real Betis,pre,0
-23/05/2027,19:00,Sevilla,Getafe,pre,0
-23/05/2027,19:00,Valencia,Elche,pre,0
-23/05/2027,19:00,Villarreal,Osasuna,pre,0
-30/05/2027,19:00,Athletic Club,Rayo Vallecano,pre,0
-30/05/2027,19:00,Elche,Racing Santander,pre,0
-30/05/2027,19:00,Espanyol,Alavés,pre,0
-30/05/2027,19:00,Getafe,Barcelona,pre,0
-30/05/2027,19:00,Levante,Celta Vigo,pre,0
-30/05/2027,19:00,Málaga,Sevilla,pre,0
-30/05/2027,19:00,Osasuna,Valencia,pre,0
-30/05/2027,19:00,Real Betis,Atlético Madrid,pre,0
-30/05/2027,19:00,Real Madrid,Deportivo,pre,0
-30/05/2027,19:00,Real Sociedad,Villarreal,pre,0
+06/12/2026,20:00,Ath Madrid,Betis,pre,1
+07/12/2026,20:00,Sevilla,Malaga,pre,1
+13/12/2026,16:00,Ath Madrid,Valencia,pre,1
+13/12/2026,16:00,Betis,Santander,pre,1
+13/12/2026,16:00,La Coruna,Ath Bilbao,pre,1
+13/12/2026,16:00,Elche,Sevilla,pre,1
+13/12/2026,16:00,Espanol,Celta,pre,1
+13/12/2026,16:00,Levante,Alaves,pre,1
+13/12/2026,16:00,Malaga,Barcelona,pre,1
+13/12/2026,16:00,Real Madrid,Osasuna,pre,1
+13/12/2026,16:00,Sociedad,Getafe,pre,1
+13/12/2026,16:00,Villarreal,Vallecano,pre,1
+20/12/2026,16:00,Alaves,Elche,pre,1
+20/12/2026,16:00,Ath Bilbao,Betis,pre,1
+20/12/2026,16:00,Barcelona,Sociedad,pre,1
+20/12/2026,16:00,Celta,Ath Madrid,pre,1
+20/12/2026,16:00,La Coruna,Real Madrid,pre,1
+20/12/2026,16:00,Getafe,Levante,pre,1
+20/12/2026,16:00,Osasuna,Villarreal,pre,1
+20/12/2026,16:00,Vallecano,Malaga,pre,1
+20/12/2026,16:00,Sevilla,Santander,pre,1
+20/12/2026,16:00,Valencia,Espanol,pre,1
+03/01/2027,16:00,Betis,Alaves,pre,1
+03/01/2027,16:00,Celta,La Coruna,pre,1
+03/01/2027,16:00,Espanol,Barcelona,pre,1
+03/01/2027,16:00,Levante,Valencia,pre,1
+03/01/2027,16:00,Malaga,Elche,pre,1
+03/01/2027,16:00,Santander,Ath Bilbao,pre,1
+03/01/2027,16:00,Vallecano,Ath Madrid,pre,1
+03/01/2027,16:00,Real Madrid,Getafe,pre,1
+03/01/2027,16:00,Sociedad,Osasuna,pre,1
+03/01/2027,16:00,Villarreal,Sevilla,pre,1
+10/01/2027,16:00,Alaves,Sociedad,pre,1
+10/01/2027,16:00,Ath Bilbao,Villarreal,pre,1
+10/01/2027,16:00,Ath Madrid,Santander,pre,1
+10/01/2027,16:00,La Coruna,Vallecano,pre,1
+10/01/2027,16:00,Elche,Getafe,pre,1
+10/01/2027,16:00,Espanol,Betis,pre,1
+10/01/2027,16:00,Osasuna,Barcelona,pre,1
+10/01/2027,16:00,Real Madrid,Levante,pre,1
+10/01/2027,16:00,Sevilla,Celta,pre,1
+10/01/2027,16:00,Valencia,Malaga,pre,1
+17/01/2027,16:00,Ath Madrid,Sociedad,pre,1
+17/01/2027,16:00,Barcelona,Elche,pre,1
+17/01/2027,16:00,Betis,La Coruna,pre,1
+17/01/2027,16:00,Celta,Valencia,pre,1
+17/01/2027,16:00,Getafe,Ath Bilbao,pre,1
+17/01/2027,16:00,Levante,Espanol,pre,1
+17/01/2027,16:00,Malaga,Real Madrid,pre,1
+17/01/2027,16:00,Santander,Osasuna,pre,1
+17/01/2027,16:00,Vallecano,Sevilla,pre,1
+17/01/2027,16:00,Villarreal,Alaves,pre,1
+24/01/2027,16:00,Alaves,Barcelona,pre,1
+24/01/2027,16:00,Ath Bilbao,Levante,pre,1
+24/01/2027,16:00,La Coruna,Ath Madrid,pre,1
+24/01/2027,16:00,Elche,Vallecano,pre,1
+24/01/2027,16:00,Espanol,Villarreal,pre,1
+24/01/2027,16:00,Getafe,Osasuna,pre,1
+24/01/2027,16:00,Santander,Celta,pre,1
+24/01/2027,16:00,Real Madrid,Betis,pre,1
+24/01/2027,16:00,Sociedad,Malaga,pre,1
+24/01/2027,16:00,Valencia,Sevilla,pre,1
+31/01/2027,16:00,Ath Madrid,Espanol,pre,1
+31/01/2027,16:00,Barcelona,Valencia,pre,1
+31/01/2027,16:00,Betis,Elche,pre,1
+31/01/2027,16:00,Celta,Getafe,pre,1
+31/01/2027,16:00,Levante,Sociedad,pre,1
+31/01/2027,16:00,Malaga,Alaves,pre,1
+31/01/2027,16:00,Osasuna,La Coruna,pre,1
+31/01/2027,16:00,Vallecano,Real Madrid,pre,1
+31/01/2027,16:00,Sevilla,Ath Bilbao,pre,1
+31/01/2027,16:00,Villarreal,Santander,pre,1
+07/02/2027,16:00,Alaves,Celta,pre,1
+07/02/2027,16:00,Ath Bilbao,Osasuna,pre,1
+07/02/2027,16:00,Betis,Sevilla,pre,1
+07/02/2027,16:00,La Coruna,Malaga,pre,1
+07/02/2027,16:00,Elche,Levante,pre,1
+07/02/2027,16:00,Espanol,Vallecano,pre,1
+07/02/2027,16:00,Getafe,Villarreal,pre,1
+07/02/2027,16:00,Valencia,Santander,pre,1
+14/02/2027,16:00,Celta,Vallecano,pre,1
+14/02/2027,16:00,Elche,La Coruna,pre,1
+14/02/2027,16:00,Levante,Malaga,pre,1
+14/02/2027,16:00,Osasuna,Ath Madrid,pre,1
+14/02/2027,16:00,Santander,Getafe,pre,1
+14/02/2027,16:00,Real Madrid,Ath Bilbao,pre,1
+14/02/2027,16:00,Sociedad,Betis,pre,1
+14/02/2027,16:00,Sevilla,Espanol,pre,1
+14/02/2027,16:00,Valencia,Alaves,pre,1
+14/02/2027,16:00,Villarreal,Barcelona,pre,1
+21/02/2027,16:00,Alaves,Santander,pre,1
+21/02/2027,16:00,Ath Bilbao,Celta,pre,1
+21/02/2027,16:00,Ath Madrid,Elche,pre,1
+21/02/2027,16:00,Barcelona,Levante,pre,1
+21/02/2027,16:00,La Coruna,Sociedad,pre,1
+21/02/2027,16:00,Espanol,Osasuna,pre,1
+21/02/2027,16:00,Malaga,Betis,pre,1
+21/02/2027,16:00,Vallecano,Getafe,pre,1
+21/02/2027,16:00,Sevilla,Real Madrid,pre,1
+21/02/2027,16:00,Villarreal,Valencia,pre,1
+28/02/2027,16:00,Ath Bilbao,Barcelona,pre,1
+28/02/2027,16:00,Betis,Villarreal,pre,1
+28/02/2027,16:00,Celta,Espanol,pre,1
+28/02/2027,16:00,Getafe,Alaves,pre,1
+28/02/2027,16:00,Levante,La Coruna,pre,1
+28/02/2027,16:00,Malaga,Ath Madrid,pre,1
+28/02/2027,16:00,Osasuna,Sevilla,pre,1
+28/02/2027,16:00,Santander,Vallecano,pre,1
+28/02/2027,16:00,Real Madrid,Valencia,pre,1
+28/02/2027,16:00,Sociedad,Elche,pre,1
+07/03/2027,16:00,Alaves,Ath Bilbao,pre,1
+07/03/2027,16:00,Ath Madrid,Celta,pre,1
+07/03/2027,16:00,Barcelona,Betis,pre,1
+07/03/2027,16:00,La Coruna,Getafe,pre,1
+07/03/2027,16:00,Elche,Malaga,pre,1
+07/03/2027,16:00,Espanol,Santander,pre,1
+07/03/2027,16:00,Vallecano,Osasuna,pre,1
+07/03/2027,16:00,Sevilla,Sociedad,pre,1
+07/03/2027,16:00,Valencia,Levante,pre,1
+07/03/2027,16:00,Villarreal,Real Madrid,pre,1
+14/03/2027,16:00,Alaves,Sevilla,pre,1
+14/03/2027,16:00,Ath Bilbao,Valencia,pre,1
+14/03/2027,16:00,Barcelona,La Coruna,pre,1
+14/03/2027,16:00,Betis,Levante,pre,1
+14/03/2027,16:00,Elche,Villarreal,pre,1
+14/03/2027,16:00,Getafe,Sociedad,pre,1
+14/03/2027,16:00,Malaga,Vallecano,pre,1
+14/03/2027,16:00,Osasuna,Celta,pre,1
+14/03/2027,16:00,Santander,Ath Madrid,pre,1
+14/03/2027,16:00,Real Madrid,Espanol,pre,1
+21/03/2027,16:00,Ath Madrid,Getafe,pre,1
+21/03/2027,16:00,Celta,Real Madrid,pre,1
+21/03/2027,16:00,Espanol,Ath Bilbao,pre,1
+21/03/2027,16:00,Levante,Osasuna,pre,1
+21/03/2027,16:00,Santander,Betis,pre,1
+21/03/2027,16:00,Vallecano,Barcelona,pre,1
+21/03/2027,16:00,Sociedad,Alaves,pre,1
+21/03/2027,16:00,Sevilla,Elche,pre,1
+21/03/2027,16:00,Valencia,La Coruna,pre,1
+21/03/2027,16:00,Villarreal,Malaga,pre,1
+04/04/2027,16:00,Ath Bilbao,Santander,pre,1
+04/04/2027,16:00,Barcelona,Sevilla,pre,1
+04/04/2027,16:00,Betis,Celta,pre,1
+04/04/2027,16:00,La Coruna,Villarreal,pre,1
+04/04/2027,16:00,Elche,Alaves,pre,1
+04/04/2027,16:00,Getafe,Espanol,pre,1
+04/04/2027,16:00,Levante,Vallecano,pre,1
+04/04/2027,16:00,Malaga,Osasuna,pre,1
+04/04/2027,16:00,Real Madrid,Ath Madrid,pre,1
+04/04/2027,16:00,Sociedad,Valencia,pre,1
+11/04/2027,16:00,Alaves,Betis,pre,1
+11/04/2027,16:00,Ath Madrid,Levante,pre,1
+11/04/2027,16:00,Celta,Elche,pre,1
+11/04/2027,16:00,Espanol,Malaga,pre,1
+11/04/2027,16:00,Osasuna,Real Madrid,pre,1
+11/04/2027,16:00,Santander,Barcelona,pre,1
+11/04/2027,16:00,Vallecano,Sociedad,pre,1
+11/04/2027,16:00,Sevilla,La Coruna,pre,1
+11/04/2027,16:00,Valencia,Getafe,pre,1
+11/04/2027,16:00,Villarreal,Ath Bilbao,pre,1
+18/04/2027,16:00,Alaves,Vallecano,pre,1
+18/04/2027,16:00,Ath Madrid,Sevilla,pre,1
+18/04/2027,16:00,Barcelona,Espanol,pre,1
+18/04/2027,16:00,Betis,Ath Bilbao,pre,1
+18/04/2027,16:00,La Coruna,Celta,pre,1
+18/04/2027,16:00,Elche,Osasuna,pre,1
+18/04/2027,16:00,Getafe,Real Madrid,pre,1
+18/04/2027,16:00,Levante,Villarreal,pre,1
+18/04/2027,16:00,Malaga,Valencia,pre,1
+18/04/2027,16:00,Sociedad,Santander,pre,1
+21/04/2027,16:00,Ath Bilbao,La Coruna,pre,1
+21/04/2027,16:00,Celta,Barcelona,pre,1
+21/04/2027,16:00,Espanol,Sociedad,pre,1
+21/04/2027,16:00,Getafe,Betis,pre,1
+21/04/2027,16:00,Osasuna,Alaves,pre,1
+21/04/2027,16:00,Santander,Malaga,pre,1
+21/04/2027,16:00,Real Madrid,Elche,pre,1
+21/04/2027,16:00,Sevilla,Levante,pre,1
+21/04/2027,16:00,Valencia,Vallecano,pre,1
+21/04/2027,16:00,Villarreal,Ath Madrid,pre,1
+02/05/2027,16:00,Ath Madrid,Alaves,pre,1
+02/05/2027,16:00,Barcelona,Osasuna,pre,1
+02/05/2027,16:00,Betis,Valencia,pre,1
+02/05/2027,16:00,Celta,Sevilla,pre,1
+02/05/2027,16:00,La Coruna,Santander,pre,1
+02/05/2027,16:00,Elche,Espanol,pre,1
+02/05/2027,16:00,Levante,Real Madrid,pre,1
+02/05/2027,16:00,Malaga,Getafe,pre,1
+02/05/2027,16:00,Vallecano,Villarreal,pre,1
+02/05/2027,16:00,Sociedad,Ath Bilbao,pre,1
+09/05/2027,16:00,Alaves,Levante,pre,1
+09/05/2027,16:00,Ath Bilbao,Malaga,pre,1
+09/05/2027,16:00,Betis,Espanol,pre,1
+09/05/2027,16:00,Getafe,Elche,pre,1
+09/05/2027,16:00,Osasuna,Sociedad,pre,1
+09/05/2027,16:00,Santander,Sevilla,pre,1
+09/05/2027,16:00,Vallecano,La Coruna,pre,1
+09/05/2027,16:00,Real Madrid,Barcelona,pre,1
+09/05/2027,16:00,Valencia,Ath Madrid,pre,1
+09/05/2027,16:00,Villarreal,Celta,pre,1
+16/05/2027,16:00,Ath Madrid,Vallecano,pre,1
+16/05/2027,16:00,La Coruna,Alaves,pre,1
+16/05/2027,16:00,Elche,Ath Bilbao,pre,1
+16/05/2027,16:00,Espanol,Valencia,pre,1
+16/05/2027,16:00,Levante,Getafe,pre,1
+16/05/2027,16:00,Malaga,Celta,pre,1
+16/05/2027,16:00,Osasuna,Betis,pre,1
+16/05/2027,16:00,Real Madrid,Santander,pre,1
+16/05/2027,16:00,Sociedad,Barcelona,pre,1
+16/05/2027,16:00,Sevilla,Villarreal,pre,1
+23/05/2027,16:00,Alaves,Real Madrid,pre,1
+23/05/2027,16:00,Ath Madrid,Ath Bilbao,pre,1
+23/05/2027,16:00,Barcelona,Malaga,pre,1
+23/05/2027,16:00,Celta,Sociedad,pre,1
+23/05/2027,16:00,La Coruna,Espanol,pre,1
+23/05/2027,16:00,Santander,Levante,pre,1
+23/05/2027,16:00,Vallecano,Betis,pre,1
+23/05/2027,16:00,Sevilla,Getafe,pre,1
+23/05/2027,16:00,Valencia,Elche,pre,1
+23/05/2027,16:00,Villarreal,Osasuna,pre,1
+30/05/2027,16:00,Ath Bilbao,Vallecano,pre,1
+30/05/2027,16:00,Betis,Ath Madrid,pre,1
+30/05/2027,16:00,Elche,Santander,pre,1
+30/05/2027,16:00,Espanol,Alaves,pre,1
+30/05/2027,16:00,Getafe,Barcelona,pre,1
+30/05/2027,16:00,Levante,Celta,pre,1
+30/05/2027,16:00,Malaga,Sevilla,pre,1
+30/05/2027,16:00,Osasuna,Valencia,pre,1
+30/05/2027,16:00,Real Madrid,La Coruna,pre,1
+30/05/2027,16:00,Sociedad,Villarreal,pre,1

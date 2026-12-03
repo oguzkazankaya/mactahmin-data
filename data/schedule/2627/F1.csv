@@ -1,199 +1,307 @@
 Date,Time,HomeTeam,AwayTeam,Status,TimeValid
-04/12/2026,19:45,Toulouse,Paris Saint-Germain,pre,1
-05/12/2026,16:15,Lille,AJ Auxerre,pre,1
-05/12/2026,19:45,AS Monaco,Angers,pre,1
-05/12/2026,19:45,Lens,Le Havre AC,pre,1
+21/08/2026,19:45,Marseille,Strasbourg,post,1
+22/08/2026,16:15,Lens,Auxerre,post,1
+22/08/2026,19:45,Le Mans,Brest,post,1
+22/08/2026,19:45,Nice,Lorient,post,1
+22/08/2026,19:45,Toulouse,Lyon,post,1
+22/08/2026,19:45,Troyes,Paris FC,post,1
+23/08/2026,14:00,Angers,Lille,post,1
+23/08/2026,16:15,Le Havre,Monaco,post,1
+23/08/2026,19:45,Rennes,Paris SG,post,1
+28/08/2026,19:45,Lille,Paris SG,post,1
+29/08/2026,16:15,Strasbourg,Lens,post,1
+29/08/2026,19:45,Auxerre,Angers,post,1
+29/08/2026,19:45,Brest,Toulouse,post,1
+29/08/2026,19:45,Lorient,Troyes,post,1
+29/08/2026,19:45,Lyon,Le Havre,post,1
+30/08/2026,14:00,Paris FC,Nice,post,1
+30/08/2026,16:15,Rennes,Le Mans,post,1
+30/08/2026,19:45,Monaco,Marseille,post,1
+03/09/2026,19:45,Toulouse,Lille,post,1
+04/09/2026,18:00,Lyon,Auxerre,post,1
+04/09/2026,20:05,Paris SG,Monaco,post,1
+05/09/2026,16:15,Lens,Lorient,post,1
+05/09/2026,19:45,Le Havre,Brest,post,1
+05/09/2026,19:45,Nice,Le Mans,post,1
+06/09/2026,14:00,Troyes,Strasbourg,post,1
+06/09/2026,16:15,Angers,Rennes,post,1
+06/09/2026,19:45,Marseille,Paris FC,post,1
+11/09/2026,19:45,Rennes,Marseille,post,1
+12/09/2026,16:15,Strasbourg,Monaco,post,1
+12/09/2026,19:45,Auxerre,Nice,post,1
+12/09/2026,19:45,Le Havre,Angers,post,1
+12/09/2026,19:45,Lorient,Toulouse,post,1
+12/09/2026,19:45,Paris FC,Lyon,post,1
+13/09/2026,14:00,Lille,Troyes,post,1
+13/09/2026,16:15,Le Mans,Lens,post,1
+13/09/2026,19:45,Brest,Paris SG,post,1
+18/09/2026,19:45,Monaco,Lens,post,1
+19/09/2026,16:15,Paris FC,Strasbourg,post,1
+19/09/2026,19:45,Angers,Troyes,post,1
+19/09/2026,19:45,Le Mans,Lorient,post,1
+19/09/2026,19:45,Lyon,Rennes,post,1
+19/09/2026,19:45,Toulouse,Le Havre,post,1
+20/09/2026,14:00,Auxerre,Brest,post,1
+20/09/2026,16:15,Nice,Lille,post,1
+20/09/2026,19:45,Marseille,Paris SG,post,1
+09/10/2026,19:45,Lens,Lyon,post,1
+10/10/2026,16:15,Lille,Le Havre,post,1
+10/10/2026,19:45,Brest,Angers,post,1
+10/10/2026,19:45,Lorient,Paris FC,post,1
+10/10/2026,19:45,Monaco,Toulouse,post,1
+10/10/2026,19:45,Paris SG,Le Mans,post,1
+11/10/2026,14:00,Nice,Strasbourg,post,1
+11/10/2026,16:15,Rennes,Auxerre,post,1
+11/10/2026,19:45,Troyes,Marseille,post,1
+16/10/2026,19:45,Le Mans,Toulouse,post,1
+17/10/2026,16:15,Strasbourg,Paris SG,post,1
+17/10/2026,19:45,Lille,Brest,post,1
+17/10/2026,19:45,Troyes,Lens,post,1
+18/10/2026,14:00,Angers,Marseille,post,1
+18/10/2026,16:15,Le Havre,Auxerre,post,1
+18/10/2026,16:15,Lorient,Monaco,post,1
+18/10/2026,16:15,Paris FC,Rennes,post,1
+18/10/2026,19:45,Lyon,Nice,post,1
+23/10/2026,19:45,Brest,Nice,post,1
+24/10/2026,19:45,Lens,Paris FC,post,1
+25/10/2026,14:00,Monaco,Lille,post,1
+25/10/2026,16:15,Angers,Lorient,post,1
+25/10/2026,16:15,Auxerre,Le Mans,post,1
+25/10/2026,16:15,Marseille,Le Havre,post,1
+25/10/2026,16:15,Rennes,Strasbourg,post,1
+25/10/2026,16:15,Toulouse,Troyes,post,1
+26/10/2026,19:30,Paris SG,Lyon,post,1
+30/10/2026,18:00,Le Havre,Paris SG,post,1
+30/10/2026,18:00,Nice,Rennes,post,1
+30/10/2026,20:05,Lille,Lens,post,1
+31/10/2026,19:45,Troyes,Le Mans,post,1
+01/11/2026,14:00,Strasbourg,Auxerre,post,1
+01/11/2026,16:15,Lyon,Angers,post,1
+01/11/2026,16:15,Paris FC,Monaco,post,1
+01/11/2026,19:45,Marseille,Toulouse,post,1
+02/11/2026,19:45,Lorient,Brest,post,1
+06/11/2026,19:45,Toulouse,Strasbourg,post,1
+07/11/2026,18:00,Auxerre,Paris FC,post,1
+07/11/2026,20:05,Paris SG,Troyes,post,1
+08/11/2026,14:00,Rennes,Lille,post,1
+08/11/2026,16:15,Angers,Nice,post,1
+08/11/2026,16:15,Brest,Lyon,post,1
+08/11/2026,16:15,Le Havre,Lorient,post,1
+08/11/2026,16:15,Le Mans,Monaco,post,1
+08/11/2026,19:45,Lens,Marseille,post,1
+20/11/2026,19:45,Troyes,Le Havre,post,1
+21/11/2026,16:15,Nice,Paris SG,post,1
+21/11/2026,19:45,Lens,Toulouse,post,1
+21/11/2026,19:45,Lille,Lyon,post,1
+21/11/2026,19:45,Monaco,Auxerre,post,1
+21/11/2026,19:45,Strasbourg,Brest,post,1
+22/11/2026,14:00,Paris FC,Angers,post,1
+22/11/2026,16:15,Lorient,Rennes,post,1
+22/11/2026,19:45,Marseille,Le Mans,post,1
+27/11/2026,19:45,Brest,Paris FC,post,1
+28/11/2026,16:15,Angers,Lens,post,1
+28/11/2026,19:45,Le Havre,Strasbourg,post,1
+28/11/2026,19:45,Le Mans,Lille,post,1
+28/11/2026,19:45,Nice,Troyes,post,1
+28/11/2026,19:45,Paris SG,Lorient,post,1
+29/11/2026,14:00,Auxerre,Marseille,post,1
+29/11/2026,16:15,Toulouse,Rennes,post,1
+29/11/2026,19:45,Lyon,Monaco,post,1
+04/12/2026,19:45,Toulouse,Paris SG,pre,1
+05/12/2026,16:15,Lille,Auxerre,pre,1
+05/12/2026,19:45,Lens,Le Havre,pre,1
+05/12/2026,19:45,Monaco,Angers,pre,1
 05/12/2026,19:45,Paris FC,Le Mans,pre,1
 05/12/2026,19:45,Strasbourg,Lorient,pre,1
 06/12/2026,14:00,Troyes,Lyon,pre,1
-06/12/2026,16:15,Stade Rennais,Brest,pre,1
+06/12/2026,16:15,Rennes,Brest,pre,1
 06/12/2026,19:45,Marseille,Nice,pre,1
-11/12/2026,19:45,AJ Auxerre,Toulouse,pre,1
-12/12/2026,16:15,Paris Saint-Germain,Paris FC,pre,1
+11/12/2026,19:45,Auxerre,Toulouse,pre,1
+12/12/2026,16:15,Paris SG,Paris FC,pre,1
 12/12/2026,19:45,Angers,Strasbourg,pre,1
 12/12/2026,19:45,Brest,Troyes,pre,1
-12/12/2026,19:45,Le Havre AC,Le Mans,pre,1
+12/12/2026,19:45,Le Havre,Le Mans,pre,1
 12/12/2026,19:45,Nice,Lens,pre,1
 13/12/2026,14:00,Lorient,Lille,pre,1
-13/12/2026,16:15,Stade Rennais,AS Monaco,pre,1
+13/12/2026,16:15,Rennes,Monaco,pre,1
 13/12/2026,19:45,Lyon,Marseille,pre,1
 02/01/2027,16:00,Brest,Marseille,pre,1
-02/01/2027,20:00,AS Monaco,Nice,pre,1
-02/01/2027,20:00,Lorient,AJ Auxerre,pre,1
+02/01/2027,20:00,Lorient,Auxerre,pre,1
+02/01/2027,20:00,Monaco,Nice,pre,1
 02/01/2027,20:00,Toulouse,Angers,pre,1
-02/01/2027,20:00,Troyes,Stade Rennais,pre,1
+02/01/2027,20:00,Troyes,Rennes,pre,1
 03/01/2027,14:00,Le Mans,Lyon,pre,1
 03/01/2027,16:15,Lille,Strasbourg,pre,1
-03/01/2027,16:15,Paris FC,Le Havre AC,pre,1
-03/01/2027,19:45,Lens,Paris Saint-Germain,pre,1
+03/01/2027,16:15,Paris FC,Le Havre,pre,1
+03/01/2027,19:45,Lens,Paris SG,pre,1
 15/01/2027,19:45,Marseille,Lille,pre,1
-16/01/2027,16:15,Angers,Paris Saint-Germain,pre,1
-16/01/2027,19:45,AJ Auxerre,Troyes,pre,1
-16/01/2027,19:45,Nice,Le Havre AC,pre,1
-16/01/2027,19:45,Stade Rennais,Lens,pre,1
+16/01/2027,16:15,Angers,Paris SG,pre,1
+16/01/2027,19:45,Auxerre,Troyes,pre,1
+16/01/2027,19:45,Nice,Le Havre,pre,1
+16/01/2027,19:45,Rennes,Lens,pre,1
 16/01/2027,19:45,Strasbourg,Le Mans,pre,1
 17/01/2027,14:00,Paris FC,Toulouse,pre,1
-17/01/2027,16:15,AS Monaco,Brest,pre,1
+17/01/2027,16:15,Monaco,Brest,pre,1
 17/01/2027,19:45,Lyon,Lorient,pre,1
-22/01/2027,19:45,Troyes,AS Monaco,pre,1
+22/01/2027,19:45,Troyes,Monaco,pre,1
 23/01/2027,16:15,Lille,Paris FC,pre,1
 23/01/2027,19:45,Le Mans,Angers,pre,1
 23/01/2027,19:45,Lens,Brest,pre,1
-23/01/2027,19:45,Paris Saint-Germain,AJ Auxerre,pre,1
+23/01/2027,19:45,Paris SG,Auxerre,pre,1
 23/01/2027,19:45,Toulouse,Nice,pre,1
-24/01/2027,14:00,Le Havre AC,Stade Rennais,pre,1
+24/01/2027,14:00,Le Havre,Rennes,pre,1
 24/01/2027,16:15,Lorient,Marseille,pre,1
 24/01/2027,19:45,Strasbourg,Lyon,pre,1
 29/01/2027,19:45,Brest,Strasbourg,pre,1
-30/01/2027,16:15,AS Monaco,Paris Saint-Germain,pre,1
-30/01/2027,19:45,Angers,Le Havre AC,pre,1
+30/01/2027,16:15,Monaco,Paris SG,pre,1
+30/01/2027,19:45,Angers,Le Havre,pre,1
 30/01/2027,19:45,Le Mans,Nice,pre,1
-30/01/2027,19:45,Paris FC,AJ Auxerre,pre,1
+30/01/2027,19:45,Paris FC,Auxerre,pre,1
 30/01/2027,19:45,Toulouse,Lens,pre,1
-31/01/2027,14:00,Stade Rennais,Lorient,pre,1
+31/01/2027,14:00,Rennes,Lorient,pre,1
 31/01/2027,16:15,Marseille,Troyes,pre,1
 31/01/2027,19:45,Lyon,Lille,pre,1
-06/02/2027,20:00,AJ Auxerre,AS Monaco,pre,0
-06/02/2027,20:00,Le Havre AC,Toulouse,pre,0
-06/02/2027,20:00,Lens,Angers,pre,0
-06/02/2027,20:00,Lorient,Le Mans,pre,0
-06/02/2027,20:00,Nice,Brest,pre,0
-06/02/2027,20:00,Stade Rennais,Lyon,pre,0
-06/02/2027,20:00,Strasbourg,Paris FC,pre,0
-06/02/2027,20:00,Troyes,Lille,pre,0
-07/02/2027,19:45,Paris Saint-Germain,Marseille,pre,1
-13/02/2027,20:00,AJ Auxerre,Strasbourg,pre,0
-13/02/2027,20:00,Brest,Stade Rennais,pre,0
-13/02/2027,20:00,Le Mans,Paris Saint-Germain,pre,0
-13/02/2027,20:00,Lille,Nice,pre,0
-13/02/2027,20:00,Lorient,Le Havre AC,pre,0
-13/02/2027,20:00,Lyon,Lens,pre,0
-13/02/2027,20:00,Marseille,Angers,pre,0
-13/02/2027,20:00,Paris FC,Troyes,pre,0
-13/02/2027,20:00,Toulouse,AS Monaco,pre,0
-20/02/2027,20:00,Angers,Paris FC,pre,0
-20/02/2027,20:00,AS Monaco,Le Mans,pre,0
-20/02/2027,20:00,Le Havre AC,Lyon,pre,0
-20/02/2027,20:00,Lens,Troyes,pre,0
-20/02/2027,20:00,Lille,Lorient,pre,0
-20/02/2027,20:00,Nice,AJ Auxerre,pre,0
-20/02/2027,20:00,Paris Saint-Germain,Brest,pre,0
-20/02/2027,20:00,Stade Rennais,Toulouse,pre,0
-20/02/2027,20:00,Strasbourg,Marseille,pre,0
-27/02/2027,20:00,AJ Auxerre,Lille,pre,0
-27/02/2027,20:00,Brest,AS Monaco,pre,0
-27/02/2027,20:00,Le Mans,Paris FC,pre,0
-27/02/2027,20:00,Lorient,Angers,pre,0
-27/02/2027,20:00,Lyon,Toulouse,pre,0
-27/02/2027,20:00,Marseille,Stade Rennais,pre,0
-27/02/2027,20:00,Strasbourg,Le Havre AC,pre,0
-27/02/2027,20:00,Troyes,Nice,pre,0
-28/02/2027,19:45,Paris Saint-Germain,Lens,pre,1
-06/03/2027,20:00,Angers,AJ Auxerre,pre,0
-06/03/2027,20:00,AS Monaco,Lyon,pre,0
-06/03/2027,20:00,Le Havre AC,Nice,pre,0
-06/03/2027,20:00,Lens,Strasbourg,pre,0
-06/03/2027,20:00,Lille,Marseille,pre,0
-06/03/2027,20:00,Paris FC,Brest,pre,0
-06/03/2027,20:00,Paris Saint-Germain,Stade Rennais,pre,0
-06/03/2027,20:00,Toulouse,Le Mans,pre,0
-06/03/2027,20:00,Troyes,Lorient,pre,0
-13/03/2027,20:00,AJ Auxerre,Paris Saint-Germain,pre,0
-13/03/2027,20:00,Brest,Lille,pre,0
-13/03/2027,20:00,Le Havre AC,Lens,pre,0
-13/03/2027,20:00,Le Mans,Stade Rennais,pre,0
-13/03/2027,20:00,Lyon,Troyes,pre,0
-13/03/2027,20:00,Marseille,AS Monaco,pre,0
-13/03/2027,20:00,Nice,Toulouse,pre,0
-13/03/2027,20:00,Paris FC,Lorient,pre,0
-13/03/2027,20:00,Strasbourg,Angers,pre,0
-20/03/2027,18:00,Angers,Le Mans,pre,0
-20/03/2027,18:00,AS Monaco,Le Havre AC,pre,0
-20/03/2027,18:00,Lens,Lille,pre,0
-20/03/2027,18:00,Lorient,Nice,pre,0
-20/03/2027,18:00,Paris Saint-Germain,Strasbourg,pre,0
-20/03/2027,18:00,Stade Rennais,Paris FC,pre,0
-20/03/2027,18:00,Toulouse,Brest,pre,0
-20/03/2027,18:00,Troyes,AJ Auxerre,pre,0
+06/02/2027,16:00,Auxerre,Monaco,pre,1
+06/02/2027,16:00,Le Havre,Toulouse,pre,1
+06/02/2027,16:00,Lens,Angers,pre,1
+06/02/2027,16:00,Lorient,Le Mans,pre,1
+06/02/2027,16:00,Nice,Brest,pre,1
+06/02/2027,16:00,Rennes,Lyon,pre,1
+06/02/2027,16:00,Strasbourg,Paris FC,pre,1
+06/02/2027,16:00,Troyes,Lille,pre,1
+07/02/2027,19:45,Paris SG,Marseille,pre,1
+13/02/2027,16:00,Auxerre,Strasbourg,pre,1
+13/02/2027,16:00,Brest,Rennes,pre,1
+13/02/2027,16:00,Le Mans,Paris SG,pre,1
+13/02/2027,16:00,Lille,Nice,pre,1
+13/02/2027,16:00,Lorient,Le Havre,pre,1
+13/02/2027,16:00,Lyon,Lens,pre,1
+13/02/2027,16:00,Marseille,Angers,pre,1
+13/02/2027,16:00,Paris FC,Troyes,pre,1
+13/02/2027,16:00,Toulouse,Monaco,pre,1
+20/02/2027,16:00,Angers,Paris FC,pre,1
+20/02/2027,16:00,Le Havre,Lyon,pre,1
+20/02/2027,16:00,Lens,Troyes,pre,1
+20/02/2027,16:00,Lille,Lorient,pre,1
+20/02/2027,16:00,Monaco,Le Mans,pre,1
+20/02/2027,16:00,Nice,Auxerre,pre,1
+20/02/2027,16:00,Paris SG,Brest,pre,1
+20/02/2027,16:00,Rennes,Toulouse,pre,1
+20/02/2027,16:00,Strasbourg,Marseille,pre,1
+27/02/2027,16:00,Auxerre,Lille,pre,1
+27/02/2027,16:00,Brest,Monaco,pre,1
+27/02/2027,16:00,Le Mans,Paris FC,pre,1
+27/02/2027,16:00,Lorient,Angers,pre,1
+27/02/2027,16:00,Lyon,Toulouse,pre,1
+27/02/2027,16:00,Marseille,Rennes,pre,1
+27/02/2027,16:00,Strasbourg,Le Havre,pre,1
+27/02/2027,16:00,Troyes,Nice,pre,1
+28/02/2027,19:45,Paris SG,Lens,pre,1
+06/03/2027,16:00,Angers,Auxerre,pre,1
+06/03/2027,16:00,Le Havre,Nice,pre,1
+06/03/2027,16:00,Lens,Strasbourg,pre,1
+06/03/2027,16:00,Lille,Marseille,pre,1
+06/03/2027,16:00,Monaco,Lyon,pre,1
+06/03/2027,16:00,Paris FC,Brest,pre,1
+06/03/2027,16:00,Paris SG,Rennes,pre,1
+06/03/2027,16:00,Toulouse,Le Mans,pre,1
+06/03/2027,16:00,Troyes,Lorient,pre,1
+13/03/2027,16:00,Auxerre,Paris SG,pre,1
+13/03/2027,16:00,Brest,Lille,pre,1
+13/03/2027,16:00,Le Havre,Lens,pre,1
+13/03/2027,16:00,Le Mans,Rennes,pre,1
+13/03/2027,16:00,Lyon,Troyes,pre,1
+13/03/2027,16:00,Marseille,Monaco,pre,1
+13/03/2027,16:00,Nice,Toulouse,pre,1
+13/03/2027,16:00,Paris FC,Lorient,pre,1
+13/03/2027,16:00,Strasbourg,Angers,pre,1
+20/03/2027,16:00,Angers,Le Mans,pre,1
+20/03/2027,16:00,Lens,Lille,pre,1
+20/03/2027,16:00,Lorient,Nice,pre,1
+20/03/2027,16:00,Monaco,Le Havre,pre,1
+20/03/2027,16:00,Paris SG,Strasbourg,pre,1
+20/03/2027,16:00,Rennes,Paris FC,pre,1
+20/03/2027,16:00,Toulouse,Brest,pre,1
+20/03/2027,16:00,Troyes,Auxerre,pre,1
 21/03/2027,19:45,Marseille,Lyon,pre,1
-03/04/2027,19:00,AJ Auxerre,Lens,pre,0
-03/04/2027,19:00,Angers,AS Monaco,pre,0
-03/04/2027,19:00,Brest,Lorient,pre,0
-03/04/2027,19:00,Le Havre AC,Troyes,pre,0
-03/04/2027,19:00,Le Mans,Marseille,pre,0
-03/04/2027,19:00,Lille,Stade Rennais,pre,0
-03/04/2027,19:00,Nice,Lyon,pre,0
-03/04/2027,19:00,Paris FC,Paris Saint-Germain,pre,0
-03/04/2027,19:00,Strasbourg,Toulouse,pre,0
-10/04/2027,19:00,AS Monaco,Stade Rennais,pre,0
-10/04/2027,19:00,Le Mans,AJ Auxerre,pre,0
-10/04/2027,19:00,Lille,Toulouse,pre,0
-10/04/2027,19:00,Lorient,Lens,pre,0
-10/04/2027,19:00,Lyon,Strasbourg,pre,0
-10/04/2027,19:00,Marseille,Brest,pre,0
-10/04/2027,19:00,Nice,Paris FC,pre,0
-10/04/2027,19:00,Paris Saint-Germain,Le Havre AC,pre,0
-10/04/2027,19:00,Troyes,Angers,pre,0
-17/04/2027,19:00,AJ Auxerre,Lorient,pre,0
-17/04/2027,19:00,Angers,Lyon,pre,0
-17/04/2027,19:00,AS Monaco,Strasbourg,pre,0
-17/04/2027,19:00,Brest,Le Mans,pre,0
-17/04/2027,19:00,Le Havre AC,Marseille,pre,0
-17/04/2027,19:00,Lens,Nice,pre,0
-17/04/2027,19:00,Paris Saint-Germain,Lille,pre,0
-17/04/2027,19:00,Stade Rennais,Troyes,pre,0
-17/04/2027,19:00,Toulouse,Paris FC,pre,0
-24/04/2027,19:00,Le Mans,Le Havre AC,pre,0
-24/04/2027,19:00,Lille,AS Monaco,pre,0
-24/04/2027,19:00,Lorient,Paris Saint-Germain,pre,0
-24/04/2027,19:00,Lyon,Brest,pre,0
-24/04/2027,19:00,Marseille,AJ Auxerre,pre,0
-24/04/2027,19:00,Nice,Angers,pre,0
-24/04/2027,19:00,Paris FC,Lens,pre,0
-24/04/2027,19:00,Strasbourg,Stade Rennais,pre,0
-24/04/2027,19:00,Troyes,Toulouse,pre,0
-01/05/2027,19:00,AJ Auxerre,Lyon,pre,0
-01/05/2027,19:00,AS Monaco,Lorient,pre,0
-01/05/2027,19:00,Le Havre AC,Paris FC,pre,0
-01/05/2027,19:00,Lens,Le Mans,pre,0
-01/05/2027,19:00,Paris Saint-Germain,Angers,pre,0
-01/05/2027,19:00,Stade Rennais,Nice,pre,0
-01/05/2027,19:00,Strasbourg,Lille,pre,0
-01/05/2027,19:00,Toulouse,Marseille,pre,0
-01/05/2027,19:00,Troyes,Brest,pre,0
-08/05/2027,19:00,Angers,Toulouse,pre,0
-08/05/2027,19:00,Brest,AJ Auxerre,pre,0
-08/05/2027,19:00,Le Mans,Troyes,pre,0
-08/05/2027,19:00,Lens,AS Monaco,pre,0
-08/05/2027,19:00,Lorient,Strasbourg,pre,0
-08/05/2027,19:00,Nice,Marseille,pre,0
-08/05/2027,19:00,Paris FC,Lille,pre,0
-08/05/2027,19:00,Stade Rennais,Le Havre AC,pre,0
-09/05/2027,19:45,Lyon,Paris Saint-Germain,pre,1
-16/05/2027,19:00,AJ Auxerre,Stade Rennais,pre,0
-16/05/2027,19:00,AS Monaco,Paris FC,pre,0
-16/05/2027,19:00,Brest,Le Havre AC,pre,0
-16/05/2027,19:00,Lille,Angers,pre,0
-16/05/2027,19:00,Lyon,Le Mans,pre,0
-16/05/2027,19:00,Marseille,Lens,pre,0
-16/05/2027,19:00,Paris Saint-Germain,Nice,pre,0
-16/05/2027,19:00,Strasbourg,Troyes,pre,0
-16/05/2027,19:00,Toulouse,Lorient,pre,0
-22/05/2027,19:00,Angers,Brest,pre,0
-22/05/2027,19:00,Le Havre AC,Lille,pre,0
-22/05/2027,19:00,Le Mans,Strasbourg,pre,0
-22/05/2027,19:00,Lens,Stade Rennais,pre,0
-22/05/2027,19:00,Lorient,Lyon,pre,0
-22/05/2027,19:00,Nice,AS Monaco,pre,0
-22/05/2027,19:00,Paris FC,Marseille,pre,0
-22/05/2027,19:00,Toulouse,AJ Auxerre,pre,0
-22/05/2027,19:00,Troyes,Paris Saint-Germain,pre,0
-29/05/2027,19:00,AJ Auxerre,Le Havre AC,pre,0
-29/05/2027,19:00,AS Monaco,Troyes,pre,0
-29/05/2027,19:00,Brest,Lens,pre,0
-29/05/2027,19:00,Lille,Le Mans,pre,0
-29/05/2027,19:00,Lyon,Paris FC,pre,0
-29/05/2027,19:00,Marseille,Lorient,pre,0
-29/05/2027,19:00,Paris Saint-Germain,Toulouse,pre,0
-29/05/2027,19:00,Stade Rennais,Angers,pre,0
-29/05/2027,19:00,Strasbourg,Nice,pre,0
+03/04/2027,16:00,Angers,Monaco,pre,1
+03/04/2027,16:00,Auxerre,Lens,pre,1
+03/04/2027,16:00,Brest,Lorient,pre,1
+03/04/2027,16:00,Le Havre,Troyes,pre,1
+03/04/2027,16:00,Le Mans,Marseille,pre,1
+03/04/2027,16:00,Lille,Rennes,pre,1
+03/04/2027,16:00,Nice,Lyon,pre,1
+03/04/2027,16:00,Paris FC,Paris SG,pre,1
+03/04/2027,16:00,Strasbourg,Toulouse,pre,1
+10/04/2027,16:00,Le Mans,Auxerre,pre,1
+10/04/2027,16:00,Lille,Toulouse,pre,1
+10/04/2027,16:00,Lorient,Lens,pre,1
+10/04/2027,16:00,Lyon,Strasbourg,pre,1
+10/04/2027,16:00,Marseille,Brest,pre,1
+10/04/2027,16:00,Monaco,Rennes,pre,1
+10/04/2027,16:00,Nice,Paris FC,pre,1
+10/04/2027,16:00,Paris SG,Le Havre,pre,1
+10/04/2027,16:00,Troyes,Angers,pre,1
+17/04/2027,16:00,Angers,Lyon,pre,1
+17/04/2027,16:00,Auxerre,Lorient,pre,1
+17/04/2027,16:00,Brest,Le Mans,pre,1
+17/04/2027,16:00,Le Havre,Marseille,pre,1
+17/04/2027,16:00,Lens,Nice,pre,1
+17/04/2027,16:00,Monaco,Strasbourg,pre,1
+17/04/2027,16:00,Paris SG,Lille,pre,1
+17/04/2027,16:00,Rennes,Troyes,pre,1
+17/04/2027,16:00,Toulouse,Paris FC,pre,1
+24/04/2027,16:00,Le Mans,Le Havre,pre,1
+24/04/2027,16:00,Lille,Monaco,pre,1
+24/04/2027,16:00,Lorient,Paris SG,pre,1
+24/04/2027,16:00,Lyon,Brest,pre,1
+24/04/2027,16:00,Marseille,Auxerre,pre,1
+24/04/2027,16:00,Nice,Angers,pre,1
+24/04/2027,16:00,Paris FC,Lens,pre,1
+24/04/2027,16:00,Strasbourg,Rennes,pre,1
+24/04/2027,16:00,Troyes,Toulouse,pre,1
+01/05/2027,16:00,Auxerre,Lyon,pre,1
+01/05/2027,16:00,Le Havre,Paris FC,pre,1
+01/05/2027,16:00,Lens,Le Mans,pre,1
+01/05/2027,16:00,Monaco,Lorient,pre,1
+01/05/2027,16:00,Paris SG,Angers,pre,1
+01/05/2027,16:00,Rennes,Nice,pre,1
+01/05/2027,16:00,Strasbourg,Lille,pre,1
+01/05/2027,16:00,Toulouse,Marseille,pre,1
+01/05/2027,16:00,Troyes,Brest,pre,1
+08/05/2027,16:00,Angers,Toulouse,pre,1
+08/05/2027,16:00,Brest,Auxerre,pre,1
+08/05/2027,16:00,Le Mans,Troyes,pre,1
+08/05/2027,16:00,Lens,Monaco,pre,1
+08/05/2027,16:00,Lorient,Strasbourg,pre,1
+08/05/2027,16:00,Nice,Marseille,pre,1
+08/05/2027,16:00,Paris FC,Lille,pre,1
+08/05/2027,16:00,Rennes,Le Havre,pre,1
+09/05/2027,19:45,Lyon,Paris SG,pre,1
+16/05/2027,16:00,Auxerre,Rennes,pre,1
+16/05/2027,16:00,Brest,Le Havre,pre,1
+16/05/2027,16:00,Lille,Angers,pre,1
+16/05/2027,16:00,Lyon,Le Mans,pre,1
+16/05/2027,16:00,Marseille,Lens,pre,1
+16/05/2027,16:00,Monaco,Paris FC,pre,1
+16/05/2027,16:00,Paris SG,Nice,pre,1
+16/05/2027,16:00,Strasbourg,Troyes,pre,1
+16/05/2027,16:00,Toulouse,Lorient,pre,1
+22/05/2027,16:00,Angers,Brest,pre,1
+22/05/2027,16:00,Le Havre,Lille,pre,1
+22/05/2027,16:00,Le Mans,Strasbourg,pre,1
+22/05/2027,16:00,Lens,Rennes,pre,1
+22/05/2027,16:00,Lorient,Lyon,pre,1
+22/05/2027,16:00,Nice,Monaco,pre,1
+22/05/2027,16:00,Paris FC,Marseille,pre,1
+22/05/2027,16:00,Toulouse,Auxerre,pre,1
+22/05/2027,16:00,Troyes,Paris SG,pre,1
+29/05/2027,20:00,Auxerre,Le Havre,pre,1
+29/05/2027,20:00,Brest,Lens,pre,1
+29/05/2027,20:00,Lille,Le Mans,pre,1
+29/05/2027,20:00,Lyon,Paris FC,pre,1
+29/05/2027,20:00,Marseille,Lorient,pre,1
+29/05/2027,20:00,Monaco,Troyes,pre,1
+29/05/2027,20:00,Paris SG,Toulouse,pre,1
+29/05/2027,20:00,Rennes,Angers,pre,1
+29/05/2027,20:00,Strasbourg,Nice,pre,1
