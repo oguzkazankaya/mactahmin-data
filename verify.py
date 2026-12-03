@@ -59,7 +59,7 @@ ALIAS = {
     "aj auxerre": "Auxerre", "as monaco": "Monaco", "le havre ac": "Le Havre", "stade rennais": "Rennes",
     "stade brestois": "Brest", "as saint-etienne": "St Etienne", "saint-etienne": "St Etienne",
     "paris saint-germain": "Paris SG", "olympique lyonnais": "Lyon", "olympique de marseille": "Marseille",
-    "clermont foot": "Clermont",
+    "clermont foot": "Clermont", "stade de reims": "Reims", "reims": "Reims",
 }
 
 

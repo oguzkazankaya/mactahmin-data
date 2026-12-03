@@ -98,9 +98,27 @@ def league_teams(slug):
     return out
 
 
-def learn(slug, team_id, fd_rows):
+def past_league_teams(slug, start_year):
+    """Geçmiş bir sezonun lig takımları (ESPN puan tablosundan; takım listesi uç noktası sezon parametresini yok sayıyor)."""
+    js = get(f"https://site.api.espn.com/apis/v2/sports/soccer/{slug}/standings?season={start_year}", tries=2)
+    if js is None:
+        return None
+    out = []
+    for ch in js.get("children") or [js]:
+        for e in (ch.get("standings") or {}).get("entries", []):
+            t = e.get("team") or {}
+            if not t.get("id") or not t.get("displayName"):
+                continue
+            logo = next((x.get("href") for x in t.get("logos", []) if x.get("href", "").startswith("https://")), None)
+            out.append({"id": str(t["id"]), "espn": t["displayName"], "short": t.get("shortDisplayName") or t["displayName"],
+                        "abbr": t.get("abbreviation") or "", "logo": logo or LOGO.format(t["id"])})
+    return out
+
+
+def learn(slug, team_id, fd_rows, start_year=None):
     """ESPN takım fikstüründeki biten maçları football-data maçlarıyla oylayarak football-data adını bulur."""
-    js = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/teams/{team_id}/schedule")
+    q = f"?season={start_year}" if start_year else ""
+    js = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/teams/{team_id}/schedule{q}")
     if not js:
         return None
     by_day = {}
@@ -233,6 +251,53 @@ def main():
             put(name, rec, div)
         time.sleep(0.1)
 
+    # geçmiş sezonların lig takımları (ligden düşen / çıkan takımlar): eski maçlara bakarken de logo görünsün.
+    # Lig listeleriyle aynı sıklıkta (günde bir) bakılır; bulunanlar kütüphanede kalır (aşağıdaki kalıcılık).
+    known_ids = {t.get("id") for t in teams.values() if t.get("id")} | set(old_by_id)
+    past_added = 0
+    if not fresh:
+        for div, slug in LEAGUES.items():
+            for s in seasons[1:]:
+                rows = read_csv(f"{ROOT}/{s}/{div}.csv")
+                if not rows:
+                    continue
+                names = {r["HomeTeam"] for r in rows} | {r["AwayTeam"] for r in rows}
+                have = {n for n in names if n in teams or n in old_teams}
+                if have == names:
+                    continue  # bu sezonun bütün takımları zaten kütüphanede
+                start_year = 2000 + int(s[:2])
+                listed = past_league_teams(slug, start_year)
+                time.sleep(0.1)
+                if not listed:
+                    continue
+                by_norm = {norm(n): n for n in names}
+                for rec in listed:
+                    if rec["id"] in known_ids:
+                        continue
+                    name = None
+                    a = ALIAS.get(norm(rec["espn"]))
+                    if a in names:
+                        name = a
+                    if name is None:
+                        name = by_norm.get(norm(rec["espn"]))
+                    if name is None:
+                        name = learn(slug, rec["id"], rows, start_year)
+                        time.sleep(0.15)
+                    if name is None or name in teams or name in old_teams:
+                        if name is None:
+                            print(f"  geçmiş sezon eşlenemedi {div} {s}: {rec['espn']} (id {rec['id']})")
+                        continue
+                    put(name, rec, None)
+                    known_ids.add(rec["id"])
+                    past_added += 1
+                    print(f"  geçmiş sezon {div} {s}: {rec['espn']} -> {name}")
+    # bir kez öğrenilen takım kütüphaneden düşmez (ligden düşen takımın eski maçları için logo ve ad):
+    # bu sezon hiçbir listede olmayanlar yarışmasız olarak kalır
+    ids_now = {x.get("id") for x in teams.values() if x.get("id")}
+    for name, t in old_teams.items():
+        if name not in teams and not (t.get("id") and t["id"] in ids_now):
+            teams[name] = {**{k: v for k, v in t.items() if k != "comps"}, "comps": []}
+
     # kupa / Avrupa maç dosyalarındaki takımlar (ESPN kimliğiyle; logolar kimlikten)
     espn_to_name = {t["espn"]: n for n, t in teams.items() if t.get("espn")}
     for folder, codes in EVENT_FILES.items():
@@ -284,7 +349,8 @@ def main():
     if not fresh and fetched:
         with open(f"{ROOT}/teams_unmatched.txt", "w", encoding="utf-8") as f:
             f.write("\n".join(unmatched))
-    print(f"Takım kütüphanesi: {len(teams)} takım, {learned} yeni eşleşme öğrenildi, {len(unmatched)} eşlenemeyen"
+    print(f"Takım kütüphanesi: {len(teams)} takım, {learned} yeni eşleşme öğrenildi, {past_added} geçmiş sezon takımı eklendi, "
+          f"{len(unmatched)} eşlenemeyen"
           + (" (lig listeleri bugün zaten yenilenmişti)" if fresh else ""))
     return 0
 
