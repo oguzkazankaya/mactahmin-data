@@ -208,8 +208,12 @@ def league_events(code, slug, today, done_days, start_year):
     """Lig: takvimdeki bugüne kadarki maç günlerinden biten maçlar (kimlik -> gün) ve bütün maçları bitmiş,
     en az RECENT_DAYS gün önceki günler (bu günler maçları gerçekten kaydedilince "tamam" sayılır)."""
     first = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={today:%Y%m%d}")
+    cal = first
+    if today >= date(start_year + 1, 6, 1):
+        # sezon bitince ESPN takvimi yeni sezona geçebilir: sezon ortasındaki bir günün takvimi okunur
+        cal = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={start_year + 1}0115")
     days = set()
-    for lg in (first or {}).get("leagues", []):
+    for lg in (cal or {}).get("leagues", []):
         for c in lg.get("calendar", []) or []:
             if isinstance(c, str):
                 try:
@@ -290,8 +294,13 @@ def team_slug(comps):
 def main():
     today = datetime.now(LONDON).date()
     y = season_start(today)
+    # geçmiş sezon (ör. OYUNCU_SEZON=2024): yalnızca maç satırları (geçmiş kadrolar ESPN'de yok); tahmin ölçümü için
+    past = os.environ.get("OYUNCU_SEZON")
+    if past:
+        y = int(past)
+        today = min(today, date(y + 1, 6, 30))
     sc = season_code(y)
-    base = f"{ROOT}/players/{sc}"
+    base = f"{os.environ.get('OYUNCU_KOK', ROOT)}/players/{sc}"
     os.makedirs(f"{base}/apps", exist_ok=True)
     os.makedirs(f"{base}/team", exist_ok=True)
 
@@ -376,6 +385,9 @@ def main():
     write_if_changed(f"{base}/days.txt", "".join(f"{c} {d}\n" for c, d in sorted(done_days)))
     write_if_changed(f"{base}/nodata.txt", "".join(f"{e}\n" for e in sorted(nodata)))
     print(f"maç özetleri: {added} yeni, toplam {sum(len({r['Event'] for r in v}) for v in apps.values())} maç")
+
+    if past:
+        return 0
 
     # --- kadrolar ---
     teams = read_csv(f"{ROOT}/teams.csv")
