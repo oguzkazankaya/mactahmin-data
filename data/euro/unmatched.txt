@@ -1,9 +1,7 @@
 1. FC Heidenheim 1846
-1. FC Lokomotive Leipzig
 1. FC Magdeburg
 1. FC Nürnberg
 1. FC Phönix Lübeck
-1. FC Schweinfurt 05
 1. FC Union Berlin
 AC Milan
 AE Prat
@@ -18,12 +16,10 @@ AGF
 AJ Auxerre
 AS Cannes
 AS Etoile Matoury
-AS Le Gosier
 AS Monaco
 AS Nancy Lorraine
 AS Roma
 AS Tefana
-ASD Torres
 AZ Alkmaar
 Accrington Stanley
 Aguilas
@@ -33,7 +29,6 @@ Albacete
 Alcalá
 Alcoyano
 Aldershot Town
-Alemannia Aachen
 Almería
 Altrincham
 Alvechurch
@@ -48,14 +43,12 @@ Angouleme
 Annecy
 Antequera CF
 Ararat-Armenia
-Arcachon
 Arezzo
 Arminia Bielefeld
 Arosa
 Arsenal
 Ascoli
 Asptt Dijon
-Association Still-Mutzig
 Aston Villa
 Atalanta
 Athletic Club
@@ -68,26 +61,21 @@ Atlético Paso
 Atlético Pinatarense
 Atlético Tordesillas
 Atlético Unión Güímar
-Audace Cerignola
 Auriense Cented Academy
 Avenir Foot Lozere
 Avranches
-BFC Dynamo Berlin
 Badajoz
 Bahlinger SC 1929
 Balagne
 Balma
 Barakaldo
 Barcelona
-Bari
 Barnet
 Barnsley
 Barrow
-Bastia
 Baume-Les-Dames
 Bayer Leverkusen
 Bayern Munich
-Bayeux
 Bayonne
 Benevento
 Benfica
@@ -97,13 +85,10 @@ Biesheim
 Birmingham City
 Blackburn Rovers
 Blackpool
-Blois Foot 41
-Bobigny AC
 Bodo/Glimt
 Bologna
 Bolton Wanderers
 Borac Banja Luka
-Bordeaux
 Boreham Wood
 Borussia Dortmund
 Borussia Mönchengladbach
@@ -113,9 +98,7 @@ Bourg-Peronnas
 Bourges Foot
 Bradford City
 Braga
-Bremer SV
 Brentford
-Brescia
 Bressuire
 Brest
 Brighton & Hove Albion
@@ -150,7 +133,6 @@ Caen
 Cagliari
 Calais
 Cambridge United
-Canet Roussillon FC
 Cardiff City
 Carlisle United
 Carrarese
@@ -167,7 +149,6 @@ Ceuta 6 de Junio
 Chalon-sur-Saone
 Chambéry Savoie
 Chamois Niortais FC
-Chantilly
 Charlton Athletic
 Chassieu Declines FC
 Chateaubriant
@@ -178,7 +159,6 @@ Cheltenham Town
 Chesterfield
 Choisy Au Bac
 Cieza
-Cittadella
 Ciudad De Lucena
 Claira / St Laurent
 Clermont Foot
@@ -190,9 +170,7 @@ Concarneau
 Conquense
 Contres
 Coria
-Corte
 Coruxo
-Cosenza
 Cournon
 Covadonga
 Coventry City
@@ -207,13 +185,11 @@ Córdoba
 Deportivo
 Derby County
 Diables Noirs
-Dieppe
 Dijon FCO
 Dinamo Zagreb
 Don Benito
 Doncaster Rovers
 Dover Athletic
-Drancy
 Dunkerque
 Dynamo Dresden
 ES Buxerolles
@@ -231,44 +207,28 @@ Empoli
 Energie Cottbus
 Entente Crest-Aouste
 Epinal
-Espaly
 Espanyol
 Everton
 Exeter City
 F.C. København
-FC 08 Homburg
-FC 08 Villingen
 FC Andorra
 FC Augsburg
-FC Bourgoin-Jallieu
 FC Carl Zeiss Jena
 FC Cartagena
 FC Challans
 FC Chambly
 FC Cologne
-FC Eintracht Norderstedt
 FC Erzgebirge Aue
 FC Fleury 91
-FC Freyming
-FC Gütersloh 2000
 FC Halifax Town
-FC Ingolstadt 04
-FC Istres
 FC Limonest
 FC Lourdes
 FC Lugano
 FC Midtjylland
 FC Nordsjælland
 FC Porto
-FC Périgny
 FC Thun
 FC Twente
-FC Viktoria 1889 Berlin
-FCSR Haguenau
-FK Pirmasens
-FV Engers 07
-FV Illertissen
-Feignies
 Fenerbahce
 Ferencvaros
 Feyenoord Rotterdam
@@ -282,7 +242,6 @@ Frejus
 Frosinone
 Fulham
 Furiani-Agliani
-GOAL FC
 GSI Pontivy
 Galatasaray
 Genoa
@@ -293,7 +252,6 @@ Gimnástica Torrelavega
 Girona
 Granada
 Grau-Du-Roi
-Greifswalder SC
 Grenoble
 Grimsby Town
 Guijuelo
@@ -333,7 +291,6 @@ Kairat Almaty
 Kaiserslautern
 Karlsruher SC
 Kauno Zalgiris
-Kickers Offenbach
 Kidderminster Harriers
 Koetzingue
 KuPS Kuopio
@@ -356,8 +313,6 @@ Leeds United
 Leganés
 Leicester City
 Lens
-Les Herbiers
-Les Sables
 Les Ulis
 Levante
 Levski Sofia
@@ -368,12 +323,10 @@ Lincoln City
 Lincoln Red Imps
 Liverpool
 Llanera
-Lohne
 Loon Plage FC
 Lorient
 Luton Town
 Lyon
-Lyon-Duchère
 Lyon-la-Duchere
 Lüneburger SK Hansa
 MSV Duisburg
@@ -389,9 +342,7 @@ Mansfield Town
 Mantova
 Maracena
 Marine
-Marmande
 Marseille
-Martigues
 Massay
 Mazeres Uzos Rontignon
 Metz
@@ -450,7 +401,6 @@ Parma
 Pau
 Pays de Saint-Omer
 Perros-Louannec
-Pescara
 Peterborough United
 Peña Sport
 Pisa
@@ -472,13 +422,10 @@ Puissalicon Magalas
 Queens Park Rangers
 RB Leipzig
 RB Salzburg
-RC Saint-Joseph
-RSV Eintracht
 Racing Besancon
 Racing Chambery
 Racing Club de France
 Racing Santander
-Raon-l'Etape
 Ravenna
 Rayo Majadahonda
 Rayo Vallecano
@@ -495,14 +442,12 @@ Real Ávila
 Recreativo Huelva
 Red Star Belgrade
 Red Star FC 93
-Reggiana
 Reipertswiller
 Rennes TA
 Reus FC Reddis
 Rhone Crussol Foot
 Ribadesella
 Riga FC
-Rimini
 Riom
 Rives 82
 Riviera
@@ -523,25 +468,17 @@ SD Noja
 SG Sonnenhof Großaspch
 SK Brann
 SK Sturm Graz
-SSV Jahn Regensburg
 SSV Jeddeloh II
-SSV Ulm 1846
-SU Dives-Cabourg
-SV Atlas Delmenhorst
 SV Darmstadt 98
 SV Elversberg
-SV Meppen
-SV Sandhausen
 SV Waldhof Mannheim
 SV Wehen Wiesbaden
 Saarbrücken
 Sabah FK
 Sablé FC
 Sag Cestas
-Saint Denis FC
 Saint Sebastien
 Saint-Brieuc
-Saint-Cyr Collonges
 Saint-Die Kellermann
 Saint-Pauloise FC
 Saint-Pierre Milizac
@@ -549,7 +486,6 @@ Saint-Pryvé Saint Hilaire
 Saint-Renan
 Saint-Étienne
 Salamanca UDS
-Salernitana
 Salford City
 Salisbury FC
 Sampdoria
@@ -578,9 +514,6 @@ Sochaux
 Southampton
 SpVgg Greuther Fürth
 Sparta Prague
-Spezia
-Sport Athlétique Mérignacais
-Sportfreunde Lotte
 Sporting CP
 Sporting Club Baie-Mahault
 Sporting Gijón
@@ -592,7 +525,6 @@ St Paul en Jarez
 St-Ouen L'Aumone
 St. Pauli
 Stade Bordelais
-Stade Briochin
 Stade Béthunois
 Stade Castelbourgeois
 Stade Laval
@@ -617,12 +549,9 @@ TBD Home
 TSG Hoffenheim
 TSV 1860 Munich
 TSV Eintracht Braunschweig
-TUS Koblenz
 Talange
 Tavernes de la Valldigna
 Tenerife
-Ternana
-Teutonia Ottensen
 Thionville
 Tinteniac St Domineuc
 Torino
@@ -630,7 +559,6 @@ Torreense
 Tottenham Hotspur
 Toulouse
 Tourcoing
-Tours
 Trabzonspor
 Tranmere Rovers
 Trelissac FC
@@ -642,10 +570,8 @@ UD Castellonense
 UD Logroñés
 UD Ourense
 US Avellino
-US Chauvigny
 US Cheminots Paray-Foot
 US Feurs
-US Lusitanos Saint-Maur
 US Marseille Endoume
 US Quevilly
 US Saint-Philbert-de-Grand-Lieu
@@ -653,7 +579,6 @@ USF Fecamp
 Udinese
 Union Brescia
 Union Cosnoise
-Union Saint-Jean FC
 Union St.-Gilloise
 Unionistas de Salamanca
 Universitatea Craiova
@@ -672,13 +597,10 @@ Versailles 78
 Verson
 Vertou
 Vesoul
-VfB Lübeck
 VfB Stuttgart
 VfL Bochum
 VfL Osnabruck
 VfL Wolfsburg
-VfR Aalen
-VfV Hildesheim
 Vicenza
 Viking FK
 Viktoria Köln
@@ -705,5 +627,4 @@ Würzburger Kickers
 Xerez
 Yeovil Town
 York City
-ZFC Meuselwitz
 Zamora CF
