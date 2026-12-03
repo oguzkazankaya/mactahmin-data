@@ -1,0 +1,381 @@
+Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,FTR
+T2,09/08/2024,19:00,Sakaryaspor,Keçiörengücü,1,1,D
+T2,10/08/2024,17:15,Istanbulspor,Manisa FK,3,2,H
+T2,10/08/2024,17:15,Yeni Malatyaspor,Pendikspor,0,3,A
+T2,10/08/2024,19:45,Adanaspor,Esenler Erokspor,2,1,H
+T2,10/08/2024,19:45,Kocaelispor,Genclerbirligi,2,1,H
+T2,11/08/2024,15:00,Bandırmaspor,Erzurumspor,3,2,H
+T2,11/08/2024,17:15,Boluspor,Iğdır FK,0,1,A
+T2,11/08/2024,17:15,Karagumruk,Amedspor,0,0,D
+T2,11/08/2024,19:45,Ankaragucu,Şanlıurfaspor,2,0,H
+T2,12/08/2024,19:00,Ümraniyespor,Corum,3,0,H
+T2,16/08/2024,19:00,Pendikspor,Kocaelispor,1,2,A
+T2,17/08/2024,15:00,Keçiörengücü,Bandırmaspor,1,2,A
+T2,17/08/2024,17:15,Erzurumspor,Ankaragucu,1,0,H
+T2,17/08/2024,19:45,Manisa FK,Sakaryaspor,2,2,D
+T2,18/08/2024,15:00,Iğdır FK,Adanaspor,6,1,H
+T2,18/08/2024,17:15,Corum,Karagumruk,2,2,D
+T2,18/08/2024,17:15,Genclerbirligi,Boluspor,1,1,D
+T2,18/08/2024,19:45,Şanlıurfaspor,Ümraniyespor,3,1,H
+T2,19/08/2024,19:00,Amedspor,Istanbulspor,0,1,A
+T2,23/08/2024,19:00,Kocaelispor,Erzurumspor,1,0,H
+T2,24/08/2024,15:00,Iğdır FK,Genclerbirligi,0,0,D
+T2,24/08/2024,17:15,Karagumruk,Manisa FK,0,2,A
+T2,24/08/2024,19:45,Ankaragucu,Ümraniyespor,0,1,A
+T2,24/08/2024,19:45,Boluspor,Esenler Erokspor,2,1,H
+T2,25/08/2024,15:00,Bandırmaspor,Corum,0,0,D
+T2,25/08/2024,19:45,Adanaspor,Pendikspor,3,4,A
+T2,25/08/2024,19:45,Yeni Malatyaspor,Keçiörengücü,0,1,A
+T2,26/08/2024,19:00,Istanbulspor,Şanlıurfaspor,3,0,H
+T2,28/08/2024,19:00,Sakaryaspor,Amedspor,0,0,D
+T2,30/08/2024,19:00,Esenler Erokspor,Genclerbirligi,1,2,A
+T2,30/08/2024,19:00,Manisa FK,Adanaspor,0,0,D
+T2,31/08/2024,15:00,Keçiörengücü,Boluspor,1,1,D
+T2,31/08/2024,17:15,Ümraniyespor,Karagumruk,2,2,D
+T2,31/08/2024,19:45,Corum,Sakaryaspor,1,1,D
+T2,31/08/2024,19:45,Şanlıurfaspor,Bandırmaspor,3,2,H
+T2,01/09/2024,17:15,Ankaragucu,Istanbulspor,2,1,H
+T2,01/09/2024,17:15,Erzurumspor,Yeni Malatyaspor,3,0,H
+T2,01/09/2024,19:45,Pendikspor,Iğdır FK,0,2,A
+T2,02/09/2024,19:00,Amedspor,Kocaelispor,3,0,H
+T2,13/09/2024,18:00,Boluspor,Pendikspor,1,2,A
+T2,14/09/2024,14:00,Bandırmaspor,Amedspor,0,1,A
+T2,14/09/2024,14:00,Yeni Malatyaspor,Corum,0,4,A
+T2,14/09/2024,17:00,Istanbulspor,Ümraniyespor,3,0,H
+T2,14/09/2024,17:00,Sakaryaspor,Şanlıurfaspor,2,0,H
+T2,15/09/2024,14:00,Iğdır FK,Esenler Erokspor,1,2,A
+T2,15/09/2024,14:00,Karagumruk,Ankaragucu,3,2,H
+T2,15/09/2024,17:00,Genclerbirligi,Erzurumspor,1,0,H
+T2,15/09/2024,17:00,Kocaelispor,Manisa FK,1,2,A
+T2,16/09/2024,18:00,Adanaspor,Keçiörengücü,1,1,D
+T2,20/09/2024,18:00,Erzurumspor,Esenler Erokspor,2,0,H
+T2,20/09/2024,18:00,Manisa FK,Yeni Malatyaspor,5,1,H
+T2,21/09/2024,14:00,Pendikspor,Genclerbirligi,0,1,A
+T2,21/09/2024,17:00,Amedspor,Boluspor,1,1,D
+T2,21/09/2024,17:00,Ankaragucu,Sakaryaspor,2,1,H
+T2,22/09/2024,14:00,Keçiörengücü,Iğdır FK,2,0,H
+T2,22/09/2024,14:00,Ümraniyespor,Adanaspor,5,2,H
+T2,22/09/2024,17:00,Corum,Kocaelispor,0,2,A
+T2,22/09/2024,17:00,Istanbulspor,Bandırmaspor,0,0,D
+T2,23/09/2024,18:00,Şanlıurfaspor,Karagumruk,1,3,A
+T2,24/09/2024,18:00,Esenler Erokspor,Yeni Malatyaspor,2,1,H
+T2,27/09/2024,18:00,Iğdır FK,Erzurumspor,1,2,A
+T2,28/09/2024,14:00,Bandırmaspor,Ankaragucu,2,0,H
+T2,28/09/2024,17:00,Boluspor,Manisa FK,2,0,H
+T2,28/09/2024,17:00,Genclerbirligi,Keçiörengücü,0,1,A
+T2,29/09/2024,14:00,Sakaryaspor,Ümraniyespor,1,3,A
+T2,29/09/2024,14:00,Yeni Malatyaspor,Amedspor,2,4,A
+T2,29/09/2024,17:00,Adanaspor,Corum,0,2,A
+T2,29/09/2024,17:00,Esenler Erokspor,Pendikspor,4,0,H
+T2,30/09/2024,18:00,Karagumruk,Istanbulspor,1,0,H
+T2,30/09/2024,18:00,Kocaelispor,Şanlıurfaspor,0,0,D
+T2,04/10/2024,18:00,Corum,Iğdır FK,0,0,D
+T2,04/10/2024,18:00,Erzurumspor,Boluspor,1,0,H
+T2,05/10/2024,11:30,Ümraniyespor,Bandırmaspor,1,1,D
+T2,05/10/2024,14:00,Ankaragucu,Adanaspor,0,0,D
+T2,05/10/2024,17:00,Karagumruk,Sakaryaspor,4,0,H
+T2,05/10/2024,17:00,Şanlıurfaspor,Yeni Malatyaspor,3,0,H
+T2,06/10/2024,11:30,Keçiörengücü,Pendikspor,1,1,D
+T2,06/10/2024,14:00,Manisa FK,Genclerbirligi,1,0,H
+T2,06/10/2024,17:00,Amedspor,Esenler Erokspor,0,4,A
+T2,06/10/2024,17:00,Istanbulspor,Kocaelispor,0,3,A
+T2,18/10/2024,18:00,Yeni Malatyaspor,Ankaragucu,0,3,A
+T2,19/10/2024,11:30,Bandırmaspor,Karagumruk,1,0,H
+T2,19/10/2024,14:00,Genclerbirligi,Amedspor,1,1,D
+T2,19/10/2024,17:00,Adanaspor,Şanlıurfaspor,1,4,A
+T2,19/10/2024,17:02,Kocaelispor,Ümraniyespor,1,0,H
+T2,20/10/2024,11:30,Pendikspor,Erzurumspor,0,0,D
+T2,20/10/2024,14:00,Boluspor,Corum,2,0,H
+T2,20/10/2024,14:00,Iğdır FK,Manisa FK,1,0,H
+T2,20/10/2024,17:00,Sakaryaspor,Istanbulspor,3,1,H
+T2,21/10/2024,18:00,Esenler Erokspor,Keçiörengücü,2,2,D
+T2,25/10/2024,18:00,Karagumruk,Adanaspor,4,0,H
+T2,26/10/2024,11:30,Corum,Genclerbirligi,1,0,H
+T2,26/10/2024,11:30,Ümraniyespor,Yeni Malatyaspor,2,0,H
+T2,26/10/2024,14:00,Şanlıurfaspor,Iğdır FK,3,3,D
+T2,26/10/2024,17:00,Ankaragucu,Kocaelispor,4,2,H
+T2,27/10/2024,10:30,Bandırmaspor,Sakaryaspor,3,2,H
+T2,27/10/2024,13:00,Amedspor,Pendikspor,0,1,A
+T2,27/10/2024,13:00,Erzurumspor,Keçiörengücü,4,0,H
+T2,27/10/2024,16:00,Istanbulspor,Boluspor,1,2,A
+T2,28/10/2024,17:00,Manisa FK,Esenler Erokspor,0,1,A
+T2,01/11/2024,17:00,Boluspor,Ümraniyespor,3,0,H
+T2,02/11/2024,10:30,Keçiörengücü,Corum,2,3,A
+T2,02/11/2024,13:00,Adanaspor,Bandırmaspor,0,1,A
+T2,02/11/2024,13:00,Esenler Erokspor,Şanlıurfaspor,1,1,D
+T2,02/11/2024,16:00,Kocaelispor,Karagumruk,2,1,H
+T2,03/11/2024,10:30,Yeni Malatyaspor,Sakaryaspor,0,2,A
+T2,03/11/2024,13:00,Erzurumspor,Amedspor,2,0,H
+T2,03/11/2024,16:00,Iğdır FK,Ankaragucu,1,0,H
+T2,04/11/2024,17:00,Genclerbirligi,Istanbulspor,2,1,H
+T2,04/11/2024,17:00,Pendikspor,Manisa FK,1,0,H
+T2,08/11/2024,17:00,Ankaragucu,Esenler Erokspor,3,0,H
+T2,08/11/2024,17:00,Ümraniyespor,Iğdır FK,0,1,A
+T2,09/11/2024,10:30,Istanbulspor,Adanaspor,0,0,D
+T2,09/11/2024,13:00,Amedspor,Keçiörengücü,0,0,D
+T2,09/11/2024,13:00,Karagumruk,Yeni Malatyaspor,6,1,H
+T2,09/11/2024,16:00,Corum,Pendikspor,1,0,H
+T2,10/11/2024,10:30,Bandırmaspor,Boluspor,2,0,H
+T2,10/11/2024,10:30,Şanlıurfaspor,Genclerbirligi,3,1,H
+T2,10/11/2024,13:00,Manisa FK,Erzurumspor,2,0,H
+T2,10/11/2024,16:00,Sakaryaspor,Kocaelispor,0,1,A
+T2,22/11/2024,17:00,Pendikspor,Ümraniyespor,2,2,D
+T2,23/11/2024,10:30,Keçiörengücü,Manisa FK,4,0,H
+T2,23/11/2024,10:30,Yeni Malatyaspor,Istanbulspor,1,4,A
+T2,23/11/2024,13:14,Boluspor,Şanlıurfaspor,1,0,H
+T2,23/11/2024,16:00,Genclerbirligi,Ankaragucu,1,0,H
+T2,24/11/2024,10:30,Erzurumspor,Karagumruk,1,3,A
+T2,24/11/2024,13:00,Adanaspor,Sakaryaspor,1,1,D
+T2,24/11/2024,13:00,Esenler Erokspor,Corum,2,2,D
+T2,24/11/2024,16:00,Kocaelispor,Bandırmaspor,2,2,D
+T2,25/11/2024,17:00,Iğdır FK,Amedspor,1,1,D
+T2,29/11/2024,17:00,Kocaelispor,Adanaspor,2,0,H
+T2,30/11/2024,10:30,Amedspor,Manisa FK,3,2,H
+T2,30/11/2024,10:30,Bandırmaspor,Yeni Malatyaspor,2,0,H
+T2,30/11/2024,13:00,Istanbulspor,Iğdır FK,4,0,H
+T2,30/11/2024,16:00,Corum,Erzurumspor,0,1,A
+T2,01/12/2024,10:30,Ümraniyespor,Genclerbirligi,3,3,D
+T2,01/12/2024,13:00,Ankaragucu,Pendikspor,1,1,D
+T2,01/12/2024,13:00,Şanlıurfaspor,Keçiörengücü,0,2,A
+T2,01/12/2024,16:00,Karagumruk,Esenler Erokspor,1,0,H
+T2,02/12/2024,17:00,Sakaryaspor,Boluspor,2,1,H
+T2,07/12/2024,10:30,Erzurumspor,Adanaspor,1,0,H
+T2,07/12/2024,10:30,Yeni Malatyaspor,Kocaelispor,1,3,A
+T2,07/12/2024,13:00,Manisa FK,Corum,0,1,A
+T2,07/12/2024,16:00,Iğdır FK,Bandırmaspor,0,1,A
+T2,08/12/2024,10:30,Keçiörengücü,Istanbulspor,2,1,H
+T2,08/12/2024,13:00,Boluspor,Ankaragucu,2,3,A
+T2,08/12/2024,13:00,Genclerbirligi,Karagumruk,1,0,H
+T2,08/12/2024,16:00,Pendikspor,Sakaryaspor,3,0,H
+T2,09/12/2024,17:00,Amedspor,Şanlıurfaspor,2,1,H
+T2,09/12/2024,17:00,Esenler Erokspor,Ümraniyespor,0,1,A
+T2,13/12/2024,17:00,Adanaspor,Yeni Malatyaspor,3,1,H
+T2,13/12/2024,17:00,Ankaragucu,Manisa FK,0,1,A
+T2,14/12/2024,10:30,Istanbulspor,Erzurumspor,3,2,H
+T2,14/12/2024,10:30,Şanlıurfaspor,Pendikspor,2,1,H
+T2,14/12/2024,13:00,Karagumruk,Boluspor,2,2,D
+T2,14/12/2024,16:00,Sakaryaspor,Iğdır FK,2,1,H
+T2,15/12/2024,10:30,Bandırmaspor,Genclerbirligi,2,2,D
+T2,15/12/2024,13:00,Corum,Amedspor,1,1,D
+T2,15/12/2024,13:00,Ümraniyespor,Keçiörengücü,1,2,A
+T2,15/12/2024,16:00,Kocaelispor,Esenler Erokspor,0,2,A
+T2,21/12/2024,10:30,Erzurumspor,Sakaryaspor,0,0,D
+T2,21/12/2024,10:30,Iğdır FK,Yeni Malatyaspor,3,0,H
+T2,21/12/2024,13:00,Manisa FK,Şanlıurfaspor,2,1,H
+T2,21/12/2024,16:00,Pendikspor,Istanbulspor,1,1,D
+T2,22/12/2024,10:30,Keçiörengücü,Karagumruk,0,1,A
+T2,22/12/2024,13:00,Boluspor,Kocaelispor,1,3,A
+T2,22/12/2024,13:00,Esenler Erokspor,Bandırmaspor,1,1,D
+T2,22/12/2024,16:00,Corum,Ankaragucu,1,1,D
+T2,23/12/2024,17:00,Amedspor,Ümraniyespor,2,0,H
+T2,23/12/2024,17:00,Genclerbirligi,Adanaspor,0,2,A
+T2,03/01/2025,17:00,Kocaelispor,Iğdır FK,3,0,H
+T2,04/01/2025,10:30,Yeni Malatyaspor,Boluspor,2,4,A
+T2,04/01/2025,10:30,Şanlıurfaspor,Corum,0,0,D
+T2,04/01/2025,13:00,Ankaragucu,Keçiörengücü,2,0,H
+T2,04/01/2025,16:00,Karagumruk,Pendikspor,0,2,A
+T2,05/01/2025,10:30,Bandırmaspor,Manisa FK,2,3,A
+T2,05/01/2025,10:30,Ümraniyespor,Erzurumspor,0,0,D
+T2,05/01/2025,13:00,Istanbulspor,Esenler Erokspor,4,0,H
+T2,05/01/2025,16:00,Adanaspor,Amedspor,0,0,D
+T2,06/01/2025,17:00,Sakaryaspor,Genclerbirligi,0,0,D
+T2,10/01/2025,17:00,Pendikspor,Bandırmaspor,1,1,D
+T2,11/01/2025,10:30,Iğdır FK,Karagumruk,0,1,A
+T2,11/01/2025,13:00,Esenler Erokspor,Sakaryaspor,1,1,D
+T2,12/01/2025,10:30,Erzurumspor,Şanlıurfaspor,0,1,A
+T2,12/01/2025,10:30,Keçiörengücü,Kocaelispor,0,1,A
+T2,12/01/2025,13:00,Amedspor,Ankaragucu,1,0,H
+T2,12/01/2025,13:00,Boluspor,Adanaspor,3,1,H
+T2,12/01/2025,16:00,Genclerbirligi,Yeni Malatyaspor,3,0,H
+T2,13/01/2025,14:00,Corum,Istanbulspor,3,1,H
+T2,13/01/2025,17:00,Manisa FK,Ümraniyespor,0,3,A
+T2,17/01/2025,17:00,Şanlıurfaspor,Ankaragucu,0,1,A
+T2,18/01/2025,10:34,Erzurumspor,Bandırmaspor,2,0,H
+T2,18/01/2025,13:00,Amedspor,Karagumruk,1,1,D
+T2,18/01/2025,13:00,Esenler Erokspor,Adanaspor,1,0,H
+T2,18/01/2025,16:00,Corum,Ümraniyespor,3,1,H
+T2,19/01/2025,10:30,Iğdır FK,Boluspor,0,1,A
+T2,19/01/2025,10:30,Keçiörengücü,Sakaryaspor,2,3,A
+T2,19/01/2025,13:00,Pendikspor,Yeni Malatyaspor,4,0,H
+T2,19/01/2025,16:00,Manisa FK,Istanbulspor,0,1,A
+T2,20/01/2025,17:00,Genclerbirligi,Kocaelispor,1,0,H
+T2,24/01/2025,17:00,Ümraniyespor,Şanlıurfaspor,1,0,H
+T2,25/01/2025,10:30,Boluspor,Genclerbirligi,0,2,A
+T2,25/01/2025,10:30,Yeni Malatyaspor,Esenler Erokspor,0,1,A
+T2,25/01/2025,13:00,Istanbulspor,Amedspor,1,0,H
+T2,25/01/2025,16:00,Adanaspor,Iğdır FK,0,0,D
+T2,26/01/2025,10:30,Ankaragucu,Erzurumspor,1,2,A
+T2,26/01/2025,10:30,Bandırmaspor,Keçiörengücü,1,2,A
+T2,26/01/2025,13:00,Karagumruk,Corum,1,0,H
+T2,26/01/2025,16:00,Kocaelispor,Pendikspor,3,0,H
+T2,27/01/2025,17:00,Sakaryaspor,Manisa FK,1,2,A
+T2,31/01/2025,17:00,Corum,Bandırmaspor,4,0,H
+T2,01/02/2025,10:30,Erzurumspor,Kocaelispor,1,1,D
+T2,01/02/2025,10:30,Keçiörengücü,Yeni Malatyaspor,7,0,H
+T2,01/02/2025,13:00,Genclerbirligi,Iğdır FK,2,0,H
+T2,01/02/2025,16:00,Pendikspor,Adanaspor,1,0,H
+T2,02/02/2025,10:30,Ümraniyespor,Ankaragucu,2,1,H
+T2,02/02/2025,10:30,Şanlıurfaspor,Istanbulspor,1,0,H
+T2,02/02/2025,13:00,Amedspor,Sakaryaspor,2,2,D
+T2,02/02/2025,13:00,Manisa FK,Karagumruk,2,2,D
+T2,02/02/2025,16:00,Esenler Erokspor,Boluspor,1,1,D
+T2,07/02/2025,17:00,Genclerbirligi,Esenler Erokspor,1,1,D
+T2,08/02/2025,10:30,Iğdır FK,Pendikspor,1,0,H
+T2,08/02/2025,10:30,Yeni Malatyaspor,Erzurumspor,0,7,A
+T2,08/02/2025,13:00,Adanaspor,Manisa FK,2,1,H
+T2,08/02/2025,13:00,Sakaryaspor,Corum,2,1,H
+T2,08/02/2025,16:00,Kocaelispor,Amedspor,1,0,H
+T2,09/02/2025,10:30,Bandırmaspor,Şanlıurfaspor,3,2,H
+T2,09/02/2025,10:30,Boluspor,Keçiörengücü,1,1,D
+T2,09/02/2025,13:00,Istanbulspor,Ankaragucu,1,0,H
+T2,09/02/2025,16:00,Karagumruk,Ümraniyespor,1,0,H
+T2,11/02/2025,14:00,Corum,Yeni Malatyaspor,2,0,H
+T2,11/02/2025,17:00,Manisa FK,Kocaelispor,0,2,A
+T2,12/02/2025,11:00,Erzurumspor,Genclerbirligi,1,2,A
+T2,12/02/2025,11:00,Keçiörengücü,Adanaspor,3,0,H
+T2,12/02/2025,14:00,Esenler Erokspor,Iğdır FK,3,1,H
+T2,12/02/2025,17:00,Amedspor,Bandırmaspor,2,1,H
+T2,13/02/2025,11:00,Pendikspor,Boluspor,1,0,H
+T2,13/02/2025,14:00,Şanlıurfaspor,Sakaryaspor,0,1,A
+T2,13/02/2025,17:00,Ankaragucu,Karagumruk,0,1,A
+T2,13/02/2025,17:00,Ümraniyespor,Istanbulspor,2,1,H
+T2,15/02/2025,13:00,Yeni Malatyaspor,Manisa FK,0,6,A
+T2,15/02/2025,16:00,Kocaelispor,Corum,2,0,H
+T2,16/02/2025,10:30,Boluspor,Amedspor,0,0,D
+T2,16/02/2025,10:30,Iğdır FK,Keçiörengücü,3,0,H
+T2,16/02/2025,13:00,Genclerbirligi,Pendikspor,3,0,H
+T2,16/02/2025,16:00,Esenler Erokspor,Erzurumspor,1,2,A
+T2,17/02/2025,11:00,Bandırmaspor,Istanbulspor,1,0,H
+T2,17/02/2025,14:00,Adanaspor,Ümraniyespor,1,1,D
+T2,17/02/2025,17:00,Karagumruk,Şanlıurfaspor,1,1,D
+T2,17/02/2025,17:00,Sakaryaspor,Ankaragucu,2,2,D
+T2,21/02/2025,17:00,Manisa FK,Boluspor,0,2,A
+T2,22/02/2025,10:30,Keçiörengücü,Genclerbirligi,3,3,D
+T2,22/02/2025,10:30,Şanlıurfaspor,Kocaelispor,0,0,D
+T2,22/02/2025,13:00,Corum,Adanaspor,1,1,D
+T2,22/02/2025,16:00,Ankaragucu,Bandırmaspor,4,0,H
+T2,22/02/2025,16:00,Istanbulspor,Karagumruk,2,0,H
+T2,23/02/2025,10:30,Erzurumspor,Iğdır FK,0,0,D
+T2,23/02/2025,10:30,Pendikspor,Esenler Erokspor,2,2,D
+T2,23/02/2025,13:00,Amedspor,Yeni Malatyaspor,4,0,H
+T2,23/02/2025,16:00,Ümraniyespor,Sakaryaspor,0,0,D
+T2,28/02/2025,17:00,Genclerbirligi,Manisa FK,3,0,H
+T2,01/03/2025,10:30,Esenler Erokspor,Amedspor,1,1,D
+T2,01/03/2025,10:30,Yeni Malatyaspor,Şanlıurfaspor,1,4,A
+T2,01/03/2025,13:00,Iğdır FK,Corum,1,0,H
+T2,01/03/2025,17:30,Pendikspor,Keçiörengücü,0,2,A
+T2,02/03/2025,10:30,Bandırmaspor,Ümraniyespor,2,0,H
+T2,02/03/2025,10:30,Boluspor,Erzurumspor,0,0,D
+T2,02/03/2025,13:00,Adanaspor,Ankaragucu,2,0,H
+T2,02/03/2025,17:30,Sakaryaspor,Karagumruk,1,3,A
+T2,03/03/2025,17:30,Kocaelispor,Istanbulspor,1,1,D
+T2,04/03/2025,13:00,Manisa FK,Iğdır FK,0,1,A
+T2,04/03/2025,17:30,Amedspor,Genclerbirligi,1,1,D
+T2,05/03/2025,10:30,Keçiörengücü,Esenler Erokspor,2,2,D
+T2,05/03/2025,13:00,Corum,Boluspor,0,2,A
+T2,05/03/2025,13:00,Şanlıurfaspor,Adanaspor,1,2,A
+T2,05/03/2025,17:30,Karagumruk,Bandırmaspor,1,2,A
+T2,06/03/2025,10:30,Erzurumspor,Pendikspor,2,4,A
+T2,06/03/2025,13:00,Ankaragucu,Yeni Malatyaspor,3,0,H
+T2,06/03/2025,13:00,Istanbulspor,Sakaryaspor,3,0,H
+T2,06/03/2025,17:30,Ümraniyespor,Kocaelispor,1,1,D
+T2,08/03/2025,10:30,Iğdır FK,Şanlıurfaspor,2,2,D
+T2,08/03/2025,17:30,Esenler Erokspor,Manisa FK,1,1,D
+T2,09/03/2025,10:30,Yeni Malatyaspor,Ümraniyespor,0,5,A
+T2,09/03/2025,13:00,Adanaspor,Karagumruk,1,2,A
+T2,09/03/2025,13:00,Genclerbirligi,Corum,1,2,A
+T2,09/03/2025,17:30,Sakaryaspor,Bandırmaspor,2,2,D
+T2,10/03/2025,10:30,Keçiörengücü,Erzurumspor,1,3,A
+T2,10/03/2025,13:00,Boluspor,Istanbulspor,1,0,H
+T2,10/03/2025,13:00,Pendikspor,Amedspor,0,1,A
+T2,10/03/2025,17:30,Kocaelispor,Ankaragucu,1,1,D
+T2,14/03/2025,13:00,Bandırmaspor,Adanaspor,1,0,H
+T2,14/03/2025,17:30,Şanlıurfaspor,Esenler Erokspor,0,2,A
+T2,15/03/2025,10:30,Manisa FK,Pendikspor,2,0,H
+T2,15/03/2025,13:00,Ümraniyespor,Boluspor,1,0,H
+T2,15/03/2025,17:30,Ankaragucu,Iğdır FK,0,4,A
+T2,15/03/2025,17:30,Sakaryaspor,Yeni Malatyaspor,5,0,H
+T2,16/03/2025,10:30,Corum,Keçiörengücü,3,2,H
+T2,16/03/2025,10:30,Istanbulspor,Genclerbirligi,5,0,H
+T2,16/03/2025,13:00,Amedspor,Erzurumspor,1,2,A
+T2,16/03/2025,17:30,Karagumruk,Kocaelispor,1,1,D
+T2,28/03/2025,13:00,Boluspor,Bandırmaspor,0,0,D
+T2,28/03/2025,13:00,Erzurumspor,Manisa FK,1,0,H
+T2,28/03/2025,17:30,Genclerbirligi,Şanlıurfaspor,1,0,H
+T2,28/03/2025,17:30,Iğdır FK,Ümraniyespor,0,0,D
+T2,29/03/2025,10:30,Keçiörengücü,Amedspor,1,2,A
+T2,29/03/2025,10:30,Yeni Malatyaspor,Karagumruk,0,2,A
+T2,29/03/2025,13:00,Adanaspor,Istanbulspor,0,2,A
+T2,29/03/2025,13:00,Pendikspor,Corum,2,2,D
+T2,31/03/2025,15:00,Esenler Erokspor,Ankaragucu,3,1,H
+T2,31/03/2025,18:00,Kocaelispor,Sakaryaspor,3,1,H
+T2,04/04/2025,15:00,Istanbulspor,Yeni Malatyaspor,5,0,H
+T2,04/04/2025,18:00,Amedspor,Iğdır FK,0,0,D
+T2,04/04/2025,18:00,Şanlıurfaspor,Boluspor,3,2,H
+T2,05/04/2025,11:30,Manisa FK,Keçiörengücü,1,2,A
+T2,05/04/2025,14:00,Sakaryaspor,Adanaspor,2,1,H
+T2,05/04/2025,17:00,Corum,Esenler Erokspor,3,3,D
+T2,05/04/2025,17:00,Karagumruk,Erzurumspor,1,0,H
+T2,06/04/2025,11:30,Ümraniyespor,Pendikspor,0,0,D
+T2,06/04/2025,14:00,Bandırmaspor,Kocaelispor,2,2,D
+T2,06/04/2025,17:00,Ankaragucu,Genclerbirligi,0,3,A
+T2,08/04/2025,12:00,Keçiörengücü,Şanlıurfaspor,4,1,H
+T2,08/04/2025,15:00,Iğdır FK,Istanbulspor,3,0,H
+T2,08/04/2025,18:00,Manisa FK,Amedspor,2,2,D
+T2,09/04/2025,12:00,Erzurumspor,Corum,1,1,D
+T2,09/04/2025,15:00,Esenler Erokspor,Karagumruk,2,1,H
+T2,09/04/2025,18:00,Boluspor,Sakaryaspor,3,1,H
+T2,09/04/2025,18:00,Pendikspor,Ankaragucu,2,1,H
+T2,10/04/2025,12:00,Yeni Malatyaspor,Bandırmaspor,1,3,A
+T2,10/04/2025,15:00,Genclerbirligi,Ümraniyespor,2,1,H
+T2,10/04/2025,18:00,Adanaspor,Kocaelispor,1,4,A
+T2,12/04/2025,14:00,Istanbulspor,Keçiörengücü,0,2,A
+T2,12/04/2025,17:00,Şanlıurfaspor,Amedspor,0,1,A
+T2,13/04/2025,11:30,Sakaryaspor,Pendikspor,1,0,H
+T2,13/04/2025,14:00,Karagumruk,Genclerbirligi,0,0,D
+T2,13/04/2025,17:00,Ankaragucu,Boluspor,2,2,D
+T2,13/04/2025,17:00,Corum,Manisa FK,3,2,H
+T2,14/04/2025,12:00,Bandırmaspor,Iğdır FK,1,1,D
+T2,14/04/2025,15:00,Ümraniyespor,Esenler Erokspor,1,1,D
+T2,14/04/2025,18:00,Adanaspor,Erzurumspor,0,3,A
+T2,14/04/2025,18:00,Kocaelispor,Yeni Malatyaspor,7,1,H
+T2,18/04/2025,18:00,Manisa FK,Ankaragucu,2,1,H
+T2,19/04/2025,11:30,Erzurumspor,Istanbulspor,1,2,A
+T2,19/04/2025,14:00,Pendikspor,Şanlıurfaspor,0,2,A
+T2,19/04/2025,17:00,Amedspor,Corum,1,0,H
+T2,19/04/2025,17:00,Boluspor,Karagumruk,1,0,H
+T2,20/04/2025,11:30,Keçiörengücü,Ümraniyespor,0,1,A
+T2,20/04/2025,11:30,Yeni Malatyaspor,Adanaspor,0,4,A
+T2,20/04/2025,14:00,Esenler Erokspor,Kocaelispor,3,1,H
+T2,20/04/2025,17:00,Genclerbirligi,Bandırmaspor,1,1,D
+T2,21/04/2025,18:00,Iğdır FK,Sakaryaspor,4,0,H
+T2,27/04/2025,14:00,Adanaspor,Genclerbirligi,0,5,A
+T2,27/04/2025,14:00,Ankaragucu,Corum,1,0,H
+T2,27/04/2025,14:00,Bandırmaspor,Esenler Erokspor,1,0,H
+T2,27/04/2025,14:00,Istanbulspor,Pendikspor,5,2,H
+T2,27/04/2025,14:00,Karagumruk,Keçiörengücü,1,0,H
+T2,27/04/2025,14:00,Kocaelispor,Boluspor,3,4,A
+T2,27/04/2025,14:00,Sakaryaspor,Erzurumspor,1,0,H
+T2,27/04/2025,14:00,Yeni Malatyaspor,Iğdır FK,0,9,A
+T2,27/04/2025,14:00,Ümraniyespor,Amedspor,3,0,H
+T2,27/04/2025,14:00,Şanlıurfaspor,Manisa FK,1,3,A
+T2,04/05/2025,14:00,Amedspor,Adanaspor,4,0,H
+T2,04/05/2025,14:00,Boluspor,Yeni Malatyaspor,10,1,H
+T2,04/05/2025,14:00,Corum,Şanlıurfaspor,2,1,H
+T2,04/05/2025,14:00,Erzurumspor,Ümraniyespor,2,0,H
+T2,04/05/2025,14:00,Esenler Erokspor,Istanbulspor,0,3,A
+T2,04/05/2025,14:00,Genclerbirligi,Sakaryaspor,1,0,H
+T2,04/05/2025,14:00,Iğdır FK,Kocaelispor,4,0,H
+T2,04/05/2025,14:00,Keçiörengücü,Ankaragucu,2,3,A
+T2,04/05/2025,14:00,Manisa FK,Bandırmaspor,1,1,D
+T2,04/05/2025,14:00,Pendikspor,Karagumruk,2,0,H
+T2,10/05/2025,14:00,Adanaspor,Boluspor,0,7,A
+T2,10/05/2025,14:00,Ankaragucu,Amedspor,2,0,H
+T2,10/05/2025,14:00,Bandırmaspor,Pendikspor,2,1,H
+T2,10/05/2025,14:00,Istanbulspor,Corum,3,0,H
+T2,10/05/2025,14:00,Karagumruk,Iğdır FK,2,1,H
+T2,10/05/2025,14:00,Sakaryaspor,Esenler Erokspor,2,0,H
+T2,10/05/2025,14:00,Yeni Malatyaspor,Genclerbirligi,0,5,A
+T2,10/05/2025,14:00,Ümraniyespor,Manisa FK,0,1,A
+T2,10/05/2025,14:00,Şanlıurfaspor,Erzurumspor,0,1,A
+T2,11/05/2025,14:00,Kocaelispor,Keçiörengücü,4,1,H

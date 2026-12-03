@@ -1,0 +1,307 @@
+Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,FTR
+T2,11/08/2023,19:00,Boluspor,Adanaspor,0,2,A
+T2,12/08/2023,15:00,Keçiörengücü,Eyupspor,0,1,A
+T2,12/08/2023,17:15,Giresunspor,Bodrumspor,0,1,A
+T2,12/08/2023,19:45,Kocaelispor,Manisa FK,0,2,A
+T2,13/08/2023,15:00,Genclerbirligi,Ümraniyespor,2,1,H
+T2,13/08/2023,15:00,Tuzlaspor,Corum,0,3,A
+T2,13/08/2023,17:15,Erzurumspor,Bandırmaspor,1,1,D
+T2,13/08/2023,19:45,Goztep,Sakaryaspor,0,1,A
+T2,14/08/2023,19:00,Şanlıurfaspor,Altay,2,1,H
+T2,18/08/2023,19:00,Corum,Giresunspor,0,2,A
+T2,19/08/2023,15:00,Bodrumspor,Erzurumspor,0,0,D
+T2,19/08/2023,17:15,Ümraniyespor,Goztep,0,0,D
+T2,19/08/2023,19:45,Adanaspor,Şanlıurfaspor,1,2,A
+T2,20/08/2023,15:00,Bandırmaspor,Boluspor,0,0,D
+T2,20/08/2023,15:00,Manisa FK,Keçiörengücü,0,0,D
+T2,20/08/2023,17:15,Sakaryaspor,Genclerbirligi,0,0,D
+T2,20/08/2023,19:45,Altay,Tuzlaspor,1,0,H
+T2,21/08/2023,19:00,Eyupspor,Kocaelispor,2,0,H
+T2,25/08/2023,19:00,Erzurumspor,Manisa FK,1,2,A
+T2,26/08/2023,15:00,Genclerbirligi,Bodrumspor,1,0,H
+T2,26/08/2023,15:00,Tuzlaspor,Eyupspor,0,5,A
+T2,26/08/2023,17:15,Sakaryaspor,Ümraniyespor,1,1,D
+T2,26/08/2023,19:45,Goztep,Corum,1,2,A
+T2,27/08/2023,15:00,Keçiörengücü,Adanaspor,1,0,H
+T2,27/08/2023,17:15,Boluspor,Şanlıurfaspor,1,1,D
+T2,27/08/2023,19:45,Kocaelispor,Altay,3,2,H
+T2,28/08/2023,19:00,Giresunspor,Bandırmaspor,0,1,A
+T2,01/09/2023,19:00,Adanaspor,Kocaelispor,0,2,A
+T2,02/09/2023,15:00,Bandırmaspor,Sakaryaspor,3,1,H
+T2,02/09/2023,17:15,Boluspor,Keçiörengücü,0,0,D
+T2,02/09/2023,17:15,Manisa FK,Tuzlaspor,4,0,H
+T2,02/09/2023,19:45,Eyupspor,Giresunspor,3,1,H
+T2,03/09/2023,15:00,Bodrumspor,Ümraniyespor,4,0,H
+T2,03/09/2023,17:15,Corum,Genclerbirligi,0,1,A
+T2,03/09/2023,19:45,Altay,Goztep,0,1,A
+T2,03/09/2023,19:45,Şanlıurfaspor,Erzurumspor,0,0,D
+T2,16/09/2023,14:00,Erzurumspor,Altay,4,0,H
+T2,16/09/2023,14:00,Keçiörengücü,Şanlıurfaspor,2,0,H
+T2,16/09/2023,17:00,Kocaelispor,Boluspor,2,1,H
+T2,16/09/2023,17:00,Ümraniyespor,Corum,0,3,A
+T2,17/09/2023,14:00,Giresunspor,Manisa FK,0,0,D
+T2,17/09/2023,14:00,Tuzlaspor,Adanaspor,2,1,H
+T2,17/09/2023,17:00,Genclerbirligi,Eyupspor,1,3,A
+T2,17/09/2023,17:00,Goztep,Bandırmaspor,1,1,D
+T2,18/09/2023,18:00,Sakaryaspor,Bodrumspor,0,2,A
+T2,22/09/2023,18:00,Boluspor,Tuzlaspor,2,1,H
+T2,22/09/2023,18:00,Eyupspor,Ümraniyespor,2,0,H
+T2,23/09/2023,14:00,Keçiörengücü,Giresunspor,3,1,H
+T2,23/09/2023,17:00,Corum,Sakaryaspor,1,0,H
+T2,23/09/2023,17:00,Manisa FK,Goztep,0,1,A
+T2,24/09/2023,14:00,Bandırmaspor,Genclerbirligi,4,1,H
+T2,24/09/2023,17:00,Adanaspor,Erzurumspor,1,0,H
+T2,24/09/2023,17:00,Şanlıurfaspor,Kocaelispor,0,2,A
+T2,25/09/2023,18:00,Altay,Bodrumspor,1,1,D
+T2,29/09/2023,18:00,Ümraniyespor,Bandırmaspor,0,1,A
+T2,30/09/2023,11:30,Tuzlaspor,Şanlıurfaspor,1,1,D
+T2,30/09/2023,14:00,Giresunspor,Altay,0,0,D
+T2,30/09/2023,17:00,Genclerbirligi,Manisa FK,1,1,D
+T2,01/10/2023,11:30,Bodrumspor,Corum,2,1,H
+T2,01/10/2023,11:30,Erzurumspor,Boluspor,1,0,H
+T2,01/10/2023,14:00,Kocaelispor,Keçiörengücü,3,0,H
+T2,01/10/2023,17:00,Sakaryaspor,Eyupspor,2,0,H
+T2,02/10/2023,18:00,Goztep,Adanaspor,1,0,H
+T2,06/10/2023,18:00,Kocaelispor,Erzurumspor,1,1,D
+T2,07/10/2023,11:30,Bandırmaspor,Corum,0,0,D
+T2,07/10/2023,11:30,Manisa FK,Sakaryaspor,1,1,D
+T2,07/10/2023,14:00,Şanlıurfaspor,Genclerbirligi,1,2,A
+T2,07/10/2023,17:00,Eyupspor,Bodrumspor,3,0,H
+T2,08/10/2023,11:30,Keçiörengücü,Tuzlaspor,0,2,A
+T2,08/10/2023,14:00,Adanaspor,Giresunspor,4,2,H
+T2,08/10/2023,14:00,Boluspor,Goztep,0,2,A
+T2,08/10/2023,17:00,Altay,Ümraniyespor,0,3,A
+T2,21/10/2023,11:30,Erzurumspor,Keçiörengücü,0,1,A
+T2,21/10/2023,11:30,Tuzlaspor,Kocaelispor,1,2,A
+T2,21/10/2023,14:00,Sakaryaspor,Adanaspor,2,0,H
+T2,21/10/2023,17:00,Goztep,Şanlıurfaspor,3,0,H
+T2,22/10/2023,11:30,Bodrumspor,Bandırmaspor,2,1,H
+T2,22/10/2023,14:00,Giresunspor,Boluspor,0,1,A
+T2,22/10/2023,14:07,Ümraniyespor,Manisa FK,3,2,H
+T2,22/10/2023,17:00,Corum,Eyupspor,2,3,A
+T2,23/10/2023,18:00,Genclerbirligi,Altay,3,0,H
+T2,27/10/2023,18:00,Şanlıurfaspor,Giresunspor,0,0,D
+T2,28/10/2023,11:30,Keçiörengücü,Goztep,0,1,A
+T2,28/10/2023,11:30,Tuzlaspor,Erzurumspor,0,1,A
+T2,28/10/2023,14:00,Boluspor,Bodrumspor,2,1,H
+T2,28/10/2023,17:00,Kocaelispor,Genclerbirligi,2,2,D
+T2,29/10/2023,10:30,Manisa FK,Corum,2,2,D
+T2,29/10/2023,13:00,Adanaspor,Ümraniyespor,1,0,H
+T2,29/10/2023,13:00,Altay,Sakaryaspor,1,2,A
+T2,29/10/2023,16:00,Eyupspor,Bandırmaspor,0,1,A
+T2,03/11/2023,17:00,Sakaryaspor,Şanlıurfaspor,1,1,D
+T2,04/11/2023,10:30,Corum,Keçiörengücü,2,3,A
+T2,04/11/2023,13:00,Genclerbirligi,Boluspor,0,0,D
+T2,04/11/2023,16:00,Goztep,Kocaelispor,0,1,A
+T2,05/11/2023,10:30,Bandırmaspor,Altay,2,0,H
+T2,05/11/2023,10:30,Bodrumspor,Manisa FK,2,0,H
+T2,05/11/2023,13:00,Giresunspor,Erzurumspor,1,0,H
+T2,05/11/2023,16:00,Eyupspor,Adanaspor,4,1,H
+T2,06/11/2023,17:00,Ümraniyespor,Tuzlaspor,1,1,D
+T2,10/11/2023,17:00,Adanaspor,Genclerbirligi,0,2,A
+T2,11/11/2023,10:30,Keçiörengücü,Bodrumspor,1,1,D
+T2,11/11/2023,10:30,Tuzlaspor,Giresunspor,3,1,H
+T2,11/11/2023,13:00,Şanlıurfaspor,Ümraniyespor,0,1,A
+T2,11/11/2023,16:00,Altay,Eyupspor,1,7,A
+T2,12/11/2023,10:30,Boluspor,Sakaryaspor,2,3,A
+T2,12/11/2023,10:30,Manisa FK,Bandırmaspor,0,2,A
+T2,12/11/2023,13:00,Erzurumspor,Goztep,3,2,H
+T2,12/11/2023,16:00,Kocaelispor,Corum,2,1,H
+T2,24/11/2023,17:00,Sakaryaspor,Erzurumspor,2,2,D
+T2,25/11/2023,10:30,Bandırmaspor,Şanlıurfaspor,0,1,A
+T2,25/11/2023,10:30,Bodrumspor,Adanaspor,0,1,A
+T2,25/11/2023,13:00,Ümraniyespor,Boluspor,1,2,A
+T2,25/11/2023,16:00,Giresunspor,Kocaelispor,1,4,A
+T2,26/11/2023,10:30,Corum,Altay,3,0,H
+T2,26/11/2023,13:00,Eyupspor,Manisa FK,2,1,H
+T2,26/11/2023,16:00,Goztep,Tuzlaspor,2,0,H
+T2,27/11/2023,17:00,Genclerbirligi,Keçiörengücü,1,1,D
+T2,01/12/2023,17:00,Adanaspor,Corum,0,3,A
+T2,01/12/2023,17:00,Kocaelispor,Ümraniyespor,0,3,A
+T2,02/12/2023,10:30,Keçiörengücü,Sakaryaspor,1,3,A
+T2,02/12/2023,10:30,Tuzlaspor,Bandırmaspor,1,1,D
+T2,02/12/2023,13:00,Boluspor,Eyupspor,0,3,A
+T2,02/12/2023,16:00,Şanlıurfaspor,Bodrumspor,0,2,A
+T2,03/12/2023,10:30,Manisa FK,Altay,3,0,H
+T2,03/12/2023,13:00,Erzurumspor,Genclerbirligi,1,1,D
+T2,03/12/2023,16:00,Goztep,Giresunspor,3,0,H
+T2,09/12/2023,10:30,Bandırmaspor,Kocaelispor,0,3,A
+T2,09/12/2023,10:30,Bodrumspor,Tuzlaspor,1,1,D
+T2,09/12/2023,13:00,Ümraniyespor,Keçiörengücü,2,0,H
+T2,09/12/2023,16:00,Sakaryaspor,Giresunspor,3,1,H
+T2,10/12/2023,10:30,Corum,Erzurumspor,4,1,H
+T2,10/12/2023,10:30,Manisa FK,Adanaspor,1,1,D
+T2,10/12/2023,13:00,Genclerbirligi,Goztep,0,3,A
+T2,10/12/2023,16:00,Eyupspor,Şanlıurfaspor,4,0,H
+T2,11/12/2023,17:00,Altay,Boluspor,0,1,A
+T2,19/12/2023,11:00,Tuzlaspor,Sakaryaspor,1,3,A
+T2,19/12/2023,14:00,Giresunspor,Genclerbirligi,0,1,A
+T2,19/12/2023,17:00,Kocaelispor,Bodrumspor,1,1,D
+T2,20/12/2023,11:00,Erzurumspor,Ümraniyespor,1,1,D
+T2,20/12/2023,11:00,Keçiörengücü,Bandırmaspor,1,3,A
+T2,20/12/2023,14:00,Adanaspor,Altay,0,1,A
+T2,20/12/2023,17:00,Goztep,Eyupspor,5,1,H
+T2,21/12/2023,11:00,Boluspor,Manisa FK,1,0,H
+T2,21/12/2023,14:00,Şanlıurfaspor,Corum,1,1,D
+T2,23/12/2023,10:30,Genclerbirligi,Tuzlaspor,0,2,A
+T2,23/12/2023,16:00,Sakaryaspor,Kocaelispor,3,1,H
+T2,24/12/2023,10:30,Bandırmaspor,Adanaspor,2,3,A
+T2,24/12/2023,10:30,Bodrumspor,Goztep,3,0,H
+T2,24/12/2023,13:00,Ümraniyespor,Giresunspor,2,1,H
+T2,24/12/2023,16:00,Altay,Keçiörengücü,2,1,H
+T2,25/12/2023,11:00,Manisa FK,Şanlıurfaspor,1,1,D
+T2,25/12/2023,14:00,Corum,Boluspor,2,0,H
+T2,25/12/2023,17:00,Eyupspor,Erzurumspor,3,0,H
+T2,12/01/2024,17:00,Sakaryaspor,Goztep,1,2,A
+T2,13/01/2024,10:30,Bandırmaspor,Erzurumspor,0,0,D
+T2,13/01/2024,10:30,Bodrumspor,Giresunspor,4,0,H
+T2,13/01/2024,13:00,Adanaspor,Boluspor,1,1,D
+T2,13/01/2024,16:00,Eyupspor,Keçiörengücü,2,0,H
+T2,14/01/2024,10:30,Manisa FK,Kocaelispor,2,1,H
+T2,14/01/2024,13:00,Corum,Tuzlaspor,2,1,H
+T2,14/01/2024,16:00,Ümraniyespor,Genclerbirligi,1,1,D
+T2,15/01/2024,17:00,Altay,Şanlıurfaspor,1,0,H
+T2,19/01/2024,17:00,Giresunspor,Corum,0,3,A
+T2,20/01/2024,10:30,Erzurumspor,Bodrumspor,1,0,H
+T2,20/01/2024,13:00,Boluspor,Bandırmaspor,2,1,H
+T2,20/01/2024,16:00,Kocaelispor,Eyupspor,2,1,H
+T2,21/01/2024,10:30,Keçiörengücü,Manisa FK,1,1,D
+T2,21/01/2024,10:30,Tuzlaspor,Altay,2,0,H
+T2,21/01/2024,13:00,Şanlıurfaspor,Adanaspor,4,0,H
+T2,21/01/2024,16:00,Genclerbirligi,Sakaryaspor,3,1,H
+T2,22/01/2024,17:00,Goztep,Ümraniyespor,4,1,H
+T2,26/01/2024,17:00,Adanaspor,Keçiörengücü,1,2,A
+T2,27/01/2024,10:30,Manisa FK,Erzurumspor,0,2,A
+T2,27/01/2024,13:00,Corum,Goztep,1,1,D
+T2,27/01/2024,16:00,Eyupspor,Tuzlaspor,4,0,H
+T2,28/01/2024,10:30,Bandırmaspor,Giresunspor,6,0,H
+T2,28/01/2024,10:30,Bodrumspor,Genclerbirligi,1,0,H
+T2,28/01/2024,13:00,Ümraniyespor,Sakaryaspor,1,1,D
+T2,28/01/2024,16:00,Altay,Kocaelispor,0,2,A
+T2,29/01/2024,17:00,Şanlıurfaspor,Boluspor,0,1,A
+T2,02/02/2024,17:00,Sakaryaspor,Bandırmaspor,1,0,H
+T2,03/02/2024,10:30,Keçiörengücü,Boluspor,1,2,A
+T2,03/02/2024,10:30,Ümraniyespor,Bodrumspor,1,2,A
+T2,03/02/2024,13:00,Kocaelispor,Adanaspor,1,0,H
+T2,03/02/2024,16:00,Goztep,Altay,4,0,H
+T2,04/02/2024,10:30,Erzurumspor,Şanlıurfaspor,2,0,H
+T2,04/02/2024,10:30,Tuzlaspor,Manisa FK,2,1,H
+T2,04/02/2024,13:00,Genclerbirligi,Corum,0,0,D
+T2,04/02/2024,16:00,Giresunspor,Eyupspor,0,0,D
+T2,09/02/2024,17:00,Corum,Ümraniyespor,0,1,A
+T2,10/02/2024,10:30,Bodrumspor,Sakaryaspor,0,0,D
+T2,10/02/2024,13:00,Şanlıurfaspor,Keçiörengücü,0,1,A
+T2,10/02/2024,16:00,Altay,Erzurumspor,0,0,D
+T2,11/02/2024,10:30,Adanaspor,Tuzlaspor,2,1,H
+T2,11/02/2024,10:30,Bandırmaspor,Goztep,0,2,A
+T2,11/02/2024,13:00,Boluspor,Kocaelispor,1,1,D
+T2,11/02/2024,16:00,Manisa FK,Giresunspor,2,0,H
+T2,12/02/2024,17:00,Eyupspor,Genclerbirligi,1,0,H
+T2,16/02/2024,17:00,Goztep,Manisa FK,0,0,D
+T2,17/02/2024,10:30,Tuzlaspor,Boluspor,1,2,A
+T2,17/02/2024,13:00,Giresunspor,Keçiörengücü,0,1,A
+T2,17/02/2024,16:00,Kocaelispor,Şanlıurfaspor,0,1,A
+T2,18/02/2024,10:30,Bodrumspor,Altay,3,0,H
+T2,18/02/2024,10:30,Erzurumspor,Adanaspor,1,0,H
+T2,18/02/2024,13:00,Sakaryaspor,Corum,3,1,H
+T2,18/02/2024,16:00,Ümraniyespor,Eyupspor,1,3,A
+T2,19/02/2024,11:00,Genclerbirligi,Bandırmaspor,0,1,A
+T2,23/02/2024,17:00,Altay,Giresunspor,1,0,H
+T2,24/02/2024,10:30,Bandırmaspor,Ümraniyespor,4,1,H
+T2,24/02/2024,13:00,Corum,Bodrumspor,2,1,H
+T2,24/02/2024,16:00,Adanaspor,Goztep,0,3,A
+T2,25/02/2024,10:30,Boluspor,Erzurumspor,1,0,H
+T2,25/02/2024,10:30,Keçiörengücü,Kocaelispor,2,2,D
+T2,25/02/2024,13:00,Manisa FK,Genclerbirligi,1,1,D
+T2,25/02/2024,16:00,Eyupspor,Sakaryaspor,3,2,H
+T2,26/02/2024,17:00,Şanlıurfaspor,Tuzlaspor,0,0,D
+T2,01/03/2024,17:00,Ümraniyespor,Altay,2,0,H
+T2,02/03/2024,10:30,Bodrumspor,Eyupspor,0,1,A
+T2,02/03/2024,10:30,Tuzlaspor,Keçiörengücü,1,1,D
+T2,02/03/2024,13:00,Erzurumspor,Kocaelispor,0,0,D
+T2,02/03/2024,16:00,Sakaryaspor,Manisa FK,2,0,H
+T2,03/03/2024,10:30,Giresunspor,Adanaspor,0,1,A
+T2,03/03/2024,13:00,Goztep,Boluspor,2,0,H
+T2,03/03/2024,16:00,Corum,Bandırmaspor,0,0,D
+T2,04/03/2024,11:00,Genclerbirligi,Şanlıurfaspor,1,1,D
+T2,08/03/2024,17:00,Boluspor,Giresunspor,2,1,H
+T2,09/03/2024,10:30,Bandırmaspor,Bodrumspor,0,0,D
+T2,09/03/2024,13:00,Adanaspor,Sakaryaspor,0,0,D
+T2,09/03/2024,16:00,Eyupspor,Corum,0,1,A
+T2,10/03/2024,10:30,Altay,Genclerbirligi,0,4,A
+T2,10/03/2024,10:30,Keçiörengücü,Erzurumspor,0,2,A
+T2,10/03/2024,13:00,Şanlıurfaspor,Goztep,0,1,A
+T2,10/03/2024,16:00,Kocaelispor,Tuzlaspor,1,2,A
+T2,11/03/2024,17:30,Manisa FK,Ümraniyespor,3,2,H
+T2,15/03/2024,17:30,Genclerbirligi,Kocaelispor,2,0,H
+T2,16/03/2024,10:30,Bandırmaspor,Eyupspor,2,3,A
+T2,16/03/2024,13:00,Corum,Manisa FK,4,3,H
+T2,16/03/2024,17:30,Goztep,Keçiörengücü,0,0,D
+T2,17/03/2024,10:30,Bodrumspor,Boluspor,1,1,D
+T2,17/03/2024,10:30,Erzurumspor,Tuzlaspor,1,0,H
+T2,17/03/2024,13:00,Giresunspor,Şanlıurfaspor,0,6,A
+T2,17/03/2024,13:00,Ümraniyespor,Adanaspor,2,0,H
+T2,17/03/2024,17:30,Sakaryaspor,Altay,2,0,H
+T2,02/04/2024,12:00,Keçiörengücü,Corum,1,2,A
+T2,02/04/2024,12:00,Şanlıurfaspor,Sakaryaspor,2,0,H
+T2,02/04/2024,15:00,Boluspor,Genclerbirligi,1,2,A
+T2,02/04/2024,18:30,Manisa FK,Bodrumspor,0,1,A
+T2,03/04/2024,12:00,Tuzlaspor,Ümraniyespor,1,1,D
+T2,03/04/2024,15:00,Adanaspor,Eyupspor,1,0,H
+T2,03/04/2024,18:30,Altay,Bandırmaspor,0,6,A
+T2,03/04/2024,18:30,Kocaelispor,Goztep,3,2,H
+T2,04/04/2024,18:30,Erzurumspor,Giresunspor,2,1,H
+T2,06/04/2024,11:30,Bodrumspor,Keçiörengücü,0,0,D
+T2,06/04/2024,14:00,Ümraniyespor,Şanlıurfaspor,0,1,A
+T2,06/04/2024,18:30,Sakaryaspor,Boluspor,2,0,H
+T2,07/04/2024,11:30,Bandırmaspor,Manisa FK,1,1,D
+T2,07/04/2024,11:30,Corum,Kocaelispor,1,1,D
+T2,07/04/2024,14:00,Eyupspor,Altay,4,1,H
+T2,07/04/2024,14:00,Genclerbirligi,Adanaspor,1,1,D
+T2,08/04/2024,15:00,Giresunspor,Tuzlaspor,0,3,A
+T2,08/04/2024,18:30,Goztep,Erzurumspor,3,0,H
+T2,12/04/2024,18:00,Manisa FK,Eyupspor,2,2,D
+T2,13/04/2024,11:30,Keçiörengücü,Genclerbirligi,2,1,H
+T2,13/04/2024,14:00,Boluspor,Ümraniyespor,1,0,H
+T2,13/04/2024,17:00,Altay,Corum,1,3,A
+T2,14/04/2024,11:30,Tuzlaspor,Goztep,1,1,D
+T2,14/04/2024,14:00,Şanlıurfaspor,Bandırmaspor,1,1,D
+T2,14/04/2024,17:00,Kocaelispor,Giresunspor,2,0,H
+T2,15/04/2024,15:00,Erzurumspor,Sakaryaspor,0,0,D
+T2,15/04/2024,18:00,Adanaspor,Bodrumspor,1,1,D
+T2,19/04/2024,18:00,Altay,Manisa FK,0,2,A
+T2,20/04/2024,11:30,Bandırmaspor,Tuzlaspor,1,1,D
+T2,20/04/2024,14:00,Giresunspor,Goztep,0,3,A
+T2,20/04/2024,17:00,Eyupspor,Boluspor,0,0,D
+T2,21/04/2024,11:30,Bodrumspor,Şanlıurfaspor,2,1,H
+T2,21/04/2024,14:00,Corum,Adanaspor,2,0,H
+T2,21/04/2024,14:00,Genclerbirligi,Erzurumspor,2,0,H
+T2,21/04/2024,17:00,Sakaryaspor,Keçiörengücü,2,1,H
+T2,22/04/2024,18:00,Ümraniyespor,Kocaelispor,1,0,H
+T2,28/04/2024,14:00,Adanaspor,Manisa FK,1,1,D
+T2,28/04/2024,14:00,Boluspor,Altay,3,1,H
+T2,28/04/2024,14:00,Erzurumspor,Corum,2,1,H
+T2,28/04/2024,14:00,Giresunspor,Sakaryaspor,2,3,A
+T2,28/04/2024,14:00,Keçiörengücü,Ümraniyespor,4,2,H
+T2,28/04/2024,14:00,Kocaelispor,Bandırmaspor,3,1,H
+T2,28/04/2024,14:00,Tuzlaspor,Bodrumspor,0,0,D
+T2,28/04/2024,14:00,Şanlıurfaspor,Eyupspor,1,3,A
+T2,28/04/2024,14:04,Goztep,Genclerbirligi,2,0,H
+T2,04/05/2024,17:00,Eyupspor,Goztep,0,3,A
+T2,05/05/2024,14:00,Altay,Adanaspor,0,2,A
+T2,05/05/2024,14:00,Bandırmaspor,Keçiörengücü,2,1,H
+T2,05/05/2024,14:00,Bodrumspor,Kocaelispor,3,0,H
+T2,05/05/2024,14:00,Corum,Şanlıurfaspor,1,1,D
+T2,05/05/2024,14:00,Genclerbirligi,Giresunspor,1,0,H
+T2,05/05/2024,14:00,Manisa FK,Boluspor,1,0,H
+T2,05/05/2024,14:00,Sakaryaspor,Tuzlaspor,0,2,A
+T2,05/05/2024,14:00,Ümraniyespor,Erzurumspor,2,0,H
+T2,10/05/2024,12:00,Keçiörengücü,Altay,1,1,D
+T2,10/05/2024,15:00,Giresunspor,Ümraniyespor,1,2,A
+T2,11/05/2024,14:00,Adanaspor,Bandırmaspor,1,0,H
+T2,11/05/2024,14:00,Boluspor,Corum,2,1,H
+T2,11/05/2024,14:00,Erzurumspor,Eyupspor,0,4,A
+T2,11/05/2024,14:00,Goztep,Bodrumspor,1,1,D
+T2,11/05/2024,14:00,Kocaelispor,Sakaryaspor,0,2,A
+T2,11/05/2024,14:00,Tuzlaspor,Genclerbirligi,1,1,D
+T2,11/05/2024,14:00,Şanlıurfaspor,Manisa FK,2,0,H

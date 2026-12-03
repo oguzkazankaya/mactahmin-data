@@ -1,0 +1,381 @@
+Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,FTR
+T2,08/08/2025,19:30,Ümraniyespor,Manisa FK,2,1,H
+T2,09/08/2025,17:00,Erzurumspor,Sivasspor,2,0,H
+T2,09/08/2025,17:00,Istanbulspor,Serik Belediyespor,0,0,D
+T2,09/08/2025,19:30,Hatayspor,Keçiörengücü,1,3,A
+T2,09/08/2025,19:30,Iğdır FK,Sarıyer,2,1,H
+T2,10/08/2025,14:30,Bandırmaspor,Sakaryaspor,1,1,D
+T2,10/08/2025,17:00,Boluspor,Vanspor,2,3,A
+T2,10/08/2025,19:30,Bodrumspor,Pendikspor,1,1,D
+T2,10/08/2025,19:30,Corum,Amedspor,2,0,H
+T2,11/08/2025,19:30,Esenler Erokspor,Ad. Demirspor,2,2,D
+T2,15/08/2025,19:30,Serik Belediyespor,Ümraniyespor,1,0,H
+T2,16/08/2025,14:30,Keçiörengücü,Istanbulspor,0,0,D
+T2,16/08/2025,17:00,Sarıyer,Boluspor,1,1,D
+T2,16/08/2025,19:30,Ad. Demirspor,Corum,0,3,A
+T2,16/08/2025,19:30,Pendikspor,Bandırmaspor,2,0,H
+T2,17/08/2025,17:00,Sivasspor,Bodrumspor,1,1,D
+T2,17/08/2025,17:00,Vanspor,Esenler Erokspor,1,0,H
+T2,17/08/2025,19:30,Manisa FK,Hatayspor,2,1,H
+T2,17/08/2025,19:30,Sakaryaspor,Iğdır FK,3,2,H
+T2,18/08/2025,19:30,Amedspor,Erzurumspor,2,2,D
+T2,22/08/2025,19:30,Corum,Sarıyer,2,1,H
+T2,23/08/2025,14:30,Bandırmaspor,Ad. Demirspor,4,0,H
+T2,23/08/2025,17:00,Esenler Erokspor,Serik Belediyespor,5,0,H
+T2,23/08/2025,19:30,Bodrumspor,Sakaryaspor,3,1,H
+T2,23/08/2025,19:30,Iğdır FK,Vanspor,0,0,D
+T2,24/08/2025,17:00,Boluspor,Keçiörengücü,2,1,H
+T2,24/08/2025,17:00,Erzurumspor,Pendikspor,3,3,D
+T2,24/08/2025,19:30,Amedspor,Sivasspor,4,2,H
+T2,24/08/2025,19:30,Ümraniyespor,Hatayspor,1,1,D
+T2,25/08/2025,19:30,Istanbulspor,Manisa FK,1,1,D
+T2,29/08/2025,17:00,Vanspor,Bandırmaspor,1,2,A
+T2,29/08/2025,19:30,Sarıyer,Erzurumspor,0,2,A
+T2,30/08/2025,17:00,Sakaryaspor,Boluspor,1,4,A
+T2,30/08/2025,17:00,Ümraniyespor,Esenler Erokspor,0,2,A
+T2,30/08/2025,19:30,Hatayspor,Istanbulspor,1,1,D
+T2,30/08/2025,19:30,Manisa FK,Iğdır FK,1,1,D
+T2,31/08/2025,14:30,Keçiörengücü,Corum,1,2,A
+T2,31/08/2025,17:00,Pendikspor,Sivasspor,2,1,H
+T2,31/08/2025,19:30,Ad. Demirspor,Amedspor,1,8,A
+T2,31/08/2025,19:30,Serik Belediyespor,Bodrumspor,2,4,A
+T2,12/09/2025,15:00,Esenler Erokspor,Hatayspor,4,1,H
+T2,12/09/2025,18:00,Bodrumspor,Ad. Demirspor,3,1,H
+T2,13/09/2025,14:00,Boluspor,Manisa FK,2,0,H
+T2,13/09/2025,14:00,Istanbulspor,Ümraniyespor,4,0,H
+T2,13/09/2025,17:00,Corum,Vanspor,0,0,D
+T2,13/09/2025,17:00,Sivasspor,Sarıyer,1,0,H
+T2,14/09/2025,14:00,Bandırmaspor,Keçiörengücü,1,1,D
+T2,14/09/2025,14:00,Iğdır FK,Serik Belediyespor,1,2,A
+T2,14/09/2025,17:00,Amedspor,Pendikspor,2,1,H
+T2,15/09/2025,18:00,Erzurumspor,Sakaryaspor,1,1,D
+T2,19/09/2025,12:30,Serik Belediyespor,Bandırmaspor,1,0,H
+T2,19/09/2025,15:00,Istanbulspor,Corum,3,1,H
+T2,19/09/2025,15:00,Ümraniyespor,Iğdır FK,0,1,A
+T2,19/09/2025,18:00,Hatayspor,Boluspor,2,2,D
+T2,20/09/2025,14:00,Keçiörengücü,Bodrumspor,2,1,H
+T2,20/09/2025,14:02,Vanspor,Sivasspor,0,0,D
+T2,20/09/2025,17:00,Ad. Demirspor,Erzurumspor,0,3,A
+T2,20/09/2025,17:00,Manisa FK,Esenler Erokspor,3,4,A
+T2,21/09/2025,14:00,Sarıyer,Pendikspor,0,2,A
+T2,21/09/2025,17:00,Sakaryaspor,Amedspor,2,1,H
+T2,23/09/2025,15:00,Boluspor,Ümraniyespor,0,1,A
+T2,23/09/2025,18:00,Corum,Serik Belediyespor,1,1,D
+T2,23/09/2025,18:00,Iğdır FK,Hatayspor,4,2,H
+T2,24/09/2025,12:30,Bandırmaspor,Manisa FK,1,4,A
+T2,24/09/2025,15:00,Erzurumspor,Keçiörengücü,1,1,D
+T2,24/09/2025,18:00,Bodrumspor,Vanspor,2,0,H
+T2,24/09/2025,18:00,Esenler Erokspor,Istanbulspor,5,0,H
+T2,25/09/2025,15:00,Sivasspor,Ad. Demirspor,5,0,H
+T2,25/09/2025,18:00,Amedspor,Sarıyer,2,0,H
+T2,25/09/2025,18:00,Pendikspor,Sakaryaspor,4,1,H
+T2,27/09/2025,14:00,Esenler Erokspor,Iğdır FK,2,3,A
+T2,27/09/2025,17:00,Ümraniyespor,Corum,1,1,D
+T2,28/09/2025,14:00,Istanbulspor,Boluspor,1,1,D
+T2,28/09/2025,14:00,Manisa FK,Bodrumspor,0,4,A
+T2,28/09/2025,17:00,Hatayspor,Bandırmaspor,0,3,A
+T2,28/09/2025,17:00,Serik Belediyespor,Erzurumspor,1,1,D
+T2,29/09/2025,12:30,Keçiörengücü,Pendikspor,0,0,D
+T2,29/09/2025,15:00,Vanspor,Amedspor,3,0,H
+T2,29/09/2025,18:00,Ad. Demirspor,Sarıyer,0,3,A
+T2,29/09/2025,18:00,Sakaryaspor,Sivasspor,0,3,A
+T2,03/10/2025,18:00,Boluspor,Esenler Erokspor,1,3,A
+T2,03/10/2025,18:00,Corum,Manisa FK,3,1,H
+T2,04/10/2025,11:30,Bandırmaspor,Ümraniyespor,2,1,H
+T2,04/10/2025,11:30,Pendikspor,Ad. Demirspor,3,0,H
+T2,04/10/2025,14:00,Erzurumspor,Vanspor,1,1,D
+T2,04/10/2025,17:00,Amedspor,Keçiörengücü,4,1,H
+T2,05/10/2025,11:30,Sarıyer,Sakaryaspor,1,2,A
+T2,05/10/2025,14:00,Iğdır FK,Istanbulspor,2,1,H
+T2,05/10/2025,14:00,Sivasspor,Serik Belediyespor,0,0,D
+T2,05/10/2025,17:00,Bodrumspor,Hatayspor,5,0,H
+T2,17/10/2025,18:00,Ümraniyespor,Sarıyer,1,3,A
+T2,18/10/2025,11:30,Manisa FK,Erzurumspor,1,1,D
+T2,18/10/2025,11:30,Vanspor,Pendikspor,1,1,D
+T2,18/10/2025,14:00,Ad. Demirspor,Sakaryaspor,0,6,A
+T2,18/10/2025,17:00,Hatayspor,Corum,1,4,A
+T2,19/10/2025,11:30,Keçiörengücü,Sivasspor,0,0,D
+T2,19/10/2025,14:00,Iğdır FK,Boluspor,1,1,D
+T2,19/10/2025,17:00,Esenler Erokspor,Bodrumspor,1,1,D
+T2,20/10/2025,14:00,Serik Belediyespor,Amedspor,1,2,A
+T2,20/10/2025,18:00,Istanbulspor,Bandırmaspor,1,1,D
+T2,24/10/2025,14:00,Erzurumspor,Ümraniyespor,2,0,H
+T2,24/10/2025,18:00,Sivasspor,Hatayspor,1,1,D
+T2,25/10/2025,11:30,Ad. Demirspor,Vanspor,2,4,A
+T2,25/10/2025,11:30,Sarıyer,Manisa FK,0,0,D
+T2,25/10/2025,14:00,Pendikspor,Serik Belediyespor,4,0,H
+T2,25/10/2025,17:00,Sakaryaspor,Keçiörengücü,1,0,H
+T2,26/10/2025,10:30,Bandırmaspor,Esenler Erokspor,0,0,D
+T2,26/10/2025,13:00,Amedspor,Istanbulspor,0,0,D
+T2,26/10/2025,13:00,Corum,Boluspor,0,0,D
+T2,26/10/2025,16:00,Bodrumspor,Iğdır FK,2,0,H
+T2,31/10/2025,17:00,Hatayspor,Erzurumspor,0,3,A
+T2,01/11/2025,10:30,Keçiörengücü,Sarıyer,3,0,H
+T2,01/11/2025,13:00,Ümraniyespor,Sivasspor,1,0,H
+T2,01/11/2025,16:00,Serik Belediyespor,Ad. Demirspor,4,0,H
+T2,02/11/2025,10:30,Istanbulspor,Pendikspor,0,0,D
+T2,02/11/2025,10:30,Manisa FK,Amedspor,0,3,A
+T2,02/11/2025,13:00,Boluspor,Bodrumspor,3,0,H
+T2,02/11/2025,16:00,Vanspor,Sakaryaspor,3,2,H
+T2,03/11/2025,14:00,Iğdır FK,Bandırmaspor,1,1,D
+T2,03/11/2025,17:00,Esenler Erokspor,Corum,3,1,H
+T2,07/11/2025,11:30,Sarıyer,Vanspor,2,1,H
+T2,07/11/2025,14:00,Bodrumspor,Istanbulspor,5,0,H
+T2,08/11/2025,10:30,Bandırmaspor,Boluspor,1,0,H
+T2,08/11/2025,10:30,Sivasspor,Manisa FK,3,2,H
+T2,08/11/2025,13:00,Sakaryaspor,Serik Belediyespor,2,3,A
+T2,08/11/2025,16:00,Amedspor,Hatayspor,2,1,H
+T2,09/11/2025,10:30,Ad. Demirspor,Keçiörengücü,2,7,A
+T2,09/11/2025,10:30,Erzurumspor,Esenler Erokspor,1,1,D
+T2,09/11/2025,13:00,Pendikspor,Ümraniyespor,3,0,H
+T2,09/11/2025,16:00,Corum,Iğdır FK,3,1,H
+T2,21/11/2025,17:00,Manisa FK,Ad. Demirspor,5,0,H
+T2,22/11/2025,10:30,Bandırmaspor,Corum,1,0,H
+T2,22/11/2025,10:30,Hatayspor,Pendikspor,0,1,A
+T2,22/11/2025,13:00,Boluspor,Amedspor,4,1,H
+T2,22/11/2025,16:00,Istanbulspor,Sakaryaspor,3,3,D
+T2,23/11/2025,10:30,Iğdır FK,Erzurumspor,2,1,H
+T2,23/11/2025,10:30,Ümraniyespor,Bodrumspor,1,0,H
+T2,23/11/2025,13:00,Vanspor,Keçiörengücü,1,1,D
+T2,23/11/2025,16:00,Esenler Erokspor,Sivasspor,2,1,H
+T2,24/11/2025,17:00,Serik Belediyespor,Sarıyer,3,0,H
+T2,28/11/2025,14:00,Amedspor,Esenler Erokspor,2,1,H
+T2,28/11/2025,17:00,Pendikspor,Manisa FK,2,0,H
+T2,29/11/2025,10:30,Erzurumspor,Istanbulspor,4,0,H
+T2,29/11/2025,10:30,Keçiörengücü,Iğdır FK,1,2,A
+T2,29/11/2025,13:00,Vanspor,Serik Belediyespor,0,1,A
+T2,29/11/2025,16:00,Sakaryaspor,Ümraniyespor,1,1,D
+T2,30/11/2025,10:30,Sarıyer,Bandırmaspor,1,0,H
+T2,30/11/2025,10:30,Sivasspor,Boluspor,1,0,H
+T2,30/11/2025,13:00,Bodrumspor,Corum,4,0,H
+T2,01/12/2025,17:00,Ad. Demirspor,Hatayspor,3,3,D
+T2,06/12/2025,10:30,Serik Belediyespor,Keçiörengücü,1,3,A
+T2,06/12/2025,13:00,Ümraniyespor,Amedspor,3,4,A
+T2,06/12/2025,16:00,Esenler Erokspor,Sakaryaspor,4,1,H
+T2,07/12/2025,10:30,Boluspor,Erzurumspor,2,0,H
+T2,07/12/2025,10:33,Iğdır FK,Ad. Demirspor,4,1,H
+T2,07/12/2025,13:00,Manisa FK,Vanspor,2,1,H
+T2,07/12/2025,16:00,Istanbulspor,Sivasspor,2,1,H
+T2,08/12/2025,11:30,Bandırmaspor,Bodrumspor,2,0,H
+T2,08/12/2025,11:30,Hatayspor,Sarıyer,0,3,A
+T2,08/12/2025,17:00,Corum,Pendikspor,2,0,H
+T2,12/12/2025,11:30,Ad. Demirspor,Boluspor,1,6,A
+T2,13/12/2025,10:30,Sarıyer,Istanbulspor,1,2,A
+T2,13/12/2025,10:30,Serik Belediyespor,Manisa FK,0,1,A
+T2,13/12/2025,13:00,Sivasspor,Corum,1,1,D
+T2,13/12/2025,16:00,Amedspor,Bandırmaspor,2,1,H
+T2,14/12/2025,10:30,Erzurumspor,Bodrumspor,2,2,D
+T2,14/12/2025,10:30,Keçiörengücü,Esenler Erokspor,1,1,D
+T2,14/12/2025,13:00,Vanspor,Ümraniyespor,0,1,A
+T2,14/12/2025,16:00,Pendikspor,Iğdır FK,1,1,D
+T2,15/12/2025,17:00,Sakaryaspor,Hatayspor,3,0,H
+T2,19/12/2025,17:00,Esenler Erokspor,Sarıyer,1,1,D
+T2,20/12/2025,10:30,Bandırmaspor,Erzurumspor,0,2,A
+T2,20/12/2025,10:30,Iğdır FK,Sivasspor,1,1,D
+T2,20/12/2025,13:00,Boluspor,Pendikspor,1,2,A
+T2,20/12/2025,16:00,Manisa FK,Keçiörengücü,2,2,D
+T2,21/12/2025,10:30,Hatayspor,Serik Belediyespor,1,1,D
+T2,21/12/2025,13:00,Corum,Sakaryaspor,2,0,H
+T2,21/12/2025,13:00,Ümraniyespor,Ad. Demirspor,5,0,H
+T2,21/12/2025,16:00,Istanbulspor,Vanspor,1,3,A
+T2,22/12/2025,17:00,Bodrumspor,Amedspor,0,0,D
+T2,26/12/2025,17:00,Sakaryaspor,Manisa FK,0,2,A
+T2,27/12/2025,10:30,Sarıyer,Bodrumspor,1,0,H
+T2,27/12/2025,10:30,Sivasspor,Bandırmaspor,2,0,H
+T2,27/12/2025,13:00,Vanspor,Hatayspor,4,0,H
+T2,27/12/2025,16:00,Pendikspor,Esenler Erokspor,0,0,D
+T2,28/12/2025,10:30,Keçiörengücü,Ümraniyespor,3,1,H
+T2,28/12/2025,10:30,Serik Belediyespor,Boluspor,1,4,A
+T2,28/12/2025,13:00,Erzurumspor,Corum,1,0,H
+T2,28/12/2025,16:00,Amedspor,Iğdır FK,3,0,H
+T2,29/12/2025,11:30,Ad. Demirspor,Istanbulspor,1,5,A
+T2,09/01/2026,11:30,Vanspor,Boluspor,0,1,A
+T2,09/01/2026,17:00,Amedspor,Corum,1,0,H
+T2,10/01/2026,10:30,Serik Belediyespor,Istanbulspor,0,3,A
+T2,10/01/2026,13:00,Ad. Demirspor,Esenler Erokspor,0,5,A
+T2,10/01/2026,16:00,Sakaryaspor,Bandırmaspor,1,1,D
+T2,11/01/2026,10:30,Sarıyer,Iğdır FK,1,0,H
+T2,11/01/2026,10:37,Keçiörengücü,Hatayspor,5,0,H
+T2,11/01/2026,13:00,Sivasspor,Erzurumspor,0,2,A
+T2,11/01/2026,16:00,Pendikspor,Bodrumspor,0,0,D
+T2,12/01/2026,17:00,Manisa FK,Ümraniyespor,1,0,H
+T2,16/01/2026,17:00,Corum,Ad. Demirspor,4,1,H
+T2,17/01/2026,10:30,Bandırmaspor,Pendikspor,4,1,H
+T2,17/01/2026,10:30,Hatayspor,Manisa FK,2,2,D
+T2,17/01/2026,16:00,Esenler Erokspor,Vanspor,0,0,D
+T2,18/01/2026,10:30,Erzurumspor,Amedspor,2,0,H
+T2,18/01/2026,13:00,Boluspor,Sarıyer,1,2,A
+T2,18/01/2026,16:00,Ümraniyespor,Serik Belediyespor,5,0,H
+T2,19/01/2026,11:30,Iğdır FK,Sakaryaspor,1,0,H
+T2,19/01/2026,14:00,Istanbulspor,Keçiörengücü,2,2,D
+T2,19/01/2026,17:00,Bodrumspor,Sivasspor,1,2,A
+T2,23/01/2026,17:00,Ad. Demirspor,Bandırmaspor,0,3,A
+T2,24/01/2026,10:30,Keçiörengücü,Boluspor,5,1,H
+T2,24/01/2026,10:30,Serik Belediyespor,Esenler Erokspor,0,3,A
+T2,24/01/2026,13:00,Vanspor,Iğdır FK,3,0,H
+T2,24/01/2026,16:00,Pendikspor,Erzurumspor,1,2,A
+T2,25/01/2026,10:30,Hatayspor,Ümraniyespor,0,2,A
+T2,25/01/2026,10:30,Sarıyer,Corum,1,2,A
+T2,25/01/2026,13:00,Sivasspor,Amedspor,1,1,D
+T2,25/01/2026,16:00,Manisa FK,Istanbulspor,1,0,H
+T2,26/01/2026,17:00,Sakaryaspor,Bodrumspor,0,2,A
+T2,30/01/2026,17:00,Istanbulspor,Hatayspor,1,0,H
+T2,31/01/2026,10:30,Iğdır FK,Manisa FK,0,0,D
+T2,31/01/2026,10:33,Erzurumspor,Sarıyer,4,0,H
+T2,31/01/2026,13:00,Corum,Keçiörengücü,1,0,H
+T2,31/01/2026,16:00,Bodrumspor,Serik Belediyespor,3,0,H
+T2,01/02/2026,10:30,Bandırmaspor,Vanspor,2,0,H
+T2,01/02/2026,10:30,Sivasspor,Pendikspor,0,0,D
+T2,01/02/2026,13:00,Boluspor,Sakaryaspor,2,0,H
+T2,01/02/2026,16:00,Amedspor,Ad. Demirspor,7,0,H
+T2,02/02/2026,17:00,Esenler Erokspor,Ümraniyespor,1,0,H
+T2,07/02/2026,10:30,Hatayspor,Esenler Erokspor,0,5,A
+T2,07/02/2026,10:30,Sarıyer,Sivasspor,1,0,H
+T2,07/02/2026,13:00,Vanspor,Corum,3,1,H
+T2,07/02/2026,16:00,Pendikspor,Amedspor,0,2,A
+T2,08/02/2026,10:30,Keçiörengücü,Bandırmaspor,3,1,H
+T2,08/02/2026,10:30,Serik Belediyespor,Iğdır FK,1,3,A
+T2,08/02/2026,13:00,Ad. Demirspor,Bodrumspor,0,5,A
+T2,08/02/2026,13:03,Ümraniyespor,Istanbulspor,0,0,D
+T2,08/02/2026,16:00,Manisa FK,Boluspor,4,1,H
+T2,09/02/2026,17:00,Sakaryaspor,Erzurumspor,0,1,A
+T2,13/02/2026,10:30,Iğdır FK,Ümraniyespor,1,1,D
+T2,13/02/2026,14:00,Boluspor,Hatayspor,3,1,H
+T2,13/02/2026,17:00,Corum,Istanbulspor,2,3,A
+T2,13/02/2026,17:00,Esenler Erokspor,Manisa FK,3,1,H
+T2,14/02/2026,10:30,Bandırmaspor,Serik Belediyespor,0,3,A
+T2,14/02/2026,10:30,Erzurumspor,Ad. Demirspor,7,0,H
+T2,14/02/2026,13:00,Sivasspor,Vanspor,3,3,D
+T2,14/02/2026,16:00,Bodrumspor,Keçiörengücü,4,3,H
+T2,15/02/2026,13:00,Amedspor,Sakaryaspor,1,1,D
+T2,15/02/2026,16:00,Pendikspor,Sarıyer,2,0,H
+T2,17/02/2026,11:30,Hatayspor,Iğdır FK,0,2,A
+T2,17/02/2026,14:00,Ümraniyespor,Boluspor,4,2,H
+T2,17/02/2026,17:00,Istanbulspor,Esenler Erokspor,1,4,A
+T2,18/02/2026,11:30,Keçiörengücü,Erzurumspor,1,2,A
+T2,18/02/2026,11:30,Serik Belediyespor,Corum,2,3,A
+T2,18/02/2026,17:00,Manisa FK,Bandırmaspor,3,2,H
+T2,19/02/2026,10:30,Ad. Demirspor,Sivasspor,1,1,D
+T2,19/02/2026,10:30,Sarıyer,Amedspor,1,1,D
+T2,19/02/2026,10:30,Vanspor,Bodrumspor,3,1,H
+T2,19/02/2026,17:00,Sakaryaspor,Pendikspor,0,2,A
+T2,21/02/2026,10:30,Iğdır FK,Esenler Erokspor,0,3,A
+T2,21/02/2026,13:00,Boluspor,Istanbulspor,0,1,A
+T2,22/02/2026,10:30,Bandırmaspor,Hatayspor,4,0,H
+T2,22/02/2026,10:30,Erzurumspor,Serik Belediyespor,4,0,H
+T2,22/02/2026,13:00,Corum,Ümraniyespor,2,0,H
+T2,22/02/2026,17:00,Bodrumspor,Manisa FK,1,2,A
+T2,23/02/2026,10:30,Sarıyer,Ad. Demirspor,5,0,H
+T2,23/02/2026,10:30,Sivasspor,Sakaryaspor,4,1,H
+T2,23/02/2026,13:00,Pendikspor,Keçiörengücü,0,1,A
+T2,23/02/2026,17:00,Amedspor,Vanspor,1,0,H
+T2,27/02/2026,13:00,Esenler Erokspor,Boluspor,2,0,H
+T2,27/02/2026,17:00,Istanbulspor,Iğdır FK,1,2,A
+T2,28/02/2026,10:30,Hatayspor,Bodrumspor,1,3,A
+T2,28/02/2026,10:30,Vanspor,Erzurumspor,0,3,A
+T2,28/02/2026,17:00,Keçiörengücü,Amedspor,2,2,D
+T2,01/03/2026,10:30,Ad. Demirspor,Pendikspor,0,5,A
+T2,01/03/2026,10:30,Serik Belediyespor,Sivasspor,0,1,A
+T2,01/03/2026,13:00,Ümraniyespor,Bandırmaspor,1,2,A
+T2,01/03/2026,17:00,Sakaryaspor,Sarıyer,0,0,D
+T2,02/03/2026,17:00,Manisa FK,Corum,0,1,A
+T2,06/03/2026,13:00,Sarıyer,Ümraniyespor,1,2,A
+T2,06/03/2026,17:00,Pendikspor,Vanspor,1,1,D
+T2,06/03/2026,17:00,Sakaryaspor,Ad. Demirspor,4,0,H
+T2,07/03/2026,10:30,Erzurumspor,Manisa FK,8,1,H
+T2,07/03/2026,10:30,Sivasspor,Keçiörengücü,0,1,A
+T2,07/03/2026,13:00,Bandırmaspor,Istanbulspor,1,0,H
+T2,07/03/2026,13:00,Corum,Hatayspor,3,1,H
+T2,07/03/2026,17:00,Amedspor,Serik Belediyespor,1,0,H
+T2,08/03/2026,13:00,Boluspor,Iğdır FK,2,0,H
+T2,08/03/2026,17:00,Bodrumspor,Esenler Erokspor,3,4,A
+T2,10/03/2026,10:30,Vanspor,Ad. Demirspor,1,0,H
+T2,10/03/2026,13:00,Serik Belediyespor,Pendikspor,3,4,A
+T2,10/03/2026,17:00,Manisa FK,Sarıyer,3,0,H
+T2,11/03/2026,10:30,Hatayspor,Sivasspor,1,2,A
+T2,11/03/2026,10:30,Istanbulspor,Amedspor,0,4,A
+T2,11/03/2026,13:00,Ümraniyespor,Erzurumspor,3,1,H
+T2,11/03/2026,17:06,Keçiörengücü,Sakaryaspor,1,1,D
+T2,12/03/2026,10:30,Iğdır FK,Bodrumspor,2,3,A
+T2,12/03/2026,13:00,Boluspor,Corum,1,2,A
+T2,12/03/2026,17:00,Esenler Erokspor,Bandırmaspor,1,1,D
+T2,14/03/2026,10:30,Ad. Demirspor,Serik Belediyespor,1,4,A
+T2,14/03/2026,17:00,Pendikspor,Istanbulspor,1,1,D
+T2,15/03/2026,10:30,Erzurumspor,Hatayspor,3,0,H
+T2,15/03/2026,10:30,Sivasspor,Ümraniyespor,1,0,H
+T2,15/03/2026,13:00,Sakaryaspor,Vanspor,2,1,H
+T2,15/03/2026,13:00,Sarıyer,Keçiörengücü,3,1,H
+T2,15/03/2026,17:00,Amedspor,Manisa FK,2,0,H
+T2,16/03/2026,10:30,Bandırmaspor,Iğdır FK,0,0,D
+T2,16/03/2026,13:00,Corum,Esenler Erokspor,2,1,H
+T2,16/03/2026,17:00,Bodrumspor,Boluspor,2,0,H
+T2,21/03/2026,10:30,Boluspor,Bandırmaspor,0,0,D
+T2,21/03/2026,10:30,Serik Belediyespor,Sakaryaspor,2,0,H
+T2,21/03/2026,13:00,Keçiörengücü,Ad. Demirspor,7,0,H
+T2,21/03/2026,13:00,Manisa FK,Sivasspor,0,1,A
+T2,21/03/2026,16:00,Ümraniyespor,Pendikspor,0,0,D
+T2,22/03/2026,10:00,Vanspor,Sarıyer,0,0,D
+T2,22/03/2026,10:30,Hatayspor,Amedspor,0,3,A
+T2,22/03/2026,13:00,Istanbulspor,Bodrumspor,0,1,A
+T2,22/03/2026,13:00,Iğdır FK,Corum,0,2,A
+T2,22/03/2026,16:00,Esenler Erokspor,Erzurumspor,0,2,A
+T2,03/04/2026,12:30,Ad. Demirspor,Manisa FK,2,1,H
+T2,03/04/2026,15:00,Pendikspor,Hatayspor,4,1,H
+T2,03/04/2026,18:00,Bodrumspor,Ümraniyespor,1,0,H
+T2,03/04/2026,18:00,Corum,Bandırmaspor,0,1,A
+T2,04/04/2026,11:30,Sarıyer,Serik Belediyespor,3,0,H
+T2,04/04/2026,11:33,Keçiörengücü,Vanspor,3,0,H
+T2,04/04/2026,14:00,Erzurumspor,Iğdır FK,2,1,H
+T2,04/04/2026,17:00,Sakaryaspor,Istanbulspor,2,2,D
+T2,05/04/2026,14:00,Sivasspor,Esenler Erokspor,1,3,A
+T2,05/04/2026,17:00,Amedspor,Boluspor,6,1,H
+T2,07/04/2026,12:30,Bandırmaspor,Sarıyer,0,0,D
+T2,07/04/2026,12:30,Hatayspor,Ad. Demirspor,4,0,H
+T2,07/04/2026,15:00,Manisa FK,Pendikspor,2,0,H
+T2,07/04/2026,18:00,Corum,Bodrumspor,1,1,D
+T2,08/04/2026,12:30,Serik Belediyespor,Vanspor,1,6,A
+T2,08/04/2026,15:00,Iğdır FK,Keçiörengücü,0,1,A
+T2,08/04/2026,18:00,Ümraniyespor,Sakaryaspor,2,0,H
+T2,09/04/2026,15:00,Boluspor,Sivasspor,1,2,A
+T2,09/04/2026,18:00,Esenler Erokspor,Amedspor,1,1,D
+T2,09/04/2026,18:00,Istanbulspor,Erzurumspor,0,1,A
+T2,11/04/2026,11:30,Sarıyer,Hatayspor,4,0,H
+T2,11/04/2026,14:00,Pendikspor,Corum,1,1,D
+T2,11/04/2026,17:00,Bodrumspor,Bandırmaspor,0,0,D
+T2,12/04/2026,11:30,Vanspor,Manisa FK,0,1,A
+T2,12/04/2026,14:00,Ad. Demirspor,Iğdır FK,1,6,A
+T2,12/04/2026,17:00,Keçiörengücü,Serik Belediyespor,0,0,D
+T2,13/04/2026,14:00,Sivasspor,Istanbulspor,1,3,A
+T2,13/04/2026,15:00,Erzurumspor,Boluspor,2,0,H
+T2,13/04/2026,18:00,Amedspor,Ümraniyespor,2,2,D
+T2,13/04/2026,18:00,Sakaryaspor,Esenler Erokspor,1,2,A
+T2,18/04/2026,11:30,Hatayspor,Sakaryaspor,1,1,D
+T2,19/04/2026,14:00,Bandırmaspor,Amedspor,2,0,H
+T2,19/04/2026,14:00,Bodrumspor,Erzurumspor,1,1,D
+T2,19/04/2026,14:00,Boluspor,Ad. Demirspor,6,0,H
+T2,19/04/2026,14:00,Corum,Sivasspor,3,1,H
+T2,19/04/2026,14:00,Esenler Erokspor,Keçiörengücü,1,0,H
+T2,19/04/2026,14:00,Istanbulspor,Sarıyer,3,1,H
+T2,19/04/2026,14:00,Iğdır FK,Pendikspor,1,1,D
+T2,19/04/2026,14:00,Manisa FK,Serik Belediyespor,1,0,H
+T2,19/04/2026,14:00,Ümraniyespor,Vanspor,1,2,A
+T2,25/04/2026,11:30,Serik Belediyespor,Hatayspor,4,2,H
+T2,25/04/2026,11:30,Vanspor,Istanbulspor,1,3,A
+T2,25/04/2026,14:00,Ad. Demirspor,Ümraniyespor,1,3,A
+T2,26/04/2026,14:00,Amedspor,Bodrumspor,1,1,D
+T2,26/04/2026,14:00,Erzurumspor,Bandırmaspor,1,1,D
+T2,26/04/2026,14:00,Keçiörengücü,Manisa FK,2,1,H
+T2,26/04/2026,14:00,Pendikspor,Boluspor,2,0,H
+T2,26/04/2026,14:00,Sakaryaspor,Corum,0,4,A
+T2,26/04/2026,14:00,Sarıyer,Esenler Erokspor,1,0,H
+T2,26/04/2026,14:00,Sivasspor,Iğdır FK,2,1,H
+T2,01/05/2026,12:30,Hatayspor,Vanspor,3,1,H
+T2,01/05/2026,15:00,Boluspor,Serik Belediyespor,3,1,H
+T2,01/05/2026,15:00,Istanbulspor,Ad. Demirspor,8,1,H
+T2,01/05/2026,18:00,Manisa FK,Sakaryaspor,5,0,H
+T2,02/05/2026,14:00,Bandırmaspor,Sivasspor,1,0,H
+T2,02/05/2026,14:00,Bodrumspor,Sarıyer,0,1,A
+T2,02/05/2026,14:00,Corum,Erzurumspor,1,1,D
+T2,02/05/2026,14:00,Esenler Erokspor,Pendikspor,1,1,D
+T2,02/05/2026,14:00,Iğdır FK,Amedspor,3,3,D
+T2,02/05/2026,14:00,Ümraniyespor,Keçiörengücü,1,4,A

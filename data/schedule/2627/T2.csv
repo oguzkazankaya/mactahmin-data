@@ -1,0 +1,222 @@
+Date,Time,HomeTeam,AwayTeam,Status,TimeValid
+05/12/2026,13:00,Manisa FK,Bandırmaspor,pre,1
+05/12/2026,16:00,Istanbulspor,Ümraniyespor,pre,1
+06/12/2026,10:30,Batman Petrolspor,Keçiörengücü,pre,1
+06/12/2026,10:30,Kayserispor,Bodrumspor,pre,1
+06/12/2026,13:00,Muğlaspor,Antalyaspor,pre,1
+06/12/2026,16:00,Bursaspor,Boluspor,pre,1
+07/12/2026,14:00,Iğdır FK,Sivasspor,pre,1
+07/12/2026,14:00,Mardin 1969,Sarıyer,pre,1
+07/12/2026,17:00,Esenler Erokspor,Pendikspor,pre,1
+07/12/2026,17:00,Karagumruk,Vanspor,pre,1
+10/12/2026,12:30,Ümraniyespor,Boluspor,pre,1
+11/12/2026,17:00,Antalyaspor,Manisa FK,pre,1
+12/12/2026,10:30,Keçiörengücü,Mardin 1969,pre,1
+12/12/2026,10:30,Sivasspor,Karagumruk,pre,1
+12/12/2026,13:00,Pendikspor,Muğlaspor,pre,1
+12/12/2026,16:00,Bodrumspor,Iğdır FK,pre,1
+13/12/2026,10:30,Bandırmaspor,Kayserispor,pre,1
+13/12/2026,10:30,Boluspor,Istanbulspor,pre,1
+13/12/2026,13:00,Ümraniyespor,Batman Petrolspor,pre,1
+13/12/2026,16:00,Sarıyer,Bursaspor,pre,1
+14/12/2026,17:00,Vanspor,Esenler Erokspor,pre,1
+20/12/2026,,Batman Petrolspor,Antalyaspor,pre,0
+20/12/2026,,Bursaspor,Ümraniyespor,pre,0
+20/12/2026,,Esenler Erokspor,Bandırmaspor,pre,0
+20/12/2026,,Istanbulspor,Sivasspor,pre,0
+20/12/2026,,Iğdır FK,Vanspor,pre,0
+20/12/2026,,Karagumruk,Bodrumspor,pre,0
+20/12/2026,,Kayserispor,Boluspor,pre,0
+20/12/2026,,Manisa FK,Sarıyer,pre,0
+20/12/2026,,Mardin 1969,Pendikspor,pre,0
+20/12/2026,,Muğlaspor,Keçiörengücü,pre,0
+10/01/2027,,Batman Petrolspor,Pendikspor,pre,0
+10/01/2027,,Bursaspor,Bodrumspor,pre,0
+10/01/2027,,Esenler Erokspor,Sivasspor,pre,0
+10/01/2027,,Istanbulspor,Bandırmaspor,pre,0
+10/01/2027,,Karagumruk,Iğdır FK,pre,0
+10/01/2027,,Kayserispor,Vanspor,pre,0
+10/01/2027,,Keçiörengücü,Antalyaspor,pre,0
+10/01/2027,,Manisa FK,Boluspor,pre,0
+10/01/2027,,Mardin 1969,Ümraniyespor,pre,0
+10/01/2027,,Muğlaspor,Sarıyer,pre,0
+17/01/2027,,Antalyaspor,Mardin 1969,pre,0
+17/01/2027,,Bandırmaspor,Muğlaspor,pre,0
+17/01/2027,,Bodrumspor,Istanbulspor,pre,0
+17/01/2027,,Boluspor,Batman Petrolspor,pre,0
+17/01/2027,,Iğdır FK,Bursaspor,pre,0
+17/01/2027,,Pendikspor,Keçiörengücü,pre,0
+17/01/2027,,Sarıyer,Esenler Erokspor,pre,0
+17/01/2027,,Sivasspor,Kayserispor,pre,0
+17/01/2027,,Vanspor,Manisa FK,pre,0
+17/01/2027,,Ümraniyespor,Karagumruk,pre,0
+24/01/2027,,Batman Petrolspor,Sarıyer,pre,0
+24/01/2027,,Bursaspor,Karagumruk,pre,0
+24/01/2027,,Esenler Erokspor,Ümraniyespor,pre,0
+24/01/2027,,Istanbulspor,Vanspor,pre,0
+24/01/2027,,Kayserispor,Iğdır FK,pre,0
+24/01/2027,,Keçiörengücü,Bandırmaspor,pre,0
+24/01/2027,,Manisa FK,Sivasspor,pre,0
+24/01/2027,,Mardin 1969,Boluspor,pre,0
+24/01/2027,,Muğlaspor,Bodrumspor,pre,0
+24/01/2027,,Pendikspor,Antalyaspor,pre,0
+31/01/2027,,Bandırmaspor,Pendikspor,pre,0
+31/01/2027,,Bodrumspor,Manisa FK,pre,0
+31/01/2027,,Boluspor,Muğlaspor,pre,0
+31/01/2027,,Bursaspor,Kayserispor,pre,0
+31/01/2027,,Iğdır FK,Esenler Erokspor,pre,0
+31/01/2027,,Karagumruk,Istanbulspor,pre,0
+31/01/2027,,Sarıyer,Antalyaspor,pre,0
+31/01/2027,,Sivasspor,Batman Petrolspor,pre,0
+31/01/2027,,Vanspor,Mardin 1969,pre,0
+31/01/2027,,Ümraniyespor,Keçiörengücü,pre,0
+07/02/2027,,Antalyaspor,Bandırmaspor,pre,0
+07/02/2027,,Batman Petrolspor,Vanspor,pre,0
+07/02/2027,,Esenler Erokspor,Bodrumspor,pre,0
+07/02/2027,,Istanbulspor,Bursaspor,pre,0
+07/02/2027,,Kayserispor,Karagumruk,pre,0
+07/02/2027,,Keçiörengücü,Boluspor,pre,0
+07/02/2027,,Manisa FK,Iğdır FK,pre,0
+07/02/2027,,Mardin 1969,Sivasspor,pre,0
+07/02/2027,,Muğlaspor,Ümraniyespor,pre,0
+07/02/2027,,Pendikspor,Sarıyer,pre,0
+14/02/2027,,Bodrumspor,Mardin 1969,pre,0
+14/02/2027,,Boluspor,Bandırmaspor,pre,0
+14/02/2027,,Bursaspor,Manisa FK,pre,0
+14/02/2027,,Iğdır FK,Istanbulspor,pre,0
+14/02/2027,,Karagumruk,Batman Petrolspor,pre,0
+14/02/2027,,Kayserispor,Esenler Erokspor,pre,0
+14/02/2027,,Sarıyer,Keçiörengücü,pre,0
+14/02/2027,,Sivasspor,Antalyaspor,pre,0
+14/02/2027,,Vanspor,Muğlaspor,pre,0
+14/02/2027,,Ümraniyespor,Pendikspor,pre,0
+17/02/2027,,Antalyaspor,Ümraniyespor,pre,0
+17/02/2027,,Bandırmaspor,Sarıyer,pre,0
+17/02/2027,,Batman Petrolspor,Bodrumspor,pre,0
+17/02/2027,,Esenler Erokspor,Bursaspor,pre,0
+17/02/2027,,Istanbulspor,Kayserispor,pre,0
+17/02/2027,,Keçiörengücü,Vanspor,pre,0
+17/02/2027,,Manisa FK,Karagumruk,pre,0
+17/02/2027,,Mardin 1969,Iğdır FK,pre,0
+17/02/2027,,Muğlaspor,Sivasspor,pre,0
+17/02/2027,,Pendikspor,Boluspor,pre,0
+21/02/2027,,Bodrumspor,Pendikspor,pre,0
+21/02/2027,,Boluspor,Sarıyer,pre,0
+21/02/2027,,Bursaspor,Batman Petrolspor,pre,0
+21/02/2027,,Istanbulspor,Manisa FK,pre,0
+21/02/2027,,Iğdır FK,Muğlaspor,pre,0
+21/02/2027,,Karagumruk,Esenler Erokspor,pre,0
+21/02/2027,,Kayserispor,Mardin 1969,pre,0
+21/02/2027,,Sivasspor,Keçiörengücü,pre,0
+21/02/2027,,Vanspor,Antalyaspor,pre,0
+21/02/2027,,Ümraniyespor,Bandırmaspor,pre,0
+28/02/2027,,Antalyaspor,Boluspor,pre,0
+28/02/2027,,Bandırmaspor,Vanspor,pre,0
+28/02/2027,,Batman Petrolspor,Iğdır FK,pre,0
+28/02/2027,,Esenler Erokspor,Istanbulspor,pre,0
+28/02/2027,,Keçiörengücü,Bodrumspor,pre,0
+28/02/2027,,Manisa FK,Kayserispor,pre,0
+28/02/2027,,Mardin 1969,Bursaspor,pre,0
+28/02/2027,,Muğlaspor,Karagumruk,pre,0
+28/02/2027,,Pendikspor,Sivasspor,pre,0
+28/02/2027,,Sarıyer,Ümraniyespor,pre,0
+07/03/2027,,Bodrumspor,Sarıyer,pre,0
+07/03/2027,,Boluspor,Ümraniyespor,pre,0
+07/03/2027,,Bursaspor,Muğlaspor,pre,0
+07/03/2027,,Esenler Erokspor,Manisa FK,pre,0
+07/03/2027,,Istanbulspor,Batman Petrolspor,pre,0
+07/03/2027,,Iğdır FK,Keçiörengücü,pre,0
+07/03/2027,,Karagumruk,Mardin 1969,pre,0
+07/03/2027,,Kayserispor,Antalyaspor,pre,0
+07/03/2027,,Sivasspor,Bandırmaspor,pre,0
+07/03/2027,,Vanspor,Pendikspor,pre,0
+14/03/2027,,Antalyaspor,Istanbulspor,pre,0
+14/03/2027,,Bandırmaspor,Bodrumspor,pre,0
+14/03/2027,,Batman Petrolspor,Kayserispor,pre,0
+14/03/2027,,Boluspor,Iğdır FK,pre,0
+14/03/2027,,Keçiörengücü,Karagumruk,pre,0
+14/03/2027,,Mardin 1969,Esenler Erokspor,pre,0
+14/03/2027,,Muğlaspor,Manisa FK,pre,0
+14/03/2027,,Pendikspor,Bursaspor,pre,0
+14/03/2027,,Sarıyer,Sivasspor,pre,0
+14/03/2027,,Ümraniyespor,Vanspor,pre,0
+21/03/2027,,Bodrumspor,Antalyaspor,pre,0
+21/03/2027,,Bursaspor,Keçiörengücü,pre,0
+21/03/2027,,Esenler Erokspor,Batman Petrolspor,pre,0
+21/03/2027,,Istanbulspor,Muğlaspor,pre,0
+21/03/2027,,Iğdır FK,Bandırmaspor,pre,0
+21/03/2027,,Karagumruk,Sarıyer,pre,0
+21/03/2027,,Kayserispor,Pendikspor,pre,0
+21/03/2027,,Manisa FK,Mardin 1969,pre,0
+21/03/2027,,Sivasspor,Ümraniyespor,pre,0
+21/03/2027,,Vanspor,Boluspor,pre,0
+04/04/2027,,Antalyaspor,Iğdır FK,pre,0
+04/04/2027,,Bandırmaspor,Bursaspor,pre,0
+04/04/2027,,Batman Petrolspor,Manisa FK,pre,0
+04/04/2027,,Boluspor,Sivasspor,pre,0
+04/04/2027,,Keçiörengücü,Esenler Erokspor,pre,0
+04/04/2027,,Mardin 1969,Istanbulspor,pre,0
+04/04/2027,,Muğlaspor,Kayserispor,pre,0
+04/04/2027,,Pendikspor,Karagumruk,pre,0
+04/04/2027,,Sarıyer,Vanspor,pre,0
+04/04/2027,,Ümraniyespor,Bodrumspor,pre,0
+11/04/2027,,Batman Petrolspor,Mardin 1969,pre,0
+11/04/2027,,Bodrumspor,Boluspor,pre,0
+11/04/2027,,Bursaspor,Antalyaspor,pre,0
+11/04/2027,,Esenler Erokspor,Muğlaspor,pre,0
+11/04/2027,,Istanbulspor,Pendikspor,pre,0
+11/04/2027,,Iğdır FK,Sarıyer,pre,0
+11/04/2027,,Karagumruk,Bandırmaspor,pre,0
+11/04/2027,,Kayserispor,Ümraniyespor,pre,0
+11/04/2027,,Manisa FK,Keçiörengücü,pre,0
+11/04/2027,,Sivasspor,Vanspor,pre,0
+14/04/2027,,Antalyaspor,Esenler Erokspor,pre,0
+14/04/2027,,Bandırmaspor,Mardin 1969,pre,0
+14/04/2027,,Boluspor,Karagumruk,pre,0
+14/04/2027,,Keçiörengücü,Istanbulspor,pre,0
+14/04/2027,,Muğlaspor,Batman Petrolspor,pre,0
+14/04/2027,,Pendikspor,Manisa FK,pre,0
+14/04/2027,,Sarıyer,Kayserispor,pre,0
+14/04/2027,,Sivasspor,Bursaspor,pre,0
+14/04/2027,,Vanspor,Bodrumspor,pre,0
+14/04/2027,,Ümraniyespor,Iğdır FK,pre,0
+18/04/2027,,Batman Petrolspor,Bandırmaspor,pre,0
+18/04/2027,,Bodrumspor,Sivasspor,pre,0
+18/04/2027,,Bursaspor,Vanspor,pre,0
+18/04/2027,,Esenler Erokspor,Boluspor,pre,0
+18/04/2027,,Istanbulspor,Sarıyer,pre,0
+18/04/2027,,Iğdır FK,Pendikspor,pre,0
+18/04/2027,,Karagumruk,Antalyaspor,pre,0
+18/04/2027,,Kayserispor,Keçiörengücü,pre,0
+18/04/2027,,Manisa FK,Ümraniyespor,pre,0
+18/04/2027,,Mardin 1969,Muğlaspor,pre,0
+25/04/2027,,Antalyaspor,Muğlaspor,pre,0
+25/04/2027,,Bandırmaspor,Manisa FK,pre,0
+25/04/2027,,Bodrumspor,Kayserispor,pre,0
+25/04/2027,,Boluspor,Bursaspor,pre,0
+25/04/2027,,Keçiörengücü,Batman Petrolspor,pre,0
+25/04/2027,,Pendikspor,Esenler Erokspor,pre,0
+25/04/2027,,Sarıyer,Mardin 1969,pre,0
+25/04/2027,,Sivasspor,Iğdır FK,pre,0
+25/04/2027,,Vanspor,Karagumruk,pre,0
+25/04/2027,,Ümraniyespor,Istanbulspor,pre,0
+02/05/2027,,Batman Petrolspor,Ümraniyespor,pre,0
+02/05/2027,,Bursaspor,Sarıyer,pre,0
+02/05/2027,,Esenler Erokspor,Vanspor,pre,0
+02/05/2027,,Istanbulspor,Boluspor,pre,0
+02/05/2027,,Iğdır FK,Bodrumspor,pre,0
+02/05/2027,,Karagumruk,Sivasspor,pre,0
+02/05/2027,,Kayserispor,Bandırmaspor,pre,0
+02/05/2027,,Manisa FK,Antalyaspor,pre,0
+02/05/2027,,Mardin 1969,Keçiörengücü,pre,0
+02/05/2027,,Muğlaspor,Pendikspor,pre,0
+08/05/2027,,Antalyaspor,Batman Petrolspor,pre,0
+08/05/2027,,Bandırmaspor,Esenler Erokspor,pre,0
+08/05/2027,,Bodrumspor,Karagumruk,pre,0
+08/05/2027,,Boluspor,Kayserispor,pre,0
+08/05/2027,,Keçiörengücü,Muğlaspor,pre,0
+08/05/2027,,Pendikspor,Mardin 1969,pre,0
+08/05/2027,,Sarıyer,Manisa FK,pre,0
+08/05/2027,,Sivasspor,Istanbulspor,pre,0
+08/05/2027,,Vanspor,Iğdır FK,pre,0
+08/05/2027,,Ümraniyespor,Bursaspor,pre,0

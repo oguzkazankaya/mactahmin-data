@@ -1,0 +1,160 @@
+Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,FTR
+T2,07/08/2026,19:30,Boluspor,Manisa FK,1,2,A
+T2,08/08/2026,15:00,Bandırmaspor,Istanbulspor,3,0,H
+T2,08/08/2026,17:00,Sivasspor,Esenler Erokspor,0,0,D
+T2,08/08/2026,17:00,Ümraniyespor,Mardin 1969,0,0,D
+T2,08/08/2026,19:30,Antalyaspor,Keçiörengücü,4,3,H
+T2,09/08/2026,17:00,Iğdır FK,Karagumruk,2,0,H
+T2,09/08/2026,17:00,Sarıyer,Muğlaspor,2,0,H
+T2,09/08/2026,19:30,Bodrumspor,Bursaspor,0,2,A
+T2,09/08/2026,19:30,Vanspor,Kayserispor,0,2,A
+T2,10/08/2026,19:30,Pendikspor,Batman Petrolspor,2,2,D
+T2,14/08/2026,19:30,Esenler Erokspor,Sarıyer,1,1,D
+T2,15/08/2026,17:00,Istanbulspor,Bodrumspor,2,2,D
+T2,15/08/2026,17:00,Karagumruk,Ümraniyespor,2,1,H
+T2,15/08/2026,19:30,Manisa FK,Vanspor,4,1,H
+T2,15/08/2026,19:34,Bursaspor,Iğdır FK,1,0,H
+T2,16/08/2026,17:00,Kayserispor,Sivasspor,2,0,H
+T2,16/08/2026,17:00,Keçiörengücü,Pendikspor,4,1,H
+T2,16/08/2026,19:30,Mardin 1969,Antalyaspor,2,0,H
+T2,16/08/2026,19:30,Muğlaspor,Bandırmaspor,0,0,D
+T2,17/08/2026,19:30,Batman Petrolspor,Boluspor,2,0,H
+T2,21/08/2026,19:30,Karagumruk,Bursaspor,2,1,H
+T2,22/08/2026,17:00,Iğdır FK,Kayserispor,0,1,A
+T2,22/08/2026,17:00,Ümraniyespor,Esenler Erokspor,1,1,D
+T2,22/08/2026,19:30,Antalyaspor,Pendikspor,2,3,A
+T2,22/08/2026,19:30,Bodrumspor,Muğlaspor,0,0,D
+T2,23/08/2026,15:00,Bandırmaspor,Keçiörengücü,1,1,D
+T2,23/08/2026,17:00,Boluspor,Mardin 1969,0,3,A
+T2,23/08/2026,19:30,Sarıyer,Batman Petrolspor,1,2,A
+T2,23/08/2026,19:30,Vanspor,Istanbulspor,3,2,H
+T2,24/08/2026,19:30,Sivasspor,Manisa FK,2,2,D
+T2,28/08/2026,17:00,Keçiörengücü,Ümraniyespor,2,2,D
+T2,28/08/2026,17:00,Pendikspor,Bandırmaspor,1,1,D
+T2,28/08/2026,19:30,Antalyaspor,Sarıyer,1,2,A
+T2,28/08/2026,19:30,Muğlaspor,Boluspor,2,0,H
+T2,29/08/2026,17:00,Istanbulspor,Karagumruk,1,1,D
+T2,29/08/2026,17:00,Kayserispor,Bursaspor,1,2,A
+T2,29/08/2026,19:30,Batman Petrolspor,Sivasspor,2,1,H
+T2,29/08/2026,19:30,Mardin 1969,Vanspor,1,1,D
+T2,30/08/2026,17:00,Esenler Erokspor,Iğdır FK,0,1,A
+T2,30/08/2026,19:30,Manisa FK,Bodrumspor,0,0,D
+T2,01/09/2026,14:00,Bandırmaspor,Antalyaspor,0,1,A
+T2,01/09/2026,15:00,Ümraniyespor,Muğlaspor,0,1,A
+T2,01/09/2026,18:00,Boluspor,Keçiörengücü,0,2,A
+T2,01/09/2026,18:00,Sarıyer,Pendikspor,2,0,H
+T2,02/09/2026,15:00,Vanspor,Batman Petrolspor,0,2,A
+T2,02/09/2026,18:00,Karagumruk,Kayserispor,1,1,D
+T2,02/09/2026,18:00,Sivasspor,Mardin 1969,2,2,D
+T2,03/09/2026,15:00,Iğdır FK,Manisa FK,4,2,H
+T2,03/09/2026,18:00,Bodrumspor,Esenler Erokspor,0,0,D
+T2,03/09/2026,18:00,Bursaspor,Istanbulspor,4,0,H
+T2,05/09/2026,14:00,Bandırmaspor,Boluspor,6,0,H
+T2,05/09/2026,18:00,Keçiörengücü,Sarıyer,3,0,H
+T2,05/09/2026,18:00,Pendikspor,Ümraniyespor,1,0,H
+T2,06/09/2026,18:00,Antalyaspor,Sivasspor,1,2,A
+T2,06/09/2026,18:00,Batman Petrolspor,Karagumruk,4,3,H
+T2,06/09/2026,18:00,Muğlaspor,Vanspor,2,2,D
+T2,07/09/2026,15:00,Esenler Erokspor,Kayserispor,0,3,A
+T2,07/09/2026,15:00,Istanbulspor,Iğdır FK,1,2,A
+T2,07/09/2026,18:00,Manisa FK,Bursaspor,1,2,A
+T2,07/09/2026,18:00,Mardin 1969,Bodrumspor,1,0,H
+T2,11/09/2026,18:00,Sarıyer,Bandırmaspor,1,1,D
+T2,12/09/2026,15:00,Boluspor,Pendikspor,1,1,D
+T2,12/09/2026,15:00,Vanspor,Keçiörengücü,1,1,D
+T2,12/09/2026,18:00,Bodrumspor,Batman Petrolspor,4,0,H
+T2,12/09/2026,18:00,Ümraniyespor,Antalyaspor,1,2,A
+T2,13/09/2026,15:00,Iğdır FK,Mardin 1969,1,0,H
+T2,13/09/2026,15:00,Sivasspor,Muğlaspor,1,1,D
+T2,13/09/2026,18:00,Bursaspor,Esenler Erokspor,2,2,D
+T2,13/09/2026,18:00,Karagumruk,Manisa FK,1,1,D
+T2,14/09/2026,18:00,Kayserispor,Istanbulspor,4,0,H
+T2,18/09/2026,14:00,Bandırmaspor,Ümraniyespor,0,1,A
+T2,18/09/2026,18:00,Muğlaspor,Iğdır FK,2,2,D
+T2,19/09/2026,15:00,Keçiörengücü,Sivasspor,1,1,D
+T2,19/09/2026,15:00,Sarıyer,Boluspor,2,1,H
+T2,19/09/2026,18:00,Batman Petrolspor,Bursaspor,1,2,A
+T2,19/09/2026,18:00,Esenler Erokspor,Karagumruk,0,2,A
+T2,20/09/2026,15:00,Manisa FK,Istanbulspor,0,1,A
+T2,20/09/2026,15:00,Pendikspor,Bodrumspor,1,1,D
+T2,20/09/2026,18:00,Mardin 1969,Kayserispor,0,1,A
+T2,20/09/2026,18:10,Antalyaspor,Vanspor,3,0,H
+T2,09/10/2026,15:00,Bodrumspor,Keçiörengücü,0,2,A
+T2,09/10/2026,15:00,Sivasspor,Pendikspor,4,1,H
+T2,09/10/2026,18:00,Vanspor,Bandırmaspor,0,2,A
+T2,09/10/2026,18:00,Ümraniyespor,Sarıyer,1,1,D
+T2,10/10/2026,11:30,Boluspor,Antalyaspor,0,1,A
+T2,10/10/2026,14:00,Iğdır FK,Batman Petrolspor,2,1,H
+T2,10/10/2026,17:00,Istanbulspor,Esenler Erokspor,0,1,A
+T2,10/10/2026,17:00,Kayserispor,Manisa FK,3,2,H
+T2,11/10/2026,14:00,Karagumruk,Muğlaspor,1,1,D
+T2,11/10/2026,17:00,Bursaspor,Mardin 1969,1,2,A
+T2,13/10/2026,12:30,Bandırmaspor,Sivasspor,1,1,D
+T2,13/10/2026,15:00,Sarıyer,Bodrumspor,1,4,A
+T2,13/10/2026,18:00,Pendikspor,Vanspor,1,2,A
+T2,14/10/2026,12:30,Batman Petrolspor,Istanbulspor,4,2,H
+T2,14/10/2026,18:00,Antalyaspor,Kayserispor,0,4,A
+T2,14/10/2026,18:00,Keçiörengücü,Iğdır FK,0,0,D
+T2,15/10/2026,15:00,Mardin 1969,Karagumruk,1,0,H
+T2,15/10/2026,18:00,Manisa FK,Esenler Erokspor,1,1,D
+T2,15/10/2026,18:00,Muğlaspor,Bursaspor,0,3,A
+T2,17/10/2026,14:00,Sivasspor,Sarıyer,1,1,D
+T2,17/10/2026,17:00,Bodrumspor,Bandırmaspor,2,1,H
+T2,18/10/2026,11:30,Iğdır FK,Boluspor,1,0,H
+T2,18/10/2026,14:00,Kayserispor,Batman Petrolspor,2,2,D
+T2,18/10/2026,14:00,Vanspor,Ümraniyespor,0,2,A
+T2,18/10/2026,17:00,Istanbulspor,Antalyaspor,0,2,A
+T2,19/10/2026,15:00,Karagumruk,Keçiörengücü,1,2,A
+T2,19/10/2026,15:00,Manisa FK,Muğlaspor,3,4,A
+T2,19/10/2026,18:00,Bursaspor,Pendikspor,2,0,H
+T2,19/10/2026,18:00,Esenler Erokspor,Mardin 1969,4,2,H
+T2,23/10/2026,18:00,Boluspor,Vanspor,0,3,A
+T2,24/10/2026,11:30,Bandırmaspor,Iğdır FK,1,2,A
+T2,24/10/2026,11:30,Ümraniyespor,Sivasspor,4,0,H
+T2,24/10/2026,14:00,Muğlaspor,Istanbulspor,5,0,H
+T2,24/10/2026,17:00,Sarıyer,Karagumruk,0,2,A
+T2,25/10/2026,10:30,Batman Petrolspor,Esenler Erokspor,3,2,H
+T2,25/10/2026,10:30,Pendikspor,Kayserispor,2,2,D
+T2,25/10/2026,13:00,Antalyaspor,Bodrumspor,1,2,A
+T2,25/10/2026,16:00,Keçiörengücü,Bursaspor,2,4,A
+T2,26/10/2026,17:00,Mardin 1969,Manisa FK,2,1,H
+T2,30/10/2026,17:00,Esenler Erokspor,Keçiörengücü,3,2,H
+T2,31/10/2026,10:30,Vanspor,Sarıyer,1,0,H
+T2,31/10/2026,13:00,Karagumruk,Pendikspor,0,1,A
+T2,31/10/2026,13:03,Bursaspor,Bandırmaspor,3,0,H
+T2,31/10/2026,16:00,Manisa FK,Batman Petrolspor,2,1,H
+T2,01/11/2026,10:30,Sivasspor,Boluspor,1,2,A
+T2,01/11/2026,13:00,Istanbulspor,Mardin 1969,1,2,A
+T2,01/11/2026,13:00,Iğdır FK,Antalyaspor,1,1,D
+T2,01/11/2026,16:00,Bodrumspor,Ümraniyespor,1,1,D
+T2,02/11/2026,17:00,Kayserispor,Muğlaspor,6,0,H
+T2,06/11/2026,17:00,Antalyaspor,Bursaspor,1,1,D
+T2,06/11/2026,17:00,Sarıyer,Iğdır FK,1,1,D
+T2,07/11/2026,10:30,Keçiörengücü,Manisa FK,1,0,H
+T2,07/11/2026,10:30,Vanspor,Sivasspor,3,1,H
+T2,07/11/2026,13:00,Muğlaspor,Esenler Erokspor,0,5,A
+T2,07/11/2026,16:00,Pendikspor,Istanbulspor,0,2,A
+T2,08/11/2026,10:30,Bandırmaspor,Karagumruk,0,4,A
+T2,08/11/2026,13:00,Boluspor,Bodrumspor,1,2,A
+T2,08/11/2026,13:00,Ümraniyespor,Kayserispor,2,1,H
+T2,08/11/2026,16:00,Mardin 1969,Batman Petrolspor,1,1,D
+T2,20/11/2026,17:00,Iğdır FK,Ümraniyespor,2,2,D
+T2,21/11/2026,10:30,Istanbulspor,Keçiörengücü,0,1,A
+T2,21/11/2026,10:30,Mardin 1969,Bandırmaspor,1,2,A
+T2,21/11/2026,13:00,Kayserispor,Sarıyer,3,1,H
+T2,21/11/2026,16:00,Karagumruk,Boluspor,0,0,D
+T2,22/11/2026,10:30,Batman Petrolspor,Muğlaspor,2,0,H
+T2,22/11/2026,13:00,Esenler Erokspor,Antalyaspor,2,1,H
+T2,22/11/2026,13:00,Manisa FK,Pendikspor,2,0,H
+T2,22/11/2026,16:00,Bursaspor,Sivasspor,2,0,H
+T2,23/11/2026,17:00,Bodrumspor,Vanspor,2,1,H
+T2,27/11/2026,17:00,Sarıyer,Istanbulspor,1,0,H
+T2,27/11/2026,17:00,Ümraniyespor,Manisa FK,2,2,D
+T2,28/11/2026,10:30,Bandırmaspor,Batman Petrolspor,1,4,A
+T2,28/11/2026,10:30,Sivasspor,Bodrumspor,0,4,A
+T2,28/11/2026,13:00,Vanspor,Bursaspor,1,1,D
+T2,28/11/2026,16:00,Muğlaspor,Mardin 1969,3,0,H
+T2,29/11/2026,10:30,Pendikspor,Iğdır FK,3,0,H
+T2,29/11/2026,13:00,Antalyaspor,Karagumruk,3,0,H
+T2,29/11/2026,13:00,Boluspor,Esenler Erokspor,0,2,A
+T2,29/11/2026,16:00,Keçiörengücü,Kayserispor,1,1,D

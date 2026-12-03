@@ -378,6 +378,23 @@ def main():
                         rec = {"id": tid, "espn": espn, "short": espn, "abbr": "", "logo": LOGO.format(tid) if tid else None}
                         put(name, rec, code if s == seasons[0] else None)
 
+    # TFF verisi (1. Lig ve Türkiye Kupası; ESPN'de yok): adlar fetch_tff.py'nin verdiği adlardır. Takım kütüphanede
+    # zaten varsa (ör. Süper Lig'den düşen takım: ESPN kimliği ve logosu) yalnızca yarışma eklenir; yoksa TFF logosuyla eklenir
+    tff_logo = {}
+    if os.path.exists(f"{ROOT}/tff/clubs.csv"):
+        with open(f"{ROOT}/tff/clubs.csv", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r.get("Name") and r.get("Logo"):
+                    tff_logo.setdefault(r["Name"], r["Logo"])
+    for code, paths in (("T2", [f"{ROOT}/{s}/T2.csv" for s in seasons] + [f"{ROOT}/schedule/{seasons[0]}/T2.csv"]),
+                        ("TKF", [f"{ROOT}/cup/{s}/TKF.csv" for s in seasons[:3]])):
+        for path in paths:
+            current = f"/{seasons[0]}/" in path
+            for r in read_csv(path):
+                for name in (r["HomeTeam"], r["AwayTeam"]):
+                    rec = {"espn": name, "short": name, "abbr": "", "logo": tff_logo.get(name)}
+                    put(name, rec, code if current else None)
+
     # aynı ESPN kimliği iki ada bağlanmasın (yanlış öğrenme): lig verisinde olan ad kalır
     by_id = {}
     for name, t in list(teams.items()):
