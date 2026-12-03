@@ -44,7 +44,7 @@ Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY
 1644350,CDR,29/10/2026,18:00,Coruxo,Zamora CF,0,2,0,1,,,,,,,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9385,9418
 1644358,CDR,29/10/2026,18:00,UB Lebrijana,Getafe,2,3,2,2,,,,,,,2,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9761,546
 1644368,CDR,29/10/2026,18:00,Poblense,Ceuta,1,2,1,0,,,,,,,2,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,5273,10139
-1644377,CDR,29/10/2026,18:00,San Sebastián de los Reyes,Coria,1,2,0,1,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,9412,9827
+1644377,CDR,29/10/2026,18:00,San Sebastián de los Reyes,Almería,1,2,0,1,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,9412,9827
 1644347,CDR,29/10/2026,18:30,Cieza,Granada,0,3,0,1,,,,,,,2,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,20277,715
 1644337,CDR,29/10/2026,19:00,Antequera CF,Aguilas,2,0,1,0,,,,,,,3,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,9742,9823
 1644349,CDR,29/10/2026,19:00,Conquense,Castellón,0,3,0,2,,,,,,,1,2,1,1,post,,,,,,,first-round,,,,A,,0,,,,api1,5257,5254
@@ -99,7 +99,7 @@ Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY
 1651680,CDR,02/12/2026,20:00,Sestao,Villarreal,1,2,0,2,6,12,2,5,3,8,4,6,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,9413,533
 1651661,CDR,03/12/2026,18:00,Atlético Paso,Sevilla,1,8,1,3,6,24,3,14,3,6,3,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,9791,536
 1651676,CDR,03/12/2026,18:00,Real Ávila,Getafe,1,0,0,0,9,12,5,4,3,11,4,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,9736,546
-1651658,CDR,03/12/2026,20:00,Amorebieta,Osasuna,,,,,,,,,,,,,,,in,,,,,,,second-round,,,,,,0,,,,api1,9380,727
-1651662,CDR,03/12/2026,20:00,Coria,Málaga,,,,,,,,,,,,,,,in,,,,,,,second-round,,,,,,0,,,,api1,9827,535
-1651670,CDR,03/12/2026,20:00,Real Jaen CF,Valencia,,,,,,,,,,,,,,,in,,,,,,,second-round,,,,,,0,,,,api1,5274,532
-1651683,CDR,03/12/2026,20:00,Real Zaragoza,Burgos,,,,,,,,,,,,,,,in,,,,,,,second-round,,,,,,0,,,,api1,732,9580
+1651658,CDR,03/12/2026,20:00,Amorebieta,Osasuna,0,3,0,1,6,21,1,6,1,5,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,9380,727
+1651662,CDR,03/12/2026,20:00,Almería,Málaga,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,9827,535
+1651670,CDR,03/12/2026,20:00,Real Jaen CF,Valencia,0,2,0,0,16,6,5,1,6,3,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,5274,532
+1651683,CDR,03/12/2026,20:00,Real Zaragoza,Burgos,5,0,3,0,,,,,,,0,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,732,9580
