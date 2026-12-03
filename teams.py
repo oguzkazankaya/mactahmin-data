@@ -13,7 +13,7 @@ ESPN adı ile football-data adı arasındaki köprü bir kez öğrenilir ve dosy
      football-data maçlarındaki adlar oylanır (en az 2 oy ve tek kazanan).
 Yeni takım çıkmadıkça ESPN'e yalnızca lig takım listeleri için gidilir (günde bir; diğer çalışmalarda dosya aynen kalır).
 
-Çıktı: data/teams.csv (Name,Espn,Id,Short,Abbr,Logo,Comps; Comps "|" ile ayrılmış),
+Çıktı: data/teams.csv (Name,Espn,Id,Short,Abbr,Logo,Comps,ApiId; Comps "|" ile ayrılmış; ApiId: API-Football takım kimliği),
        data/teams_meta.txt (lig listelerinin son yenilenme zamanı),
        data/teams_unmatched.txt (eşlenemeyen lig takımları, kontrol için)
 Yalnızca standart kütüphane kullanır.
@@ -41,7 +41,7 @@ LEAGUES = {"T1": "tur.1", "E0": "eng.1", "SP1": "esp.1", "D1": "ger.1", "I1": "i
 EVENT_FILES = {"euro": ["UCL", "UEL", "UECL"], "cup": ["FAC", "EFL", "CDR", "DFB", "CIT", "CDF"]}
 OUT = f"{ROOT}/teams.csv"
 META = f"{ROOT}/teams_meta.txt"
-FIELDS = ["Name", "Espn", "Id", "Short", "Abbr", "Logo", "Comps"]
+FIELDS = ["Name", "Espn", "Id", "Short", "Abbr", "Logo", "Comps", "ApiId"]
 LOGO = "https://a.espncdn.com/i/teamlogos/soccer/500/{}.png"
 REFRESH_HOURS = 20
 
@@ -216,6 +216,27 @@ def learn(slug, team_id, fd_rows, start_year=None):
     (best, v), *rest = votes.most_common(2) + [(None, 0)]
     second = rest[0][1] if rest else 0
     return best if v >= 2 and v >= 2 * second else None
+
+
+def api_ids():
+    """API-Football takım kimlikleri (fetch_apif.py'nin öğrendiği apif/teams.csv): veri adı -> kimlik.
+    Lig verisindeki ad ve kupa verisindeki ad ikisi de anahtar; birden çok kimliğe düşen ad atlanır."""
+    out, bad = {}, set()
+    if not os.path.exists("apif/teams.csv"):
+        return {}
+    with open("apif/teams.csv", encoding="utf-8-sig") as f:
+        rows = list(csv.DictReader(f))
+    for r in rows:
+        for k in ("League", "Cup"):
+            n = (r.get(k) or "").strip()
+            if not n or not r.get("ApiId"):
+                continue
+            if n in out and out[n] != r["ApiId"]:
+                bad.add(n)
+            out[n] = r["ApiId"]
+    for n in bad:
+        out.pop(n, None)
+    return out
 
 
 def _read_lib():
@@ -417,12 +438,14 @@ def main():
     if not teams:
         print("Takım kütüphanesi boş kaldı; eski dosya korunuyor")
         return 1
+    apis = api_ids()
     with open(OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
         for name, t in sorted(teams.items()):
             w.writerow({"Name": name, "Espn": t.get("espn", ""), "Id": t.get("id", ""), "Short": t.get("short", ""),
-                        "Abbr": t.get("abbr", ""), "Logo": t.get("logo", ""), "Comps": "|".join(t.get("comps", []))})
+                        "Abbr": t.get("abbr", ""), "Logo": t.get("logo", ""), "Comps": "|".join(t.get("comps", [])),
+                        "ApiId": apis.get(name) or apis.get(t.get("espn", ""), "")})
     # yenileme damgası yalnızca bütün lig listeleri alındıysa (ESPN hata verdiyse bir sonraki çalışmada yeniden denenir)
     if not fresh and fetched == len(LEAGUES):
         with open(META, "w", encoding="utf-8") as f:

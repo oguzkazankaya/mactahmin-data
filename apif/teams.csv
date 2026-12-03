@@ -1,0 +1,968 @@
+ApiId,ApiName,League,Cup
+33,Manchester United,Man United,Manchester United
+34,Newcastle,Newcastle,Newcastle United
+35,Bournemouth,Bournemouth,AFC Bournemouth
+36,Fulham,Fulham,Fulham
+37,Huddersfield,Huddersfield,Huddersfield Town
+38,Watford,Watford,Watford
+39,Wolves,Wolves,Wolverhampton Wanderers
+40,Liverpool,Liverpool,Liverpool
+41,Southampton,Southampton,Southampton
+42,Arsenal,Arsenal,Arsenal
+43,Cardiff,Cardiff,Cardiff City
+44,Burnley,Burnley,Burnley
+45,Everton,Everton,Everton
+46,Leicester,Leicester,Leicester City
+47,Tottenham,Tottenham,Tottenham Hotspur
+48,West Ham,West Ham,West Ham United
+49,Chelsea,Chelsea,Chelsea
+50,Manchester City,Man City,Manchester City
+51,Brighton,Brighton,Brighton & Hove Albion
+52,Crystal Palace,Crystal Palace,Crystal Palace
+53,Reading,,Reading
+54,Birmingham,Birmingham,Birmingham City
+55,Brentford,Brentford,Brentford
+56,Bristol City,Bristol City,Bristol City
+57,Ipswich,Ipswich,Ipswich Town
+58,Millwall,Millwall,Millwall
+59,Preston,Preston,Preston North End
+60,West Brom,West Brom,West Bromwich Albion
+61,Wigan,,Wigan Athletic
+62,Sheffield Utd,Sheffield United,Sheffield United
+63,Leeds,Leeds,Leeds United
+64,Hull City,Hull,Hull City
+65,Nottingham Forest,Nott'm Forest,Nottingham Forest
+66,Aston Villa,Aston Villa,Aston Villa
+67,Blackburn,Blackburn,Blackburn Rovers
+68,Bolton,Bolton,Bolton Wanderers
+69,Derby,Derby,Derby County
+70,Middlesbrough,Middlesbrough,Middlesbrough
+71,Norwich,Norwich,Norwich City
+72,QPR,QPR,Queens Park Rangers
+73,Rotherham,Rotherham,Rotherham United
+74,Sheffield Wednesday,Sheffield Weds,Sheffield Wednesday
+75,Stoke City,Stoke,Stoke City
+76,Swansea,Swansea,Swansea City
+77,Angers,Angers,Angers
+78,Bordeaux,Bordeaux,Bordeaux
+79,Lille,Lille,Lille
+80,Lyon,Lyon,Lyon
+81,Marseille,Marseille,Marseille
+82,Montpellier,Montpellier,Montpellier
+83,Nantes,Nantes,Nantes
+84,Nice,Nice,Nice
+85,Paris Saint Germain,Paris SG,Paris Saint-Germain
+87,Amiens,Amiens,SC Amiens
+88,Caen,Caen,Caen
+89,Dijon,Dijon,Dijon FCO
+90,Guingamp,Guingamp,Guingamp
+91,Monaco,Monaco,AS Monaco
+93,Reims,Reims,Stade de Reims
+94,Rennes,Rennes,Stade Rennais
+95,Strasbourg,Strasbourg,Strasbourg
+96,Toulouse,Toulouse,Toulouse
+97,Lorient,Lorient,Lorient
+98,Ajaccio,Ajaccio,
+99,Clermont Foot,Clermont,Clermont Foot
+101,Grenoble,Grenoble,Grenoble
+102,Nancy,Nancy,AS Nancy Lorraine
+103,Orleans,,Orléans
+104,RED Star FC 93,Red Star,
+105,Valenciennes,Valenciennes,Valenciennes
+106,Stade Brestois 29,Brest,Brest
+107,Chateauroux,,Chateauroux
+108,Auxerre,Auxerre,AJ Auxerre
+110,Estac Troyes,Troyes,Troyes
+111,Le Havre,Le Havre,Le Havre AC
+112,Metz,Metz,Metz
+114,Paris FC,Paris FC,Paris FC
+115,Sochaux,Sochaux,Sochaux
+116,Lens,Lens,Lens
+157,Bayern Munich,Bayern Munich,Bayern Munich
+158,Fortuna Dusseldorf,Fortuna Dusseldorf,Fortuna Düsseldorf
+159,Hertha Berlin,Hertha,Hertha Berlin
+160,SC Freiburg,Freiburg,SC Freiburg
+161,VfL Wolfsburg,Wolfsburg,VfL Wolfsburg
+162,Werder Bremen,Werder Bremen,Werder Bremen
+163,Borussia Monchengladbach,M'gladbach,Borussia Mönchengladbach
+164,FSV Mainz 05,Mainz,Mainz
+165,Borussia Dortmund,Dortmund,Borussia Dortmund
+166,Hannover 96,Hannover,Hannover 96
+167,1899 Hoffenheim,Hoffenheim,TSG Hoffenheim
+168,Bayer Leverkusen,Leverkusen,Bayer Leverkusen
+169,Eintracht Frankfurt,Ein Frankfurt,Eintracht Frankfurt
+170,FC Augsburg,Augsburg,FC Augsburg
+171,FC Nurnberg,Nurnberg,1. FC Nürnberg
+172,VfB Stuttgart,Stuttgart,VfB Stuttgart
+173,RB Leipzig,RB Leipzig,RB Leipzig
+174,FC Schalke 04,Schalke 04,Schalke 04
+175,Hamburger SV,Hamburg,Hamburg SV
+176,Vfl Bochum,Bochum,VfL Bochum
+177,Jahn Regensburg,Regensburg,SSV Jahn Regensburg
+178,SpVgg Greuther Furth,Greuther Furth,SpVgg Greuther Fürth
+179,FC Magdeburg,Magdeburg,1. FC Magdeburg
+180,FC Heidenheim,Heidenheim,1. FC Heidenheim 1846
+181,SV Darmstadt 98,Darmstadt,SV Darmstadt 98
+182,Union Berlin,Union Berlin,1. FC Union Berlin
+183,Dynamo Dresden,Dresden,Dynamo Dresden
+184,FC Ingolstadt 04,,FC Ingolstadt 04
+185,SC Paderborn 07,Paderborn,SC Paderborn 07
+186,FC St. Pauli,St Pauli,St. Pauli
+187,MSV Duisburg,,MSV Duisburg
+188,Arminia Bielefeld,Bielefeld,Arminia Bielefeld
+189,SV Sandhausen,,SV Sandhausen
+190,Erzgebirge Aue,,FC Erzgebirge Aue
+191,Holstein Kiel,Holstein Kiel,Holstein Kiel
+192,1. FC Köln,FC Koln,FC Cologne
+194,Ajax,,Ajax Amsterdam
+197,PSV Eindhoven,,PSV Eindhoven
+201,AZ Alkmaar,,AZ Alkmaar
+207,Utrecht,,FC Utrecht
+209,Feyenoord,,Feyenoord Rotterdam
+211,Benfica,,Benfica
+212,FC Porto,,FC Porto
+217,SC Braga,,Braga
+224,Vitória SC,,Vitória de Guimaraes
+228,Sporting CP,,Sporting CP
+247,Celtic,,Celtic
+252,Aberdeen,,Aberdeen
+257,Rangers,,Rangers
+276,Breidablik,,Breidablik
+278,Vikingur Reykjavik,,Vikingur Reykjavik
+319,Brann,,SK Brann
+321,Lillestrom,,Lillestrom
+327,Bodo/Glimt,,Bodo/Glimt
+329,Molde,,Molde
+336,Jagiellonia,,Jagiellonia Bialystok
+339,Legia Warszawa,,Legia Warsaw
+347,Lech Poznan,,Lech Poznan
+354,The New Saints,,The New Saints
+364,Djurgardens IF,,Djurgården
+367,BK Hacken,,BK Häcken
+372,IF Elfsborg,,IF Elfsborg
+375,Malmo FF,,Malmö FF
+394,Dinamo Minsk,,Dinamo Minsk
+397,FC Midtjylland,,FC Midtjylland
+398,FC Nordsjaelland,,FC Nordsjælland
+400,FC Copenhagen,,F.C. København
+406,Aarhus,,AGF
+410,GO Ahead Eagles,,Go Ahead Eagles
+413,NEC Nijmegen,,NEC Nijmegen
+415,Twente,,FC Twente
+430,Bourg-en-bresse 01,,Bourg-Peronnas
+431,Quevilly,Quevilly Rouen,US Quevilly
+433,Laval,Laval,Stade Laval
+487,Lazio,Lazio,Lazio
+488,Sassuolo,Sassuolo,Sassuolo
+489,AC Milan,Milan,AC Milan
+490,Cagliari,Cagliari,Cagliari
+492,Napoli,Napoli,Napoli
+494,Udinese,Udinese,Udinese
+495,Genoa,Genoa,Genoa
+496,Juventus,Juventus,Juventus
+497,AS Roma,Roma,AS Roma
+498,Sampdoria,Sampdoria,Sampdoria
+499,Atalanta,Atalanta,Atalanta
+500,Bologna,Bologna,Bologna
+501,Crotone,,Crotone
+502,Fiorentina,Fiorentina,Fiorentina
+503,Torino,Torino,Torino
+504,Hellas Verona,Verona,Hellas Verona
+505,Inter,Inter,Internazionale
+506,Benevento,Benevento,Benevento
+507,Ascoli,Ascoli,Ascoli
+508,Bari,Bari,Bari
+509,Cesena,Cesena,Cesena
+510,Cittadella,Cittadella,Cittadella
+511,Empoli,Empoli,Empoli
+512,Frosinone,Frosinone,Frosinone
+514,Salernitana,Salernitana,Salernitana
+515,Spezia,Spezia,Spezia
+516,Ternana,Ternana,Ternana
+517,Venezia,Venezia,Venezia
+518,Brescia,Brescia,Brescia
+520,Cremonese,Cremonese,Cremonese
+521,Foggia,,Foggia
+522,Palermo,Palermo,Palermo
+523,Parma,Parma,Parma
+525,Pescara,Pescara,Pescara
+527,Virtus Entella,Virtus Entella,Virtus Entella
+528,Avellino,Avellino,US Avellino
+529,Barcelona,Barcelona,Barcelona
+530,Atletico Madrid,Ath Madrid,Atlético Madrid
+531,Athletic Club,Ath Bilbao,Athletic Club
+532,Valencia,Valencia,Valencia
+533,Villarreal,Villarreal,Villarreal
+534,Las Palmas,Las Palmas,Las Palmas
+535,Malaga,Malaga,Málaga
+536,Sevilla,Sevilla,Sevilla
+537,Leganes,Leganes,Leganés
+538,Celta Vigo,Celta,Celta Vigo
+539,Levante,Levante,Levante
+540,Espanyol,Espanol,Espanyol
+541,Real Madrid,Real Madrid,Real Madrid
+542,Alaves,Alaves,Alavés
+543,Real Betis,Betis,Real Betis
+544,Deportivo La Coruna,La Coruna,Deportivo
+545,Eibar,Eibar,Eibar
+546,Getafe,Getafe,Getafe
+547,Girona,Girona,Girona
+548,Real Sociedad,Sociedad,Real Sociedad
+549,Beşiktaş,Besiktas,Besiktas
+550,Shakhtar Donetsk,,Shakhtar Donetsk
+551,FC Basel 1893,,FC Basel
+553,Olympiakos Piraeus,,Olympiacos
+554,Anderlecht,,Anderlecht
+556,Qarabag,,FK Qarabag
+559,FCSB,,FCSB
+560,Slavia Praha,,Slavia Prague
+561,HNK Rijeka,,Rijeka
+562,FC Astana,,FC Astana
+563,Hapoel Beer Sheva,,Hapoel Be'er
+564,Başakşehir,Buyuksehyr,Buyuksehyr
+565,BSC Young Boys,,Young Boys
+566,Ludogorets,,Ludogorets Razgrad
+567,Plzen,,Viktoria Plzen
+568,Sheriff Tiraspol,,Sheriff Tiraspol
+569,Club Brugge KV,,Club Brugge
+571,Red Bull Salzburg,,RB Salzburg
+572,Dynamo Kyiv,,Dynamo Kyiv
+575,AEK Athens FC,,AEK Athens
+588,Zrinjski,,Zrinjski Mostar
+593,Europa Fc,,CE Europa
+598,FK Crvena Zvezda,,Red Star Belgrade
+599,Zorya Luhansk,,FC Zorya Luhansk
+604,Maccabi Tel Aviv,,Maccabi Tel-Aviv
+606,FC Lugano,,FC Lugano
+607,Konyaspor,Konyaspor,Konyaspor
+608,HNK Hajduk Split,,Hajduk Split
+609,Shkendija,,KF Shkëndija
+611,Fenerbahçe,Fenerbahce,Fenerbahce
+614,AEK Larnaca,,AEK Larnaca
+617,Panathinaikos,,Panathinaikos
+619,PAOK,,PAOK
+620,Dinamo Zagreb,,Dinamo Zagreb
+628,Sparta Praha,,Sparta Prague
+631,Gent,,KAA Gent
+632,Universitatea Craiova,,Universitatea Craiova
+637,Sturm Graz,,SK Sturm Graz
+640,Mlada Boleslav,,Mlada Boleslav
+645,Galatasaray,Galatasaray,Galatasaray
+646,Levski Sofia,,Levski Sofia
+649,HJK Helsinki,,HJK Helsinki
+651,Ferencvarosi TC,,Ferencvaros
+652,Shamrock Rovers,,Shamrock Rovers
+656,Slovan Bratislava,,Slovan Bratislava
+664,Kairat Almaty,,Kairat Almaty
+667,Lincoln Red Imps FC,,Lincoln Red Imps
+677,Olimpija Ljubljana,,Olimpija Ljubljana
+701,KI Klaksvik,,KI Klaksvik
+711,Alcorcon,Alcorcon,AD Alcorcón
+713,Cordoba,Cordoba,Córdoba
+714,Gimnastic,,Gimnàstic de Tarragona
+715,Granada CF,Granada,Granada
+717,Numancia,,Numancia
+718,Oviedo,Oviedo,Real Oviedo
+719,Tenerife,Tenerife,Tenerife
+720,Valladolid,Valladolid,Real Valladolid
+722,Albacete,Albacete,Albacete
+723,Almeria,Almeria,Almería
+724,Cadiz,Cadiz,Cádiz
+725,Cultural Leonesa,Cultural Leonesa,Cultural Leonesa
+726,Huesca,Huesca,Huesca
+727,Osasuna,Osasuna,Osasuna
+728,Rayo Vallecano,Vallecano,Rayo Vallecano
+731,Sporting Gijon,Sp Gijon,Sporting Gijón
+732,Zaragoza,Zaragoza,Real Zaragoza
+740,Antwerp,,Antwerp
+741,Cercle Brugge,,Cercle Brugge KSV
+742,Genk,,Racing Genk
+744,Eintracht Braunschweig,Braunschweig,TSV Eintracht Braunschweig
+745,FC Kaiserslautern,Kaiserslautern,Kaiserslautern
+746,Sunderland,Sunderland,Sunderland
+747,Barnsley,,Barnsley
+748,Burton Albion,,Burton Albion
+759,Viking,,Viking FK
+780,Ankaraspor,,Ankaraspor
+781,Rapid Vienna,,Rapid Vienna
+784,Würzburger Kickers,,Würzburger Kickers
+785,Karlsruher SC,Karlsruhe,Karlsruher SC
+797,Elche,Elche,Elche
+798,Mallorca,Mallorca,Mallorca
+799,Mirandes,Mirandes,Mirandés
+801,Pisa,Pisa,Pisa
+853,CSKA Sofia,,CSKA Sofia
+861,Rayo Majadahonda,,Rayo Majadahonda
+863,Juve Stabia,Juve Stabia,Juve Stabia
+867,Lecce,Lecce,Lecce
+870,Padova,Padova,Padova
+876,Arezzo,Arezzo,Arezzo
+880,Reggiana,Reggiana,Reggiana
+884,Feralpisalo,FeralpiSalo,FeralpiSalo
+895,Como,Como,Como
+899,Modena,Modena,Modena
+994,Göztepe,Goztep,Goztep
+996,Alanyaspor,Alanyaspor,Alanyaspor
+997,Gençlerbirliği S.K.,Genclerbirligi,Genclerbirligi
+998,Trabzonspor,Trabzonspor,Trabzonspor
+999,Yeni Malatyaspor,Yeni Malatyaspor,Yeni Malatyaspor
+1001,Kayserispor,Kayserispor,Kayserispor
+1002,Sivasspor,Sivasspor,Sivasspor
+1003,Bursaspor,Bursaspor,Bursaspor
+1004,Kasımpaşa,Kasimpasa,Kasimpasa
+1005,Antalyaspor,Antalyaspor,Antalyaspor
+1007,Rizespor,Rizespor,Rizespor
+1009,Erzurumspor FK,Erzurumspor,Erzurumspor
+1010,Ankaragücü,Ankaragucu,Ankaragucu
+1011,FC ST. Gallen,,St. Gallen
+1014,Lausanne,,Lausanne Sports
+1026,Lask Linz,,LASK Linz
+1063,Saint Etienne,St Etienne,Saint-Étienne
+1120,Spartak Trnava,,FC Spartak Trnava
+1122,FK Jablonec,,Jablonec
+1124,OFI,,OFI Crete
+1165,KuPS,,KuPS Kuopio
+1291,Chambly Thelle FC,,FC Chambly
+1293,Drancy,,Drancy
+1294,Entente S St Gratien,,Entente SSG
+1295,Lyon Duchere,,Lyon-Duchère
+1297,PAU,Pau FC,Pau
+1298,Le Mans,Le Mans,Le Mans
+1299,Boulogne,Boulogne,Boulogne
+1300,Concarneau,Concarneau,Concarneau
+1301,Rodez,Rodez,Rodez Aveyron
+1302,Villefranche,,Villefranche
+1303,Avranches,,Avranches
+1304,Dunkerque,Dunkerque,Dunkerque
+1305,Bastia,Bastia,Bastia
+1308,Les Herbiers,,Les Herbiers
+1310,Sedan,,Sedan
+1313,Preussen Munster,Preußen Münster,Preußen Münster
+1314,SpVgg Unterhaching,,SpVgg Unterhaching
+1316,Hallescher FC,,Hallescher FC
+1317,SG Sonnenhof Grossaspach,,SG Sonnenhof Großaspch
+1318,SV Meppen,,SV Meppen
+1319,SV Wehen,Wehen,SV Wehen Wiesbaden
+1320,Energie Cottbus,Cottbus,Energie Cottbus
+1321,Hansa Rostock,Hansa Rostock,Hansa Rostock
+1323,Sportfreunde Lotte,,Sportfreunde Lotte
+1324,VfL Osnabruck,Osnabruck,VfL Osnabruck
+1325,FC Carl Zeiss Jena,,FC Carl Zeiss Jena
+1332,FSV Frankfurt,,FSV Frankfurt
+1333,AFC Wimbledon,,AFC Wimbledon
+1334,Bristol Rovers,,Bristol Rovers
+1335,Charlton,Charlton,Charlton Athletic
+1336,Fleetwood Town,,Fleetwood Town
+1337,Northampton,,Northampton Town
+1338,Oxford United,Oxford,Oxford United
+1339,Rochdale,,Rochdale
+1340,Scunthorpe,,Scunthorpe United
+1342,Walsall,,Walsall
+1343,Bradford,,Bradford City
+1345,Chesterfield,,Chesterfield
+1346,Coventry,Coventry,Coventry City
+1347,Gillingham,,Gillingham
+1348,Milton Keynes Dons,,Milton Keynes Dons
+1349,Oldham,,Oldham Athletic
+1350,Peterborough,,Peterborough United
+1351,Port Vale,,Port Vale
+1352,Shrewsbury,,Shrewsbury Town
+1353,Swindon Town,,Swindon Town
+1354,Doncaster,,Doncaster Rovers
+1355,Portsmouth,Portsmouth,Portsmouth
+1356,Blackpool,,Blackpool
+1357,Plymouth,Plymouth,Plymouth Argyle
+1358,Wycombe,,Wycombe Wanderers
+1359,Luton,Luton,Luton Town
+1360,Accrington ST,,Accrington Stanley
+1361,Colchester,,Colchester United
+1362,Crawley Town,,Crawley Town
+1363,Crewe,,Crewe Alexandra
+1364,Exeter City,,Exeter City
+1365,Grimsby,,Grimsby Town
+1367,Newport County,,Newport County
+1368,Stevenage,,Stevenage
+1369,Barnet,,Barnet
+1370,Cambridge United,,Cambridge United
+1371,Carlisle,,Carlisle United
+1372,Cheltenham,,Cheltenham Town
+1373,Leyton Orient,,Leyton Orient
+1374,Mansfield Town,,Mansfield Town
+1375,Morecambe,,Morecambe
+1376,Notts County,,Notts County
+1377,Yeovil Town,,Yeovil Town
+1378,Forest Green,,Forest Green Rovers
+1379,Lincoln,Lincoln,Lincoln City
+1380,Macclesfield,,Macclesfield FC
+1381,Tranmere,,Tranmere Rovers
+1393,Union St. Gilloise,,Union St.-Gilloise
+1578,Sudtirol,Sudtirol,Sudtirol
+1579,Monza,Monza,Monza
+1580,Catania,,Catania
+1581,Carrarese,Carrarese,Carrarese
+1584,Vicenza Virtus,Vicenza,Vicenza
+1620,FC Viktoria Koln,,Viktoria Köln
+1621,Rot-weiss Essen,,Rot-Weiss Essen
+1625,VfB Lubeck,,VfB Lübeck
+1626,FC Astoria Walldorf,,FC Astoria Walldorf
+1627,Eintracht Trier,,Eintracht Trier
+1628,Kickers Offenbach,,Kickers Offenbach
+1630,Bremer SV,,Bremer SV
+1631,Eintracht Norderstedt,,FC Eintracht Norderstedt
+1634,FC 08 Homburg,,FC 08 Homburg
+1635,FC Schweinfurt 05,,1. FC Schweinfurt 05
+1636,BFC Dynamo,,BFC Dynamo Berlin
+1639,FC Saarbrücken,,Saarbrücken
+1645,Lüneburger SK Hansa,,Lüneburger SK Hansa
+1648,TuS Koblenz,,TUS Koblenz
+1652,SSV Ulm 1846,Ulm,SSV Ulm 1846
+1655,SSV Jeddeloh,,SSV Jeddeloh II
+1657,TuS RW Koblenz,,TuS Rot-Weiß Koblenz
+1660,SV Elversberg,Elversberg,SV Elversberg
+1687,Catanzaro,Catanzaro,Catanzaro
+1693,Mantova,Mantova,Mantova
+1705,Ravenna,,Ravenna
+1710,Potenza,,Potenza
+1818,Aldershot Town,,Aldershot Town
+1819,Barrow,,Barrow
+1820,Chester,,Chester FC
+1821,Dagenham & Redbridge,,Dagenham & Redbridge
+1822,Eastleigh,,Eastleigh
+1823,Gateshead,,Gateshead
+1824,Guiseley AFC,,Guiseley
+1825,Maidstone Utd,,Maidstone United
+1828,York,,York City
+1830,Boreham Wood,,Boreham Wood
+1831,Braintree,,Braintree Town
+1832,Bromley,,Bromley
+1834,Solihull Moors,,Solihull Moors
+1835,Sutton Utd,,Sutton United
+1837,Wrexham,Wrexham,Wrexham
+1839,AFC Fylde,,AFC Fylde
+1842,Harrogate Town,,Harrogate Town
+1844,Salford City,,Salford City
+2184,Servette FC,,Servette
+2247,Apoel Nicosia,,Apoel Nicosia
+2250,Sigma Olomouc,,Sigma Olomouc
+2271,Petrocub,,Petrocub
+2646,TSC Backa Topola,,FK TSC
+2656,Cukaricki,,Cukaricki Belgrade
+3010,Anglet Genets,,Anglet Genets
+3012,Annecy,Annecy,Annecy
+3022,Bergerac,,Bergerac Périgord FC
+3025,Biesheim,,Biesheim
+3026,Blois,,Blois Foot 41
+3032,Challans,,FC Challans
+3043,Croix Football IC,,IC Croix
+3048,Etoile Matoury,,AS Etoile Matoury
+3053,Golden Lion,,Golden Lion
+3058,Haguenau,,FCSR Haguenau
+3067,Lannion,,Lannion
+3068,Le Poiré sur Vie,,Le Poire SV
+3069,Le Puy Foot,,Le Puy
+3071,Limonest,,FC Limonest
+3090,Olympique Marcquois,,Olympique Marcquois
+3095,Pays Neslois,,Neslois
+3101,Reipertswiller,,Pontarlier
+3102,Riom,,Riom
+3109,Saint-Omer,,Saint-Omer
+3113,Sarreguemines,,Sarreguemines
+3119,Stade Pontivy,,Stade Pontivy
+3123,Thaon,,ES Thaon
+3127,USSA Vertou,,Vertou
+3129,Vannes,,Vannes OC
+3130,Vendée Fontenay,,Fontenay Foot
+3131,Versailles,,Versailles 78
+3151,Avoine OCC,,Avoine OCC
+3155,Bressuire,,Bressuire
+3162,Chantilly,,Chantilly
+3170,Diables Noirs,,Diables Noirs
+3175,Fabrègues,,AS Fabregues
+3176,Feignies-Aulnoye,,Feignies
+3177,Feurs,,US Feurs
+3179,Fleury 91,,FC Fleury 91
+3181,Furiani-Agliani,,Furiani-Agliani
+3187,Hauts Lyonnais,,Hauts Lyonnais
+3200,Martigues,Martigues,Martigues
+3203,Moulien,,CS Moulien
+3214,Pontarlier,,Pontarlier
+3218,Racing Colombes 92,,Racing Club de France
+3220,Romorantin,,Romorantin
+3221,Rouen,,Rouen
+3228,Stade Bordelais,,Stade Bordelais
+3229,Stade Briochin,,Stade Briochin
+3237,Tefana,,Riom
+3245,APM Metz,,Am. du Personnel Municipal Metz
+3249,Bassin d'Arcachon Sud,,Arcachon
+3261,Dives-Cabourg,,SU Dives-Cabourg
+3267,Istres,,FC Istres
+3279,Oberlauterbach,,Oberlauterbach
+3296,Saint-Priest,,Saint-Priest
+3342,Inter Club d'Escaldes,,Inter D'Escaldes
+3364,Borac Banja Luka,,Borac Banja Luka
+3402,Omonia Nicosia,,Omonia Nicosia
+3403,Pafos,,Pafos
+3408,Aris,,Aris Limassol
+3491,Raków Częstochowa,,Raków Czestochowa
+3563,Adana Demirspor,Ad. Demirspor,Ad. Demirspor
+3564,Adanaspor,Adanaspor,Adanaspor
+3565,Afjet Afyonspor,,Afyonspor
+3566,Altay,Altay,Altay
+3567,Altınordu,,Altınordu
+3568,Balıkesirspor,,Balıkesirspor
+3569,Boluspor,Boluspor,Boluspor
+3570,Denizlispor,,Denizlispor
+3571,Elazığspor,,Elazığspor
+3572,Eskişehirspor,,Eskişehirspor
+3573,Gaziantep FK,Gaziantep,Gaziantep
+3574,Giresunspor,Giresunspor,Giresunspor
+3575,Hatayspor,Hatayspor,Hatayspor
+3577,Ümraniyespor,Ümraniyespor,Ümraniyespor
+3578,İstanbulspor,Istanbulspor,Istanbulspor
+3579,Amed,Amedspor,Amedspor
+3580,Anadolu Selçukspor,,1922 Konyaspor
+3581,Ankara Demirspor,,Ankara Demirspor
+3583,Bodrum FK,Bodrumspor,Bodrumspor
+3584,Bandırmaspor,Bandırmaspor,Bandırmaspor
+3587,Etimesgut SK,,Etimesgut
+3588,Eyüpspor,Eyupspor,Eyupspor
+3589,Fatih Karagümrük,Karagumruk,Karagumruk
+3590,Fethiyespor,,Fethiyespor
+3593,Kahramanmaraşspor,,Kahramanmaraşspor
+3594,Kastamonuspor,,Kastamonuspor
+3595,Keçiörengücü,Keçiörengücü,Keçiörengücü
+3596,Kırklarelispor,,Kırklarelispor
+3597,Manisa F.K.,Manisa FK,Manisa FK
+3599,Menemen FK,,Menemen
+3601,Pendikspor,Pendikspor,Pendikspor
+3602,Sakaryaspor,Sakaryaspor,Sakaryaspor
+3603,Samsunspor,Samsunspor,Samsunspor
+3605,Sarıyer,Sarıyer,Sarıyer
+3606,Sivas Belediyespor,,Sivas Dört Eylül Futbol A.Ş
+3607,Tarsus İdman Yurdu,,Tarsus İdman Yurdu
+3609,Beykoz Anadolu,Tuzlaspor,Tuzlaspor
+3610,Uşak Spor,,Uşak Spor
+3611,Zonguldak Kömürspor,,Zonguldak Spor
+3612,İnegölspor,,İnegölspor
+3613,Şanlıurfaspor,Şanlıurfaspor,Şanlıurfaspor
+3683,Ararat-Armenia,,Ararat-Armenia
+3684,FC Noah,,FC Noah
+3854,Shelbourne,,Shelbourne
+3872,Kauno Žalgiris,,Kauno Zalgiris
+4160,Rīgas FS,,Rigas Futbola Skola
+4195,Maccabi Haifa,,Maccabi Haifa
+4259,Alemannia Aachen,,Alemannia Aachen
+4260,Atlas Delmenhorst,,SV Atlas Delmenhorst
+4263,Oberneuland,,FC Oberneuland
+4265,Verl,,SC Verl 1924
+4266,Viktoria Berlin,,FC Viktoria 1889 Berlin
+4268,Waldhof Mannheim,,SV Waldhof Mannheim
+4360,Celje,,NK Celje
+4394,Gosier,,AS Le Gosier
+4397,Siroco Les Abymes,,Siroco Les Abymes
+4626,Hamrun Spartans,,Hamrun Spartans
+4665,Racing Santander,Santander,Racing Santander
+4666,Hércules,,Hercules
+4677,Alfreton Town,,Alfreton Town
+4684,Oxford City,,Oxford City
+4685,Slough Town,,Slough Town
+4686,Stockport County,,Stockport County
+4687,Weston-super-Mare,,Weston-super-Mare
+4689,Chelmsford City,,Chelmsford
+4691,Gainsborough Trinity,,Gainsborough Trinity
+4695,Kidderminster Harriers,,Kidderminster Harriers
+4700,Altrincham,,Altrincham
+4701,Brackley Town,,Brackley Town
+4702,Chesham United,,Chesham United
+4703,Curzon Ashton,,Curzon Ashton
+4708,St Albans City,,St Albans City
+4799,Torreense,,Torreense
+4907,Ponferradina,,Ponferradina
+5251,Barakaldo,,Barakaldo
+5254,Castellón,Castellon,Castellón
+5256,Compostela,,SD Compostela
+5259,Don Benito,,Don Benito
+5261,Ebro,,CD Ebro
+5262,FC Cartagena,Cartagena,FC Cartagena
+5264,Gimnástica Torrelavega,,Gimnástica Torrelavega
+5265,Langreo,,Langreo
+5266,Lleida Esportiu,,Lleida
+5267,Marbella,,Marbella FC
+5268,Melilla,,Melilla
+5271,Navalcarnero,,CD Artistico Navalcarnero
+5273,Poblense,,Poblense
+5274,Real Jaén,,Real Jaen CF
+5275,Real Murcia,,Real Murcia
+5277,Sant Andreu,,Sant Andreu
+5279,Tudelano,,CD Tudelano
+5280,UD Logroñés,,UD Logroñés
+5281,Unionistas de Salamanca,,Unionistas de Salamanca
+5282,Villanovense,,Villanovense
+5283,Yeclano,,Yeclano Deportivo
+5354,Larne,,Larne
+5914,Rochefort,,Rochefort FC
+6338,Bayburt İÖİ,,Bayburt Özel İdare Spor
+6339,Ergene Velimeşespor,,Ergene Velimeşe Spor
+6340,1461 Trabzon FK,,1461 Trabzon FK
+6341,Kırşehir Belediyespor,,Kırşehirspor
+6342,Vanspor FK,Vanspor,Vanspor
+6343,Çorum FK,Corum,Corum
+6379,Lecco,Lecco,
+6503,1074 Çankırıspor,,Çankırı
+6504,12 Bingölspor,,12 Bingöl Spor
+6506,1954 Kelkit Belediyespor,,Kelkit Hürriyet
+6508,Akşehirspor,,1922 Akşehir
+6509,Ağrı 1970,,Ağrı 1970
+6510,Bartınspor,,Bartınspor
+6511,Güzide Gebzespor,,Güzide Gebze
+6512,Bigaspor,,Bigaspor
+6513,Bitlis Özgüzelderespor,,Bitlis 1916
+6515,Bozüyük Vitraspor,,Bozüyük Vitraspor
+6516,Bucak Oğuzhanspor,,Bucak Oğuzhanspor
+6517,Bursa Yıldırımspor,,Bursa Yıldırım
+6518,Dersimspor,,Dersim Spor
+6519,Edirnespor,,Edirnespor
+6523,Isparta 32 Spor,,Isparta 32
+6525,Kahta 02 Spor,,Kahta 02 Spor
+6526,Karaman FK,,Karaman
+6527,Kars 36,,Kars 36 Spor
+6529,Kepezspor,,Kepez Spor
+6530,Kilis Belediyespor,,Kilis 1984
+6531,Kırıkkale Büyük Anadolu,,Kırıkkale FK
+6533,Mardin 1969,Mardin 1969,Mardin 1969
+6536,Muş Sport Klübü,,Muş Spor
+6538,Somaspor,,Somaspor
+6541,Yeşilyurt Belediyespor,,Malatya Yeşilyurt
+6544,Çarşambaspor,,Çarşambaspor
+6546,Yeni Mersin Idmanyurdu,,Yeni Mersin İdmanyurdu
+7214,Berkhamsted,,Berkhamsted
+7392,24 Erzincanspor,,Erzincanspor
+7393,Altındağ Belediyesispor,,Hacettepe 1945
+7394,Artvin Hopaspor,,Artvin Hopaspor
+7395,Batman Petrolspor,Batman Petrolspor,Batman Petrolspor
+7396,Bucaspor 1928,,Bucaspor 1928
+7398,Diyarbekirspor,,Diyarbekir Spor
+7399,Düzcespor,,Düzcespor
+7400,Elazığ Belediyespor FK,,23 Elazığ
+7401,Erbaaspor,,Erbaaspor
+7402,Esenler Erokspor,Esenler Erokspor,Esenler Erokspor
+7403,İskenderunspor,,İskenderunspor
+7404,Fatsa Belediyespor,,Fatsa Belediyespor
+7405,Gölcükspor,,Gölcükspor
+7406,Beyoğlu Yeni Çarşı,,Beyoğlu Yeni Çarşı
+7407,Karacabey Belediyespor,,Karacabey Belediyespor
+7408,Karaköprü Belediyespor,,Karaköprü Belediyespor
+7409,Karsiyaka,,Karşıyaka
+7411,Kocaelispor,Kocaelispor,Kocaelispor
+7414,Muğlaspor,Muğlaspor,Muğlaspor
+7415,Nazilli Spor,,Nazillispor
+7418,Osmaniyespor,,Osmaniyespor
+7420,Pazarspor,,Pazarspor
+7421,Serik Spor,Serik Belediyespor,Serik Belediyespor
+7422,Silivrispor,,Silivrispor
+7424,Tepecikspor,,Büyükçekmece Tepecik
+7425,Turgutluspor,,Turgutlu 1984
+7426,Yeni Orduspor,,52 Orduspor FK
+7428,Çankaya FK,,Çankaya FK
+7524,Melilla CD,,Melilla
+7612,AFC Totton,,AFC Totton
+7636,Cray Valley PM,,Cray Valley Paper Mills
+7654,Maldon & Tiptree,,Maldon & Tiptree
+7656,Marine,,Marine
+7665,Ramsgate,,Ramsgate
+7668,Sholing,,Sholing
+7706,Buxton,,Buxton
+7711,Cray Wanderers,,Cray Wanderers
+7721,Hednesford Town,,Hednesford
+7723,Horsham,,Horsham
+7744,Salisbury,,Salisbury FC
+7745,Scarborough Athletic,,Scarborough Athletic
+7746,South Shields,,South Shields
+7748,Stafford Rangers,,Stafford Rangers
+7752,Tamworth,,Tamworth
+7757,Whitby Town,,Whitby Town
+7758,Wimborne Town,,Wimborne Town
+8151,Andratx,,Andratx
+8157,FC Andorra,Andorra,FC Andorra
+8662,Tonbridge Angels,,Tonbridge Angels
+8663,Wealdstone,,Wealdstone
+8812,Harborough Town,,Harborough Town
+8899,Plymouth Parkway,,Plymouth Parkway
+8928,Sheppey United,,Sheppey United
+9246,Trélissac,,Trelissac FC
+9254,Chasselay MDA,,GOAL FC
+9268,Bourgoin-Jallieu,,FC Bourgoin-Jallieu
+9272,Châteaubriant,,Chateaubriant
+9274,Dieppe,,Dieppe
+9297,Nueillaubiers,,Nueillaubiers
+9304,Sablé,,Sablé FC
+9309,Saint-Pierre Milizac,,Saint-Pierre Milizac
+9312,Sundhoffen,,Siroco Les Abymes
+9330,Illertissen,,FV Illertissen
+9349,Altglienicke,,VSG Altglienicke
+9359,Bahlinger SC,,Bahlinger SC 1929
+9360,Balingen,,TSG Balingen
+9380,Amorebieta,Amorebieta,Amorebieta
+9381,Atlético Baleares,,Atlético Baleares
+9382,Badajoz,,Badajoz
+9384,Cacereño,,Cacereno
+9386,Escobedo,,Escobedo
+9387,Gimnástica Segoviana,,Gimnastica Segoviana
+9388,Guijuelo,,Guijuelo
+9390,Ibiza,,UD Ibiza
+9392,L'Hospitalet,,Hospitalet
+9394,Laredo,,CD Laredo
+9398,Linares Deportivo,,Linares Deportivo
+9400,Lorca Deportiva,,Lorca Deportiva
+9403,Olot,,Olot
+9404,Orihuela,,Orihuela
+9405,Peña Deportiva,,PD Santa Eulalia
+9406,Peña Sport,,Peña Sport
+9407,Pontevedra,,Pontevedra
+9408,Portugalete,,Portugalete
+9409,Racing Ferrol,Ferrol,Racing Ferrol
+9410,Recreativo Huelva,,Recreativo Huelva
+9413,Sestao River,,Sestao
+9416,Tarazona,,Tarazona
+9418,Zamora,,Zamora CF
+9534,Torres,,ASD Torres
+9571,Celta de Vigo II,Celta B,
+9578,Arenas Getxo,,Arenas Club
+9580,Burgos,Burgos,Burgos
+9585,Real Sociedad II,Sociedad B,
+9586,Real Unión,,Real Unión Irun
+9588,Salamanca UDS,,Salamanca UDS
+9589,Ejea,,Ejea
+9592,Prat,,AE Prat
+9593,Sabadell,Sabadell,CD Sabadell
+9595,Villarreal II,Villarreal B,
+9601,Sanluqueño,,Atlético Sanluqueño CF
+9604,Arenteiro,,Arenteiro
+9605,Arosa,,Arosa
+9612,Ourense CF,,Ourense CF
+9617,UD Ourense,,UD Ourense
+9627,Llanera,,Llanera
+9649,Textil Escudo,,Textil Escudo
+9675,Manresa,,Manresa
+9684,Roda,,Roda
+9686,Alcoyano,,Alcoyano
+9688,Atzeneta,,Atzeneta
+9692,Eldense,Eldense,Eldense
+9694,Jove Español,,Jove Español
+9712,Móstoles,,Móstoles URJC
+9718,Trival Valderas,,Trival Valderas
+9722,Arandina,,Arandina
+9724,Atlético Tordesillas,,Atlético Tordesillas
+9736,Real Ávila,,Real Ávila
+9742,Antequera,,Antequera CF
+9750,Maracena,,Maracena
+9756,Ciudad de Lucena,,Lucena CF
+9761,Lebrijana,,UB Lebrijana
+9770,Xerez,,Xerez
+9776,Constància,,Constancia
+9784,Manacor,,Manacor
+9787,San Rafael,,CF San Rafael
+9791,Atlético Paso,,Atlético Paso
+9794,Güímar,,Atlético Unión Güímar
+9797,Lanzarote,,UD Lanzarote
+9811,Deportiva Minera,,CD Minera
+9814,Los Garres,,Unión Deportiva Los Garres
+9823,Águilas,,Aguilas
+9826,Azuaga,,Azuaga
+9843,Baztán,,CD Baztán
+9852,Lourdes,,Lourdes
+9854,Pamplona,,CD Pamplona
+9858,Valle Egüés,,Egüés
+9859,Alberite,,Alberite
+9868,Náxara,,Naxara
+9870,Pradejón,,CD Pradejón
+9879,Barbastro,,Barbastro
+9886,Cuarte,,CD Cuarte
+9891,Utebo,,Utebo
+9899,Calvo Sotelo,,CS Puertollano
+9900,Guadalajara,,CD Guadalajara
+9906,Quintanar del Rey,,Quintanar del Rey
+9907,Tarancón,,CD Tarancon
+9915,La Roche VF,,La Roche-sur-Yon
+9932,Cannes,,AS Cannes
+9969,Chambéry,,Chambéry Savoie
+9974,Racing Besançon,,Racing Besancon
+10137,Cosenza,Cosenza,Cosenza
+10139,AD Ceuta FC,Ceuta,Ceuta
+11087,İzmir Çoruhlu FK,,İzmir Çoruhlu
+11092,Kütahyaspor,,Kütahyaspor
+11095,Adıyaman 1954,,Adıyaman
+12733,Ballkani,,Ballkani
+12742,Borussia Hildesheim,,VfV Hildesheim
+12783,Hemelingen,,Hemelingen
+12822,Oberachern,,Oberachern
+12878,Teutonia Ottensen,,Teutonia Ottensen
+13365,Altınova Belediyespor,,Altınova Belediyespor
+13369,Karadeniz Ereğli BSK,,Karadeniz Ereğli 1980
+13373,Serhat Ardahanspor,,Serhat Ardahan Spor
+13374,Sinopspor,,Sinopspor
+13400,Kurtalanspor,,Kurtalan Spor
+13407,Ayvalikgucu,,Ayvalıkgücü Belediyespor
+13442,Afyonkarahisarspor,,1923 Afyonkarahisar
+13446,Hakkari Zapspor,,Hakkari Zap
+13601,Espaly-Saint-Marcel,,Espaly
+13630,St Ouen l'Aumône,,St-Ouen L'Aumone
+13691,Koetzingue,,Koetzingue
+13723,Corte,,Corte
+13736,Marmande,,Marmande
+13744,Périgny,,FC Périgny
+13976,Sabah FA,,Sabah FK
+14281,Drita,,Drita Gjilan
+14485,FC Gutersloh,,FC Gütersloh 2000
+14524,Schott Mainz,,Schott
+14635,Bersenbrück,,TuS Bersenbrück
+14713,Krieschow,,VFB Krieschow
+14722,Makkabi,,TuS Makkabi
+14754,RSV Eintracht,,RSV Eintracht
+14762,Rostocker FC,,Rostock FC
+14826,Westfalia Rhynern,,Westfalia Rhynern
+15101,Arnavutköy Belediyespor,,Arnavutköy Belediyespor
+15110,St-Philbert Gd Lieu,,US Saint-Philbert-de-Grand-Lieu
+15116,Bayeux,,Bayeux
+15325,Tedeón,,CD Tedeón
+15339,Cayón,,Cayón
+15340,Anaitasuna,,Anaitasuna
+15348,Torrent,,Torrent
+15358,Estepona,,CD Estepona
+15359,Juventud Torremolinos,,Juventud Torremolinos
+15361,Alanya 1221 FK,,Alanya 1221
+15524,Buñol,,Bunñol
+16078,HEBC,,HEBC Hamburg
+16118,Greifswalder FC,,Greifswalder SC
+16417,Union Cosnoise,,Union Cosnoise
+16591,Olympique Cayenne,,Olympique De Cayenne
+16977,Montigny,,Montigny-Les-Metz
+17020,Burdur MAKÜ Spor,,Burdur Mehmet Akif Ersoy Üniv. G.S.K.
+17259,Iğdır FK,Iğdır FK,Iğdır FK
+17261,Orduspor 1967,,Orduspor 1967
+17535,Noja,,SD Noja
+17562,UD San Pedro,,UD San Pedro
+17600,Rotlet Molinar,,Rotlet Molinar
+18090,Ceuta 6 de Junio,,CD 6 de Junio
+18145,Perros-Louannec,,Perros-Louannec
+18149,Saint-Denis,,Saint Denis FC
+18153,Stade Béthunois,,Stade Béthunois
+18187,Sporting Baie-Mahault,,Sporting Club Baie-Mahault
+19300,Eynesil Belediyespor,,Amber Çay Eynesil Belediye Spor
+19301,Kartal Bulvarspor,,Kartalimen Spor
+19303,Söke 1970,,Söke 1970
+19304,Sapanca Gençlikspor,,Sapanca Gençlikspor
+19466,SC St. Tönis,,SC St. Tönis
+20259,Aurrerá Vitoria,,Aurrerá Vitoria
+20277,Cieza,,Cieza
+20292,Bilecik 1969 Spor,,Bilecik 1969
+20294,Karabük İdman Yurdu,,Karabük İdmanyurdu Spor
+20295,Mazıdağı Fosfatspor,,Mazıdağı Fosfatspor
+20440,Atlético Lugones,,Atlético Lugones
+20581,SA Mérignac,,Sport Athlétique Mérignacais
+20601,Le Pays du Valois,,Le Pays Du Valois
+21035,Tokat Bld Plevnespor,,Tokat Belediye
+21905,Chiclana,,Chiclana
+21993,Aliağa FAŞ,,Aliağa
+21994,Küçükçekmece Sinopspor,,Küçükçekmece Sinopspor
+21995,Talasgücü Belediyespor,,Erciyes 38
+21996,İnegöl Kafkas Gençlik,,İnegöl Kafkas
+21997,Anadolu Üniversitesi,,Eskişehir Anadolu
+21998,Silifke Belediyespor,,1964 Silifke
+21999,Bornova 1877,,Bornova 1877
+22009,Adana 01 FK,,Adana 01 FK
+22010,Sebat Gençlikspor,,Sebat
+22039,Thionville Lusitanos,,Thionville
+22136,Reddis,,Reus FC Reddis
+22138,Castellonense,,UD Castellonense
+22145,Atlético Melilla,,Atlético Melilla
+22442,Burhaniye Belediyespor,,Burhaniye Belediyespor
+22443,Doğubayazıt FK,,Doğubayazıt
+22444,Kumluca Belediyespor,,Kumluca Belediye Spor
+22445,Niğde Belediyesispor,,Niğde Belediyespor
+22446,Sincan Belediyespor,,Sincan Belediyespor
+22448,Yozgat Bld Bozokspor,,Yozgat Bozokspor
+22449,Yunus Emre Belediyespor,,Yunus Emre Belediye Spor
+22451,Çorluspor 1947,,Çorlu Spor 1947
+22452,Şırnak İdmanyurdu,,Şırnak Petrol
+22566,Boiro,,CD Boiro
+22567,Deportivo Murcia,,Deportivo Murcia
+22568,Hernán Cortés,,Hernán Cortés
+22569,Mijas Las Lagunas,,Mijas Las Lagunas
+22570,Monte,,Monte Azul
+22571,Quintanar,,Quintanar del Rey
+22572,Rubí,,Rubi
+22574,Tardienta,,Tardienta
+22575,Unión Zona Norte,,Unión Zona Norte
+22576,Zirauki,,Zirauki
+22744,RC Calais,,Calais
+22745,Revel,,Revel
+24574,Atlètic Lleida,,Atlètic Lleida
+24600,1926 Polatlı Belediye,,Polatlı 1926
+24601, Kahramanmaraş İstiklal Spor,,Kahramanmaraş İstiklal
+24602,Nilüfer Belediye,,Gemlik Sümerbey
+24603,Beykoz İshaklıspor,,Büyükçekmece Gücü
+24605,Türk Metal 1963,,Tokat Metal 1963
+24612,Extremadura 1924,,CD Extremadura
+24957,Yalova Yeşilovaspor,,Yalova FK 77
+24958,Yeni Çanspor,,Yeni Çanspor
+25030,Astur,,Astur CF
+25031,Dolorense,,EF Dolorense
+25032,Gévora,,CD Gévora
+25033,Manises,,Manises CF
+25034,Ontiñena,,Ontiñena CF
+25035,Parla Escuela,,CP Parla Escuela
+25037,Promesas EDF,,Promesas EDF
+25038,San Tirso,,San Tirso SD
+25039,Sonseca,,CD Sonseca
+25042,Villamuriel,,CD Villamuriel
+25324,ASS Still Mutzig,,Association Still-Mutzig
+25358,Grau-du-Roi,,Grau-Du-Roi
+25370,RC Saint Joseph,,RC Saint-Joseph
+26356,Union Brescia,,Union Brescia
+26465,Galata,,Galata
+26467,İnkılapspor,,İnkılap
+26469,1926 Bulancak,,1926 Bulancakspor
+26470,Denizli İYG,,Denizli İdmanyurdu 1959
+26493,Bilecik Sogut,,Söğütspor
+26727,Atletico Calatayud,,Atlético Calatayud
+26728,Betis Valladolid,,Betis CF
+26729,CD Sant Jordi,,CE Sant Jordi
+26730,CD Yuncos,,Yuncos
+26731,Deportivo Getxo,,Getxo
+26732,Inter de Valdemoro,,Inter de Valdemoro
+26733,Palma del Rio,,Palma del Río
+26734,Puerto de Vega,,Puerto De Vega
+26735,SD Negreira,,Negreira
+26736,Sant Just,,Atlètic Sant Just
+27037,Montreuil,,Montreuil FC
+28377,Arit Kayadibi,,Arıt Kayadibi
+28378,Bayburtspor,,Bayburtspor
+28379,Uzunkopruspor,,Uzunköprüspor
+28380,Urgupspor,,Ürgüpspor
+28383,Osmaneli Belediyespor,,Osmaneli
+28385,Kilis Birlikgucu,,Kilis Birlikgücü
+28388,Gaziemirspor,,Gaziemir
+28390,Gole Spor,,Göle Spor
+28409,Alcazar,,Sporting de Alcázar
+28410,Auriense,,Auriense Cented Academy
+28411,Hortaleza,,Sporting Hortaleza
+28412,Pinatar,,Atlético Pinatarense
+28413,Ribadesella CF,,Ribadesella
+28414,Talayuela,,CP Talayuela
+28415,Tavernes,,Tavernes de la Valldigna
+28423,CD San Jose,,CD San José
+28619,Buxerolles,,ES Buxerolles
+28621,Castelbourgeois,,Stade Castelbourgeois
+28622,Cheruy,,Pont-de-Cheruy
+28627,Horizon Patho,,Horizon Patho
+28628,Kellermann,,Saint-Die Kellermann
+28629,La Neuvillette,,Neuvillette-Jamin
+28635,Verson,,Verson
+28637,Sottevillais,,Stade Sotteville
+28638,Massay,,Massay
+28639,Veauche,,Veauche
+28643,RC Chambery,,Racing Chambery
+28645,Talange,,Talange
+28646,Saint Paul en Jarez,,St Paul en Jarez
+28647,Riviera,,Riviera
