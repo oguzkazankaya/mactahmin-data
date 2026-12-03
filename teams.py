@@ -23,6 +23,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.request
 from collections import Counter
 from datetime import datetime, timedelta, timezone
@@ -96,6 +97,65 @@ def league_teams(slug):
         out.append({"id": str(t["id"]), "espn": t["displayName"], "short": t.get("shortDisplayName") or t["displayName"],
                     "abbr": t.get("abbreviation") or "", "logo": logo or LOGO.format(t["id"])})
     return out
+
+
+LOGO_CHECK = f"{ROOT}/logo_check.json"
+LOGO_RECHECK_DAYS = 30
+
+
+def check_logos(teams):
+    """ESPN'de görseli olmayan logo adreslerini (alt lig kulüpleri) bulur ve kütüphaneden çıkarır: uygulama ve site
+    olmayan görseli istemeden takımın armasını gösterir. Sonuçlar logo_check.json'da: var olan bir daha denetlenmez,
+    olmayan 30 günde bir yeniden denenir (ESPN sonradan eklemiş olabilir)."""
+    try:
+        cache = json.load(open(LOGO_CHECK, encoding="utf-8"))
+    except (OSError, ValueError):
+        cache = {}
+    today = datetime.now(timezone.utc).date()
+    checked = 0
+    fresh_results = {}
+    for t in teams.values():
+        url = t.get("logo")
+        if not url:
+            continue
+        c = cache.get(url)
+        if c and (c.get("ok") or (today - datetime.fromisoformat(c["date"]).date()).days < LOGO_RECHECK_DAYS):
+            ok = c.get("ok")
+        elif checked >= 400:
+            continue  # bir çalışmada en fazla 400 istek; kalanlar sonraki çalışmada
+        else:
+            ok = None
+            try:
+                req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    ok = r.status == 200 and int(r.headers.get("Content-Length") or 1) > 0
+            except urllib.error.HTTPError as e:
+                ok = False if e.code == 404 else None  # yalnızca kesin "yok"; 403 vb. belirsiz
+            except Exception:  # noqa: BLE001 - ağ hatası: bilinmiyor, logo kalır
+                ok = None
+            checked += 1
+            time.sleep(0.03)
+            if ok is None:
+                continue
+            fresh_results[url] = ok
+            continue
+        if ok is False:
+            t.pop("logo", None)
+    # güvenlik: bu çalışmada denetlenenlerin üçte birinden fazlası "yok" çıktıysa (sunucu HEAD isteğini reddediyor ya da
+    # bir arıza var) sonuçlar uygulanmaz, logolar olduğu gibi kalır
+    misses = sum(1 for v in fresh_results.values() if not v)
+    if fresh_results and misses > max(5, len(fresh_results) // 3):
+        print(f"UYARI logo denetimi: {misses}/{len(fresh_results)} adres yok göründü; sonuçlar uygulanmadı")
+    else:
+        for url, ok in fresh_results.items():
+            cache[url] = {"ok": ok, "date": today.isoformat()}
+        for t in teams.values():
+            if t.get("logo") in fresh_results and not fresh_results[t["logo"]]:
+                t.pop("logo", None)
+    with open(LOGO_CHECK, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, sort_keys=True, indent=0)
+    bad = sum(1 for c in cache.values() if not c.get("ok"))
+    print(f"Logo denetimi: {checked} adres denetlendi, ESPN'de görseli olmayan {bad} logo kütüphaneye yazılmadı")
 
 
 def past_league_teams(slug, start_year):
@@ -332,6 +392,7 @@ def main():
         else:
             by_id[tid] = name
 
+    check_logos(teams)
     for t in teams.values():
         t["comps"] = sorted(t.get("comps", []))
         for k in [k for k, v in t.items() if v in (None, "")]:
