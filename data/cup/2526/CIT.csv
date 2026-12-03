@@ -1,0 +1,46 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+744097,CIT,09/08/2025,19:30,Virtus Entella,Ternana,4,0,0,0,,,,,,,0,0,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,4,11137,3175
+744098,CIT,10/08/2025,18:30,Padova,Vicenza,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,preliminary-round,,,,A,,0,,,,4,3952,120
+744099,CIT,10/08/2025,19:30,Audace Cerignola,US Avellino,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,4,131246,4055
+744100,CIT,10/08/2025,19:30,Pescara,Rimini,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,4,3290,3961
+744101,CIT,15/08/2025,17:00,Empoli,Reggiana,1,1,0,1,13,9,4,3,4,2,4,1,0,0,post,,,,,,,first-round,,,,H,Empoli advance 3-0 on penalties,0,,,,4,2574,3942
+744102,CIT,15/08/2025,17:30,Sassuolo,Catanzaro,1,0,1,0,21,5,6,1,8,3,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,3997,3257
+744103,CIT,15/08/2025,19:45,Lecce,Juve Stabia,2,0,1,0,7,14,3,4,3,10,0,0,1,0,post,,,,,,,first-round,,,,H,,0,,,,4,113,3975
+744104,CIT,15/08/2025,20:15,Genoa,Vicenza,3,0,2,0,14,5,6,2,5,2,0,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,3263,120
+744105,CIT,16/08/2025,17:00,Venezia,Mantova,4,0,2,0,28,9,11,2,10,4,1,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,17530,3991
+744106,CIT,16/08/2025,17:30,Como,Sudtirol,3,1,3,1,16,5,9,3,5,0,1,0,0,1,post,,,,,,,first-round,,,,H,,0,,,,4,2572,11139
+744107,CIT,16/08/2025,19:45,Cagliari,Virtus Entella,1,1,1,0,11,5,3,2,3,3,0,4,0,0,post,,,,,,,first-round,,,,H,Cagliari advance 5-4 on penalties,0,,,,4,2925,11137
+744108,CIT,16/08/2025,20:15,Cremonese,Palermo,0,0,0,0,6,7,0,2,4,3,0,0,0,0,post,,,,,,,first-round,,,,A,Palermo advance 5-4 on penalties,0,,,,4,4050,2923
+744109,CIT,17/08/2025,17:00,Monza,Frosinone,0,1,0,0,11,5,2,1,2,6,1,1,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,4007,4057
+744110,CIT,17/08/2025,17:30,Parma,Pescara,2,0,0,0,19,6,7,0,7,1,2,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,115,3290
+744111,CIT,17/08/2025,19:45,Cesena,Pisa,0,0,0,0,16,5,2,1,3,0,2,3,0,1,post,,,,,,,first-round,,,,A,Pisa advance 2-1 on penalties,0,,,,4,3337,3956
+744112,CIT,17/08/2025,20:15,AC Milan,Bari,2,0,1,0,24,6,5,1,12,1,1,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,103,106
+744113,CIT,18/08/2025,17:00,Audace Cerignola,Hellas Verona,1,1,0,0,13,14,8,5,6,4,4,2,0,0,post,,,,,,,first-round,,,,A,Hellas Verona advance 4-2 on penalties,0,,,,4,131246,119
+744114,CIT,18/08/2025,17:30,Spezia,Sampdoria,1,1,1,1,12,4,5,2,6,1,0,3,0,0,post,,,,,,,first-round,,,,H,Spezia advance 4-2 on penalties,0,,,,4,4056,2734
+744115,CIT,18/08/2025,19:45,Udinese,Carrarese,2,0,1,0,21,9,10,2,3,5,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,118,3988
+744116,CIT,18/08/2025,20:15,Torino,Modena,1,0,0,0,7,11,3,4,4,7,3,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,239,2573
+756565,CIT,23/09/2025,16:00,Cagliari,Frosinone,4,1,1,1,16,13,8,3,5,4,0,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,2925,4057
+756763,CIT,23/09/2025,17:30,Udinese,Palermo,2,1,2,0,13,13,10,4,3,9,1,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,118,2923
+756567,CIT,23/09/2025,20:00,AC Milan,Lecce,3,0,1,0,24,2,10,1,12,2,2,1,0,1,post,,,,,,,second-round,,,,H,,0,,,,4,103,113
+756764,CIT,24/09/2025,16:00,Parma,Spezia,2,2,2,1,14,10,8,5,4,3,0,1,1,0,post,,,,,,,second-round,,,,H,Parma advance 4-3 on penalties,0,,,,4,115,4056
+756564,CIT,24/09/2025,17:30,Hellas Verona,Venezia,0,0,0,0,11,8,1,2,5,6,3,3,0,0,post,,,,,,,second-round,,,,A,Venezia advance 5-4 on penalties,0,,,,4,119,17530
+756568,CIT,24/09/2025,20:00,Como,Sassuolo,3,0,3,0,14,8,7,3,6,5,1,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,2572,3997
+756566,CIT,25/09/2025,17:30,Genoa,Empoli,3,1,1,1,18,10,5,3,5,3,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,3263,2574
+756765,CIT,25/09/2025,20:00,Torino,Pisa,1,0,1,0,22,4,4,1,12,3,2,2,0,1,post,,,,,,,second-round,,,,H,,0,,,,4,239,3956
+759119,CIT,02/12/2025,20:00,Juventus,Udinese,2,0,1,0,10,4,2,0,8,1,0,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,111,118
+759121,CIT,03/12/2025,14:00,Atalanta,Genoa,4,0,1,0,22,4,7,1,9,4,0,0,0,1,post,,,,,,,round-of-16,,,,H,,0,,,,4,105,3263
+759120,CIT,03/12/2025,17:00,Napoli,Cagliari,1,1,1,0,11,7,4,1,6,3,0,2,0,0,post,,,,,,,round-of-16,,,,H,Napoli advance 9-8 on penalties,0,,,,4,114,2925
+759116,CIT,03/12/2025,20:00,Internazionale,Venezia,5,1,3,0,19,5,10,1,3,1,0,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,110,17530
+759114,CIT,04/12/2025,17:00,Bologna,Parma,2,1,1,1,16,6,6,4,11,1,1,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,107,115
+759117,CIT,04/12/2025,20:00,Lazio,AC Milan,1,0,0,0,11,9,4,2,6,2,0,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,112,103
+759118,CIT,13/01/2026,20:00,AS Roma,Torino,2,3,0,1,10,10,5,5,4,5,2,2,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,104,239
+759115,CIT,27/01/2026,20:00,Fiorentina,Como,1,3,1,1,6,17,4,9,1,6,2,5,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,109,2572
+762427,CIT,04/02/2026,20:00,Internazionale,Torino,2,1,1,0,10,11,4,4,2,2,3,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,110,239
+762355,CIT,05/02/2026,20:00,Atalanta,Juventus,3,0,1,0,8,13,4,2,1,6,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,105,111
+762426,CIT,10/02/2026,20:00,Napoli,Como,1,1,0,1,8,9,3,4,6,4,1,2,0,0,post,,,,,,,quarterfinals,,,,A,Como advance 7-6 on penalties,0,,,,4,114,2572
+762428,CIT,11/02/2026,20:00,Bologna,Lazio,1,1,1,0,13,5,2,2,5,2,3,2,0,0,post,,,,,,,quarterfinals,,,,A,Lazio advance 4-1 on penalties,0,,,,4,107,112
+762437,CIT,03/03/2026,20:00,Como,Internazionale,0,0,0,0,5,3,1,0,6,1,0,0,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,2572,110
+762434,CIT,04/03/2026,20:00,Lazio,Atalanta,2,2,0,0,6,10,3,3,1,3,1,4,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,112,105
+762435,CIT,21/04/2026,20:00,Internazionale,Como,3,2,0,1,22,16,8,7,9,7,0,1,0,0,post,,,,,,,semifinals,2,3,2,H,2nd Leg - Internazionale advance 3-2 on aggregate,0,,,,4,110,2572
+762436,CIT,22/04/2026,20:00,Atalanta,Lazio,1,1,0,0,29,8,6,1,7,6,3,3,0,0,post,,,,,,,semifinals,2,3,3,A,2nd Leg - Tied on aggregate - Lazio advance 2-1 on penalties,0,,,,4,105,112
+401838097,CIT,13/05/2026,20:00,Lazio,Internazionale,0,2,0,2,8,11,2,2,1,3,3,4,0,0,post,,,,,,,final,,,,A,,1,,,,4,112,110

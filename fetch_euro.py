@@ -12,7 +12,7 @@ takım güç reytinglerini ClubElo'dan indirip uygulamanın okuduğu CSV biçimi
                                 RegHG/RegAG 90 dakikanın skorudur; kartlar 90 dakikaya kadar sayılır, korner yazılmaz
                                 (tahminler 90 dakikaya göredir). Kartlarda football-data kuralı: ikinci sarıdan kırmızı
                                 görende ilk sarı sayılmaz.
-  data/cup/<sezon>/<KOD>.csv    yerel kupalar (KOD: FAC, EFL, CDR), aynı biçim
+  data/cup/<sezon>/<KOD>.csv    yerel kupalar (KOD: FAC, EFL, CDR, DFB, CIT, CDF), aynı biçim
   data/euro/<sezon>/<KOD>_table.csv  lig aşaması resmi puan tablosu
   data/elo/ratings.csv          ClubElo günlük reytingleri
   data/elo/fixtures.csv         ClubElo fikstür olasılıkları
@@ -36,11 +36,13 @@ from zoneinfo import ZoneInfo
 
 COMPS = {"UCL": "uefa.champions", "UEL": "uefa.europa", "UECL": "uefa.europa.conf"}
 # yerel kupalar: data/cup/<sezon>/<KOD>.csv (uygulamadaki Competition kodları ve ESPN kısaltmaları)
-CUPS = {"FAC": "eng.fa", "EFL": "eng.league_cup", "CDR": "esp.copa_del_rey"}
+CUPS = {"FAC": "eng.fa", "EFL": "eng.league_cup", "CDR": "esp.copa_del_rey",
+        "DFB": "ger.dfb_pokal", "CIT": "ita.coppa_italia", "CDF": "fra.coupe_de_france"}
 # yarı final de tarafsız sahada oynanan kupalar (FA Cup: Wembley)
 NEUTRAL_SEMIS = {"FAC"}
-# uzatma oynanmayan kupalar: berabere biten maç doğrudan penaltıya gider (yalnız finalde uzatma var)
-NO_EXTRA_TIME = {"EFL"}
+# uzatma oynanmayan kupalar: berabere biten maç doğrudan penaltıya gider (yalnız finalde uzatma var).
+# İtalya ve Fransa kupaları 2024-25 / 2025-26 maç özetlerinden doğrulandı (penaltı maçlarında uzatma olayı yok)
+NO_EXTRA_TIME = {"EFL", "CIT", "CDF"}
 FOLDER = {**{c: "euro" for c in COMPS}, **{c: "cup" for c in CUPS}}
 UA = "Mozilla/5.0 (X11; Linux x86_64) mactahmin-data-mirror"
 LONDON = ZoneInfo("Europe/London")

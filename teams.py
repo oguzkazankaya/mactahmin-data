@@ -38,7 +38,7 @@ LONDON = ZoneInfo("Europe/London")
 LEAGUES = {"T1": "tur.1", "E0": "eng.1", "SP1": "esp.1", "D1": "ger.1", "I1": "ita.1", "F1": "fra.1",
            "E1": "eng.2", "SP2": "esp.2", "D2": "ger.2", "I2": "ita.2", "F2": "fra.2"}
 # ESPN maç dosyaları (kupa / Avrupa): klasör -> kodlar
-EVENT_FILES = {"euro": ["UCL", "UEL", "UECL"], "cup": ["FAC", "EFL", "CDR"]}
+EVENT_FILES = {"euro": ["UCL", "UEL", "UECL"], "cup": ["FAC", "EFL", "CDR", "DFB", "CIT", "CDF"]}
 OUT = f"{ROOT}/teams.csv"
 META = f"{ROOT}/teams_meta.txt"
 FIELDS = ["Name", "Espn", "Id", "Short", "Abbr", "Logo", "Comps"]

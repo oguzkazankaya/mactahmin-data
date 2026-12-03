@@ -1,0 +1,46 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+712589,CIT,03/08/2024,17:00,Carrarese,Catania,2,1,0,0,2,1,2,1,0,0,5,2,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,4,3988,3258
+712590,CIT,03/08/2024,19:30,ASD Torres,Mantova,1,2,0,2,1,2,1,2,0,0,4,2,0,0,post,,,,,,,preliminary-round,,,,A,,0,,,,4,22320,3991
+712591,CIT,04/08/2024,19:30,Cesena,Padova,,,,,,,,,,,,,,,pre,,,,,,,preliminary-round,,,,,,0,,,,,3337,3952
+712588,CIT,04/08/2024,19:45,US Avellino,Juve Stabia,,,,,,,,,,,,,,,pre,,,,,,,preliminary-round,,,,,,0,,,,,4055,3975
+712592,CIT,09/08/2024,17:00,Sassuolo,Cittadella,2,1,1,0,15,9,6,2,2,3,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,3997,3943
+712593,CIT,09/08/2024,17:30,Udinese,US Avellino,4,0,1,0,15,2,7,1,4,6,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,118,4055
+712594,CIT,09/08/2024,19:45,Genoa,Reggiana,1,0,0,0,30,13,12,5,7,3,2,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,3263,3942
+712595,CIT,09/08/2024,20:15,Monza,Sudtirol,0,0,0,0,16,7,5,0,8,5,3,1,0,0,post,,,,,,,first-round,,,,H,Monza advance 9-8 on penalties,0,,,,4,4007,11139
+712596,CIT,10/08/2024,17:00,Cremonese,Bari,1,1,0,0,13,10,3,4,3,4,4,2,0,0,post,,,,,,,first-round,,,,H,Cremonese advance 5-4 on penalties,0,,,,4,4050,106
+712597,CIT,10/08/2024,17:30,Hellas Verona,Cesena,1,2,0,1,0,0,0,0,0,0,10,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,119,3337
+712598,CIT,10/08/2024,19:45,Empoli,Catanzaro,4,1,1,1,21,7,8,3,8,2,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,2574,3257
+712599,CIT,10/08/2024,20:15,Napoli,Modena,0,0,0,0,28,4,6,2,6,1,1,0,0,0,post,,,,,,,first-round,,,,H,Napoli advance 4-3 on penalties,0,,,,4,114,2573
+712600,CIT,11/08/2024,17:00,Brescia,Venezia,3,1,1,0,9,17,5,7,1,9,0,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,108,17530
+712601,CIT,11/08/2024,17:30,Parma,Palermo,0,1,0,1,17,13,4,4,10,5,1,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,115,2923
+712602,CIT,11/08/2024,19:45,Sampdoria,Como,1,1,1,1,10,10,3,5,3,4,0,2,0,1,post,,,,,,,first-round,,,,H,Sampdoria advance 4-3 on penalties,0,,,,4,2734,2572
+712603,CIT,11/08/2024,20:15,Torino,Cosenza,2,0,1,0,8,14,1,4,6,5,1,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,239,8683
+712604,CIT,12/08/2024,17:00,Frosinone,Pisa,0,3,0,2,5,16,2,4,7,6,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,4057,3956
+712605,CIT,12/08/2024,17:30,Lecce,Mantova,2,1,1,0,23,3,9,1,8,3,0,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,113,3991
+712606,CIT,12/08/2024,19:45,Salernitana,Spezia,3,3,0,2,11,15,5,7,7,7,1,2,0,0,post,,,,,,,first-round,,,,H,Salernitana advance 5-4 on penalties,0,,,,4,3240,4056
+712607,CIT,12/08/2024,20:15,Cagliari,Carrarese,3,1,2,0,20,6,9,1,7,4,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,2925,3988
+718503,CIT,24/09/2024,15:00,Lecce,Sassuolo,0,2,0,1,14,12,7,5,8,4,0,5,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,113,3997
+718506,CIT,24/09/2024,17:30,Cagliari,Cremonese,1,0,0,0,13,12,4,5,11,2,3,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,2925,4050
+718507,CIT,24/09/2024,20:00,Torino,Empoli,1,2,0,1,15,7,5,2,5,4,3,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,239,2574
+718505,CIT,25/09/2024,15:00,Pisa,Cesena,0,1,0,0,12,14,4,6,2,4,3,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,3956,3337
+718504,CIT,25/09/2024,17:30,Udinese,Salernitana,3,1,2,1,15,12,4,2,6,6,2,3,0,1,post,,,,,,,second-round,,,,H,,0,,,,4,118,3240
+718508,CIT,25/09/2024,20:00,Genoa,Sampdoria,1,1,1,0,11,14,3,4,1,5,4,6,0,1,post,,,,,,,second-round,,,,A,Sampdoria advance 6-5 on penalties,0,,,,4,3263,2734
+718502,CIT,26/09/2024,17:30,Monza,Brescia,3,1,3,0,20,11,8,3,7,7,0,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,4007,108
+718501,CIT,26/09/2024,20:00,Napoli,Palermo,5,0,3,0,16,10,7,1,2,4,1,0,0,1,post,,,,,,,second-round,,,,H,,0,,,,4,114,2923
+721582,CIT,03/12/2024,17:30,Bologna,Monza,4,0,2,0,16,6,9,1,5,5,0,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,107,4007
+721587,CIT,03/12/2024,20:00,AC Milan,Sassuolo,6,1,4,0,15,4,8,3,7,0,1,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,103,3997
+721583,CIT,04/12/2024,20:00,Fiorentina,Empoli,2,2,0,1,15,7,8,3,6,6,1,2,0,0,post,,,,,,,round-of-16,,,,A,Empoli advance 4-3 on penalties,0,,,,4,109,2574
+721586,CIT,05/12/2024,20:00,Lazio,Napoli,3,1,2,1,11,9,5,3,7,7,2,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,112,114
+721585,CIT,17/12/2024,20:00,Juventus,Cagliari,4,0,1,0,27,13,6,2,5,2,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,111,2925
+721588,CIT,18/12/2024,17:30,Atalanta,Cesena,6,1,4,0,17,5,10,1,8,2,2,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,105,3337
+721584,CIT,18/12/2024,20:00,AS Roma,Sampdoria,4,1,3,0,14,6,7,1,2,0,1,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,104,2734
+721589,CIT,19/12/2024,20:00,Internazionale,Udinese,2,0,2,0,7,8,3,1,3,3,1,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,110,118
+724190,CIT,04/02/2025,20:00,Atalanta,Bologna,0,1,0,0,13,13,5,3,4,3,1,2,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,4,105,107
+724189,CIT,05/02/2025,20:00,AC Milan,AS Roma,3,1,2,0,13,19,6,7,4,8,0,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,103,104
+724188,CIT,25/02/2025,20:00,Internazionale,Lazio,2,0,1,0,4,13,2,6,3,8,2,5,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,110,112
+724191,CIT,26/02/2025,20:00,Juventus,Empoli,1,1,0,1,15,10,4,5,9,2,1,3,0,0,post,,,,,,,quarterfinals,,,,A,Empoli advance 4-2 on penalties,0,,,,4,111,2574
+724192,CIT,01/04/2025,20:00,Empoli,Bologna,0,3,0,2,7,14,1,7,0,3,0,0,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,2574,107
+724193,CIT,02/04/2025,20:00,AC Milan,Internazionale,1,1,0,0,12,18,4,7,4,7,2,2,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,103,110
+724195,CIT,23/04/2025,20:00,Internazionale,AC Milan,0,3,0,1,16,8,3,3,6,7,2,0,0,0,post,,,,,,,semifinals,2,1,4,A,2nd Leg - AC Milan advance 4-1 on aggregate,0,,,,4,110,103
+724194,CIT,24/04/2025,20:00,Bologna,Empoli,2,1,1,1,16,7,5,4,6,2,1,3,0,0,post,,,,,,,semifinals,2,5,1,H,2nd Leg - Bologna advance 5-1 on aggregate,0,,,,4,107,2574
+724196,CIT,14/05/2025,20:00,AC Milan,Bologna,0,1,0,0,7,11,2,5,3,3,2,3,0,0,post,,,,,,,final,,,,A,,1,,,,4,103,107

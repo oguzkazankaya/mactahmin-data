@@ -39,7 +39,8 @@ LONDON = ZoneInfo("Europe/London")
 LEAGUES = {"T1": "tur.1", "E0": "eng.1", "SP1": "esp.1", "D1": "ger.1", "I1": "ita.1", "F1": "fra.1",
            "E1": "eng.2", "SP2": "esp.2", "D2": "ger.2", "I2": "ita.2", "F2": "fra.2"}
 EURO = {"UCL": "uefa.champions", "UEL": "uefa.europa", "UECL": "uefa.europa.conf"}
-CUPS = {"FAC": "eng.fa", "EFL": "eng.league_cup", "CDR": "esp.copa_del_rey"}
+CUPS = {"FAC": "eng.fa", "EFL": "eng.league_cup", "CDR": "esp.copa_del_rey",
+        "DFB": "ger.dfb_pokal", "CIT": "ita.coppa_italia", "CDF": "fra.coupe_de_france"}
 SLUG = {**LEAGUES, **EURO, **CUPS}
 PARSER_V = 1
 # oyuncunun adı / mevkii / forma numarası her satırda tekrarlanmasın diye ayrı dosyada (seen.csv: son göründüğü maçtaki)

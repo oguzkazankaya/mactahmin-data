@@ -1,0 +1,64 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+703048,DFB,16/08/2024,17:00,Hallescher FC,St. Pauli,2,3,1,0,11,15,4,8,,,2,2,0,0,post,,,,,,,first-round,,,,A,,0,1,2,2,4,6318,270
+703040,DFB,16/08/2024,17:00,SV Wehen Wiesbaden,Mainz,1,3,1,0,11,20,3,9,,,1,1,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,3769,2950
+703050,DFB,16/08/2024,17:00,Würzburger Kickers,TSG Hoffenheim,2,2,1,1,11,20,4,11,,,1,1,0,0,post,,,,,,,first-round,,,,A,TSG Hoffenheim advance 5-3 on penalties,0,1,1,1,4,17491,7911
+703043,DFB,16/08/2024,19:45,SSV Ulm 1846,Bayern Munich,0,4,0,2,6,16,1,7,0,4,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,15710,132
+703055,DFB,17/08/2024,12:00,FC Erzgebirge Aue,Borussia Mönchengladbach,1,3,1,1,13,25,3,11,9,8,3,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,3849,268
+703038,DFB,17/08/2024,12:00,Schott,SpVgg Greuther Fürth,0,2,0,1,10,26,0,8,3,11,3,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21508,3070
+703057,DFB,17/08/2024,14:30,FC 08 Villingen,1. FC Heidenheim 1846,0,4,0,1,11,21,2,10,1,4,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,10385,6418
+703053,DFB,17/08/2024,14:30,FC Ingolstadt 04,Kaiserslautern,1,2,0,2,19,15,9,4,9,4,4,3,0,1,post,,,,,,,first-round,,,,A,,0,,,,4,6367,130
+703049,DFB,17/08/2024,14:30,Greifswalder SC,1. FC Union Berlin,0,1,0,0,6,30,2,4,3,14,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,20988,598
+703046,DFB,17/08/2024,14:30,Rot-Weiss Essen,RB Leipzig,1,4,1,2,12,17,3,11,3,5,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,9705,11420
+703036,DFB,17/08/2024,14:30,VfL Osnabruck,SC Freiburg,0,4,0,2,18,16,4,6,4,4,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,7013,126
+703035,DFB,17/08/2024,14:30,VfR Aalen,Schalke 04,0,2,0,1,4,20,0,7,1,6,4,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,3770,133
+703034,DFB,17/08/2024,17:00,1. FC Phönix Lübeck,Borussia Dortmund,1,4,0,3,9,11,1,8,2,5,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22272,124
+703061,DFB,17/08/2024,17:00,Alemannia Aachen,Holstein Kiel,2,3,1,1,14,18,5,9,8,6,5,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,2997,7884
+703060,DFB,17/08/2024,17:00,Arminia Bielefeld,Hannover 96,2,0,2,0,13,16,5,7,2,7,6,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,2506,2428
+703051,DFB,18/08/2024,12:00,FC Viktoria 1889 Berlin,FC Augsburg,1,4,1,1,6,16,2,8,3,7,3,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,17490,3841
+703062,DFB,18/08/2024,12:00,Saarbrücken,1. FC Nürnberg,1,1,0,1,13,13,5,4,,,1,2,0,0,post,,,,,,,first-round,,,,A,1. FC Nürnberg advance 5-3 on penalties,0,1,1,1,4,18741,269
+703059,DFB,18/08/2024,14:30,Bremer SV,SC Paderborn 07,0,4,0,1,10,18,3,8,1,6,4,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,17489,3307
+703054,DFB,18/08/2024,14:30,Hansa Rostock,Hertha Berlin,1,5,0,1,7,15,3,6,2,8,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,128,129
+703044,DFB,18/08/2024,14:30,SSV Jahn Regensburg,VfL Bochum,1,0,0,0,18,18,6,7,4,5,1,7,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,11017,121
+703041,DFB,18/08/2024,14:30,SV Sandhausen,FC Cologne,2,3,0,2,19,23,7,13,,,2,3,0,0,post,,,,,,,first-round,,,,A,,0,1,2,2,4,6392,122
+703052,DFB,18/08/2024,14:30,Teutonia Ottensen,SV Darmstadt 98,1,3,0,2,11,11,6,4,5,7,3,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21510,3812
+703033,DFB,18/08/2024,14:30,VfV Hildesheim,SV Elversberg,0,7,0,3,8,26,1,12,1,7,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22273,10388
+703045,DFB,18/08/2024,17:00,Dynamo Dresden,Fortuna Düsseldorf,2,0,1,0,27,13,5,5,5,5,2,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,7017,9707
+703039,DFB,18/08/2024,17:00,Sportfreunde Lotte,Karlsruher SC,0,5,0,2,11,19,0,7,4,7,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,6324,4471
+703042,DFB,18/08/2024,17:00,SV Meppen,Hamburg SV,1,7,0,2,8,16,2,10,2,7,3,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,6302,127
+703056,DFB,19/08/2024,17:00,Energie Cottbus,Werder Bremen,1,3,0,2,8,27,3,10,5,11,2,2,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,123,137
+703047,DFB,19/08/2024,17:00,Kickers Offenbach,1. FC Magdeburg,2,1,1,0,9,15,3,7,1,7,4,8,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,9864,10382
+703037,DFB,19/08/2024,17:00,TUS Koblenz,VfL Wolfsburg,0,1,0,1,7,17,1,1,3,7,5,2,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,3784,138
+703058,DFB,19/08/2024,19:45,TSV Eintracht Braunschweig,Eintracht Frankfurt,1,4,0,0,10,14,1,8,5,4,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,3067,125
+703064,DFB,27/08/2024,19:45,Preußen Münster,VfB Stuttgart,0,5,0,3,6,17,0,8,4,8,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,9867,134
+703063,DFB,28/08/2024,17:00,FC Carl Zeiss Jena,Bayer Leverkusen,0,1,0,0,6,16,1,3,4,5,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,9865,131
+720735,DFB,29/10/2024,17:00,Bayer Leverkusen,SV Elversberg,3,0,3,0,10,13,7,5,3,12,1,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,131,10388
+720723,DFB,29/10/2024,17:00,FC Augsburg,Schalke 04,3,0,1,0,12,8,3,1,2,6,0,4,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,3841,133
+720726,DFB,29/10/2024,17:00,Kickers Offenbach,Karlsruher SC,0,2,0,0,12,13,6,3,4,5,1,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,9864,4471
+720736,DFB,29/10/2024,17:00,RB Leipzig,St. Pauli,4,2,3,1,9,17,7,4,3,7,0,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,11420,270
+720724,DFB,29/10/2024,19:45,FC Cologne,Holstein Kiel,3,0,1,0,12,14,6,3,3,4,4,5,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,122,7884
+720731,DFB,29/10/2024,19:45,SSV Jahn Regensburg,SpVgg Greuther Fürth,1,0,0,0,9,19,4,5,3,3,4,3,1,0,post,,,,,,,second-round,,,,H,,0,,,,4,11017,3070
+720725,DFB,29/10/2024,19:45,VfB Stuttgart,Kaiserslautern,2,1,1,1,17,7,7,1,4,4,2,4,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,134,130
+720729,DFB,29/10/2024,19:45,VfL Wolfsburg,Borussia Dortmund,1,0,0,0,16,18,3,4,,,1,2,0,0,post,,,,,,,second-round,,,,H,,0,1,0,0,4,138,124
+720728,DFB,30/10/2024,17:00,Eintracht Frankfurt,Borussia Mönchengladbach,2,1,1,0,14,19,7,3,3,6,2,4,1,0,post,,,,,,,second-round,,,,H,,0,,,,4,125,268
+720733,DFB,30/10/2024,17:00,Hertha Berlin,1. FC Heidenheim 1846,2,1,1,0,11,10,5,1,3,3,6,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,129,6418
+720727,DFB,30/10/2024,17:00,SC Freiburg,Hamburg SV,2,1,2,0,13,10,5,4,6,5,0,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,126,127
+720732,DFB,30/10/2024,17:00,SC Paderborn 07,Werder Bremen,0,1,0,1,18,11,6,3,7,6,1,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,3307,137
+720734,DFB,30/10/2024,19:45,Arminia Bielefeld,1. FC Union Berlin,2,0,1,0,11,21,3,5,2,7,3,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,2506,598
+720737,DFB,30/10/2024,19:45,Dynamo Dresden,SV Darmstadt 98,2,3,0,0,24,20,8,7,,,2,0,0,0,post,,,,,,,second-round,,,,A,,0,1,2,2,4,7017,3812
+720730,DFB,30/10/2024,19:45,Mainz,Bayern Munich,0,4,0,4,6,15,4,10,1,2,3,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,2950,132
+720722,DFB,30/10/2024,19:45,TSG Hoffenheim,1. FC Nürnberg,2,1,1,0,23,15,10,5,10,6,3,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,7911,269
+723155,DFB,03/12/2024,17:00,Arminia Bielefeld,SC Freiburg,3,1,2,0,20,17,6,8,7,3,1,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,2506,126
+723154,DFB,03/12/2024,17:00,SSV Jahn Regensburg,VfB Stuttgart,0,3,0,2,7,14,2,8,5,7,2,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,11017,134
+723151,DFB,03/12/2024,19:45,Bayern Munich,Bayer Leverkusen,0,1,0,0,14,11,2,4,12,4,2,3,1,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,132,131
+723150,DFB,03/12/2024,19:45,Werder Bremen,SV Darmstadt 98,1,0,0,0,20,5,5,1,5,0,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,137,3812
+723152,DFB,04/12/2024,17:00,FC Cologne,Hertha Berlin,2,1,1,1,28,8,4,3,,,3,1,0,1,post,,,,,,,round-of-16,,,,H,,0,1,1,1,4,122,129
+723153,DFB,04/12/2024,17:00,VfL Wolfsburg,TSG Hoffenheim,3,0,0,0,16,11,5,0,4,5,2,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,138,7911
+723148,DFB,04/12/2024,19:45,Karlsruher SC,FC Augsburg,2,2,0,1,13,15,8,3,,,0,1,0,0,post,,,,,,,round-of-16,,,,A,FC Augsburg advance 5-4 on penalties,0,1,1,1,4,4471,3841
+723149,DFB,04/12/2024,19:45,RB Leipzig,Eintracht Frankfurt,3,0,1,0,15,7,6,1,3,9,1,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,11420,125
+725025,DFB,04/02/2025,19:45,VfB Stuttgart,FC Augsburg,1,0,1,0,12,6,2,3,4,0,2,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,134,3841
+725026,DFB,05/02/2025,19:45,Bayer Leverkusen,FC Cologne,3,2,0,1,23,5,7,4,,,1,4,0,0,post,,,,,,,quarterfinals,,,,H,,0,1,2,2,4,131,122
+725024,DFB,25/02/2025,19:45,Arminia Bielefeld,Werder Bremen,2,1,2,0,7,11,3,1,3,8,1,4,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,2506,137
+725023,DFB,26/02/2025,19:45,RB Leipzig,VfL Wolfsburg,1,0,0,0,16,11,4,5,8,4,3,2,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,11420,138
+733955,DFB,01/04/2025,19:45,Arminia Bielefeld,Bayer Leverkusen,2,1,2,1,8,13,3,4,7,6,3,5,0,0,post,,,,,,,semifinals,,,,H,,0,,,,4,2506,131
+733956,DFB,02/04/2025,19:45,VfB Stuttgart,RB Leipzig,3,1,1,0,9,25,6,5,5,5,0,4,0,0,post,,,,,,,semifinals,,,,H,,0,,,,4,134,11420
+735148,DFB,24/05/2025,19:00,Arminia Bielefeld,VfB Stuttgart,2,4,0,3,15,14,5,7,4,6,4,2,0,0,post,,,,,,,final,,,,A,,1,,,,4,2506,134

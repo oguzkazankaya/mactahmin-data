@@ -1,0 +1,64 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+724056,CDF,20/12/2024,19:45,Bastia,RC Saint-Joseph,5,0,4,0,21,1,15,0,5,0,0,0,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,4,173,22479
+724060,CDF,20/12/2024,19:45,Espaly,Dijon FCO,1,1,0,0,13,4,3,1,3,3,1,0,0,1,post,,,,,,,round-of-64,,,,H,Espaly advance 4-3 on penalties,0,,,,4,18067,3170
+724062,CDF,20/12/2024,19:45,FCSR Haguenau,Boulogne,4,1,3,0,13,8,5,4,6,2,1,2,0,1,post,,,,,,,round-of-64,,,,H,,0,,,,4,22484,7869
+724061,CDF,20/12/2024,19:45,GOAL FC,Annecy,1,2,0,1,7,12,2,2,1,6,1,1,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,22483,18066
+724063,CDF,20/12/2024,19:45,Sport Athlétique Mérignacais,Stade Laval,0,0,0,0,4,11,0,3,3,11,1,2,0,0,post,,,,,,,round-of-64,,,,A,Stade Laval advance 4-3 on penalties,0,,,,4,22485,3266
+724051,CDF,20/12/2024,19:45,Troyes,Metz,3,0,1,0,13,10,6,5,4,5,1,1,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,4,170,177
+724044,CDF,20/12/2024,20:00,Rouen,Lille,0,1,0,1,9,15,1,6,4,7,4,1,1,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,9009,166
+724064,CDF,21/12/2024,14:30,AS Cannes,Grenoble,3,2,3,1,17,15,7,6,6,9,2,1,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,4,21306,6994
+724057,CDF,21/12/2024,14:30,FC Bourgoin-Jallieu,Martigues,4,1,3,1,10,15,7,6,1,7,2,3,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,4,22480,11312
+724040,CDF,21/12/2024,14:30,Hauts Lyonnais,Toulouse,0,0,0,0,3,15,0,4,0,7,3,3,1,1,post,,,,,,,round-of-64,,,,A,Toulouse advance 4-2 on penalties,0,,,,4,18101,179
+724041,CDF,21/12/2024,14:30,La Roche-sur-Yon,Brest,0,1,0,1,11,15,2,10,3,3,2,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,16917,6997
+724047,CDF,21/12/2024,14:30,Stade Briochin,Le Havre AC,1,0,0,0,12,12,5,4,3,3,2,2,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,4,18908,3236
+724059,CDF,21/12/2024,14:30,SU Dives-Cabourg,Saint Denis FC,2,0,0,0,23,20,7,3,7,9,2,1,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,4,18073,21309
+724058,CDF,21/12/2024,17:00,Corte,Nice,1,1,1,0,6,30,2,17,1,12,4,2,0,1,post,,,,,,,round-of-64,,,,A,Nice advance 5-3 on penalties,0,,,,4,22482,2502
+724036,CDF,21/12/2024,17:00,Drancy,Nantes,0,4,0,2,4,19,1,6,0,7,2,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,18402,165
+724048,CDF,21/12/2024,17:00,ES Thaon,SC Amiens,2,1,0,1,8,9,4,3,4,5,1,3,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,4,21303,3335
+724038,CDF,21/12/2024,17:00,Feignies,Lyon,1,2,0,1,8,12,4,5,3,8,1,2,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,7723,167
+724042,CDF,21/12/2024,17:00,Le Puy,Montpellier,4,0,1,0,22,17,10,3,8,8,1,2,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,4,18906,274
+724050,CDF,21/12/2024,17:00,Tours,Lorient,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,6992,273
+724033,CDF,21/12/2024,20:00,Calais,Strasbourg,0,3,0,0,15,16,5,6,2,5,2,1,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,4744,180
+724052,CDF,22/12/2024,13:45,AJ Auxerre,Dunkerque,0,1,0,1,9,13,2,4,9,7,1,1,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,172,7732
+724055,CDF,22/12/2024,13:45,Association Still-Mutzig,Stade de Reims,1,3,0,1,3,18,3,11,0,5,2,2,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,22478,3243
+724035,CDF,22/12/2024,13:45,Bordeaux,Stade Rennais,1,4,1,1,11,14,4,6,2,4,2,2,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,159,169
+724046,CDF,22/12/2024,13:45,Saint-Étienne,Marseille,0,4,0,2,4,21,2,8,3,11,5,1,1,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,178,176
+724054,CDF,22/12/2024,13:45,Union Saint-Jean FC,AS Monaco,1,4,0,2,6,27,2,12,4,9,1,2,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,22477,174
+724037,CDF,22/12/2024,16:30,Bobigny AC,Angers,0,1,0,0,8,10,1,3,3,1,1,3,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,22481,7868
+724039,CDF,22/12/2024,16:30,Guingamp,Caen,2,1,0,0,7,11,4,5,1,5,2,2,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,4,171,2927
+724034,CDF,22/12/2024,16:30,Marmande,Le Mans,0,7,0,4,8,26,3,15,6,5,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,22516,2697
+724045,CDF,22/12/2024,16:30,Sochaux,Clermont Foot,0,0,0,0,16,16,3,7,5,4,1,1,0,1,post,,,,,,,round-of-64,,,,H,Sochaux advance 5-3 on penalties,0,,,,4,272,3171
+724049,CDF,22/12/2024,16:30,Thionville,Valenciennes,2,2,0,1,11,12,5,7,11,2,2,0,0,0,post,,,,,,,round-of-64,,,,A,Valenciennes advance 5-4 on penalties,0,,,,4,10683,6732
+724053,CDF,22/12/2024,16:30,US Saint-Philbert-de-Grand-Lieu,US Quevilly,0,2,0,0,4,19,0,7,0,7,3,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,4,22476,7721
+724043,CDF,22/12/2024,20:00,Lens,Paris Saint-Germain,1,1,0,0,11,17,4,6,3,6,3,2,0,0,post,,,,,,,round-of-64,,,,A,Paris Saint-Germain advance 4-3 on penalties,0,,,,4,175,160
+727629,CDF,14/01/2025,19:45,Bastia,Nice,0,1,0,0,14,12,3,4,7,4,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,4,173,2502
+727618,CDF,14/01/2025,19:45,Guingamp,Sochaux,2,2,1,2,28,10,11,6,10,3,1,1,1,0,post,,,,,,,round-of-32,,,,H,Guingamp advance 9-8 on penalties,0,,,,4,171,272
+727620,CDF,14/01/2025,19:45,Le Mans,Valenciennes,1,1,1,0,12,7,7,3,6,3,2,3,0,0,post,,,,,,,round-of-32,,,,H,Le Mans advance 4-3 on penalties,0,,,,4,2697,6732
+727623,CDF,14/01/2025,19:45,Stade de Reims,AS Monaco,1,1,1,0,11,13,3,4,3,5,1,1,0,0,post,,,,,,,round-of-32,,,,H,Stade de Reims advance 3-1 on penalties,0,,,,4,3243,174
+727616,CDF,14/01/2025,19:45,SU Dives-Cabourg,Le Puy,1,0,0,0,8,18,3,2,3,7,3,4,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,4,18073,18906
+727621,CDF,14/01/2025,20:10,Marseille,Lille,1,1,0,0,13,11,7,5,8,3,1,2,0,0,post,,,,,,,round-of-32,,,,A,Lille advance 4-3 on penalties,0,,,,4,176,166
+727614,CDF,15/01/2025,17:00,FC Bourgoin-Jallieu,Lyon,2,2,1,1,9,21,4,6,1,8,1,2,0,0,post,,,,,,,round-of-32,,,,H,FC Bourgoin-Jallieu advance 4-2 on penalties,0,,,,4,22480,167
+727625,CDF,15/01/2025,17:30,AS Cannes,Lorient,2,1,2,1,6,19,5,3,2,6,0,3,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,4,21306,273
+727615,CDF,15/01/2025,17:30,Brest,Nantes,2,1,2,0,8,16,4,1,3,7,2,0,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,4,6997,165
+727627,CDF,15/01/2025,17:30,ES Thaon,Strasbourg,2,2,2,2,12,10,3,6,6,3,2,0,0,0,post,,,,,,,round-of-32,,,,A,Strasbourg advance 5-3 on penalties,0,,,,4,21303,180
+727624,CDF,15/01/2025,17:30,Stade Briochin,Annecy,1,1,0,1,14,8,2,2,10,0,1,3,0,0,post,,,,,,,round-of-32,,,,H,Stade Briochin advance 4-3 on penalties,0,,,,4,18908,18066
+727626,CDF,15/01/2025,17:30,Toulouse,Stade Laval,2,1,2,0,23,7,8,2,7,1,2,3,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,4,179,3266
+727628,CDF,15/01/2025,17:30,Troyes,Stade Rennais,1,0,0,0,14,15,1,4,2,3,2,1,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,4,170,169
+727622,CDF,15/01/2025,17:30,US Quevilly,Angers,2,3,1,2,18,13,10,6,9,9,1,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,4,7721,7868
+727617,CDF,15/01/2025,20:00,Espaly,Paris Saint-Germain,2,4,1,1,6,13,4,8,0,4,1,1,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,4,18067,160
+727619,CDF,22/01/2025,16:00,FCSR Haguenau,Dunkerque,1,3,1,0,10,12,2,3,5,5,2,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,4,22484,7732
+730522,CDF,04/02/2025,18:00,Lille,Dunkerque,1,1,0,0,17,5,9,1,8,3,2,3,0,0,post,,,,,,,round-of-16,,,,A,Dunkerque advance 5-4 on penalties,0,,,,4,166,7732
+730521,CDF,04/02/2025,18:00,Troyes,Brest,1,2,0,0,15,12,4,6,0,5,0,2,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,170,6997
+730525,CDF,04/02/2025,20:10,Le Mans,Paris Saint-Germain,0,2,0,1,9,12,2,3,2,5,2,3,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,2697,160
+730526,CDF,05/02/2025,19:45,AS Cannes,SU Dives-Cabourg,5,3,3,1,21,11,11,5,8,1,2,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,21306,18073
+730520,CDF,05/02/2025,19:45,Stade Briochin,Nice,2,1,0,0,10,14,4,3,2,11,2,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,18908,2502
+730524,CDF,05/02/2025,19:45,Strasbourg,Angers,1,3,1,2,19,7,4,5,12,0,1,1,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,180,7868
+730519,CDF,05/02/2025,19:45,Toulouse,Guingamp,0,2,0,0,8,8,1,3,2,3,2,4,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,179,171
+730523,CDF,06/02/2025,20:00,FC Bourgoin-Jallieu,Stade de Reims,0,0,0,0,2,14,1,4,2,8,0,2,0,0,post,,,,,,,round-of-16,,,,A,Stade de Reims advance 3-2 on penalties,0,,,,4,22480,3243
+732292,CDF,25/02/2025,20:00,Angers,Stade de Reims,1,1,0,0,0,0,0,0,0,0,4,5,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,4,7868,3243
+732293,CDF,25/02/2025,20:00,AS Cannes,Guingamp,3,1,2,0,14,16,8,7,3,12,3,2,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,21306,171
+732291,CDF,26/02/2025,18:00,Brest,Dunkerque,2,3,1,0,13,13,1,3,12,6,2,3,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,4,6997,7732
+732290,CDF,26/02/2025,20:10,Stade Briochin,Paris Saint-Germain,0,7,0,2,4,21,2,9,0,8,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,4,18908,160
+733748,CDF,01/04/2025,20:10,Dunkerque,Paris Saint-Germain,2,4,2,1,11,30,3,11,2,14,0,1,0,0,post,,,,,,,semifinals,,,,A,,0,,,,4,7732,160
+733747,CDF,02/04/2025,20:00,AS Cannes,Stade de Reims,1,2,0,1,17,11,4,5,10,1,2,1,0,0,post,,,,,,,semifinals,,,,A,,0,,,,4,21306,3243
+735147,CDF,24/05/2025,20:00,Paris Saint-Germain,Stade de Reims,3,0,3,0,20,4,8,1,10,1,0,0,0,0,post,,,,,,,final,,,,H,,1,,,,4,160,3243

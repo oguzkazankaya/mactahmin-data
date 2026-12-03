@@ -16,6 +16,7 @@ Player,Name,Pos,No,Date
 9167,Peter Christiansen,SUB,20,2026-11-25
 9324,Omar Mussa,SUB,14,2026-11-07
 9426,Ben Johnson,RM,2,2026-11-28
+9435,Salvatore Monaco,F,17,2026-08-17
 10176,Andrew Hughes,CD-L,16,2026-11-24
 10767,Soumaila Coulibaly,CD-L,3,2026-11-28
 11547,Paul Mullin,F,10,2026-08-08
@@ -23,11 +24,13 @@ Player,Name,Pos,No,Date
 12117,Gerard Garcia,SUB,9,2026-10-27
 12172,César Palacios,SUB,8,2026-11-29
 12669,Ruben Rodrigues,AM,20,2026-11-28
+14248,Antonio Russo,SUB,16,2026-08-16
 16040,Liam Walsh,SUB,8,2026-11-07
 16340,Javier Guerra,CF-R,8,2026-11-29
 17277,Charlie Brown,SUB,20,2026-11-07
 17861,Danny Ward,G,21,2026-08-07
 18973,Sam Long,RB,2,2026-11-07
+19421,Miguel Fernandes,SUB,17,2026-08-23
 20016,Patrick Kelly,SUB,22,2026-11-07
 20975,Julio Enciso,AM,10,2026-12-01
 21074,Callum Roberts,AM,7,2026-11-07
@@ -51,7 +54,8 @@ Player,Name,Pos,No,Date
 31969,Karen Muradyan,CM-R,19,2026-11-26
 32501,Iván Cuéllar,G,1,2026-11-18
 32572,Luke Chambers,SUB,44,2026-11-25
-33435,Jacob Rasmussen,SUB,14,2026-11-28
+33435,Jacob Rasmussen,CD,14,2026-12-02
+34107,Matthias Zimmermann,RB,25,2026-08-23
 34390,Pablo Galdames,SUB,4,2026-11-28
 34849,John Gilbert,SUB,8,2026-11-07
 35185,Diego Ceballos,RB,2,2026-11-18
@@ -143,7 +147,7 @@ Player,Name,Pos,No,Date
 96595,Javier Díaz,G,13,2026-11-26
 96970,Cristian Romero,CD-R,21,2026-10-17
 97026,Marko Milovanovic,F,29,2026-11-03
-97111,Hiroki Ito,LB,21,2026-11-25
+97111,Hiroki Ito,LB,21,2026-12-01
 97583,Francisco Castillo,SUB,17,2026-09-28
 97867,Jordan James,SUB,8,2026-11-28
 98193,Marko Arnautovic,SUB,7,2026-11-26
@@ -151,12 +155,14 @@ Player,Name,Pos,No,Date
 98505,Antonio Jesús López,CD-L,5,2026-11-12
 98512,Lucas Akins,RM,7,2026-08-09
 98573,Gabri Martínez,AM-L,77,2026-11-26
-99607,Thierry Fidjeu-Tazemeta,SUB,39,2026-11-28
+99489,Salvatore Caturano,SUB,9,2026-08-14
+99607,Thierry Fidjeu-Tazemeta,SUB,39,2026-12-02
 99685,Aboubacar Camara,SUB,33,2026-11-26
 99909,Thomas Kristensen,CD-R,31,2026-11-30
 99920,Jesper Hansen,G,1,2026-10-22
 101307,Javier Moreno,CD-R,5,2026-09-18
 102053,Joe Gomez,SUB,2,2026-11-22
+102241,Martin Mannel,G,1,2026-08-22
 102337,Edin Dzeko,F,10,2026-11-28
 102368,Evanilson,F,9,2026-12-02
 102805,Jesús Álvarez,CM-L,16,2026-11-28
@@ -182,7 +188,7 @@ Player,Name,Pos,No,Date
 108251,Gökhan Gül,SUB,18,2026-11-28
 108464,Isma Ruiz,CM,8,2026-11-29
 108482,David de Gea,G,43,2026-11-29
-108662,Robert Sánchez,G,97,2026-11-24
+108662,Robert Sánchez,G,97,2026-12-02
 110633,Luis Pérez,SUB,2,2026-11-28
 111016,Ched Evans,F,17,2026-10-27
 111114,Jason Steele,G,23,2026-11-26
@@ -200,6 +206,7 @@ Player,Name,Pos,No,Date
 113289,Paul Delecroix,G,16,2026-11-20
 113290,Steven N'Zonzi,RM,15,2026-11-23
 113615,Kristian Dennis,SUB,9,2026-11-07
+113733,Sven Ulreich,SUB,26,2026-12-01
 113737,Cristhian Stuani,CF-L,7,2026-12-01
 115233,Albert Adomah,SUB,37,2026-11-07
 115271,Danny Welbeck,SUB,18,2026-12-02
@@ -218,10 +225,12 @@ Player,Name,Pos,No,Date
 119868,M'Baye Niang,SUB,99,2026-11-06
 120496,Brice Maubleu,G,1,2026-11-20
 120589,Mohamed Kamal,SUB,8,2026-11-18
-120829,Nathaniel Brown,SUB,11,2026-11-28
+120829,Nathaniel Brown,AM,11,2026-12-01
+121007,Ron-Robert Zieler,G,20,2026-12-01
 121406,Francis Coquelin,CM,13,2026-08-14
 121435,Lewis Walker,F,9,2026-11-07
 121473,Aaron Cresswell,SUB,3,2026-11-25
+121545,Alexander Bittroff,CD-R,2,2026-08-23
 121611,Álex Suárez,CD-R,4,2026-12-01
 121617,Manuel Pavón,RM,7,2026-10-27
 121996,Ahmed Kashi,CM,5,2026-09-18
@@ -229,6 +238,8 @@ Player,Name,Pos,No,Date
 122260,Pierre-Emerick Aubameyang,CF-L,7,2026-11-29
 122268,Adam Smith,RB,15,2026-12-02
 122280,Kevin Trapp,G,1,2026-11-27
+122292,Florian Müller,G,21,2026-12-02
+122397,Florian Pick,AM-R,20,2026-08-22
 122444,Oscar Sielva,CM-R,23,2026-12-01
 122575,Dusan Tadic,CF-L,10,2026-11-26
 122768,David Bruno,SUB,22,2026-11-26
@@ -244,6 +255,7 @@ Player,Name,Pos,No,Date
 124228,Mamadou Loum,CM-R,21,2026-12-02
 124266,Jordan Bowery,CD-R,9,2026-11-07
 124413,Ricardo Vaz,CF-L,10,2026-12-01
+125027,Francesco Di Tacchio,SUB,14,2026-08-14
 125200,Álvaro García,AM-L,18,2026-11-28
 125383,Sergio Canales,RM,20,2026-11-27
 125504,Rory Mcauley,CD,5,2026-11-07
@@ -274,7 +286,7 @@ Player,Name,Pos,No,Date
 129358,Kyle Walker,RB,2,2026-11-28
 129749,Alex Mitchell,LB,15,2026-11-07
 129881,Leandro Chichizola,G,1,2026-11-25
-130036,Stephan El Shaarawy,SUB,92,2026-11-08
+130036,Stephan El Shaarawy,LM,92,2026-12-01
 130079,Barry Bannan,CM-L,10,2026-11-08
 130098,Will Grigg,F,31,2026-11-07
 130137,Marc Mateu,LB,21,2026-12-02
@@ -366,7 +378,8 @@ Player,Name,Pos,No,Date
 140624,Jeffrey Gouweleeuw,CD,6,2026-11-07
 140740,Marc-André ter Stegen,G,1,2026-11-26
 140754,Florian Lejeune,CD-R,24,2026-11-28
-140765,Adriano Grimaldi,SUB,39,2026-08-15
+140762,Ivan Franjic,SUB,37,2026-08-24
+140765,Adriano Grimaldi,SUB,39,2026-08-22
 140791,Koke,CM-L,6,2026-12-02
 140813,Aleksander Popovic,G,1,2026-11-03
 140999,Seamus Conneely,SW,28,2026-08-08
@@ -390,7 +403,7 @@ Player,Name,Pos,No,Date
 142521,Daniel Agyei,F,7,2026-11-29
 142975,Omer Bayram,SUB,18,2026-11-27
 143007,Daniel Bentley,G,25,2026-09-16
-143020,Mario Götze,CM-R,27,2026-11-28
+143020,Mario Götze,SUB,27,2026-12-02
 143259,Ed Palmer,CD-R,5,2026-11-09
 143378,Oliver Norwood,CM-L,10,2026-08-08
 143533,Jake Bidwell,SUB,21,2026-09-16
@@ -426,7 +439,7 @@ Player,Name,Pos,No,Date
 146679,Daniel Muñoz,RM,27,2026-12-02
 146683,Mattia Perin,G,1,2026-11-28
 146803,Peter Ankersen,RM,2,2026-11-26
-146804,Michael Gregoritsch,F,11,2026-11-29
+146804,Michael Gregoritsch,F,11,2026-12-02
 147012,Santiago Godoy,AM-L,9,2026-11-26
 147054,Carlos Pacheco,CD-R,4,2026-12-02
 147106,Lewis Dunk,CD-L,5,2026-11-22
@@ -435,7 +448,7 @@ Player,Name,Pos,No,Date
 147221,Oliver Turton,RM,20,2026-11-07
 147255,Jack Robinson,CD-L,14,2026-11-28
 147491,Fidel,AM-R,10,2026-11-09
-147625,Henrikh Mkhitaryan,CM-L,22,2026-11-25
+147625,Henrikh Mkhitaryan,CM-R,22,2026-12-01
 148146,Stopira,CD-L,2,2026-11-26
 148172,Nampalys Mendy,SUB,6,2026-09-14
 148519,Antoni Sarcevic,CF-R,10,2026-10-27
@@ -444,10 +457,12 @@ Player,Name,Pos,No,Date
 148974,Leonardo Spinazzola,RB,37,2026-11-29
 148986,Jonas Martin,CM,8,2026-11-06
 149276,Kevin Müller,SUB,22,2026-11-08
-149297,Daniel Batz,G,33,2026-11-27
+149297,Daniel Batz,G,33,2026-12-01
 149306,Ville Koski,RB,16,2026-12-01
 149479,Arild Østbø,G,1,2026-11-04
 149517,Benjamin Lecomte,G,23,2026-10-28
+149555,Vitus Eicher,G,30,2026-08-22
+149567,Martin Zurawsky,CM-R,13,2026-08-23
 149577,Steven Berghuis,SUB,23,2026-11-26
 149622,Jan Oblak,G,13,2026-12-02
 149755,Nathaniel Chalobah,RM,15,2026-11-03
@@ -481,6 +496,7 @@ Player,Name,Pos,No,Date
 151855,Stefan Ortega,G,1,2026-11-26
 151931,Alexander Lundin,G,35,2026-11-26
 151947,Manuel Molina,RM,7,2026-10-27
+152044,Cristiano Biraghi,SUB,3,2026-08-15
 152166,Portu,RM,10,2026-12-01
 152200,Kal Naismith,LB,3,2026-08-08
 152270,Geoffrey Kondogbia,RM,19,2026-11-22
@@ -493,6 +509,7 @@ Player,Name,Pos,No,Date
 152749,Colin Coosemans,G,26,2026-11-26
 152754,Onel Hernández,CF-R,11,2026-11-07
 152836,Mustafa Yumlu,CD,22,2026-11-29
+153001,Andreas Voglsammer,F,9,2026-08-21
 153125,George Wilson,LM,8,2026-11-07
 153307,Mattia Maita,CM-L,8,2026-11-28
 153315,Federico Ceccherini,CD-L,11,2026-12-02
@@ -508,7 +525,7 @@ Player,Name,Pos,No,Date
 153939,Ertugrul Taskiran,G,1,2026-11-29
 154330,Jordan Cousins,CM-R,24,2026-11-07
 154332,Sean Raggett,CD-L,20,2026-11-07
-154423,Manuel De Luca,SUB,9,2026-11-29
+154423,Manuel De Luca,F,9,2026-12-02
 154425,Francesco Coppola,SUB,26,2026-10-10
 154446,Álvaro Morata,SUB,21,2026-12-02
 154532,Massadio Haidara,LB,21,2026-09-19
@@ -532,7 +549,7 @@ Player,Name,Pos,No,Date
 155935,Abdón Prats,CF-R,9,2026-12-02
 156172,Gerard Moreno,CF-R,7,2026-12-02
 156228,Gastón Brugman,AM,16,2026-11-29
-156416,Alexander Schwolow,G,1,2026-10-24
+156416,Alexander Schwolow,G,1,2026-10-27
 156792,Gianluca Caprari,CM-L,10,2026-10-11
 156799,Richarlison,F,9,2026-08-22
 156887,Lee Burge,G,26,2026-11-07
@@ -554,13 +571,14 @@ Player,Name,Pos,No,Date
 157892,Virgil van Dijk,CD-L,4,2026-12-02
 157963,Maxime Dupé,G,1,2026-09-19
 157965,David Jiménez,RB,21,2026-11-22
-157974,John Stones,SUB,6,2026-11-28
+157974,John Stones,CD,6,2026-12-01
 157988,Elliott Hewitt,SUB,4,2026-11-07
 158066,Thorgan Hazard,F,9,2026-11-08
 158151,Iván Balliu,RB,20,2026-12-01
 158174,Matheus,G,1,2026-11-26
 158188,Jack Evans,CM-L,15,2026-08-08
 158254,Mandi,CM-L,8,2026-11-26
+158469,Marco Perrotta,SUB,5,2026-08-14
 158626,Emiliano Martínez,G,1,2026-12-02
 158919,Stephen McLaughlin,LM,3,2026-11-07
 158940,Marcel Franke,CD,28,2026-11-28
@@ -584,16 +602,17 @@ Player,Name,Pos,No,Date
 159543,Pierre-Emile Højbjerg,RM,23,2026-11-29
 160011,Jordan Thewlis,SUB,16,2026-11-07
 160020,Kostas Fortounis,SUB,7,2026-11-26
-160021,Timo Horn,G,1,2026-11-27
+160021,Timo Horn,G,1,2026-12-02
 160115,Lucas Digne,SUB,12,2026-11-28
 160740,David López,CD-R,5,2026-11-28
 160974,Martín Rodríguez,CM-L,65,2026-11-29
 161735,Mohamed Sylla,SUB,5,2026-11-20
-161825,Janis Blaswich,G,28,2026-10-22
-162162,Willi Orbán,CD-R,4,2026-11-29
+161825,Janis Blaswich,G,28,2026-12-02
+162096,Florian Niederlechner,F,7,2026-08-22
+162162,Willi Orbán,CD-R,4,2026-12-02
 162326,Jake Caprice,RB,2,2026-11-07
 162338,Sam Johnstone,G,26,2026-11-26
-162386,Mads Pedersen,LB,22,2026-11-28
+162386,Mads Pedersen,LB,22,2026-12-01
 162412,Andrew Burns,CD-R,5,2026-11-08
 162424,Muamer Tankovic,AM,22,2026-11-26
 162453,Jesé,CF-R,10,2026-11-28
@@ -611,8 +630,9 @@ Player,Name,Pos,No,Date
 163922,Bouna Sarr,RB,70,2026-11-20
 163924,Téji Savanier,CM-L,10,2026-11-20
 163928,Patrick Bauer,CD-L,5,2026-11-06
-163990,Matteo Bianchetti,CD-R,15,2026-10-10
+163990,Matteo Bianchetti,SUB,15,2026-12-02
 164088,Neill Byrne,CD-R,12,2026-11-07
+164096,Daniele Donnarumma,LB,20,2026-08-14
 164113,Mehdi Jeannin,G,40,2026-11-23
 164126,Brice Samba,G,30,2026-11-26
 164187,Kenny Lala,RB,70,2026-11-21
@@ -661,7 +681,9 @@ Player,Name,Pos,No,Date
 167297,Pedro Bigas,CD-L,6,2026-12-01
 167331,Oliver Norburn,CM-R,8,2026-11-08
 167559,Filip Novak,SUB,57,2026-11-26
+167683,Dominique Heintz,CD-L,3,2026-08-23
 167865,Jordan Thomas,AM-L,19,2026-11-07
+167916,Terrence Boyd,SUB,13,2026-08-21
 168050,Stephen Welsh,CD-L,23,2026-11-29
 168159,Jordan Wright,G,1,2026-11-07
 168309,Conor Townsend,LB,22,2026-11-28
@@ -688,7 +710,7 @@ Player,Name,Pos,No,Date
 169337,Jed Wallace,AM-R,17,2026-11-28
 169338,Pelly Ruddock Mpanzu,LM,17,2026-11-06
 169402,João Mário,SUB,23,2026-11-24
-169412,Philipp Hofmann,CF-R,33,2026-11-27
+169412,Philipp Hofmann,SUB,33,2026-12-02
 169438,Antonio Rüdiger,CD-R,22,2026-12-02
 169481,Timo Becker,RB,5,2026-10-31
 169532,Kepa Arrizabalaga,G,13,2026-11-24
@@ -699,10 +721,11 @@ Player,Name,Pos,No,Date
 169896,Cole Stockton,CF-L,13,2026-08-08
 170154,Lucas Torró,SUB,6,2026-11-29
 170183,Júlio Tavares,CF-L,11,2026-11-20
-170209,Matthias Ginter,CD-R,28,2026-11-29
+170209,Matthias Ginter,CD-R,28,2026-12-02
 170222,Fabien Ourega,RM,70,2026-10-22
 170257,Niclas Füllkrug,F,10,2026-11-27
 170261,Quentin Bernard,CD-L,5,2026-10-24
+170397,Jesse Joronen,G,66,2026-08-17
 170553,Sead Kolasinac,SUB,23,2026-11-30
 170562,Aitor Garcia,CF-L,7,2026-10-27
 170597,Joël Veltman,RB,34,2026-11-24
@@ -713,7 +736,7 @@ Player,Name,Pos,No,Date
 170785,Hakan Çalhanoglu,AM,20,2026-11-22
 171552,Sergio Molina,CM,14,2026-12-01
 171575,Will Vaulks,RM,6,2026-11-07
-171701,Lukas Kübler,RB,17,2026-11-29
+171701,Lukas Kübler,SUB,17,2026-12-02
 171781,Kamo Hovhannisyan,SUB,13,2026-11-05
 172001,Sam Finley,RM,8,2026-08-01
 172014,Connor Taylor,CD-L,26,2026-11-07
@@ -751,11 +774,11 @@ Player,Name,Pos,No,Date
 174379,Christian Dibble,G,1,2026-11-07
 174496,Filip Kostic,LB,18,2026-11-24
 174506,Branimir Hrgota,AM,10,2026-11-28
-174525,Marcel Schuhen,G,1,2026-11-27
+174525,Marcel Schuhen,G,1,2026-12-01
 174526,Kevin Wimmer,CD-L,6,2026-11-03
 174546,Tobias Müller,CD-R,5,2026-11-29
 174550,Leon Goretzka,SUB,27,2026-12-02
-174617,Jonas Hofmann,SUB,7,2026-11-26
+174617,Jonas Hofmann,SUB,7,2026-12-02
 174618,Christian Günter,LB,30,2026-11-26
 174906,Pierce Sweeney,CD-R,25,2026-11-07
 174915,Marco Sportiello,G,57,2026-11-30
@@ -764,7 +787,7 @@ Player,Name,Pos,No,Date
 174980,Leandro Trossard,LM,19,2026-11-30
 174981,Aleksandar Katai,F,10,2026-11-05
 175003,Alex Gilbey,CM-R,8,2026-11-07
-175006,Kevin Stöger,SUB,7,2026-09-19
+175006,Kevin Stöger,CM-L,7,2026-12-01
 175010,Léo Baptistão,CF-R,12,2026-12-02
 175063,Alex Iwobi,AM-L,17,2026-11-29
 175064,Glen Kamara,CM-R,18,2026-11-28
@@ -778,7 +801,7 @@ Player,Name,Pos,No,Date
 175323,George Saville,RM,6,2026-11-07
 175766,Ivan Schranz,SUB,26,2026-11-25
 175812,Josip Misic,CM,27,2026-11-26
-175887,Marc-Oliver Kempf,SUB,2,2026-11-29
+175887,Marc-Oliver Kempf,CD-L,2,2026-12-02
 175905,Silvan Widmer,LM,30,2026-11-28
 176145,Cristian Martínez,SUB,70,2026-11-24
 176203,Adrien Rabiot,CF-R,12,2026-11-30
@@ -790,9 +813,11 @@ Player,Name,Pos,No,Date
 176497,Kevin Mbabu,RB,43,2026-11-25
 176546,Álex Bernal,CM-L,21,2026-10-27
 176668,Andreas Cornelius,F,14,2026-10-22
+176724,Hasan Pepic,AM,27,2026-08-23
 176743,David Ferreiro,CF-L,10,2026-10-29
 176816,Morgan Sanson,SUB,8,2026-11-28
 176834,Callum Paterson,SUB,13,2026-11-07
+176878,Robert Schick,RM,17,2026-09-01
 176883,Haitam Aleesami,CD-L,5,2026-11-03
 176914,Boubacar Fofana,SUB,10,2026-11-06
 176948,Ederson,G,31,2026-11-29
@@ -809,7 +834,10 @@ Player,Name,Pos,No,Date
 177287,Markel Etxeberria,RB,22,2026-10-27
 177335,Charlie Webster,AM,8,2026-11-07
 177355,Adrián Ugarriza,SUB,90,2026-11-26
-177782,Piotr Zielinski,SUB,7,2026-11-28
+177420,Simon Skarlatidis,AM,30,2026-08-22
+177423,Daniel Hägele,CD,22,2026-08-24
+177652,Kevin Akpoguma,CD-R,25,2026-09-02
+177782,Piotr Zielinski,CM-L,7,2026-12-01
 177803,Rubén Peña,RB,7,2026-11-07
 177812,Wladimiro Falcone,G,30,2026-11-30
 177821,Mark Flekken,G,1,2026-11-29
@@ -825,6 +853,7 @@ Player,Name,Pos,No,Date
 178328,Rubén García,SUB,14,2026-11-29
 178360,Andreas Gianniotis,G,1,2026-11-27
 178363,Davy Roef,G,33,2026-11-26
+178380,Alexander Meyer,G,33,2026-09-01
 178537,Joel Senior,SUB,2,2026-11-07
 178547,Higinio Marín,CF-L,12,2026-11-07
 178565,Pere Pons,SUB,8,2026-12-02
@@ -848,7 +877,7 @@ Player,Name,Pos,No,Date
 179497,Matz Sels,G,26,2026-12-02
 179527,Ofir Davidadze,SUB,13,2026-09-16
 179557,Jack Currie,LB,26,2026-08-08
-179571,Vincenzo Grifo,AM-L,32,2026-11-26
+179571,Vincenzo Grifo,AM-L,32,2026-12-02
 179597,Borja López,CD-L,23,2026-12-01
 179624,Liam Lindsay,CD,6,2026-11-28
 179798,Alejandro Galindo,CM,8,2026-10-29
@@ -868,7 +897,7 @@ Player,Name,Pos,No,Date
 180714,Gianmarco Vannucchi,G,26,2026-11-28
 180734,Jonathan Gomez,LM,42,2026-11-28
 180758,Eren Tozlu,SUB,10,2026-11-29
-180819,Jonas Meffert,LM,28,2026-11-28
+180819,Jonas Meffert,AM,28,2026-12-01
 180863,Andrea Fulignati,G,1,2026-11-29
 180867,Agustín Gutiérrez,SUB,21,2026-11-18
 180927,Stefano Sensi,AM,8,2026-11-26
@@ -877,12 +906,14 @@ Player,Name,Pos,No,Date
 181007,Loïs Diony,SUB,99,2026-11-26
 181092,Chuba Akpom,SUB,29,2026-12-01
 181098,Andrea Petagna,SUB,37,2026-11-25
+181176,Soufian Benyamina,CF-R,90,2026-08-24
 181192,Ridgeciano Haps,LM,5,2026-11-27
 181245,Jon Altamira,G,1,2026-11-10
 181278,José Sá,G,1,2026-11-28
 181286,Niccolò Belloni,RM,7,2026-11-28
 181296,Salvador Ruiz,SUB,16,2026-12-01
 181312,Tyrone Mings,CD-L,5,2026-11-24
+181313,Maximilian Reule,G,1,2026-10-27
 181355,Djené,CD-L,2,2026-11-26
 181385,Hakeeb Adelakun,SUB,47,2026-11-07
 181403,Christian Burgess,CD-R,16,2026-10-22
@@ -900,7 +931,7 @@ Player,Name,Pos,No,Date
 181757,Toni Martínez,SUB,11,2026-12-01
 181777,Vykintas Slivka,CM-L,14,2026-11-26
 181784,Simone Scuffet,G,1,2026-11-29
-181836,Ivan Provedel,G,49,2026-11-28
+181836,Ivan Provedel,G,49,2026-12-01
 181842,Fran González,CD-R,5,2026-12-01
 181946,Ruben Aguilar,RM,2,2026-11-21
 182065,Rhys Oates,CM-R,18,2026-11-07
@@ -932,9 +963,10 @@ Player,Name,Pos,No,Date
 184550,Michael Zetterer,G,16,2026-09-09
 184551,Maximilian Bauer,CD-R,5,2026-11-29
 184640,José Luis Morales,SUB,25,2026-11-22
+184737,Lorenzo Montipò,G,96,2026-09-02
 184744,Tommaso Biasci,SUB,14,2026-11-30
 184759,Sergio Ruiz,SUB,8,2026-12-01
-184765,Marius Gersbeck,G,35,2026-11-28
+184765,Marius Gersbeck,G,35,2026-12-01
 184869,Haris Tabakovic,F,9,2026-11-05
 184881,Alberto Cerri,F,9,2026-11-25
 185100,Alberto Flores,G,1,2026-11-29
@@ -943,7 +975,7 @@ Player,Name,Pos,No,Date
 185734,Francesco Forte,CF-L,32,2026-11-21
 185783,Callum Camps,CM-R,32,2026-11-07
 185866,Juanjo,CM-L,6,2026-12-02
-185906,Tim Kleindienst,SUB,11,2026-11-27
+185906,Tim Kleindienst,SUB,11,2026-12-01
 186004,Ken Sema,LM,12,2026-11-05
 186024,Jeremy Toljan,RB,22,2026-11-23
 186039,Donervon Daniels,CD,5,2026-11-08
@@ -957,7 +989,7 @@ Player,Name,Pos,No,Date
 186278,Adrien Hunou,CF-R,23,2026-11-07
 186298,Lloyd Jones,CD-R,5,2026-11-03
 186302,Alex Ferrari,CD-L,25,2026-11-29
-186381,Serhou Guirassy,CF-L,9,2026-11-29
+186381,Serhou Guirassy,CF-R,9,2026-12-02
 186430,Andreas Christensen,SUB,15,2026-12-02
 186437,Alessandro Deiola,SUB,14,2026-11-30
 186457,Matías Moreno,CD,2,2026-11-27
@@ -973,7 +1005,7 @@ Player,Name,Pos,No,Date
 187956,Marko Pjaca,SUB,7,2026-11-26
 188031,Jan Gyamerah,RB,30,2026-11-28
 188032,Ryan Croasdale,SUB,18,2026-08-07
-188052,Jonathan Tah,CD-L,4,2026-11-28
+188052,Jonathan Tah,CD-L,4,2026-12-01
 188053,Kerem Demirbay,RM,26,2026-11-27
 188057,Kenan Karaman,CF-L,19,2026-11-28
 188165,Sandro,SUB,19,2026-11-09
@@ -981,10 +1013,12 @@ Player,Name,Pos,No,Date
 188191,Javi Moyano,CM-L,17,2026-11-10
 188230,Alexander Sørloth,CF-L,9,2026-11-25
 188306,Matteo Politano,RF,21,2026-11-29
+188338,Jorrit Hendrix,CM-L,8,2026-08-23
 188391,Hugo Álvarez,SUB,23,2026-12-02
+188392,Leon Maier,SUB,20,2026-10-27
 188398,José María Giménez,CD-L,20,2026-11-29
 188412,Stanislav Lobotka,CM,68,2026-10-28
-188414,Vincent Vermeij,F,9,2026-11-28
+188414,Vincent Vermeij,F,9,2026-12-01
 188497,Ben Purrington,LB,14,2026-11-06
 188930,Francesco Zampano,RB,7,2026-10-27
 188962,Jure Balkovec,SUB,29,2026-11-26
@@ -995,7 +1029,7 @@ Player,Name,Pos,No,Date
 189394,Miha Zajc,SUB,8,2026-09-16
 189529,Yannick Gerhardt,LM,31,2026-11-29
 189605,Kieffer Moore,F,19,2026-11-28
-189653,Sean Klaiber,RB,2,2026-11-27
+189653,Sean Klaiber,RB,2,2026-12-02
 189668,Mario Pasalic,LM,8,2026-11-30
 189717,Andraz Sporar,F,99,2026-11-24
 189775,Andrés Andrade,CD-L,16,2026-11-03
@@ -1005,9 +1039,12 @@ Player,Name,Pos,No,Date
 189856,Javier Rami,CD-R,22,2026-10-27
 189960,Ander Cantero,G,13,2026-11-28
 189974,Giovanni Simeone,F,18,2026-11-28
-190161,Joshua Kimmich,RM,6,2026-11-28
+190034,Nils Butzen,LB,26,2026-08-23
+190060,Fabian Schleusener,CF-R,24,2026-08-23
+190161,Joshua Kimmich,RM,6,2026-12-01
 190167,Maximilian Rohr,CD-L,31,2026-11-28
-190257,Curtis Jones,CM-L,21,2026-11-28
+190241,Christopher Spang,CD-L,29,2026-08-22
+190257,Curtis Jones,SUB,21,2026-12-01
 190262,David Bates,CD-L,4,2026-11-28
 190291,Thomas Lemar,SUB,18,2026-11-23
 190293,Gauthier Gallon,G,93,2026-10-25
@@ -1015,6 +1052,9 @@ Player,Name,Pos,No,Date
 190529,Dean Campbell,CM,16,2026-08-08
 190569,Luis Orejuela,LM,29,2026-12-02
 190576,Ryan Hardie,SUB,39,2026-10-23
+190667,Michael Wiese,CD-R,35,2026-08-23
+190670,Moritz Fritz,CM,23,2026-08-23
+190709,Gazi Siala,CD,47,2026-10-28
 190805,Pawel Dawidowicz,CD-R,27,2026-11-24
 190806,Przemyslaw Frankowski,RM,95,2026-10-30
 190841,Ramiro Quintana,AM-L,3,2026-10-29
@@ -1035,7 +1075,7 @@ Player,Name,Pos,No,Date
 191337,Matt Grimes,LM,6,2026-12-01
 191340,Liam Gordon,LB,15,2026-08-07
 191342,Rob Hunt,CM-R,2,2026-08-08
-191352,Luca Waldschmidt,SUB,7,2026-11-08
+191352,Luca Waldschmidt,SUB,7,2026-12-01
 191358,Conor Shaughnessy,SUB,6,2026-11-24
 191360,Sergio Herrera,G,1,2026-11-29
 191425,Callum Elder,SUB,20,2026-11-24
@@ -1073,6 +1113,7 @@ Player,Name,Pos,No,Date
 192505,Sandro Lima,F,91,2026-11-05
 192535,Pietro Ceccaroni,SUB,32,2026-11-28
 192551,Bicho,SUB,14,2026-10-27
+192571,Daniele Casiraghi,SUB,17,2026-08-15
 192573,Sebastiano Luperto,CD-L,5,2026-11-29
 192660,Philip Billing,CM-L,8,2026-11-05
 192718,Rubén Yáñez,G,1,2026-11-29
@@ -1097,7 +1138,7 @@ Player,Name,Pos,No,Date
 193397,Martin Valjent,CD-R,24,2026-11-29
 193462,Renato Steffen,SUB,11,2026-11-26
 193526,Mbaye Diagne,F,45,2026-11-07
-193610,Ørjan Nyland,G,1,2026-10-24
+193610,Ørjan Nyland,G,1,2026-12-02
 193620,James Wilson,CD-L,6,2026-11-07
 193644,Duván Zapata,SUB,91,2026-11-28
 193721,Ofir Marciano,G,1,2026-11-05
@@ -1149,8 +1190,9 @@ Player,Name,Pos,No,Date
 194917,Nauzet Santana,G,1,2026-11-26
 195027,Sheraldo Becker,CF-R,23,2026-11-28
 195032,Augusto Batalla,G,13,2026-08-20
+195082,Alexander Schlager,G,30,2026-08-22
 195086,Noah Sonko Sundberg,CD,19,2026-11-30
-195105,Koji Miyoshi,AM-L,23,2026-11-27
+195105,Koji Miyoshi,AM-R,23,2026-12-02
 195214,Luis Pinto,RB,2,2026-10-27
 195226,Sofyan Amrabat,CM,4,2026-11-26
 195501,Aleksandr Golovin,AM,10,2026-11-08
@@ -1163,7 +1205,7 @@ Player,Name,Pos,No,Date
 195816,Lawrence Vigouroux,G,22,2026-11-29
 195821,Marco Asensio,AM,10,2026-10-10
 195998,Francesco Di Mariano,,23,2026-11-25
-196029,Franck Honorat,CF-R,9,2026-11-27
+196029,Franck Honorat,SUB,9,2026-12-01
 196032,Davie Selke,SUB,9,2026-11-29
 196062,Armen Ambartsumyan,SUB,10,2026-11-26
 196081,Joachim Andersen,CD-R,5,2026-10-28
@@ -1233,7 +1275,7 @@ Player,Name,Pos,No,Date
 199732,Regan Hendry,CM-L,24,2026-11-07
 199824,Cameron McGeehan,AM,8,2026-11-07
 199833,Bernardo Silva,SUB,20,2026-12-02
-199922,Paul Seguin,RM,30,2026-11-28
+199922,Paul Seguin,RM,30,2026-12-01
 199957,Joel Rodríguez,SUB,16,2026-10-27
 199989,Giangiacomo Magnani,CD-R,96,2026-11-28
 200033,Connor Lemonheigh-Evans,CF-R,24,2026-08-08
@@ -1249,7 +1291,7 @@ Player,Name,Pos,No,Date
 200981,Myenty Abena,CD-L,14,2026-11-28
 200993,Samuel Rodriguez,CD-L,19,2026-10-29
 201089,Jarrod Bowen,RM,20,2026-11-28
-201123,Fabian Bredlow,G,1,2026-11-03
+201123,Fabian Bredlow,G,1,2026-12-01
 201131,Juan Andrés Balanta,CM-L,8,2026-11-26
 201150,Danny Collinge,CD-R,4,2026-11-07
 201151,Will Aimson,CD-L,4,2026-08-08
@@ -1287,6 +1329,7 @@ Player,Name,Pos,No,Date
 203711,Unai López,LM,8,2026-11-28
 203868,Alessandro Schöpf,CM-L,18,2026-11-24
 203903,Orhan Ovacikli,RB,53,2026-11-29
+203907,Sinan Tekerci,SUB,22,2026-08-22
 203926,Mikkel Uhre,SUB,17,2026-11-26
 203932,Samuel Roberts,CD-R,5,2026-11-08
 204082,Guglielmo Vicario,G,25,2026-11-29
@@ -1318,7 +1361,10 @@ Player,Name,Pos,No,Date
 205737,Derrick Luckassen,,32,2026-11-05
 205750,Alexander Nübel,G,1,2026-11-30
 205751,Marvin Schwäbe,G,1,2026-11-28
-205810,Marlon Ritter,,7,2026-10-31
+205808,David Kinsombi,CM-R,8,2026-08-24
+205810,Marlon Ritter,CF-R,7,2026-12-02
+205811,Tim Rieder,CM,23,2026-08-24
+205812,Marco Schuster,SUB,5,2026-08-21
 205910,Alexander Brunst-Zöllner,G,30,2026-11-20
 205916,Janik Bachmann,SUB,14,2026-10-24
 205924,Patrick Berg,CM,7,2026-11-24
@@ -1350,14 +1396,17 @@ Player,Name,Pos,No,Date
 206782,Samy Mmaee,CD-R,3,2026-11-26
 206835,Hillel Konaté,G,40,2026-11-28
 206847,Jonathan Levi,SUB,10,2026-11-26
-206863,Kevin Diks,CD-R,4,2026-11-27
+206863,Kevin Diks,CD-R,4,2026-12-01
+206931,Luis Maria Zwick,G,1,2026-08-24
 206993,Haris Belkebla,CM,93,2026-11-28
 206999,Jean-Luc Dompé,AM-L,91,2026-11-27
 207002,Jessy Benet,CM,21,2026-11-20
+207099,Michael Eberwein,AM,13,2026-08-22
 207101,Chato,CD-L,5,2026-10-27
+207102,Tobias Gerstmann,RB,7,2026-08-23
 207105,Axel Borgmann,SUB,20,2026-11-29
 207136,Valentin Rongier,RM,21,2026-11-29
-207139,Maximilian Wittek,LB,32,2026-11-27
+207139,Maximilian Wittek,LB,32,2026-12-02
 207146,Josh Cullen,LM,24,2026-11-28
 207170,Jordan Turnbull,CD-L,4,2026-11-07
 207236,Lucas Boyé,SUB,15,2026-12-01
@@ -1381,7 +1430,7 @@ Player,Name,Pos,No,Date
 207591,Jake McCarthy,SUB,7,2026-11-07
 207593,George Byers,AM,7,2026-11-07
 207609,William Boyle,CD,5,2026-11-07
-207623,Marius Wolf,RM,27,2026-11-29
+207623,Marius Wolf,SUB,27,2026-12-02
 207720,Jesus Imaz,SUB,11,2026-11-26
 207729,Nico Ratti,G,1,2026-12-01
 207774,Joseph Taylor,SUB,9,2026-11-07
@@ -1392,13 +1441,16 @@ Player,Name,Pos,No,Date
 207823,Gian Marco Ferrari,SUB,67,2026-11-01
 207834,Emil Audero,G,25,2026-11-28
 207843,Antonio Palumbo,AM,5,2026-10-17
+207859,Franz Pfanne,CD-R,23,2026-08-21
 207860,Jannik Müller,CD,24,2026-11-28
 207874,Stefano Moreo,SUB,32,2026-11-29
-207884,Fabio Gerli,CM,16,2026-09-19
+207884,Fabio Gerli,SUB,16,2026-12-02
 208010,Fede San Emeterio,CM-L,6,2026-12-01
+208016,Philip Türpitz,SUB,20,2026-08-24
 208027,Kenan Kodro,F,19,2026-11-05
+208102,Kevin Broll,G,33,2026-08-22
 208176,Marnon Busch,RB,2,2026-11-27
-208285,Robin Koch,CD-R,4,2026-11-28
+208285,Robin Koch,CD-R,4,2026-12-02
 208351,Ben Heneghan,SUB,44,2026-11-08
 208353,Sondre Brunstad Fet,LM,19,2026-11-24
 208379,Julián Illanes,CD-R,5,2026-11-29
@@ -1451,12 +1503,12 @@ Player,Name,Pos,No,Date
 212257,Krystian Bielik,CD-L,5,2026-11-29
 212275,Regan Poole,CD-R,5,2026-11-28
 212277,Aden Baldwin,CD,15,2026-11-07
-212330,Patrik Schick,F,14,2026-11-29
+212330,Patrik Schick,F,14,2026-12-02
 212334,Florent Hadergjonaj,RB,94,2026-11-27
 212341,Gorka Santamaria,CF-R,11,2026-10-27
 212351,Aaron Collins,CF-R,10,2026-11-07
 212474,Tolcay Cigerci,CF-R,10,2026-11-29
-212476,Kingsley Ehizibue,RM,3,2026-11-28
+212476,Kingsley Ehizibue,RB,3,2026-12-01
 212478,Oliver Burke,CF-R,7,2026-11-28
 212480,Lukas Boeder,SUB,29,2026-11-22
 212510,Erwin Koffi,RB,2,2026-11-20
@@ -1466,6 +1518,7 @@ Player,Name,Pos,No,Date
 212597,Gianluca Mancini,CD-R,23,2026-11-25
 212808,Kieran Green,CM-R,4,2026-08-08
 212900,Fredrik Aursnes,SUB,8,2026-11-05
+212919,Christopher Balkenhoff,G,1,2026-08-23
 212973,Lucas Torreira,RM,34,2026-11-30
 212994,Jon Etxaniz,CF-L,9,2026-11-10
 213050,Fran García,SUB,11,2026-11-28
@@ -1495,7 +1548,7 @@ Player,Name,Pos,No,Date
 214185,Jannick Dehm,RB,23,2026-11-29
 214188,Nordi Mukiele,RB,20,2026-12-02
 214202,Manuel Nicoletti,SUB,3,2026-11-24
-214203,Maximilian Eggestein,RM,8,2026-11-29
+214203,Maximilian Eggestein,RM,8,2026-12-02
 214275,Javi Muñoz,SUB,14,2026-12-02
 214311,Miguel Cardoso,LM,20,2026-11-29
 214312,Sekou Keita,,32,2026-10-15
@@ -1512,6 +1565,7 @@ Player,Name,Pos,No,Date
 214439,Leo Da Silva Lopes,CM-R,22,2026-11-26
 214457,Maxence Prevot,G,16,2026-08-28
 214458,Yoann Salmier,CD,21,2026-11-20
+214468,Niklas Landgraf,LB,31,2026-08-24
 214527,Nicolas Bürgy,SUB,5,2026-11-26
 214546,Gethin Jones,SUB,2,2026-11-07
 214562,Manuel Akanji,CD,25,2026-11-28
@@ -1534,13 +1588,13 @@ Player,Name,Pos,No,Date
 215124,Cyril Mandouki,LM,14,2026-11-21
 215319,Gelson Martins,AM-L,10,2026-11-26
 215340,André Onana,G,24,2026-11-30
-215378,Benjamin Pavard,CD-R,28,2026-11-22
+215378,Benjamin Pavard,CD-R,28,2026-12-01
 215386,Fábio Cardoso,SUB,15,2026-10-29
 215401,Omar Alderete,CD-L,15,2026-11-26
 215524,Jerry St. Juste,CD-R,6,2026-10-21
 215540,Benjaloud Youssouf,SUB,17,2026-11-23
 215574,Lucas Tousart,CD-R,29,2026-11-27
-215682,Simone Pontisso,SUB,20,2026-11-29
+215682,Simone Pontisso,LM,20,2026-12-02
 215687,Florian Sotoca,SUB,7,2026-11-28
 215707,Matthew Hudson,G,1,2026-11-08
 215709,Frédéric Guilbert,CD-R,24,2026-11-23
@@ -1554,9 +1608,10 @@ Player,Name,Pos,No,Date
 216017,Olivier Boscagli,LB,21,2026-11-29
 216035,Jordan Pefok,SUB,9,2026-11-01
 216080,Nicolai Rapp,CD-R,6,2026-11-22
+216169,Andy Hebler,CF-R,11,2026-08-23
 216178,Arturo Molina,SUB,8,2026-12-01
 216186,Keshi Anderson,SUB,21,2026-10-14
-216225,Maximilian Mittelstädt,LM,7,2026-11-28
+216225,Maximilian Mittelstädt,CD-L,7,2026-12-01
 216287,Juninho Bacuna,SUB,7,2026-11-21
 216420,Amir Murillo,RB,62,2026-11-30
 216561,Mark Shelton,CM-L,29,2026-11-08
@@ -1571,7 +1626,7 @@ Player,Name,Pos,No,Date
 217225,Yeray,CD-L,5,2026-12-01
 217289,Gabriel Jesus,SUB,9,2026-12-02
 217319,Álex Remiro,G,1,2026-12-02
-217331,Marcus Thuram,CF-R,9,2026-11-28
+217331,Marcus Thuram,SUB,9,2026-12-01
 217338,Brandon Comley,CM-L,14,2026-11-07
 217374,Dario Melnjak,SUB,17,2026-10-22
 217381,Calvin Verdonk,SUB,24,2026-11-28
@@ -1584,6 +1639,7 @@ Player,Name,Pos,No,Date
 217668,Nicolas Lemaitre,G,16,2026-10-30
 217669,Manuel Ramírez Hurtado,RM,14,2026-10-27
 218082,Grigoris Kastanos,AM,20,2026-10-25
+218100,Florian Bohnert,RB,3,2026-08-21
 218104,Enis Bardhi,SUB,10,2026-11-27
 218105,Adam Marusic,RB,77,2026-08-24
 218120,Alexandru Cretu,SUB,4,2026-11-26
@@ -1601,12 +1657,13 @@ Player,Name,Pos,No,Date
 218561,Andreas Helmersen,SUB,9,2026-11-24
 218567,Jamie Sterry,CD-R,2,2026-08-25
 218596,Robert Skov,SUB,24,2026-09-11
+218605,Haris Huseni,SUB,37,2026-10-28
 218616,Ahmet Oguz,RB,2,2026-11-27
 218618,Taylan Antalyali,DM,14,2026-11-27
 218703,Carlens Arcus,SUB,2,2026-11-28
 218714,Grischa Prömel,AM,21,2026-11-28
 218716,Dominik Reimann,G,1,2026-11-29
-218779,Gerrit Holtmann,SUB,17,2026-11-21
+218779,Gerrit Holtmann,AM-L,17,2026-12-02
 218793,Borja Mayoral,CF-L,9,2026-11-26
 218824,James Tilley,RB,7,2026-11-07
 218857,Vincent Sierro,CM-R,4,2026-11-21
@@ -1622,9 +1679,9 @@ Player,Name,Pos,No,Date
 219216,Luca Ravanelli,CD-R,13,2026-11-25
 219273,Cameron Carter-Vickers,SUB,20,2026-11-26
 219280,Dinis Almeida,CD-R,4,2026-11-26
-219294,Aleix García,RM,24,2026-11-29
-219304,Florian Grillitsch,SUB,27,2026-08-29
-219316,Philipp Lienhart,CD-L,3,2026-11-29
+219294,Aleix García,LM,24,2026-12-02
+219304,Florian Grillitsch,CM,27,2026-09-02
+219316,Philipp Lienhart,SUB,3,2026-12-02
 219318,Johannes Kreidl,G,1,2026-11-26
 219362,Daichi Kamada,CM-L,18,2026-12-02
 219369,Sergio García Blanco,LM,22,2026-10-27
@@ -1641,8 +1698,8 @@ Player,Name,Pos,No,Date
 219593,Craig Forsyth,CD-L,3,2026-09-01
 219599,Ben Davies,CD-L,6,2026-11-28
 219627,Ritsu Doan,RM,20,2026-11-28
-219713,Lautaro Martínez,CF-L,10,2026-11-28
-219719,Ivan Prtajin,SUB,9,2026-11-28
+219713,Lautaro Martínez,CF-L,10,2026-12-01
+219719,Ivan Prtajin,SUB,9,2026-12-02
 219725,Sandi Lovric,CM-R,4,2026-11-29
 219762,Achilleas Poungouras,CD-R,15,2026-11-05
 219781,Jake Clark-Salter,CD-L,6,2026-11-28
@@ -1653,10 +1710,10 @@ Player,Name,Pos,No,Date
 220538,Nikola Katic,CD-R,25,2026-11-28
 220626,Adama Traoré,RM,24,2026-12-02
 220700,Robbie Cundy,SUB,5,2026-11-07
-220703,Ramy Bensebaini,,5,2026-11-29
+220703,Ramy Bensebaini,CD-L,5,2026-12-02
 220705,Milot Rashica,SUB,7,2026-11-01
-220711,Benjamin Henrichs,RB,39,2026-11-29
-220714,Waldemar Anton,CD,3,2026-11-29
+220711,Benjamin Henrichs,SUB,39,2026-12-02
+220714,Waldemar Anton,CD-R,3,2026-12-02
 220716,Benedikt Gimber,CD-R,23,2026-12-02
 220718,Ulisses Garcia,LB,25,2026-11-29
 220796,Tim Skarke,SUB,21,2026-11-28
@@ -1671,22 +1728,27 @@ Player,Name,Pos,No,Date
 221057,Toma Basic,CM-L,26,2026-11-06
 221124,Thomas Lehne Olsen,SUB,10,2026-11-05
 221129,Vakhtang Chanturishvili,AM-R,7,2026-11-26
-221131,Giorgi Kvilitaia,SUB,9,2026-11-21
+221131,Giorgi Kvilitaia,SUB,9,2026-12-01
 221149,Ioannis Pittas,SUB,28,2026-11-26
 221189,Bakar Kardava,SW,8,2026-11-26
 221278,Dominik Greif,G,1,2026-11-29
 221307,Andrija Vukcevic,CD-L,3,2026-11-28
 221332,Luka Jovic,CF-R,9,2026-11-24
 221334,Mihailo Ristic,SUB,23,2026-11-26
+221431,Marcel Bär,F,15,2026-08-22
 221436,Mërgim Vojvoda,RM,23,2026-11-29
 221466,Dennis Geiger,SUB,18,2026-11-26
-221515,Matthias Bader,RM,26,2026-11-27
+221472,Kerem Sahan,CD,25,2026-08-22
+221513,Niko Kijewski,LB,19,2026-08-24
+221515,Matthias Bader,RM,26,2026-12-01
 221516,Marvin Mehlem,SUB,6,2026-11-20
 221518,Théo Guivarch,G,30,2026-11-20
 221527,Pierre Lees-Melou,LM,33,2026-11-27
 221548,Alec Georgen,CM-L,2,2026-10-10
 221551,Dennis Srbeny,F,7,2026-11-29
+221559,Calogero Rizzuto,SUB,7,2026-08-22
 221614,Kevin Behrens,SUB,91,2026-11-26
+221663,Ruben Reisig,RM,16,2026-10-27
 221690,Isac Lidberg,SUB,3,2026-11-21
 221694,Conor Mcmanus,SUB,3,2026-08-08
 221715,Stefan Gartenmann,LB,3,2026-11-29
@@ -1699,7 +1761,7 @@ Player,Name,Pos,No,Date
 222063,Visar Musliu,CD-L,26,2026-11-26
 222154,Chris Willock,SUB,16,2026-11-29
 222175,Rémy Descamps,G,40,2026-10-18
-222176,Christopher Nkunku,AM,28,2026-11-29
+222176,Christopher Nkunku,SUB,28,2026-12-02
 222178,Yohan Demoncy,SUB,24,2026-11-23
 222180,Odsonne Édouard,SUB,11,2026-10-21
 222212,Pedro Chirivella,SUB,4,2026-10-22
@@ -1712,7 +1774,7 @@ Player,Name,Pos,No,Date
 222380,Toni Arranz,SUB,6,2026-10-29
 222395,Marko Jevtovic,SUB,8,2026-11-27
 222396,Antonee Robinson,SUB,33,2026-11-29
-222446,Djibril Sow,SUB,97,2026-11-08
+222446,Djibril Sow,CM-L,97,2026-12-01
 222477,Luka Lochoshvili,,24,2026-11-28
 222527,Fali,AM,6,2026-10-29
 222529,Mario Hermoso,CD-L,22,2026-11-29
@@ -1727,10 +1789,10 @@ Player,Name,Pos,No,Date
 222689,Luca Magnino,CD-R,8,2026-10-27
 222728,Mateusz Lis,G,1,2026-11-26
 222776,Tyler Adams,RM,12,2026-12-02
-222793,Dayot Upamecano,CD-R,2,2026-11-25
+222793,Dayot Upamecano,CD-R,2,2026-12-01
 222922,Ugurcan Çakir,G,1,2026-11-30
 222967,Amer Hiros,RM,12,2026-11-26
-222991,Julian Ryerson,,26,2026-11-29
+222991,Julian Ryerson,RM,26,2026-12-02
 223003,Luke Armstrong,SUB,29,2026-11-07
 223023,Sven Sprangler,RM,6,2026-11-07
 223046,Jordan Thompson,CM-L,15,2026-11-28
@@ -1743,7 +1805,8 @@ Player,Name,Pos,No,Date
 223123,Jonathan Mexique,SUB,15,2026-11-06
 223137,Eric Kitolano,F,17,2026-11-26
 223138,Tobias Lauritsen,SUB,9,2026-11-29
-223212,Niklas Kolbe,CD-L,27,2026-11-28
+223211,Rico Wehrle,RM,14,2026-08-23
+223212,Niklas Kolbe,CD-L,27,2026-12-01
 223222,Roman Macek,SUB,28,2026-11-26
 223234,Anto Grgic,SUB,8,2026-11-05
 223292,Mohamed Kaba,RM,77,2026-11-21
@@ -1786,6 +1849,8 @@ Player,Name,Pos,No,Date
 223887,Christy Pym,G,31,2026-08-08
 223895,Ben Tollitt,AM-L,17,2026-11-07
 223919,Sam Edmundson,SUB,25,2026-08-07
+223932,Philipp Ochs,CM-L,13,2026-08-24
+223933,Lukas Klünter,RB,24,2026-08-21
 223947,Lassana Coulibaly,CM-R,29,2026-11-30
 223975,Alex Newby,SUB,30,2026-11-07
 223980,Harry Lewis,G,21,2026-08-09
@@ -1799,6 +1864,7 @@ Player,Name,Pos,No,Date
 224085,Myles Kenlock,LB,30,2026-08-08
 224099,Jorge Giovanni Zarfino,CM-L,8,2026-12-01
 224144,João Palhinha,SUB,36,2026-11-26
+224187,Boris Radunovic,G,23,2026-09-03
 224188,Pedro Pereira,RB,13,2026-11-28
 224249,Giuseppe Pezzella,LB,3,2026-11-29
 224305,Anthony Ralston,SUB,56,2026-09-17
@@ -1814,6 +1880,7 @@ Player,Name,Pos,No,Date
 224663,Sam Heathcote,SUB,12,2026-11-07
 224704,Tobias Schützenauer,SUB,33,2026-10-21
 224809,Leon Bailey,RF,17,2026-11-04
+225219,Mario Ierardi,CD-R,68,2026-08-14
 225224,Nacho Sánchez,RM,20,2026-11-18
 225422,Matt Butcher,CM-L,18,2026-11-07
 225426,Ben Chilwell,SUB,33,2026-12-02
@@ -1834,6 +1901,7 @@ Player,Name,Pos,No,Date
 225564,Vitaly Janelt,CM-L,27,2026-12-02
 225565,Niklas Schmidt,SUB,31,2026-11-01
 225570,Janni Serra,F,13,2026-10-22
+225579,Markus Schubert,G,1,2026-10-28
 225607,Christian Pulisic,CF-L,11,2026-11-30
 225632,Jamie McCart,CD,5,2026-11-26
 225831,Christopher Hamilton,AM-L,22,2026-08-25
@@ -1888,17 +1956,18 @@ Player,Name,Pos,No,Date
 228294,Joe Bell,SUB,8,2026-11-25
 228296,Victor Osimhen,F,45,2026-11-03
 228298,Samuel Chukwueze,RM,21,2026-10-18
-228319,Borna Sosa,LM,3,2026-11-28
-228321,Josip Brekalo,AM-L,7,2026-11-28
+228319,Borna Sosa,CD-L,3,2026-12-01
+228321,Josip Brekalo,AM-L,7,2026-12-01
+228326,Adrian Semper,G,1,2026-08-17
 228333,Nikola Moro,SUB,6,2026-10-17
 228334,Luka Ivanusec,SUB,17,2026-11-26
 228387,Héctor Martínez,LB,23,2026-10-29
 228393,Exequiel Palacios,LM,25,2026-12-01
 228402,Éder Militão,SUB,3,2026-12-02
 228424,Orel Mangala,CM,23,2026-11-30
-228503,Alexis Claude-Maurice,CF-L,20,2026-11-29
+228503,Alexis Claude-Maurice,SUB,20,2026-12-02
 228506,Joel Abu Hanna,SUB,4,2026-11-22
-228507,Finn Dahmen,G,1,2026-11-29
+228507,Finn Dahmen,G,1,2026-12-02
 228546,Moussa Diakité,SUB,6,2026-11-27
 228547,Mamadou Sangare,CM-R,18,2026-12-02
 228556,Sekou Koita,SUB,20,2026-11-28
@@ -1950,12 +2019,14 @@ Player,Name,Pos,No,Date
 231066,George Campbell,CD-L,6,2026-11-25
 231073,Mael Corboz,RM,14,2026-11-23
 231167,Mason Mount,SUB,7,2026-11-28
-231173,Linton Maina,CM-R,37,2026-11-28
-231180,Lennart Grill,G,22,2026-11-28
+231173,Linton Maina,AM,37,2026-12-01
+231180,Lennart Grill,G,22,2026-12-01
 231182,Kai Havertz,SUB,29,2026-12-02
 231183,Gian-Luca Itter,LB,27,2026-11-29
 231184,Sam Schreck,SUB,8,2026-10-24
-231190,Niklas Beste,AM-R,19,2026-11-29
+231185,Yari Otto,SUB,17,2026-08-24
+231189,Sven Sonnenberg,CD-L,4,2026-08-24
+231190,Niklas Beste,SUB,19,2026-12-02
 231198,Tosin Adarabioyo,CD,4,2026-10-19
 231213,Carlos Pomares,CM-R,17,2026-12-02
 231214,Unai Elgezabel,CD-L,4,2026-11-28
@@ -1983,6 +2054,7 @@ Player,Name,Pos,No,Date
 231603,Pepelu,CM-L,18,2026-11-29
 231618,Arnaut Danjuma,SUB,7,2026-11-29
 231674,Maximilian Wöber,SUB,39,2026-10-17
+231688,Sebastian Vasiliadis,SUB,19,2026-08-22
 231692,Jules Koundé,RB,23,2026-12-02
 231697,Eray Cömert,SUB,5,2026-11-21
 231718,Axel Disasi,CD-R,5,2026-11-29
@@ -1999,6 +2071,7 @@ Player,Name,Pos,No,Date
 231890,Paul Smyth,SUB,11,2026-11-28
 231905,Gorka Guruzeta,SUB,11,2026-10-17
 231918,Sergio Akieme,SUB,18,2026-11-21
+231972,Diego Michel,SUB,28,2026-08-21
 232089,Jonathan Clauss,RM,92,2026-11-28
 232263,Loris Zonta,CM-L,29,2026-11-28
 232275,Toni Lato,SUB,3,2026-12-02
@@ -2030,6 +2103,7 @@ Player,Name,Pos,No,Date
 233348,Josh Tymon,LB,14,2026-11-29
 233409,Fabio Depaoli,RB,23,2026-11-29
 233499,Felix Uduokhai,CD-L,2,2026-10-24
+233521,Kamer Krasniqi,CF-L,10,2026-10-28
 233560,Alessandro Confente,G,98,2026-11-07
 233622,Danilho Doekhi,CD-R,5,2026-11-28
 233654,Keinan Davis,F,9,2026-11-06
@@ -2066,6 +2140,7 @@ Player,Name,Pos,No,Date
 234696,Olufela Olomola,F,9,2026-11-07
 234698,Matty Cash,RB,2,2026-12-02
 234701,Sean Clare,RM,28,2026-09-08
+234757,Jens Stage,RM,6,2026-08-22
 234787,Rasmus Kristensen,CD-R,5,2026-11-26
 234862,Regan Booty,LM,23,2026-11-07
 234863,Ryan Loft,F,30,2026-11-07
@@ -2087,6 +2162,7 @@ Player,Name,Pos,No,Date
 235180,Robert Gumny,RB,20,2026-11-26
 235287,Daniel Udoh,F,23,2026-11-07
 235299,Peter Etebo,SUB,5,2026-08-15
+235300,Vincent Thill,SUB,12,2026-08-21
 235334,Josh Koroma,AM-L,37,2026-11-07
 235453,Dany Mota,CF-R,47,2026-11-29
 235500,Mihlali Mayambela,RB,21,2026-11-05
@@ -2100,6 +2176,7 @@ Player,Name,Pos,No,Date
 235680,Yehor Nazaryna,DM,29,2026-11-25
 235693,Igor Zubeldia,SUB,5,2026-12-02
 235695,Kasey Palmer,SUB,45,2026-11-07
+235710,Thijmen Nijhuis,G,1,2026-08-21
 235724,Sigurd Haugen,SUB,9,2026-11-27
 235773,Luther Wildin,RB,2,2026-08-07
 235789,Jens Petter Hauge,LF,10,2026-11-24
@@ -2108,6 +2185,7 @@ Player,Name,Pos,No,Date
 235814,Reece Cole,AM,12,2026-11-07
 235818,Federico Valverde,RB,8,2026-12-02
 235859,Jack Doyle,LB,3,2026-11-07
+236002,Gino Fechner,CD-R,6,2026-08-22
 236004,Ibrahima Sissoko,SUB,28,2026-11-23
 236009,George Newell,F,9,2026-11-07
 236014,Scott Twine,AM-L,10,2026-11-28
@@ -2156,10 +2234,10 @@ Player,Name,Pos,No,Date
 237985,Matthew Godden,SUB,24,2026-11-28
 238004,Takehiro Tomiyasu,CD,17,2026-09-20
 238025,Koki Machida,CD,28,2026-11-29
-238033,Kou Itakura,SUB,6,2026-11-27
+238033,Kou Itakura,CD,6,2026-12-01
 238084,Daniel Grétarsson,CD-L,3,2026-11-26
 238088,Fredrik André Bjørkan,LB,15,2026-11-24
-238183,Gustaf Nilsson,SUB,9,2026-11-28
+238183,Gustaf Nilsson,SUB,9,2026-12-01
 238191,Conor McCarthy,SUB,15,2026-11-07
 238192,Chiedozie Ogbene,AM-L,27,2026-11-28
 238213,Rasmus Nicolaisen,CD-L,2,2026-11-29
@@ -2179,20 +2257,25 @@ Player,Name,Pos,No,Date
 238483,Callum Powell,SUB,30,2026-11-07
 238486,Oliver Rathbone,CF-R,20,2026-11-28
 238490,Dereck Kutesa,CF-L,7,2026-11-24
-238522,Niklas Hauptmann,RCF,27,2026-11-28
-238525,Lucas Höler,SUB,9,2026-11-29
+238518,Taylan Duman,CM-R,8,2026-08-22
+238522,Niklas Hauptmann,AM,27,2026-12-01
+238525,Lucas Höler,F,9,2026-12-02
 238527,Florian Neuhaus,CM-L,10,2026-11-27
 238536,Moritz Nicolas,G,1,2026-10-23
+238540,Joshua Bitter,RB,29,2026-08-22
 238542,Bakery Jatta,SUB,18,2026-11-28
-238544,Gregor Kobel,G,1,2026-11-29
-238706,Matheo Raab,G,31,2026-08-29
+238544,Gregor Kobel,G,1,2026-12-02
+238612,Jonas Nietfeld,F,10,2026-08-24
+238696,Stefan Wolk,SUB,8,2026-08-22
+238702,Dominik Kinscher,SUB,18,2026-08-22
+238706,Matheo Raab,G,31,2026-10-27
 238712,Derek Cornelius,CD-L,13,2026-09-17
 238724,Ben Woodburn,CF-L,7,2026-11-07
 238798,Mile Svilar,G,99,2026-11-29
 238843,Tyler Walton,CF-R,23,2026-11-07
 238852,Charlie Carter,RM,10,2026-11-07
 238870,Joakim Maehle,LB,21,2026-11-29
-238871,Sebastian Gronning,F,17,2026-11-28
+238871,Sebastian Gronning,F,17,2026-12-01
 238878,Jordan Lotomba,RB,3,2026-11-05
 238884,Phil Neumann,CD-R,5,2026-11-28
 238885,Patrick Cutrone,SUB,10,2026-10-31
@@ -2204,7 +2287,8 @@ Player,Name,Pos,No,Date
 238903,Diogo Costa,G,99,2026-11-24
 238906,Stefan Posch,CD-R,4,2026-11-28
 238917,Amine Harit,AM-R,77,2026-11-29
-238921,Deyovaiso Zeefuik,SUB,42,2026-11-28
+238921,Deyovaiso Zeefuik,RB,42,2026-12-01
+238929,Kristijan Jakic,SUB,17,2026-08-22
 238952,Radoslaw Majecki,G,99,2026-11-26
 238955,Jaylan Hankins,G,13,2026-11-05
 238958,Kenan Bajric,CD-R,12,2026-11-24
@@ -2251,7 +2335,7 @@ Player,Name,Pos,No,Date
 240055,Michele Di Gregorio,G,20,2026-11-26
 240062,Ianis Hagi,AM,10,2026-11-27
 240102,Nacho Vidal,RB,22,2026-11-30
-240109,Aleksandar Stankovic,SUB,5,2026-11-25
+240109,Aleksandar Stankovic,AM,5,2026-12-01
 240158,Callum Lang,F,10,2026-11-28
 240209,Vedat Muriqi,F,19,2026-11-29
 240233,Achraf Hakimi,RB,2,2026-11-28
@@ -2281,7 +2365,7 @@ Player,Name,Pos,No,Date
 240720,Innes Cameron,SUB,18,2026-11-07
 240722,Alistair McCann,SUB,8,2026-08-26
 240870,Randell Williams,SUB,14,2026-11-07
-240912,Joey Veerman,SW,25,2026-11-29
+240912,Joey Veerman,SW,25,2026-12-02
 240948,Ryan Fallowfield,CD-R,2,2026-11-07
 240965,Guus Til,CF-R,20,2026-11-24
 240967,Tyler Denton,LB,33,2026-11-07
@@ -2341,7 +2425,7 @@ Player,Name,Pos,No,Date
 241662,Martin Terrier,F,11,2026-10-15
 241696,Bernardo Dias,AM,70,2026-11-05
 241718,Luca Zanimacchia,LM,98,2026-11-29
-241742,Atakan Karazor,CM-R,16,2026-11-28
+241742,Atakan Karazor,CM-R,16,2026-12-01
 241783,Mario Dajsinani,G,98,2026-11-26
 241797,Irfan Can Egribayat,G,70,2026-11-28
 241800,Muhammed Sengezer,G,16,2026-11-29
@@ -2482,6 +2566,7 @@ Player,Name,Pos,No,Date
 248681,Filip Ugrinic,SUB,23,2026-11-21
 248699,Matvei Safonov,G,39,2026-11-28
 248765,George McEachran,SUB,20,2026-11-07
+248838,Killian Jakob,LB,26,2026-08-22
 248845,Toni Villa,SUB,14,2026-12-01
 248857,Julen Huidobro,SUB,8,2026-11-18
 248860,Gaizka Larrazabal,AM-R,22,2026-11-28
@@ -2503,8 +2588,8 @@ Player,Name,Pos,No,Date
 249524,Cody Gakpo,AM-R,18,2026-11-08
 249525,Michal Sadílek,CM-R,23,2026-11-25
 249527,Ellery Balcombe,G,31,2026-09-15
-249548,David Raum,LB,22,2026-11-29
-249663,Facundo Medina,CD-L,2,2026-11-29
+249548,David Raum,LB,22,2026-12-02
+249663,Facundo Medina,CD-L,2,2026-12-02
 249668,Oliver Christensen,SUB,53,2026-11-29
 249673,Curtis Hartley,SUB,12,2026-11-07
 249727,Liam Bennett,RB,2,2026-11-06
@@ -2550,7 +2635,7 @@ Player,Name,Pos,No,Date
 250879,Francesco Mezzoni,RM,94,2026-11-28
 250881,Corey O'Keefe,RM,27,2026-10-27
 250888,Ghislain Konan,LB,33,2026-10-16
-250896,Ahmet Muhamedbegovic,CD-R,17,2026-11-28
+250896,Ahmet Muhamedbegovic,SUB,17,2026-12-01
 250903,Thalisson Kelven,CD-L,2,2026-11-08
 250920,Bruno Wilson,CD-R,43,2026-11-26
 250936,Boubacar Kamara,RM,8,2026-12-02
@@ -2575,10 +2660,12 @@ Player,Name,Pos,No,Date
 251412,Jordan Williams,RB,28,2026-11-07
 251413,Mergim Berisha,SUB,20,2026-10-24
 251432,Alfie May,F,10,2026-11-07
+251489,Niklas Kölle,LB,32,2026-08-21
 251494,Lenny Vallier,SUB,24,2026-11-23
 251509,Chris Mepham,CD-R,2,2026-11-28
 251516,Devante Rodney,AM,10,2026-08-08
 251550,Akim Abdallah,SUB,97,2026-11-07
+251551,Alessandro Quaini,CM,16,2026-08-14
 251618,Felix Horn Myhre,CF-L,7,2026-11-28
 251626,Max Sanders,,6,2026-11-07
 251627,Alex Cochrane,LB,20,2026-11-25
@@ -2608,11 +2695,13 @@ Player,Name,Pos,No,Date
 252081,Shaun Hobson,CD-L,5,2026-11-07
 252107,Vinícius Júnior,AM-L,7,2026-12-02
 252159,Umut Bozok,SUB,17,2026-11-29
+252194,Patrick Sontheimer,LM,6,2026-08-22
 252262,Amir Abedzadeh,G,25,2026-10-27
 252291,Dennis Johnsen,AM-L,17,2026-11-28
 252293,Abdelhamid Sabiri,LM,10,2026-11-07
 252323,Lazar Jovanovic,SUB,91,2026-10-31
-252372,Alberto Dossena,SUB,13,2026-10-21
+252372,Alberto Dossena,CD-R,13,2026-12-02
+252380,Philipp Förster,SUB,10,2026-08-23
 252385,Michael Folorunsho,SUB,90,2026-10-23
 252389,Kiernan Dewsbury-Hall,AM,8,2026-12-02
 252392,Elliot Watt,RM,4,2026-11-28
@@ -2620,7 +2709,7 @@ Player,Name,Pos,No,Date
 252441,Irvin Cardona,F,7,2026-11-21
 252447,Alessio Zerbin,SUB,24,2026-11-28
 252521,Hannes Delcroix,CD-L,3,2026-10-22
-252562,Raoul Petretta,CD-L,18,2026-11-27
+252562,Raoul Petretta,CD-L,18,2026-12-01
 252683,Lucas Ventura,CM,25,2026-10-15
 252740,Aron Donnum,SUB,15,2026-11-29
 252741,Christian Borchgrevink,LM,2,2026-11-26
@@ -2633,6 +2722,7 @@ Player,Name,Pos,No,Date
 253008,Arthur Bonaldo,CD-L,5,2026-11-15
 253076,Josh Hawkes,SUB,21,2026-11-08
 253173,Ao Tanaka,CM-L,22,2026-12-02
+253182,Kevin Lankford,CM-L,7,2026-08-23
 253569,Pontus Almqvist,SUB,11,2026-11-28
 253675,Lars Ritzka,LM,21,2026-11-21
 253680,Luigi Cuppone,CF-L,10,2026-11-28
@@ -2661,15 +2751,18 @@ Player,Name,Pos,No,Date
 255272,Edu Expósito,SUB,8,2026-11-30
 255311,Ola Brynhildsen,F,17,2026-11-24
 255344,Noa Lang,LF,70,2026-11-29
-255355,Ragnar Ache,,9,2026-11-28
+255355,Ragnar Ache,SUB,9,2026-12-01
 255481,Tyrese Shade,AM-R,17,2026-11-28
 255549,Graeme Torrilla,CM-R,22,2026-11-26
 255621,Josef Bursik,G,39,2026-11-07
 255625,Thelonius Bair,F,9,2026-11-25
 255650,Marin Pongracic,CD-L,5,2026-10-25
+255653,Stanley Ratifo,CF-L,30,2026-08-24
+255730,Patrick Sussek,LM,37,2026-08-22
 255740,Jari De Busser,G,28,2026-11-26
 255765,Rhian Brewster,LM,10,2026-11-24
 255780,Arnaud Bodart,G,16,2026-11-28
+255793,Burim Halili,CD-R,5,2026-08-24
 255822,Mazire Soula,SUB,22,2026-11-26
 255830,Declan Drysdale,CD-R,6,2026-11-07
 255837,Zain Westbrooke,CM-R,25,2026-11-07
@@ -2697,6 +2790,7 @@ Player,Name,Pos,No,Date
 256678,Waly Diouf,CD-R,6,2026-11-20
 256715,Weston McKennie,CM-R,22,2026-11-29
 256751,David Moses,RM,16,2026-11-04
+256765,Christian Viet,CM-L,10,2026-08-22
 256773,Angel Gomes,SUB,7,2026-11-29
 256836,Nicholas Opoku,SUB,3,2026-11-15
 256895,Rigoberto Rivas,LB,99,2026-11-29
@@ -2705,7 +2799,7 @@ Player,Name,Pos,No,Date
 256944,Bjarke Jacobsen,SUB,15,2026-11-28
 256966,Daiki Hashioka,CD-R,14,2026-10-31
 257039,Vinicius Souza,RM,5,2026-11-29
-257058,Hamed Traoré,CM-L,25,2026-11-28
+257058,Hamed Traoré,SUB,25,2026-12-01
 257066,Ulrich Meleke,CM-L,6,2026-11-28
 257078,Antonin Rusek,SUB,9,2026-11-26
 257085,Alex Král,RM,33,2026-11-26
@@ -2718,12 +2812,13 @@ Player,Name,Pos,No,Date
 257256,Manor Solomon,LM,10,2026-11-24
 257261,Roberts Uldrikis,SUB,28,2026-08-29
 257267,Berke Özer,G,1,2026-11-28
-257287,Edmond Tapsoba,CD-R,12,2026-11-29
+257284,Sydney Mohamed Sylla,LM,24,2026-08-24
+257287,Edmond Tapsoba,CD-R,12,2026-12-02
 257300,Abdurrahim Dursun,LM,77,2026-10-10
 257336,Tomás Chorý,F,25,2026-10-13
 257343,Daniel Soucek,SUB,14,2026-11-26
 257351,Lirim Kastrati,SUB,62,2026-11-26
-257390,Luis Díaz,SUB,14,2026-11-28
+257390,Luis Díaz,AM-L,14,2026-12-01
 257474,Primitivo Férriz,CD-R,3,2026-10-27
 257489,Mousa Al-Tamari,AM-L,11,2026-11-29
 257639,Mads Hedenstad Christiansen,G,21,2026-11-26
@@ -2743,11 +2838,13 @@ Player,Name,Pos,No,Date
 258270,Ayumu Seko,CD-R,15,2026-11-28
 258307,Bremer,CD,3,2026-11-29
 258421,Tymoteusz Puchacz,LB,27,2026-11-25
+258424,Bartosz Mrozek,G,41,2026-09-02
 258439,Bruno Jordão,RM,6,2026-11-26
 258452,Joshua Earl,CD-L,32,2026-08-08
 258483,Aaron Drinan,F,23,2026-11-07
 258491,Frank Onyeka,SUB,16,2026-12-01
 258492,Michael Baidoo,SUB,20,2026-11-07
+258862,Maximilian Thalhammer,DM,8,2026-08-21
 258871,Michaël Cuisance,CM-R,27,2026-11-28
 258876,Robin Hack,CF-R,25,2026-11-21
 258885,Nicolas Schmid,G,1,2026-11-28
@@ -2764,15 +2861,16 @@ Player,Name,Pos,No,Date
 258932,Giorgi Kutsia,CF-L,27,2026-11-26
 258933,Giorgi Chakvetadze,SUB,30,2026-11-06
 258956,Lukas Nmecha,SUB,14,2026-12-02
-258963,Ridle Baku,SUB,17,2026-11-29
+258963,Ridle Baku,RB,17,2026-12-02
 258967,Boy Kemper,LB,12,2026-11-28
 258968,Teun Koopmeiners,CM-L,8,2026-11-29
 258976,Torben Müsel,RM,26,2026-11-08
+258996,Dennis Klose,G,1,2026-08-23
 259017,William Bianda,CD-L,3,2026-11-21
 259023,Brighton Labeau,CF-R,96,2026-11-26
 259032,Siriki Dembele,AM-L,23,2026-08-08
 259050,Tim Handwerker,SUB,29,2026-11-07
-259053,Marco Richter,CF-L,5,2026-11-27
+259053,Marco Richter,CF-L,5,2026-12-01
 259055,Elvis Rexhbecaj,SUB,37,2026-11-29
 259062,Kane Smith,SUB,18,2026-11-07
 259089,Jimmy Dunne,CD-R,3,2026-11-07
@@ -2780,6 +2878,7 @@ Player,Name,Pos,No,Date
 259114,Mete Demir,LB,70,2026-11-29
 259126,Lukas Mai,CD,17,2026-11-26
 259128,Ron-Thorben Hofmann,G,1,2026-11-29
+259129,Franck Evina,SUB,18,2026-08-24
 259131,Sasa Kalajdzic,SUB,11,2026-11-24
 259136,Mauro Júnior,LM,17,2026-11-04
 259139,Paolo Fernandes,SUB,22,2026-11-27
@@ -2789,6 +2888,7 @@ Player,Name,Pos,No,Date
 259169,Thomas Crawford,CM-R,22,2026-11-07
 259179,Markus Karlsbakk,AM,8,2026-11-23
 259208,Luke McCowan,AM,14,2026-11-26
+259255,Sören Reddemann,CD-R,5,2026-08-23
 259283,Harvey Knibbs,SUB,8,2026-11-28
 259347,Bryan Henning,SUB,6,2026-08-15
 259357,Lion Lauberbach,SUB,29,2026-11-27
@@ -2815,8 +2915,9 @@ Player,Name,Pos,No,Date
 259838,Arijanet Muric,G,49,2026-11-29
 259839,Manu,CD-R,4,2026-12-01
 259871,Ricardo Mangas,LM,7,2026-11-29
-259878,Nikolas Nartey,CM-L,28,2026-11-28
+259878,Nikolas Nartey,SUB,28,2026-12-01
 259884,Ethan Erhahon,LM,21,2026-10-23
+259898,Kolja Hermann,SUB,8,2026-08-23
 259902,Matheus Cunha,SUB,10,2026-12-02
 259909,Mohamed Ezzarfani,AM-L,10,2026-10-27
 259910,Marc Cucurella,LB,17,2026-12-02
@@ -2824,16 +2925,20 @@ Player,Name,Pos,No,Date
 259916,José Antonio Morente,LM,20,2026-12-01
 259925,Logan Ndenbe,LB,22,2026-11-20
 259960,Mama Baldé,SUB,17,2026-11-27
-259975,Johan Vásquez,CD-L,22,2026-11-28
+259975,Johan Vásquez,CD-L,22,2026-12-01
 260004,Ivan Ilic,CM,20,2026-10-11
 260005,Aleksa Terzic,SUB,71,2026-11-28
 260007,Eoin Toal,CD-R,18,2026-10-23
 260026,Aboubakary Koita,RM,11,2026-11-04
 260078,Serge Patrick Njoh,CF-R,19,2026-12-02
+260120,Dennis Dressel,LM,14,2026-08-22
+260132,Nco Hübner,LB,7,2026-08-22
+260145,Fabian Eisele,CF-L,23,2026-10-27
 260156,David Ramos Guillén,LM,21,2026-11-18
 260168,Joel Latibeaudiere,SUB,22,2026-09-19
 260171,Boris Tomiak,CD,3,2026-11-28
 260178,Davide Adorni,CD-R,28,2026-11-29
+260186,Emmanuele Pio Cicerelli,LF,10,2026-08-14
 260188,Pasquale Mazzocchi,LM,70,2026-11-06
 260197,Tommaso Augello,LB,3,2026-11-28
 260231,Ousseynou Ba,CD-L,27,2026-11-07
@@ -2845,7 +2950,7 @@ Player,Name,Pos,No,Date
 260256,Ander Guevara,CM-L,6,2026-12-01
 260257,Joseba Muguruza,SUB,22,2026-11-10
 260258,Luca Sangalli,LM,23,2026-11-18
-260262,Nicolas Kühn,SUB,19,2026-11-21
+260262,Nicolas Kühn,CF-R,19,2026-12-01
 260289,Ben Wiles,SUB,26,2026-11-07
 260300,Edon Zhegrova,AM-R,11,2026-11-22
 260346,César Blackman,RB,28,2026-11-24
@@ -2869,7 +2974,7 @@ Player,Name,Pos,No,Date
 260935,Herbert Bockhorn,SUB,7,2026-11-29
 261025,Marco Olivieri,SUB,99,2026-11-29
 261047,Sandro Tonali,RM,16,2026-11-29
-261054,Junior Messias,CF-R,10,2026-11-28
+261054,Junior Messias,SUB,10,2026-12-01
 261066,Oumar Solet,CD-L,28,2026-11-29
 261078,Christos Shelis,CD,16,2026-11-26
 261085,Ashley Maynard-Brewer,G,13,2026-11-08
@@ -2883,11 +2988,12 @@ Player,Name,Pos,No,Date
 261183,Victor Mollejo,SUB,11,2026-11-13
 261186,Diego Hernández Barriuso,CM-L,8,2026-11-29
 261199,Fernando Calero,CD-R,20,2026-11-07
+261236,Marian Kunze,AM-R,10,2026-08-22
 261274,Emanuele Valeri,LM,14,2026-11-21
 261298,Emre Kilinc,SUB,11,2026-11-28
 261302,Mert Yandas,SUB,8,2026-11-08
 261307,Tayfur Bingöl,LM,75,2026-11-29
-261355,Berkan Taz,SUB,10,2026-11-27
+261355,Berkan Taz,AM,10,2026-12-02
 261363,Ludovit Reis,RM,15,2026-11-27
 261399,Stefano Turati,G,80,2026-11-02
 261400,Leonardo Benedetti,CM-L,80,2026-11-28
@@ -2903,7 +3009,7 @@ Player,Name,Pos,No,Date
 261497,Cameron Hargreaves,LM,20,2026-11-07
 261504,Elijah Adebayo,SUB,45,2026-11-28
 261505,Jerome Opoku,CD-L,3,2026-11-29
-261506,Jon Dagur Thorsteinsson,AM,23,2026-11-28
+261506,Jon Dagur Thorsteinsson,AM,23,2026-12-01
 261531,Pol Valentín,SUB,2,2026-10-10
 261594,Sam Beukema,CD-R,31,2026-11-29
 261595,Yahia Fofana,G,75,2026-10-26
@@ -2913,7 +3019,7 @@ Player,Name,Pos,No,Date
 261615,Àlex Corredera,SUB,14,2026-12-02
 261616,Juan Miranda,LM,33,2026-11-07
 262061,Juan Berrocal,CD,25,2026-10-27
-262071,Tasos Douvikas,F,9,2026-11-29
+262071,Tasos Douvikas,SUB,9,2026-12-02
 262479,Gabriele Gori,F,35,2026-11-24
 262481,Luca Ranieri,CD-L,6,2026-11-29
 262482,Lucas Buades,RM,18,2026-11-28
@@ -2940,7 +3046,7 @@ Player,Name,Pos,No,Date
 263130,Harry Kite,RM,14,2026-11-07
 263132,Harrison Burrows,LB,14,2026-11-28
 263133,Christoph Klarer,CD-L,4,2026-11-28
-263134,Nathan Tella,AM-R,23,2026-11-29
+263134,Nathan Tella,SUB,23,2026-12-02
 263135,Danny Cashman,SUB,9,2026-11-07
 263136,David Ajiboye,CF-R,7,2026-11-07
 263140,Isaac Hutchinson,SUB,21,2026-11-07
@@ -2970,8 +3076,9 @@ Player,Name,Pos,No,Date
 264269,Nicholas Tsaroulla,CM,25,2026-11-07
 264285,Raúl Sánchez,CF-L,7,2026-12-02
 264354,Théo Sainte-Luce,LB,17,2026-10-19
+264356,Patrick Kapp,CD-R,16,2026-08-22
 264447,Matan Baltaksa,LB,3,2026-11-05
-264484,Gideon Mensah,LB,14,2026-09-19
+264484,Gideon Mensah,,14,2026-10-27
 264488,Diego Pampín,SUB,16,2026-12-02
 264705,Adrian Rus,SUB,28,2026-11-26
 264828,Lutsharel Geertruida,CD-R,2,2026-11-24
@@ -2987,7 +3094,7 @@ Player,Name,Pos,No,Date
 265869,Ferran Torres,SUB,9,2026-11-28
 265907,Marc Guéhi,CD-R,6,2026-12-02
 265910,Andy Pelmard,CD-L,3,2026-10-23
-265912,Maxence Caqueret,SUB,8,2026-11-08
+265912,Maxence Caqueret,AM-L,8,2026-12-02
 265915,Wilson Isidor,F,18,2026-12-02
 265917,Batista Mendy,RM,3,2026-11-26
 265918,Maxence Lacroix,CD-R,5,2026-10-28
@@ -3038,15 +3145,15 @@ Player,Name,Pos,No,Date
 266576,Umut Günes,SUB,20,2026-11-29
 266599,Mohammed Kudus,AM-R,20,2026-11-29
 266628,Cheick Doucouré,CM-L,28,2026-10-28
-266657,Yannik Keitel,CD,14,2026-11-29
-266660,Yann Bisseck,CD-R,31,2026-11-28
+266657,Yannik Keitel,CD,14,2026-12-02
+266660,Yann Bisseck,CD-L,31,2026-12-01
 266696,Conor Gallagher,SUB,8,2026-11-29
 266697,Emile Smith Rowe,SUB,32,2026-10-10
 266722,Allahyar Sayyad,SUB,17,2026-11-26
 266780,Javier Vazquez,LB,23,2026-11-26
 266783,Tylor Golden,RB,17,2026-11-07
 266815,Marco Curto,CD-L,25,2026-11-28
-266839,Josha Vagnoman,RM,4,2026-11-25
+266839,Josha Vagnoman,RM,4,2026-12-01
 266935,Axel Bamba,CD-L,88,2026-11-20
 266937,Mariano Gómez,CD-L,4,2026-11-26
 266944,Ruel Sotiriou,CF-L,17,2026-08-08
@@ -3072,7 +3179,7 @@ Player,Name,Pos,No,Date
 267591,Roger Brugué,RM,7,2026-12-01
 267684,Fraser Hornby,SUB,10,2026-11-29
 267710,Luca Ashby-Hammond,G,26,2026-11-08
-267711,Djed Spence,RM,99,2026-11-25
+267711,Djed Spence,RM,99,2026-12-01
 267798,Lennard Maloney,SUB,15,2026-10-30
 267880,Jensen Weir,CM-R,6,2026-11-07
 267942,Simone Canestrelli,SUB,5,2026-11-01
@@ -3102,18 +3209,20 @@ Player,Name,Pos,No,Date
 268753,Manu Morlanes,DM,8,2026-09-27
 268782,Anthony Gordon,AM-L,17,2026-12-02
 268783,Stephen Duke-McKenna,AM-R,10,2026-11-08
-268786,Alexander Rossipal,SUB,19,2026-11-28
+268786,Alexander Rossipal,LB,19,2026-12-01
+268789,David Otto,CF-R,10,2026-08-22
 268796,Ismail Jakobs,LB,4,2026-11-30
 268810,Marco Wolff,G,34,2026-11-26
+268921,Marcel Benger,CD,16,2026-08-23
 268928,Udoka Godwin-Malife,RB,2,2026-11-07
-268951,Chris Führich,SUB,10,2026-11-28
+268951,Chris Führich,LM,10,2026-12-01
 268961,Abdou Harroui,AM,21,2026-11-28
 268966,Mahdi Camara,CM-L,45,2026-11-22
-268973,Carlo Sickinger,RM,23,2026-09-18
+268973,Carlo Sickinger,SUB,23,2026-12-01
 268986,Edo Kayembe,LB,39,2026-11-28
 269086,Tom Knowles,SUB,7,2026-11-07
 269096,Christian Kouan,SUB,28,2026-11-28
-269136,Ermedin Demirovic,CF-R,9,2026-11-28
+269136,Ermedin Demirovic,CF-L,9,2026-12-01
 269143,Antoine Makoumbou,LM,45,2026-11-29
 269237,Bakary Diawara,SUB,21,2026-11-23
 269263,Kader Bamba,SUB,17,2026-12-02
@@ -3144,6 +3253,7 @@ Player,Name,Pos,No,Date
 270186,Semuel Pizzignacco,G,1,2026-11-28
 270188,Samy Baghdadi,AM,5,2026-11-23
 270190,Wesley Fofana,CD-R,3,2026-11-27
+270265,Kai Brunker,SUB,9,2026-08-22
 270267,Marco Imperiale,CD-L,3,2026-11-30
 270304,Steve Seddon,CD-L,3,2026-11-07
 270305,Charlie Lakin,CF-L,8,2026-11-07
@@ -3158,11 +3268,11 @@ Player,Name,Pos,No,Date
 270597,Pejiño,AM-R,17,2026-12-02
 270610,Eneko Jauregui,SUB,17,2026-10-31
 270641,Noah Okafor,CF-L,19,2026-12-02
-270670,Moussa Diaby,SUB,19,2026-11-29
+270670,Moussa Diaby,AM-R,19,2026-12-02
 270752,Hidemasa Morita,SUB,5,2026-10-31
 270817,Jurgen Ekkelenkamp,CF-L,32,2026-11-29
 270821,Ronald Araujo,RB,33,2026-12-02
-270884,Morten Frendrup,SUB,32,2026-11-28
+270884,Morten Frendrup,CM-R,32,2026-12-01
 271044,Albano Aleksi,CD-R,6,2026-11-26
 271129,Logan Costa,CD-L,2,2026-12-02
 271130,Sebastiaan Bornauw,CD-R,33,2026-11-28
@@ -3180,10 +3290,10 @@ Player,Name,Pos,No,Date
 271215,Jonas Wind,SUB,19,2026-11-05
 271244,Cristian Cásseres Jr.,CM-L,23,2026-11-29
 271345,Kaj de Rooij,,22,2026-11-28
-271352,Shuto Machino,F,18,2026-11-27
+271352,Shuto Machino,F,18,2026-12-01
 271429,Justin Roth,CM-R,16,2026-11-26
 271555,Leonardo Balerdi,CD-R,26,2026-11-29
-271605,Simon Asta,SUB,2,2026-11-28
+271605,Simon Asta,RM,2,2026-12-02
 271606,Paul Jaeckel,SUB,6,2026-10-10
 271635,Alfonso González,SUB,7,2026-11-06
 271637,Pol Prats,LM,11,2026-10-27
@@ -3195,14 +3305,14 @@ Player,Name,Pos,No,Date
 271769,Carlos Augusto,CD-L,30,2026-11-28
 271822,Peru Nolaskoain,CD-R,5,2026-11-28
 271854,Leandro Barreiro,SUB,18,2026-09-16
-271855,Kevin Sessa,LM,8,2026-11-28
+271855,Kevin Sessa,LM,8,2026-12-01
 271873,Zeki Çelik,RM,2,2026-11-29
 271879,Liam Millar,AM-L,17,2026-11-28
 271900,Alejandro Marqués,F,9,2026-12-02
 271904,Carlos Romero,SUB,20,2026-12-02
 272027,Show,RM,14,2026-11-07
 272030,Joël Zwarts,F,10,2026-11-26
-272135,Joe Scally,RM,29,2026-11-27
+272135,Joe Scally,RM,29,2026-12-01
 272148,Hampus Finndell,CM-L,14,2026-10-22
 272185,Igor Zlatanovic,F,66,2026-11-26
 272195,Umut Meras,LB,17,2026-11-28
@@ -3212,6 +3322,7 @@ Player,Name,Pos,No,Date
 272267,Mathias Jørgensen,SUB,29,2026-10-17
 272281,Neto Borges,LM,30,2026-11-27
 272343,Odin Bailey,AM,27,2026-11-28
+272356,Jordy Gillekens,CD,27,2026-08-22
 272404,Luke Le Roux,RM,16,2026-08-08
 272510,Salvatore Esposito,SUB,94,2026-09-19
 272512,Rayan Aït-Nouri,SUB,21,2026-10-28
@@ -3242,12 +3353,14 @@ Player,Name,Pos,No,Date
 273170,Mortadha Ben Ouanes,AM-R,12,2026-08-15
 273223,Jackson Muleka,F,11,2026-11-27
 273255,Filippo Ranocchia,LM,10,2026-11-28
+273259,Niclas Stierlin,CM-R,13,2026-08-24
 273269,Klaidi Lolos,SUB,20,2026-11-07
 273286,David Alba,CD-R,15,2026-10-27
 273291,Miguel Rubio,CD-R,12,2026-11-28
 273292,Antoine Semenyo,SUB,42,2026-12-02
 273296,Halil Dervisoglu,CF-L,28,2026-11-28
-273300,Deniz Undav,CF-L,26,2026-11-28
+273298,Florian Carstens,CD-L,17,2026-08-21
+273300,Deniz Undav,SUB,26,2026-12-01
 273301,Fatih Kaya,SUB,14,2026-11-28
 273394,William De Camargo,SUB,19,2026-11-18
 273424,Gonzalo Villar,SUB,12,2026-12-01
@@ -3260,7 +3373,7 @@ Player,Name,Pos,No,Date
 273969,Sam Brown,LM,3,2026-11-07
 274015,Victor San Bartolomé,SUB,14,2026-11-12
 274016,Dani Vivian,CD-R,3,2026-11-07
-274020,Michael Steinwender,CD-R,15,2026-11-27
+274020,Michael Steinwender,CD-L,15,2026-12-02
 274042,Ulrick Mathisen,RF,14,2026-11-26
 274046,Max Watters,SUB,36,2026-11-07
 274062,Kayne Ramsay,RB,2,2026-10-31
@@ -3291,9 +3404,9 @@ Player,Name,Pos,No,Date
 274816,Arbër Hoxha,SUB,11,2026-11-26
 274860,Wouter Burger,RM,18,2026-11-26
 274878,Aleksey Isayev,SUB,10,2026-11-25
-274887,Jonathan Burkardt,CF-L,9,2026-11-28
+274887,Jonathan Burkardt,CF-R,9,2026-12-02
 274893,Keven Schlotterbeck,CD-L,13,2026-11-27
-274897,Christoph Baumgartner,SUB,14,2026-11-29
+274897,Christoph Baumgartner,AM,14,2026-12-02
 274911,Morten Hjulmand,CM-L,23,2026-11-28
 274913,Karim Adeyemi,SUB,14,2026-12-02
 274923,Albert Vallci,CD-R,5,2026-11-26
@@ -3303,6 +3416,7 @@ Player,Name,Pos,No,Date
 274979,Tobias Henriksen,CD-R,14,2026-11-26
 274984,Adam Jakobsen,CF-L,16,2026-11-29
 275008,Moussa Djitté,SUB,2,2026-11-23
+275011,Kenan Fatkic,CM-R,4,2026-08-21
 275015,Simon Sohm,AM,19,2026-11-27
 275031,Jack Emmett,AM,7,2026-11-07
 275061,Ousmane Diabate,DM,42,2026-11-21
@@ -3319,10 +3433,10 @@ Player,Name,Pos,No,Date
 275362,Nikola Stevanovic,CD,24,2026-11-26
 275414,Stjepan Radeljic,SUB,6,2026-11-05
 275424,Matheus Teixeira,CD-R,15,2026-10-27
-275444,Milutin Osmajic,F,18,2026-11-28
+275444,Milutin Osmajic,CF-L,18,2026-12-01
 275471,Santeri Vaananen,CM-R,6,2026-11-28
 275486,Dominik Takac,G,71,2026-11-24
-275574,Naatan Skyttä,SUB,15,2026-11-28
+275574,Naatan Skyttä,SUB,15,2026-12-02
 275596,Ben Cabango,CD-R,5,2026-11-29
 275599,Caoimhín Kelleher,G,1,2026-12-02
 275601,Alen Mustafic,CM-L,20,2026-11-03
@@ -3336,10 +3450,17 @@ Player,Name,Pos,No,Date
 275765,Nemanja Tekijaski,CD-R,4,2026-11-26
 275774,Patric Pfeiffer,CD-R,6,2026-10-31
 275790,Lucas Perrin,CD,5,2026-11-23
-275797,Marius Bulter,CF-R,30,2026-11-28
+275796,Rico Preibinger,CM-L,21,2026-08-21
+275797,Marius Bulter,CF-R,30,2026-12-01
+275800,Elias Löder,CF-R,18,2026-08-23
+275802,Morten Behrens,G,1,2026-08-21
 275804,Moritz-Broni Kwarteng,LM,10,2026-11-29
 275805,Philipp Sander,CD,16,2026-11-27
-275807,Timon Weiner,G,1,2026-11-28
+275807,Timon Weiner,G,1,2026-12-01
+275809,Tobias Fleckstein,CD-L,5,2026-08-22
+275816,Osman Atilgan,SUB,10,2026-08-24
+275819,Marius Hauptmann,RB,23,2026-08-24
+275823,Manassé Eshele,CF-L,9,2026-08-23
 275833,Nikki Havenaar,CD-L,55,2026-11-05
 275842,Dan Ndoye,SUB,14,2026-11-27
 275844,Amos Pieper,CD-R,5,2026-11-27
@@ -3359,7 +3480,7 @@ Player,Name,Pos,No,Date
 276067,Giorgi Tsitaishvili,LM,14,2026-12-01
 276070,Valeriy Bondar,CD-R,5,2026-11-25
 276081,Dmytro Riznyk,G,31,2026-11-25
-276082,Yukhym Konoplia,SUB,22,2026-10-23
+276082,Yukhym Konoplia,RM,22,2026-10-27
 276091,Klemen Mihelak,G,99,2026-11-26
 276105,Lewis Mccann,RB,14,2026-11-07
 276160,Faris Moumbagna,SUB,29,2026-10-15
@@ -3375,12 +3496,13 @@ Player,Name,Pos,No,Date
 276264,Brandon Baiye,RM,6,2026-11-29
 276265,Loïs Openda,SUB,17,2026-11-26
 276267,Jakub Piotrowski,SW,24,2026-11-22
-276278,Aleksandar Vukotic,CD,20,2026-11-27
+276278,Aleksandar Vukotic,CD,20,2026-12-01
 276279,Tsuyoshi Watanabe,SUB,4,2026-11-03
 276323,Jeong Woo-Yeong,LM,11,2026-11-28
+276324,Ryan Johansson,CF-L,20,2026-08-21
 276327,Joshua Zirkzee,F,11,2026-12-02
 276328,Paul Will,LM,13,2026-11-29
-276329,Josip Stanisic,LB,44,2026-11-28
+276329,Josip Stanisic,RB,44,2026-12-01
 276330,Oliver Batista Meier,SUB,7,2026-10-10
 276334,Loïc Mbe Soh,CD-R,22,2026-11-26
 276335,Colin Dagba,RM,2,2026-11-24
@@ -3398,6 +3520,7 @@ Player,Name,Pos,No,Date
 276582,Domagoj Bradaric,SUB,6,2026-11-24
 276602,Jiri Sláma,LB,20,2026-11-26
 276612,Josh Walker,CF-R,7,2026-11-07
+276614,Lennart Czyborra,LB,3,2026-08-24
 276633,Alejandro Díez Salomon,RB,3,2026-10-27
 276634,Enric Gallego,CF-L,18,2026-11-28
 276636,Enrique Perez,CM-R,71,2026-11-27
@@ -3409,19 +3532,22 @@ Player,Name,Pos,No,Date
 276654,Tommaso Pobega,CM-L,4,2026-11-27
 276659,Jaroslav Zelený,CD-L,30,2026-11-26
 276660,Rarmani Edmonds-Green,CD-R,4,2026-11-07
+276677,Fabrice Hartmann,RM,11,2026-08-24
 276689,Luca Belardinelli,SUB,57,2026-11-28
 276692,Gianluca Gaetano,SUB,70,2026-11-30
 276799,Ali Yavuz Kol,AM-L,7,2026-11-27
-276822,Samuele Ricci,SUB,21,2026-11-29
+276822,Samuele Ricci,LM,21,2026-12-02
 276831,Marius Mouandilmadji,F,9,2026-09-12
 276841,Adrián de la Fuente,CD-L,4,2026-11-27
 276847,Randy Nteka,CF-R,11,2026-12-01
+276867,Ahmet Gürleyen,CD,15,2026-08-21
 276899,Louie Sibley,SUB,32,2026-08-08
-276969,Julian Krahl,G,1,2026-11-28
+276969,Julian Krahl,G,1,2026-12-02
 276995,Sofiane Diop,CF-R,10,2026-11-28
 276996,Robert Navarro,CF-L,23,2026-12-01
 277005,Nathan Wood,CD-L,15,2026-11-24
 277007,Noah Holm,F,29,2026-11-26
+277008,Max Kulke,SUB,17,2026-08-24
 277029,Albie Morgan,CM-L,8,2026-11-07
 277039,Peter Kioso,SUB,30,2026-08-08
 277042,William Wright,SUB,30,2026-11-07
@@ -3432,6 +3558,7 @@ Player,Name,Pos,No,Date
 277113,Ben Waine,SUB,19,2026-08-07
 277119,Strahinja Erakovic,CD-R,16,2026-11-28
 277120,Leon Jensen,CM-R,31,2026-11-29
+277135,Luca Unbehaun,G,1,2026-08-21
 277138,George Johnston,CD-L,6,2026-11-07
 277151,Augustus Kargbo,SUB,7,2026-11-28
 277172,Lorent Tolaj,F,9,2026-11-28
@@ -3443,7 +3570,7 @@ Player,Name,Pos,No,Date
 277224,Nordin Bakker,G,25,2026-11-05
 277226,Richard Sedlacek,RM,13,2026-11-26
 277292,Adrià Pedrosa,LB,17,2026-11-28
-277301,Valentin Gendrey,SUB,15,2026-10-22
+277301,Valentin Gendrey,RB,15,2026-10-28
 277307,Youssouf Fofana,RM,24,2026-11-29
 277313,Matej Kovár,G,32,2026-11-24
 277314,Vanja Drkusic,SUB,16,2026-11-07
@@ -3458,7 +3585,7 @@ Player,Name,Pos,No,Date
 277385,William Saliba,CD-R,2,2026-12-02
 277435,Yalcin Kayan,SUB,20,2026-11-28
 277441,Antonino Gallo,LB,25,2026-11-30
-277452,Fabian Tait,SUB,21,2026-09-12
+277452,Fabian Tait,CM-R,21,2026-09-15
 277459,Simone Zanon,DM,72,2026-11-29
 277463,Luca Palmiero,AM,6,2026-11-30
 277475,Michele Collocolo,CM-R,18,2026-11-29
@@ -3468,7 +3595,9 @@ Player,Name,Pos,No,Date
 277531,Joe Gelhardt,SUB,11,2026-11-07
 277559,Alfie Doughty,LB,45,2026-11-25
 277614,Josh Eccles,SUB,28,2026-08-25
-277674,Scott Banks,SUB,17,2026-08-14
+277626,Lucas Brumme,F,14,2026-10-27
+277660,Florian Krüger,SUB,26,2026-08-22
+277674,Scott Banks,SUB,17,2026-08-23
 277717,Miguel de la Fuente,F,24,2026-11-29
 277718,Mohammed Salisu,CD-L,22,2026-10-18
 277719,Jean Jules Sepp Mvondo,RM,15,2026-12-01
@@ -3483,7 +3612,10 @@ Player,Name,Pos,No,Date
 278015,Israel Suero,SUB,10,2026-12-02
 278038,Benjamin Kallman,F,9,2026-11-21
 278061,Georginio Rutter,SUB,10,2026-12-02
-278120,Kai Klefisch,CM-R,17,2026-11-27
+278095,Niklas Von Aschwege,CD-R,28,2026-10-28
+278120,Kai Klefisch,CM-L,17,2026-12-01
+278142,Torge Paetow,SUB,16,2026-08-21
+278164,Marcel Pfarr,G,1,2026-08-22
 278205,Javier Martínez,CM-R,24,2026-12-02
 278210,Éderson,SUB,13,2026-11-30
 278214,Marti Vila Garcia,LB,20,2026-11-02
@@ -3505,7 +3637,7 @@ Player,Name,Pos,No,Date
 279145,Joe Lewis,CD,31,2026-11-07
 279154,Cameron Evans,SUB,2,2026-11-07
 279155,James Hill,CD-R,5,2026-12-02
-279290,John Tolkin,LB,47,2026-11-28
+279290,John Tolkin,LB,47,2026-12-01
 279504,Fermín García,SUB,21,2026-11-13
 279506,Raúl Hernández,SUB,11,2026-12-02
 279511,Antonio Sánchez,RB,6,2026-11-14
@@ -3536,7 +3668,7 @@ Player,Name,Pos,No,Date
 279765,Fabio Tavares,RM,7,2026-08-08
 279780,Nathan Collins,SUB,22,2026-11-08
 279783,Slavi Spasov,CF-L,19,2026-11-07
-279786,Cody Drameh,SUB,18,2026-08-29
+279786,Cody Drameh,RM,16,2026-09-15
 279789,Harvey White,CM-L,7,2026-11-07
 279790,Troy Parrott,F,19,2026-12-01
 279791,Malachi Walcott,CD-R,64,2026-11-05
@@ -3550,7 +3682,9 @@ Player,Name,Pos,No,Date
 279953,Pier Luigi Simonetti,SUB,18,2026-11-24
 280061,Hwang In-Beom,SUB,16,2026-11-24
 280065,Adam Dzwigala,SUB,25,2026-10-23
+280184,Andreas Müller,CM,6,2026-08-23
 280212,Ryan Graydon,CF-R,19,2026-11-07
+280253,Tim Kips,G,1,2026-08-23
 280488,Jaime Suárez,CM-L,6,2026-12-01
 280489,Iván Jaime,RM,24,2026-11-28
 280499,Ryan Rydel,LB,34,2026-11-07
@@ -3573,7 +3707,7 @@ Player,Name,Pos,No,Date
 281119,Jeremie Frimpong,SUB,30,2026-12-02
 281120,Ben Knight,AM-R,10,2026-11-06
 281121,Taylor Harwood-Bellis,SUB,4,2026-12-02
-281122,Felix Nmecha,CM-L,8,2026-11-29
+281122,Felix Nmecha,CM-L,8,2026-12-02
 281125,Ian Maatsen,LB,22,2026-12-02
 281139,Milan van Ewijk,RB,27,2026-12-01
 281316,Kevin Rodríguez,F,13,2026-11-26
@@ -3635,6 +3769,7 @@ Player,Name,Pos,No,Date
 282982,Sidnei Tavares,SUB,5,2026-08-08
 283008,Tomás Vlcek,RM,27,2026-11-25
 283026,Xavier Mbuyamba,CD-R,4,2026-11-24
+283057,Antonis Aidonis,CD-R,15,2026-10-27
 283086,Leif Davis,LB,3,2026-12-01
 283144,Nikos Christogeorgos,G,31,2026-10-15
 283165,Noah Chilvers,AM,14,2026-11-08
@@ -3644,19 +3779,21 @@ Player,Name,Pos,No,Date
 283194,Phoenix Patterson,LM,44,2026-11-07
 283195,Dilan Kumar Markanday,SUB,24,2026-11-07
 283196,Charlie Kelman,F,23,2026-11-28
-283345,Tobias Raschl,CM-R,21,2026-11-28
+283345,Tobias Raschl,LM,21,2026-12-01
+283349,Sinan Karweina,SUB,30,2026-08-22
 283375,Kieron Bowie,F,9,2026-11-29
 283378,Lee O'Connor,RB,22,2026-11-07
 283431,Elayis Tavsan,SUB,7,2026-11-21
 283586,Jake O'Brien,CD-R,15,2026-12-02
 283608,Allan Linguet,RB,27,2026-11-23
+283609,Leon Dajaku,LM,43,2026-08-21
 283613,Yuki Ohashi,SUB,23,2026-11-28
 283626,Osame Sahraoui,SUB,11,2026-11-03
 283658,Yari Verschaeren,SUB,16,2026-11-29
 283672,Jérémy Doku,AM-L,11,2026-12-02
 283681,Giulian Biancone,CD-R,4,2026-11-26
 283682,Tiago Djaló,CD-R,35,2026-11-26
-283683,Tom Krauss,CD-L,5,2026-11-28
+283683,Tom Krauss,CM-L,5,2026-12-01
 283691,Ridvan Yilmaz,LB,33,2026-11-30
 283692,Alexandre Philiponeau,SUB,26,2026-11-28
 283699,Imran Louza,SUB,26,2026-11-26
@@ -3732,6 +3869,7 @@ Player,Name,Pos,No,Date
 285790,Lucas Pires,LB,23,2026-11-28
 285799,Horatiu Moldovan,G,31,2026-11-07
 285840,Godson Kyeremeh,SUB,27,2026-11-20
+285844,Colin Raak,CD-L,8,2026-08-23
 285866,Leonidas Stergiou,SUB,20,2026-08-28
 285881,Thore Baardsen Pedersen,CD-L,23,2026-11-05
 285930,Priestley Farquharson,CD-R,6,2026-11-08
@@ -3753,7 +3891,7 @@ Player,Name,Pos,No,Date
 286347,Daizen Maeda,AM-L,38,2026-11-21
 286350,Kevin Ehlers,CD,21,2026-11-29
 286355,Kyran Lofthouse,RM,15,2026-08-08
-286369,Luis Henrique,SUB,11,2026-11-28
+286369,Luis Henrique,SUB,11,2026-12-01
 286422,Lucas Felippe Martello Nascimento,AM,55,2026-11-28
 286433,Egil Selvik,G,1,2026-11-27
 286468,Orlando Galo,DM,4,2026-11-26
@@ -3767,11 +3905,11 @@ Player,Name,Pos,No,Date
 286785,Abraham Rodríguez,SUB,17,2026-10-27
 286810,Jacob Widell Zetterström,G,1,2026-11-28
 286814,Emil Holm,SUB,2,2026-09-19
-286815,Ísak Jóhannesson,,8,2026-11-28
+286815,Ísak Jóhannesson,SUB,8,2026-12-01
 286826,Gianni Stensness,CD-R,6,2026-11-25
-286828,Nico Schlotterbeck,CD-L,4,2026-11-29
+286828,Nico Schlotterbeck,CD,4,2026-12-02
 286829,Aaron Rowe,SUB,26,2026-11-07
-286831,Michael Olise,AM-R,17,2026-11-20
+286831,Michael Olise,AM-R,17,2026-12-01
 286853,Kasper Jørgensen,RB,20,2026-11-24
 286877,Idris El Mizouni,LM,8,2026-11-07
 286929,Sebastiano Esposito,SUB,94,2026-11-29
@@ -3795,7 +3933,8 @@ Player,Name,Pos,No,Date
 287207,Metehan Altunbas,SUB,26,2026-11-29
 287209,Cemali Sertel,SUB,88,2026-11-23
 287224,Andrei Ratiu,SUB,2,2026-12-01
-287225,Sacha Boey,RB,23,2026-11-28
+287225,Sacha Boey,SUB,23,2026-12-01
+287230,Stelios Kokovas,SUB,29,2026-08-22
 287240,Vetle Dragsnes,SUB,20,2026-11-05
 287266,Martín Zubimendi,SUB,36,2026-11-07
 287274,Magnus Knudsen,CM-L,4,2026-11-26
@@ -3818,7 +3957,7 @@ Player,Name,Pos,No,Date
 287677,Fali Candé,CD-L,5,2026-11-22
 287678,Eren Elmali,AM-L,17,2026-11-30
 287713,Diant Ramaj,G,1,2026-11-05
-287716,Christoph Daferner,SUB,33,2026-11-28
+287716,Christoph Daferner,SUB,33,2026-12-01
 287790,Nicolò Cambiaghi,SUB,28,2026-11-27
 287830,Reinaldo,F,7,2026-11-26
 287853,Johan Guzmán,G,13,2026-10-29
@@ -3850,6 +3989,7 @@ Player,Name,Pos,No,Date
 288760,Aimar Oroz,AM,10,2026-11-29
 288761,José Gragera,CM-L,20,2026-11-22
 288788,Andrea Ghion,SUB,8,2026-10-27
+288794,Christian Kühlwetter,AM,10,2026-08-22
 288813,Tobias Bech,CF-R,31,2026-11-26
 288838,Dylan Levitt,CM-L,24,2026-08-25
 288891,Reo Hatate,AM,5,2026-11-28
@@ -3875,7 +4015,7 @@ Player,Name,Pos,No,Date
 289208,Alwyn Luheni Tera,CM-L,20,2026-10-15
 289320,Harvey Saunders,CF-L,32,2026-08-08
 289321,Denzel Hall,RB,12,2026-11-07
-289322,Ramon Hendriks,CD-L,3,2026-11-28
+289322,Ramon Hendriks,SUB,3,2026-12-01
 289334,Florian Kastenmeier,G,33,2026-11-24
 289335,Tim Campulka,CD,4,2026-11-29
 289339,Kevin Berkoe,LM,11,2026-11-07
@@ -3897,7 +4037,7 @@ Player,Name,Pos,No,Date
 289625,Álex Martín,SUB,4,2026-11-14
 289637,David Strelec,SUB,13,2026-11-27
 289683,Tommi Jyry,SUB,16,2026-11-26
-289694,Simon Straudi,LB,44,2026-11-28
+289694,Simon Straudi,SUB,44,2026-12-01
 289724,Stefan Baiaram,CF-L,10,2026-11-26
 289749,Pijus Sirvys,RB,2,2026-11-05
 289769,Terem Moffi,SUB,9,2026-11-28
@@ -3908,13 +4048,14 @@ Player,Name,Pos,No,Date
 289839,Paul Glatzel,LF,9,2026-08-08
 289877,Moisés Caicedo,CD-R,25,2026-12-02
 289894,Jeremy Mellot,CD-R,22,2026-11-29
+289930,Aljaz Casar,CM-R,8,2026-08-22
 289933,Benedikt Pichler,SUB,11,2026-10-17
 289942,Michael Svoboda,CD-L,30,2026-11-29
 290034,Sebastian Jorgensen,SUB,8,2026-11-26
 290035,Rasmus Carstensen,SUB,29,2026-11-26
 290037,Pelle Mattsson,LM,7,2026-10-24
 290043,Arnau Tenas,G,1,2026-11-29
-290044,Miguel Gutiérrez,LB,3,2026-11-29
+290044,Miguel Gutiérrez,LB,3,2026-12-02
 290048,Jandro Orellana,RM,18,2026-12-02
 290049,Styopa Mkrtchyan,CD-L,5,2026-11-21
 290069,Lorenzo Pirola,CD-L,5,2026-11-26
@@ -3929,7 +4070,7 @@ Player,Name,Pos,No,Date
 290116,David Zima,CD,4,2026-11-25
 290129,Pierre Kalulu,CD-R,15,2026-11-29
 290135,Calegari,RB,2,2026-08-16
-290141,Lilian Brassier,CD-L,3,2026-11-28
+290141,Lilian Brassier,CD-L,3,2026-12-02
 290154,João Ferreira,RB,13,2026-11-21
 290160,Ugo Bonnet,F,12,2026-11-23
 290165,Tanguy Nianzou,CD-R,23,2026-11-21
@@ -3942,7 +4083,7 @@ Player,Name,Pos,No,Date
 290208,Tim Siersleben,CD-L,4,2026-11-27
 290216,Blaz Kramer,F,9,2026-11-26
 290230,Giovanni Reyna,SUB,10,2026-11-28
-290232,Angelo Stiller,SUB,6,2026-11-28
+290232,Angelo Stiller,CM-L,6,2026-12-01
 290282,Matija Orbanic,G,31,2026-08-21
 290346,Tyreik Wright,LM,17,2026-08-08
 290375,Strahinja Pavlovic,SUB,31,2026-11-22
@@ -3960,6 +4101,7 @@ Player,Name,Pos,No,Date
 290539,Santiago Hezze,CM,32,2026-11-04
 290545,Daniel Maldini,F,70,2026-11-30
 290546,Romain Matthys,G,13,2026-11-29
+290560,Ekin Celebi,SUB,26,2026-10-27
 290565,Nicolás Melamed,SUB,10,2026-10-17
 290573,Jack Bycroft,G,1,2026-11-07
 290574,Caleb Watts,AM-R,17,2026-08-25
@@ -3972,7 +4114,7 @@ Player,Name,Pos,No,Date
 290630,Tomás Ladra,SUB,18,2026-11-26
 290632,Tim Civeja,CM-L,23,2026-11-28
 290638,Melayro Bogarde,SUB,6,2026-11-24
-290639,Maximilian Beier,LM,14,2026-11-29
+290639,Maximilian Beier,,14,2026-12-02
 290642,Rahman Dashdamirov,SUB,5,2026-11-25
 290652,Adrien Lebeau,AM,10,2026-11-23
 290695,Mateusz Zukowski,F,22,2026-11-29
@@ -3995,6 +4137,8 @@ Player,Name,Pos,No,Date
 290868,Jack Armer,LM,3,2026-08-08
 290873,Armando Dobra,AM-L,17,2026-11-07
 290875,Frazer Blake-Tracy,CD-L,20,2026-11-07
+290881,Marcel Hoppe,SUB,15,2026-08-23
+290882,Tobias Eisenhuth,CD-R,6,2026-08-22
 291037,Nicholas Rizzo,CD-L,33,2026-11-28
 291045,Tomás Esteves,SUB,19,2026-09-20
 291098,Brad Young,G,1,2026-11-06
@@ -4004,6 +4148,7 @@ Player,Name,Pos,No,Date
 291146,Alexander Nollenberger,LB,17,2026-11-29
 291174,Jacob Greaves,SUB,24,2026-11-21
 291203,Patrick Osterhage,SUB,6,2026-11-08
+291210,Ugur Tezel,RB,17,2026-08-24
 291212,Nicola Rauti,LM,7,2026-11-28
 291244,Luca Hoole,RM,2,2026-11-07
 291246,Stephen Wearne,CM-L,20,2026-11-07
@@ -4011,7 +4156,7 @@ Player,Name,Pos,No,Date
 291263,Steven Luyambulabiwa,RB,28,2026-11-07
 291268,Sam Sherring,CD-L,26,2026-08-08
 291281,Jude Bellingham,AM,5,2026-11-28
-291285,Lucas Da Cunha,AM-R,7,2026-11-29
+291285,Lucas Da Cunha,SUB,7,2026-12-02
 291287,Remeao Hutton,RB,33,2026-11-07
 291297,Adam Senior,RM,5,2026-11-07
 291307,Brennan Johnson,SUB,22,2026-12-02
@@ -4041,6 +4186,7 @@ Player,Name,Pos,No,Date
 291560,Nadir Zortea,RM,20,2026-11-27
 291565,Kevin Piscopo,RF,11,2026-11-28
 291578,Alessandro Sorrentino,G,22,2026-11-29
+291580,Gabriele Pagliai,RB,2,2026-08-14
 291591,Cristian Cauz,CD-L,33,2026-10-27
 291598,Luca Pandolfi,SUB,7,2026-11-30
 291608,Louicius Deedson,AM-R,11,2026-11-23
@@ -4048,7 +4194,7 @@ Player,Name,Pos,No,Date
 291613,Amine Adli,AM-L,21,2026-12-02
 291614,Anthony Rouault,CD-L,24,2026-11-29
 291616,Oihan Sancet,SUB,8,2026-12-01
-291629,Fábio Silva,,21,2026-11-29
+291629,Fábio Silva,CF-L,21,2026-12-02
 291630,Amad Diallo,AM-R,16,2026-12-02
 291634,Dal Varesanovic,SUB,8,2026-11-27
 291638,Neco Williams,LM,3,2026-12-02
@@ -4061,26 +4207,35 @@ Player,Name,Pos,No,Date
 291729,Cas Odenthal,CD-R,26,2026-10-27
 291730,Souffian El Karouani,LB,34,2026-11-26
 291736,Christian Kinsombi,LM,7,2026-11-29
-291737,Thomas Keller,SUB,39,2026-11-28
+291737,Thomas Keller,CD-R,39,2026-12-01
 291738,Filip Bilbija,CM-R,13,2026-11-24
 291741,Aboubacar Lô,RB,18,2026-11-21
 291747,Simon Ngapandouentnbu,G,31,2026-11-21
 291750,Nathanaël Mbuku,AM-R,11,2026-11-05
 291764,Shinta Appelkamp,RM,8,2026-11-29
+291790,Daniel Haritonov,LB,30,2026-08-23
 291791,Joy-Lance Mickels,SUB,20,2026-11-25
 291798,Jan Schöppner,CM-L,3,2026-11-27
 291812,Luke Hutchinson,SUB,34,2026-11-07
 291817,Lion Schweers,SUB,48,2026-10-23
+291838,Felix Higl,F,33,2026-08-21
 291849,Rayan Philippe,SUB,9,2026-11-07
 291850,Joris Chotard,RM,13,2026-11-27
 291851,Sam Sanna,RM,6,2026-11-21
+291886,Silas Schwarz,RM,8,2026-08-23
 291889,Florian Flick,AM,6,2026-11-29
+291891,Affamefuna-Michael Ifeadigo,SUB,14,2026-08-23
+291899,Onur Uzun,CM-L,28,2026-08-22
 291908,Ryan Malone,SUB,16,2026-11-29
 291914,Omar-Haktab Traoré,RB,23,2026-11-28
+291919,Rasim Bulic,CD,6,2026-08-22
+291952,Tarsis Bonga,CF-R,30,2026-08-24
+291955,Leroy-Jacques Mickels,SUB,23,2026-08-21
 291957,Toni Fuidias,G,1,2026-12-02
-291965,Julian Guttau,LM,17,2026-08-16
+291965,Julian Guttau,AM-R,17,2026-08-22
 291966,Antonios Papadopoulos,CD-R,6,2026-11-26
-291976,Moritz Broschinski,F,9,2026-08-15
+291968,Jannes Vollert,CD-R,3,2026-08-23
+291976,Moritz Broschinski,F,9,2026-08-21
 291982,Rassoul Ndiaye,SUB,14,2026-11-28
 291983,Jean Hugonet,CD-L,4,2026-11-28
 292002,Morgan Whittaker,AM-R,11,2026-08-29
@@ -4134,7 +4289,7 @@ Player,Name,Pos,No,Date
 294311,Lewis Brunt,SUB,5,2026-11-28
 294313,Jack Birch,RM,10,2026-11-08
 294316,Aaron Pressley,F,19,2026-11-07
-294317,Carney Chukwuemeka,,17,2026-11-29
+294317,Carney Chukwuemeka,CM-R,17,2026-12-02
 294318,Filip Marschall,G,34,2026-10-17
 294324,Shae Hutchinson,SUB,14,2026-11-08
 294326,William Hondermarck,CM-L,16,2026-08-08
@@ -4161,6 +4316,7 @@ Player,Name,Pos,No,Date
 296162,Pedro Mendes,F,9,2026-11-28
 296163,Raúl García,SUB,9,2026-11-29
 296164,Ismael Gutiérrez,CD-R,8,2026-10-29
+296287,Lukas Schleimer,RM,7,2026-08-22
 296319,Charles De Ketelaere,AM,17,2026-11-30
 296321,Arnaud Kalimuendo,SUB,15,2026-12-02
 296395,Cole Palmer,AM-R,10,2026-12-02
@@ -4193,7 +4349,9 @@ Player,Name,Pos,No,Date
 296625,Charlie Mccann,AM,8,2026-11-07
 296630,Connor Mcavoy,RB,22,2026-11-07
 296662,Pedro Benito,SUB,7,2026-12-02
+296738,Conor Noss,RM,14,2026-08-22
 296749,Nicholas Gioacchini,CF-L,16,2026-09-13
+296783,Charalampos Makridis,LM,14,2026-08-21
 296839,Fuat Bavuk,F,97,2026-08-29
 296874,Lewis Simper,AM-R,10,2026-11-07
 296880,Ludwig Francillette,CD-R,5,2026-11-06
@@ -4227,6 +4385,8 @@ Player,Name,Pos,No,Date
 297229,Matteo Ruggeri,LB,13,2026-10-10
 297231,Giuseppe Leone,SW,55,2026-11-29
 297232,Christian Dalle Mura,CD-L,15,2026-11-28
+297233,Simone Panada,SUB,55,2026-09-02
+297289,Steven van der Sloot,SUB,2,2026-08-23
 297291,Daijiro Chirino,RB,22,2026-12-02
 297292,Youri Regeer,LM,44,2026-11-27
 297299,Sontje Hansen,SUB,22,2026-11-28
@@ -4257,8 +4417,9 @@ Player,Name,Pos,No,Date
 297754,Zini,SUB,90,2026-11-24
 297773,Waniss Taibi,CM-R,8,2026-11-28
 297775,Naouirou Ahamada,CM-R,8,2026-11-29
-297783,Tommaso Barbieri,RB,4,2026-11-29
+297783,Tommaso Barbieri,RB,4,2026-12-02
 297784,Wilfried Gnonto,AM-L,29,2026-11-23
+297785,Filippo Rinaldi,G,22,2026-08-14
 297786,Gaetano Oristanio,SUB,11,2026-11-28
 297788,Lee Han-Beom,SUB,3,2026-10-13
 297791,Eom Ji-Sung,SUB,10,2026-11-29
@@ -4283,7 +4444,7 @@ Player,Name,Pos,No,Date
 298519,Finley Burns,CD-R,5,2026-11-07
 298520,Cieran Slicker,G,1,2026-11-07
 298522,Tyler Morton,CM,23,2026-10-26
-298524,Jarell Quansah,RB,4,2026-11-29
+298524,Jarell Quansah,RB,4,2026-12-02
 298527,Dempsey Arlott-John,SUB,11,2026-11-07
 298574,Chem Campbell,SUB,20,2026-11-07
 298684,James Morris,LB,3,2026-09-08
@@ -4304,7 +4465,7 @@ Player,Name,Pos,No,Date
 299294,Abdelkahar Kadri,CF-R,37,2026-11-26
 299391,Emin Bayram,CD-R,23,2026-11-23
 299457,Ewan Hatfout,G,1,2026-09-13
-299468,Lilian Egloff,SUB,25,2026-10-24
+299468,Lilian Egloff,CF-R,25,2026-10-27
 299530,Denso Kasius,RB,30,2026-11-26
 299566,Oumar Konaté,M,9,2026-11-07
 299572,Ibrahim Olawoyin,CM-R,10,2026-11-27
@@ -4370,7 +4531,7 @@ Player,Name,Pos,No,Date
 300377,Álvaro Cortés,G,1,2026-10-29
 300380,Markel Mayo,SUB,23,2026-12-02
 300410,Loïc Badé,CD-R,5,2026-11-26
-300444,Jan Thielmann,,29,2026-11-28
+300444,Jan Thielmann,SUB,29,2026-12-01
 300457,Carlos Torrado,RB,17,2026-12-02
 300459,Lucas Fernández,CD-R,5,2026-10-29
 300461,Mouhamadou Keita,RM,19,2026-11-10
@@ -4431,9 +4592,10 @@ Player,Name,Pos,No,Date
 301370,Alexander Bernhardsson,AM-R,17,2026-11-29
 301377,Noel Törnqvist,G,1,2026-11-08
 301406,Marc Aguado,CM,8,2026-12-01
-301416,Malik Tillman,SUB,10,2026-11-29
+301416,Malik Tillman,SUB,10,2026-12-02
 301417,Bright Arrey-Mbi,SUB,26,2026-11-26
 301425,Senne Lammens,G,1,2026-12-02
+301426,Marius Liesegang,G,1,2026-08-23
 301427,Ander Iru,G,1,2026-12-02
 301429,Balthazar Pierret,CM-R,44,2026-11-23
 301449,Robin Roefs,G,22,2026-12-02
@@ -4464,19 +4626,21 @@ Player,Name,Pos,No,Date
 302434,Oh Hyeon-Gyu,F,9,2026-11-26
 302487,Lazaros Rota,RB,12,2026-11-24
 302488,Yvann Maçon,LB,97,2026-11-23
+302502,Julian Rieckmann,CM-L,21,2026-08-21
 302506,Reece Smith,SUB,11,2026-11-07
 302640,Joel Bagan,LB,3,2026-11-29
 302688,Mohamed Toure,F,21,2026-09-20
 302703,Andy Smith,CD-R,5,2026-08-08
 302706,Moussa Kyabou,SUB,18,2026-08-15
-302793,Seol Young-Woo,SUB,7,2026-11-29
+302720,Simon Stehle,SUB,9,2026-08-22
+302793,Seol Young-Woo,RM,7,2026-12-02
 302862,Sinaly Diomande,CD,20,2026-11-29
 302916,Miguel Río,SUB,19,2026-10-27
 302944,Anis Slimane,SUB,20,2026-11-28
 302945,Unai Vencedor,CM-L,12,2026-11-28
-302981,Sebastian Sebulonsen,RM,28,2026-11-28
+302981,Sebastian Sebulonsen,RM,28,2026-12-01
 303000,Aral Simsir,LM,58,2026-10-26
-303031,Yuito Suzuki,AM,14,2026-11-29
+303031,Yuito Suzuki,AM,14,2026-12-02
 303049,Mohammed Diomande,CM-L,10,2026-11-29
 303060,Ryoya Morishita,AM-R,25,2026-11-28
 303072,Rhaldney,CM-R,5,2026-11-30
@@ -4532,7 +4696,7 @@ Player,Name,Pos,No,Date
 303910,Giuseppe Aurelio,SUB,24,2026-10-24
 303917,Patrick Enrici,CD-L,56,2026-11-30
 303919,Filippo Terracciano,SUB,42,2026-11-30
-303921,Jonas Sterner,RB,32,2026-11-28
+303921,Jonas Sterner,RB,32,2026-12-01
 303927,Apostolos Konstantopoulos,CD-R,44,2026-11-05
 303931,Bobby Thomas,CD-R,4,2026-12-01
 303933,Guillermo Rosas,RB,2,2026-12-02
@@ -4570,6 +4734,7 @@ Player,Name,Pos,No,Date
 304225,Nils Reichmuth,RM,70,2026-11-26
 304242,Yasin Ayari,SUB,26,2026-12-02
 304256,Filip Jørgensen,G,1,2026-11-28
+304258,Sander Tangvik,G,12,2026-10-27
 304279,Mattia Compagnon,RF,11,2026-09-11
 304321,Luis López,G,1,2026-12-02
 304332,Ilyas Chaira,AM-R,7,2026-11-30
@@ -4588,14 +4753,20 @@ Player,Name,Pos,No,Date
 304592,Couhaib Driouech,CF-L,24,2026-11-26
 304618,Bjorn Meijer,SUB,5,2026-11-29
 304636,Julliani Eersteling,RB,66,2026-11-26
+304677,Pascal Steinwender,RM,7,2026-10-28
 304683,Benjamin Bouchouari,CM,8,2026-11-26
 304737,Kenny Nagera,SUB,7,2026-11-20
+304739,Abdoulaye Kamara,SUB,15,2026-08-22
 304740,El Chadaille Bitshiabu,SUB,3,2026-10-30
 304742,Nathan Zohoré,CD-L,5,2026-10-22
 304749,Abdoulie Sanyang,AM-R,7,2026-11-26
 304752,Toon Raemaekers,CD-R,28,2026-11-26
+304765,Siemen Voet,CD-L,4,2026-08-22
+304766,Nick Batzner,SUB,25,2026-10-27
 304768,Alessandro Albanese,RM,10,2026-11-26
-304793,Jens Castrop,LM,17,2026-11-27
+304793,Jens Castrop,SUB,17,2026-12-01
+304795,Luca Philipp,G,37,2026-10-28
+304801,Dickson Abiama,AM-L,18,2026-10-27
 304802,Anton Stach,SUB,18,2026-12-02
 304871,Emmanuel Emegha,F,22,2026-12-02
 304872,Leon Schneider,SUB,23,2026-11-29
@@ -4619,6 +4790,7 @@ Player,Name,Pos,No,Date
 305350,Ildi Gruda,LF,77,2026-11-26
 305356,Corentin Fatou,,17,2026-09-11
 305372,Tolu Arokodare,F,99,2026-11-05
+305389,Abdulla Genaev,SUB,10,2026-08-22
 305403,Kristall Máni Ingason,RM,10,2026-11-26
 305410,Luka Juricic,F,7,2026-11-26
 305431,Dusan Stojinovic,CD-L,3,2026-11-05
@@ -4631,12 +4803,12 @@ Player,Name,Pos,No,Date
 305545,Pavel Sulc,F,10,2026-10-18
 305552,Josip Sutalo,CD-R,37,2026-11-08
 305554,Youssoufa Moukoko,SUB,14,2026-11-29
-305555,Ansgar Knauff,RB,7,2026-11-28
+305555,Ansgar Knauff,RB,7,2026-12-02
 305556,Nnamdi Collins,SUB,34,2026-11-21
 305565,Melih Kabasakal,SUB,57,2026-11-30
 305571,Onur Ergün,SUB,4,2026-11-23
 305581,Nosa Iyobosa Edokpolor,LB,37,2026-11-26
-305588,Christian Rasmussen,CF-L,7,2026-11-27
+305588,Christian Rasmussen,F,7,2026-12-02
 305589,Kian Fitz-Jim,CM-L,28,2026-11-07
 305590,Youri Baas,SUB,15,2026-11-26
 305608,Hugo Novoa,,12,2026-11-21
@@ -4676,7 +4848,8 @@ Player,Name,Pos,No,Date
 306033,Jaouen Hadjam,SUB,3,2026-12-02
 306034,Simon Elisor,F,22,2026-11-26
 306061,Henry Rorig,CD-R,3,2026-11-29
-306067,Jan Elvedi,CD-R,33,2026-11-28
+306067,Jan Elvedi,CD-R,33,2026-12-02
+306074,Niklas Jahn,SUB,16,2026-08-22
 306131,Aleksandr Shirobokov,CD-R,25,2026-11-26
 306134,Temirlan Anarbekov,G,1,2026-11-26
 306173,Fynn Otto,CD-L,20,2026-11-27
@@ -4694,7 +4867,7 @@ Player,Name,Pos,No,Date
 306340,Ledio Beqja,SUB,80,2026-11-26
 306347,Giorgi Gocholeishvili,SUB,12,2026-12-02
 306354,Marius Dumitru Corbu,LM,17,2026-11-26
-306378,Joel Schmied,CD-R,2,2026-11-28
+306378,Joel Schmied,CD-R,2,2026-12-01
 306390,Tomas Bobcek,F,89,2026-11-28
 306400,Zico Buurmeester,CM-R,10,2026-12-02
 306495,Richmond Tachie,SUB,29,2026-11-20
@@ -4722,11 +4895,14 @@ Player,Name,Pos,No,Date
 306714,Antwoine Hackford,SUB,16,2026-08-27
 306715,Zak Brunt,AM,8,2026-11-07
 306716,George Broadbent,SUB,8,2026-08-25
-306758,Fynn-Luca Lakenmacher,SUB,19,2026-11-20
+306737,Niko Bretschneider,LB,28,2026-08-22
+306742,Fabian Greilinger,LM,18,2026-08-22
+306758,Fynn-Luca Lakenmacher,F,19,2026-12-01
 306773,Harvey Cartwright,G,1,2026-11-08
 306776,Will Lancaster,SUB,15,2026-11-07
 306779,Keaton Ward,SUB,10,2026-11-07
 306789,Kerem Aktürkoglu,AM-L,7,2026-11-29
+306795,Niklas May,LB,5,2026-08-22
 306801,Jay Mcgrath,CD-L,6,2026-11-07
 306806,Ahmetcan Kaplan,CD,22,2026-11-26
 306808,Mithat Pala,RB,54,2026-11-27
@@ -4748,11 +4924,12 @@ Player,Name,Pos,No,Date
 306899,Krystof Danek,CM-R,9,2026-11-24
 306924,Robin Heusser,CM-R,30,2026-11-29
 306927,Maurice Neubauer,CM-L,33,2026-11-28
-306928,Robin Fellhauer,CM-R,19,2026-11-29
+306928,Robin Fellhauer,CM-R,19,2026-12-02
 306932,Goktan Gurpuz,SUB,21,2026-11-29
 306935,Mario Mitaj,LM,2,2026-11-28
 306950,Jan Reichert,G,1,2026-11-27
 306991,Noel Futkeu,SUB,9,2026-11-21
+306993,Jakob Golz,G,1,2026-10-27
 306994,Daniel Heber,SUB,15,2026-11-29
 307019,Jorge Herrando,CD-L,5,2026-11-29
 307060,Nik Prelec,F,99,2026-11-26
@@ -4760,6 +4937,7 @@ Player,Name,Pos,No,Date
 307069,Carl Rushworth,G,19,2026-12-01
 307073,Kasey McAteer,AM-R,20,2026-09-15
 307075,Matthew Dennis,CF-R,19,2026-11-07
+307078,Tim Maciejewski,AM-R,27,2026-08-22
 307098,Viljami Sinisalo,G,1,2026-10-15
 307106,Sonny Cox,F,19,2026-11-07
 307111,Oscar Bobb,RF,14,2026-11-21
@@ -4785,18 +4963,19 @@ Player,Name,Pos,No,Date
 307195,Cengizhan Bayrak,SUB,23,2026-10-17
 307198,Pietro Boer,G,23,2026-10-10
 307206,Lukasz Bejger,CD-R,44,2026-11-26
-307264,Merveille Papela,SUB,21,2026-11-27
+307264,Merveille Papela,CM-R,21,2026-12-01
 307270,Jofre Carreras,SUB,17,2026-11-30
 307274,Deniz Dilmen,G,98,2026-11-07
 307281,Matthew Cox,G,13,2026-11-07
 307282,Paul Nebel,SUB,8,2026-11-28
 307307,Daniel Phillips,CM-L,8,2026-11-07
 307359,Giuseppe Sibilli,SUB,33,2026-11-28
-307364,Rocco Reitz,SUB,20,2026-11-29
+307364,Rocco Reitz,SUB,20,2026-12-02
 307377,Samson Tovide,CF-L,34,2026-11-07
 307381,Gabri Veiga,LM,10,2026-11-24
 307390,Alberto Moleiro,LM,10,2026-12-02
 307391,Jamil Siebert,CD-L,5,2026-11-30
+307417,Alexander Prokopenko,SUB,30,2026-08-22
 307419,Ángel Fortuño,G,1,2026-11-30
 307420,Benjamin Besic,SUB,17,2026-11-20
 307421,Diego Vargas,CF-L,9,2026-10-27
@@ -4810,6 +4989,7 @@ Player,Name,Pos,No,Date
 307508,Sirlord Conteh,SUB,31,2026-11-27
 307513,Antón Quindimil,CD-L,23,2026-10-29
 307515,Benedict Hollerbach,SUB,17,2026-11-28
+307517,Jan Just,CD-L,24,2026-08-23
 307519,Afonso Sousa,AM-L,77,2026-11-28
 307527,Yunus Musah,CM-R,80,2026-11-30
 307567,Albian Hajdari,SUB,21,2026-09-20
@@ -4845,6 +5025,7 @@ Player,Name,Pos,No,Date
 307958,Camillo Tavernelli,AM-L,21,2026-11-29
 307969,Edoardo Iannoni,RM,44,2026-11-28
 307970,Bjarki Steinn Bjarkason,LM,20,2026-09-20
+307971,Ilias Koutsoupias,SUB,8,2026-08-16
 307986,Lucas Núñez,RM,28,2026-12-02
 308006,Adrià Altimira,RB,2,2026-11-29
 308012,Tom Bloxham,SUB,14,2026-11-07
@@ -4855,7 +5036,7 @@ Player,Name,Pos,No,Date
 308049,Renan Oliveira,SUB,19,2026-11-26
 308060,Abdoul Guiebre,LM,19,2026-11-28
 308063,Nermin Karic,RM,17,2026-11-28
-308088,Enis Cokaj,CM-R,6,2026-11-27
+308088,Enis Cokaj,SUB,6,2026-12-02
 308139,Egor Prutsev,AM-L,11,2026-11-23
 308143,Matisse Samoise,RM,18,2026-11-26
 308145,Roberto López,SUB,12,2026-12-02
@@ -4874,6 +5055,7 @@ Player,Name,Pos,No,Date
 308254,Aitor Paredes,SUB,4,2026-12-01
 308284,Emanuele Adamo,RM,30,2026-11-30
 308288,Nicolas Galazzi,,25,2026-11-07
+308298,Andrea Corbari,RM,30,2026-08-14
 308300,Davide Lamesta,RM,11,2026-11-21
 308315,Jordi Liongola,LM,23,2026-11-08
 308366,Matej Polidar,SUB,21,2026-11-26
@@ -4917,7 +5099,7 @@ Player,Name,Pos,No,Date
 308892,Luke Brennan,AM-L,10,2026-11-07
 308893,Kieran Ngwenya,CD-L,5,2026-11-07
 308907,Orphé Mbina,F,99,2026-11-04
-308908,Fabian Rieder,CM-L,32,2026-11-29
+308908,Fabian Rieder,CM-L,32,2026-12-02
 308932,Mikkel Damsgaard,LM,24,2026-12-02
 308939,Franco Carboni,LM,29,2026-11-28
 308944,Matteo Cancellieri,SUB,22,2026-11-28
@@ -4928,7 +5110,7 @@ Player,Name,Pos,No,Date
 309110,Martin Vitík,CD-R,41,2026-11-27
 309111,Adam Gabriel,RB,29,2026-11-26
 309185,Ange-Yoan Bonny,SUB,14,2026-11-08
-309241,Máximo Perrone,LM,5,2026-11-29
+309241,Máximo Perrone,SUB,5,2026-12-02
 309273,Rasmus Højlund,F,19,2026-11-29
 309518,Tommaso Baldanzi,CF-L,8,2026-11-22
 309562,Aljosa Vasic,LM,14,2026-11-29
@@ -4970,7 +5152,7 @@ Player,Name,Pos,No,Date
 310357,Bobby Kamwa,SUB,10,2026-11-06
 310419,Suleiman Camara,CF-L,21,2026-11-03
 310452,Arda Güler,AM,15,2026-12-02
-310464,Christopher Lannert,SUB,28,2026-11-20
+310464,Christopher Lannert,SUB,28,2026-12-01
 310466,Kristoffer Lund,LB,25,2026-11-28
 310598,Callum Doyle,CD-L,2,2026-11-28
 310599,Tim Iroegbunam,RM,42,2026-11-22
@@ -4981,7 +5163,7 @@ Player,Name,Pos,No,Date
 310682,Omar El Hilali,CD-R,23,2026-11-30
 310692,Lukas Petkov,AM-R,25,2026-11-28
 310698,Alfie Lloyd,SUB,15,2026-10-31
-310709,Daniel Svensson,RM,24,2026-11-29
+310709,Daniel Svensson,LM,24,2026-12-02
 310785,Thiago Thomas Nuss,F,18,2026-11-26
 310796,Pietro Saio,SUB,23,2026-11-28
 310801,Tiago Araújo,LM,20,2026-11-26
@@ -4993,7 +5175,7 @@ Player,Name,Pos,No,Date
 310863,Félix Alonso Expósito,RM,8,2026-10-27
 310869,Álex Pastor,CD-R,5,2026-11-22
 310870,Sergi Serrano,CM,22,2026-12-02
-310883,Igor Matanovic,F,31,2026-11-29
+310883,Igor Matanovic,SUB,31,2026-12-02
 310923,Sergio Díaz Mendoza,LB,4,2026-10-29
 310958,Kevin Schade,CF-L,7,2026-12-02
 310963,Giovanni Garofani,G,12,2026-08-29
@@ -5040,7 +5222,7 @@ Player,Name,Pos,No,Date
 311476,Matej Rynes,LB,11,2026-09-16
 311527,Hákon Valdimarsson,G,12,2026-10-28
 311533,Martin Pecar,CF-L,7,2026-12-02
-311534,David Zec,SUB,26,2026-11-28
+311534,David Zec,SUB,26,2026-12-01
 311551,Gabriel Palmás,LM,7,2026-12-02
 311571,Bryan Zaragoza,CM-L,15,2026-11-30
 311586,Ignacio Martín,CM-R,6,2026-11-29
@@ -5083,8 +5265,9 @@ Player,Name,Pos,No,Date
 312187,Mario Stroeykens,CM-R,29,2026-11-26
 312247,Alex Gilbert,RM,20,2026-11-07
 312325,Tate Campbell,LM,6,2026-11-07
+312337,Marvin Obuz,AM-R,10,2026-08-23
 312338,Haitam Abaida,SUB,7,2026-10-27
-312354,Paul Joly,RM,26,2026-11-28
+312354,Paul Joly,SUB,26,2026-12-02
 312358,Mees Rijks,SUB,18,2026-08-08
 312360,Javier Mecerreyes,CM-L,18,2026-11-18
 312376,Carlos Domínguez,CD-L,23,2026-11-30
@@ -5098,6 +5281,7 @@ Player,Name,Pos,No,Date
 312533,Jaze Kabia,F,9,2026-11-07
 312536,Seb Thompson,LF,14,2026-11-07
 312539,Liam Thompson,SUB,16,2026-08-09
+312543,Max Geschwill,CD-L,6,2026-08-23
 312546,Ryan Galvin,LM,12,2026-11-07
 312550,Etienne Camara,RM,22,2026-11-26
 312551,Loick Ayina,RB,6,2026-11-07
@@ -5112,7 +5296,7 @@ Player,Name,Pos,No,Date
 312664,Veton Tusha,RF,25,2026-11-26
 312714,Youssuf Sylla,SUB,17,2026-09-16
 312757,Mateo Pellegrino,F,32,2026-11-29
-312807,Jarne Steuckers,AM-R,14,2026-11-27
+312807,Jarne Steuckers,SUB,14,2026-12-02
 312866,Erik Ahlstrand,LM,14,2026-11-28
 312881,Gustav Nordh,SUB,15,2026-11-26
 312919,Marc Vilaplana,CD-R,2,2026-10-27
@@ -5137,6 +5321,7 @@ Player,Name,Pos,No,Date
 313240,Mathias Delorge-Knieper,CM-L,17,2026-11-26
 313256,Antoni Kozubal,CM-L,43,2026-11-26
 313320,Josh Andrews,CF-L,19,2026-11-08
+313326,Nikos Zografakis,SUB,13,2026-10-27
 313340,Mathis Lachuer,,6,2026-11-14
 313347,Baila Diallo,SUB,22,2026-12-02
 313354,Oussama Targhaline,LM,28,2026-11-24
@@ -5147,7 +5332,7 @@ Player,Name,Pos,No,Date
 313890,Quentin Merlin,LB,26,2026-11-29
 313891,Kévin Keben,CD-R,4,2026-11-28
 313894,Frankie Maguire,SUB,11,2026-11-07
-313897,William Mikelbrencis,SUB,25,2026-11-27
+313897,William Mikelbrencis,SUB,25,2026-12-01
 313980,Farouq Limouri,CD-R,3,2026-11-06
 313981,Robin Meißner,CF-R,11,2026-11-22
 313987,Tony Lesueur,LM,23,2026-08-15
@@ -5189,12 +5374,14 @@ Player,Name,Pos,No,Date
 315675,Jusef Erabi,CF-L,9,2026-11-03
 315681,Adriel,G,31,2026-11-26
 315712,Kirill Kravtsov,SUB,5,2026-11-26
+315882,Arne Schultz,G,1,2026-08-22
 316040,Pablo Cuñat,G,1,2026-12-01
 316105,Mehmet Can Aydin,CD-R,8,2026-11-29
 316109,Josh Coburn,SUB,19,2026-11-28
 316128,Lucas Beraldo,SUB,4,2026-11-28
 316148,David Amigo,CF-R,7,2026-11-10
 316281,Kacper Kozlowski,RM,10,2026-11-28
+316447,Fabian Messina,AM,45,2026-08-23
 316488,Eldin Dzogovic,SUB,4,2026-08-30
 316495,Lee Ho-Jae,SUB,9,2026-11-27
 316526,Pedro Bravo,CM-L,19,2026-11-26
@@ -5210,10 +5397,11 @@ Player,Name,Pos,No,Date
 316757,Mohammad Knaan,SUB,8,2026-11-05
 316796,Gori,CM-R,8,2026-12-01
 317076,Enis Destan,AM,94,2026-11-27
-317233,Kaiki,SUB,16,2026-11-29
+317233,Kaiki,LB,16,2026-12-02
 317266,Edward Jones,SUB,3,2026-11-07
 317302,Federico Artioli,SUB,80,2026-11-28
 317322,Andreas Hountondji,AM-L,17,2026-11-28
+317398,Lex-Tyger Lobinge,F,9,2026-08-22
 317401,Dion Moise Sahi,SUB,80,2026-11-20
 317453,Rodrigo Huescas,RM,13,2026-10-22
 317473,Ismaël Gharbi,CF-L,17,2026-12-02
@@ -5236,9 +5424,9 @@ Player,Name,Pos,No,Date
 318125,Thiago Ojeda,SUB,8,2026-12-02
 318181,Federico Redondo,CD-R,5,2026-11-28
 318256,João Victor,SUB,70,2026-11-26
-318279,Guillermo Balzi,AM,8,2026-11-28
+318279,Guillermo Balzi,CM-L,8,2026-12-01
 318284,Facundo Buonanotte,RF,10,2026-12-01
-318316,Maxime Estève,CD-L,3,2026-11-29
+318316,Maxime Estève,SUB,3,2026-12-02
 318343,Soufian El-Faouzi,CM-R,23,2026-11-28
 318357,Finlay Pollock,SUB,33,2026-11-26
 318358,Josh Feeney,SUB,12,2026-11-07
@@ -5264,10 +5452,10 @@ Player,Name,Pos,No,Date
 318799,Alexios Kalogeropoulos,CD-R,4,2026-11-27
 318956,Samuel Adeniran,CF-R,7,2026-11-24
 319098,Brooklyn Ezeh,SUB,14,2026-09-05
-319100,Castello Lukeba,CD-L,23,2026-11-21
+319100,Castello Lukeba,CD-L,23,2026-12-02
 319114,Hugo Sotelo,CM,5,2026-11-12
 319161,Antoine Mendy,SUB,33,2026-09-05
-319167,Andy Diouf,RM,17,2026-11-28
+319167,Andy Diouf,LM,17,2026-12-01
 319228,Gael Alonso,CD-R,4,2026-11-28
 319231,Jozhua Vertrouwd,LB,33,2026-12-01
 319265,Antonio Raimondo,F,9,2026-11-01
@@ -5279,7 +5467,7 @@ Player,Name,Pos,No,Date
 319296,Luciano Valente,LF,10,2026-11-24
 319304,Álvaro Bastida,CM-R,16,2026-10-29
 319350,Harry Boyes,LM,12,2026-11-07
-319368,Antonio Nusa,AM-L,7,2026-11-29
+319368,Antonio Nusa,AM-L,7,2026-12-02
 319400,Michael Heule,LB,27,2026-11-27
 319404,Aurèle Amenda,CD-L,24,2026-09-16
 319415,Nahuel Nicolas Noll,G,15,2026-11-28
@@ -5320,7 +5508,7 @@ Player,Name,Pos,No,Date
 320874,Alex Petxarromán,RB,18,2026-11-29
 320879,Viktor Bak,LB,55,2026-11-26
 320881,Oscar Fraulo,AM,29,2026-11-28
-320882,Raphael Onyedika,CM-L,25,2026-11-28
+320882,Raphael Onyedika,CM-R,25,2026-12-02
 320915,Yousef Salech,F,9,2026-11-29
 320920,Anselmo Garcia MacNulty,CD-L,3,2026-11-29
 320939,Alexander Prass,CM-L,22,2026-11-29
@@ -5329,8 +5517,8 @@ Player,Name,Pos,No,Date
 320982,Archie Brown,CD-L,3,2026-11-29
 320987,Imanol García de Albéniz,SUB,3,2026-10-31
 321061,Lasse Günther,LB,21,2026-11-28
-321063,Noah Weißhaupt,LM,7,2026-11-27
-321064,Noah Atubolu,G,1,2026-11-28
+321063,Noah Weißhaupt,LM,7,2026-12-01
+321064,Noah Atubolu,G,1,2026-12-02
 321098,Mamady Diambou,SUB,6,2026-11-27
 321099,Daouda Guindo,LB,27,2026-11-21
 321112,Lucas Noubi,CD-R,4,2026-12-02
@@ -5339,10 +5527,10 @@ Player,Name,Pos,No,Date
 321174,Mahmoud Jaber,SUB,5,2026-11-21
 321179,Samuel Kozlovsky,LM,2,2026-11-03
 321191,Marcelo dos Santos,F,9,2026-12-01
-321202,Phil Harres,F,19,2026-11-28
+321202,Phil Harres,F,19,2026-12-01
 321203,Luca Herrmann,SUB,8,2026-11-01
 321205,Konrad Faber,SUB,28,2026-11-22
-321208,Pascal Loretz,G,1,2026-08-09
+321208,Pascal Loretz,G,1,2026-10-28
 321225,Lukas Frenkert,CD-L,29,2026-11-21
 321226,Nicolai Remberg,AM,21,2026-10-10
 321247,Kilian Fischer,SUB,2,2026-11-29
@@ -5365,7 +5553,7 @@ Player,Name,Pos,No,Date
 322156,Christian Gomis,SUB,17,2026-12-02
 322158,Zan Vipotnik,SUB,9,2026-11-29
 322169,Danijel Sturm,AM-L,10,2026-11-04
-322205,Mario Sauer,CF-R,21,2026-11-28
+322205,Mario Sauer,CM-L,21,2026-12-02
 322209,Adrian Leon Barisic,CD-R,37,2026-11-26
 322244,Samed Bazdar,F,9,2026-11-26
 322245,Vanja Vlahovic,SUB,99,2026-11-25
@@ -5374,15 +5562,19 @@ Player,Name,Pos,No,Date
 322466,Áron Csongvai,LM,14,2026-11-21
 322483,Edgar Grigoryan,LB,16,2026-11-26
 322489,Meissa Diop,AM-R,22,2026-11-05
-322510,Robin Hranác,SUB,2,2026-10-25
+322510,Robin Hranác,CD-R,2,2026-10-28
 322513,Geralb Smajli,SUB,55,2026-11-26
 322538,Baris Alper Yilmaz,F,53,2026-11-30
 322548,Adilet Sadybekov,SUB,6,2026-11-05
 322555,Julian Niehues,SUB,16,2026-11-27
-322568,Florian Kleinhansl,SUB,3,2026-10-18
+322566,Julian Bell,RB,2,2026-08-22
+322568,Florian Kleinhansl,SUB,3,2026-12-01
 322642,Oliver Sonne,LB,22,2026-11-22
 322652,Williot Swedberg,CF-R,19,2026-12-02
 322654,Emersonn,F,19,2026-12-01
+322711,Dennis Waidner,LM,8,2026-08-24
+322712,Eric Hottmann,CF-L,9,2026-08-23
+322740,Takero Itoi,CF-R,11,2026-08-23
 322771,Omari Hutchinson,RM,20,2026-11-30
 322792,Santiago Eneme,SUB,5,2026-11-05
 322795,Rares Ilie,CF-L,8,2026-11-29
@@ -5391,6 +5583,7 @@ Player,Name,Pos,No,Date
 322813,Oguz Aydin,AM-R,70,2026-11-29
 322822,Anil Yasar,CD-L,4,2026-11-29
 322841,Ogulcan Ülgün,LM,35,2026-11-28
+322848,Jannis Farr,RB,28,2026-08-23
 322882,Nehemiah Fernandez,RB,4,2026-11-06
 322891,Thierno Balde,SUB,19,2026-11-06
 322899,Kilian Corredor,CF-L,12,2026-11-23
@@ -5403,12 +5596,13 @@ Player,Name,Pos,No,Date
 323056,Metehan Mimaroglu,SUB,77,2026-11-08
 323057,Nesta Zahui,RB,19,2026-11-23
 323058,Dermane Karim,DM,29,2026-11-28
-323061,Fabio Chiarodia,CD-L,2,2026-11-27
+323061,Fabio Chiarodia,CD-L,2,2026-12-01
 323063,Julien Le Cardinal,CD-L,26,2026-11-21
 323079,Lucas Copado,AM,9,2026-11-22
 323083,Kallum Cesay,SUB,21,2026-11-07
 323084,Romaine Mundle,SUB,14,2026-08-30
 323086,Jaedon Phillips,G,13,2026-09-08
+323108,Sebastiano Desplanches,G,91,2026-09-02
 323110,Milos Kerkez,SUB,6,2026-12-02
 323113,Tijjani Noslin,F,14,2026-11-28
 323116,Andi Hoti,SUB,4,2026-11-21
@@ -5417,6 +5611,7 @@ Player,Name,Pos,No,Date
 323135,Manuel Ricciardi,LB,2,2026-11-28
 323137,Francesco Ruocco,CF-L,19,2026-11-25
 323143,Alessandro Gabrielloni,SUB,99,2026-11-28
+323146,Giovanni Bruzzaniti,RF,7,2026-08-14
 323147,Federico Gatti,SUB,4,2026-11-29
 323150,Antonis Siatounis,CM-R,6,2026-11-28
 323155,Silvio Merkaj,F,33,2026-11-28
@@ -5428,7 +5623,7 @@ Player,Name,Pos,No,Date
 323202,Matteo Baldi,CD-R,4,2026-11-28
 323211,Frankie Terry,CD-L,24,2026-08-08
 323272,Josafat Mendes,RB,2,2026-11-28
-323273,Ivan Smolcic,SUB,28,2026-11-24
+323273,Ivan Smolcic,RB,28,2026-12-02
 323286,Roy Revivo,LB,3,2026-11-28
 323702,Gavi,SUB,6,2026-12-02
 323703,Alejandro Balde,LB,3,2026-11-25
@@ -5439,18 +5634,20 @@ Player,Name,Pos,No,Date
 323737,Clemens Riedel,CD-R,5,2026-11-20
 323747,Tommaso Maggioni,RB,96,2026-11-28
 323780,Mason Hancock,SUB,3,2026-08-25
-323790,Jonas Urbig,G,40,2026-11-28
-323807,Neil El Aynaoui,RM,21,2026-11-29
+323790,Jonas Urbig,G,40,2026-12-01
+323807,Neil El Aynaoui,LM,21,2026-12-02
 323813,Rodrigo Conceição,RB,27,2026-11-26
 323816,Hugo Oliveira,RB,2,2026-11-26
-323830,Ben Bobzien,LM,20,2026-11-28
+323830,Ben Bobzien,AM-L,20,2026-12-01
 323838,Giuliano Simeone,RM,20,2026-12-02
-323847,Ameen Al Dakhil,SUB,2,2026-10-31
+323847,Ameen Al Dakhil,SUB,2,2026-12-01
 323850,Esteban Lepaul,F,9,2026-11-29
 323857,Dylan Duffy,SUB,11,2026-11-07
 323882,Luca Sirch,SUB,26,2026-11-28
 323935,Grant-Leon Ranos,CF-R,22,2026-12-02
 323936,Gabriel Vidovic,SUB,40,2026-11-28
+323940,Bastian Strietzel,CD-L,5,2026-08-22
+323941,Maximilian Krauß,SUB,35,2026-08-21
 323955,Jannik Rochelt,CF-L,10,2026-11-29
 323970,Julen Agirrezabala,G,13,2026-11-27
 323971,Nico Serrano,RM,22,2026-12-01
@@ -5459,7 +5656,7 @@ Player,Name,Pos,No,Date
 323975,Fabio Miretti,SUB,21,2026-11-22
 323976,Dion De Neve,SUB,14,2026-10-24
 323982,Matteo Francesconi,CM-R,8,2026-11-28
-323983,Tommaso Berti,SUB,14,2026-11-29
+323983,Tommaso Berti,SUB,14,2026-12-02
 323986,Nico González,SUB,6,2026-12-02
 323994,Sidi Cissé,SUB,11,2026-11-02
 324002,Iyad Mohamed,LM,37,2026-11-28
@@ -5467,10 +5664,17 @@ Player,Name,Pos,No,Date
 324008,Tomás Händel,CM-L,20,2026-11-26
 324021,Nicolas Kristof,G,20,2026-11-28
 324043,Vicente Taborda,SUB,20,2026-11-26
+324072,Fynn Luca Friedrichs,CD-L,6,2026-10-28
+324081,Tim Janssen,SUB,20,2026-10-28
+324084,Moritz Brinkmann,CF-R,8,2026-10-28
+324085,Jannik Schoon,G,12,2026-09-01
+324095,Florent Berisha,CD-L,4,2026-08-22
+324096,Tim Oberdorf,CD-R,15,2026-08-23
 324097,Mario Gila,CD-R,34,2026-11-30
 324098,Carlos Dotor,CF-R,8,2026-11-22
 324115,Charlie Whitaker,AM-L,7,2026-11-07
 324122,Goktug Erdem,SUB,52,2026-10-17
+324160,Amin Farouk,SUB,7,2026-08-24
 324164,Shea Charles,LM,19,2026-11-29
 324166,Luismi Cruz,CF-R,19,2026-12-02
 324168,Ryan Glover,LB,15,2026-08-08
@@ -5480,15 +5684,16 @@ Player,Name,Pos,No,Date
 324205,Millenic Alli,SUB,19,2026-11-28
 324206,Ethan Pye,SUB,5,2026-11-08
 324213,Rocco Vata,LF,11,2026-11-28
-324225,Federico Baschirotto,CD-R,6,2026-11-29
+324225,Federico Baschirotto,CD-R,6,2026-12-02
 324228,Guy Mizrahi,RB,2,2026-11-26
-324233,Linus Gechter,CD-R,44,2026-11-28
+324233,Linus Gechter,CD-R,44,2026-12-01
 324253,Gabriele Piccinini,SUB,36,2026-11-29
-324256,Mikael Ellertsson,CF-L,77,2026-11-28
+324256,Mikael Ellertsson,RM,77,2026-12-01
 324269,Tom Rothe,,15,2026-11-08
 324289,Guillaume Restes,G,16,2026-11-29
 324308,Josh Woods,CF-R,39,2026-08-08
 324321,Falko Michel,CM,21,2026-10-31
+324322,Luca Bazzoli,SUB,32,2026-10-27
 324323,Matej Maglica,CD-L,6,2026-11-29
 324350,Jon Karrikaburu,CF-L,7,2026-10-26
 324351,Javier Martón,SUB,20,2026-12-02
@@ -5501,6 +5706,7 @@ Player,Name,Pos,No,Date
 324482,Iván Chapela,SUB,24,2026-12-02
 324505,Fran Pérez,AM-L,21,2026-10-27
 324508,Carlo Garside,SUB,20,2026-11-09
+324516,Abdenego Nankishi,AM-L,17,2026-08-22
 324522,Mohammad Dabre,SUB,7,2026-11-07
 324528,Emanuele Schimmenti,SUB,21,2026-10-31
 324541,Loum Tchaouna,SUB,17,2026-11-06
@@ -5515,7 +5721,7 @@ Player,Name,Pos,No,Date
 324593,Filipe Relvas,CD-L,44,2026-11-24
 324597,Kylian Kouassi,SUB,27,2026-08-25
 324607,James Carragher,CD,23,2026-11-07
-324612,Jakob Lemmer,SUB,10,2026-11-28
+324612,Jakob Lemmer,SUB,10,2026-12-01
 324614,Marcel Oakley,RB,2,2026-11-07
 324623,Jeremy Sivi,AM-R,11,2026-11-07
 324624,Ellis Taylor,SUB,21,2026-11-07
@@ -5523,7 +5729,7 @@ Player,Name,Pos,No,Date
 324655,Oliver Hammond,SUB,27,2026-11-08
 324657,Tanguy Zoukrou,CD-R,4,2026-09-13
 324659,Derek Mazou-Sacko,SUB,49,2026-11-28
-324660,Tom Bischof,AM,8,2026-11-28
+324660,Tom Bischof,SUB,8,2026-12-01
 324661,Sadik Fofana,SUB,8,2026-11-21
 324667,Zech Obiero,CM-R,29,2026-08-25
 324670,Kelly N'Mai,AM-L,10,2026-08-08
@@ -5536,13 +5742,13 @@ Player,Name,Pos,No,Date
 324705,Alieu Fadera,RF,39,2026-11-30
 324706,Malachi Boateng,CM-R,6,2026-11-07
 324765,Samuele Angori,SUB,3,2026-11-29
-324766,Rômulo,F,40,2026-11-29
+324766,Rômulo,SUB,40,2026-12-02
 324809,Enes Sali,LF,12,2026-12-01
 324810,Atakan Mujde,SUB,8,2026-10-24
 324811,Hugo González,CF-R,16,2026-11-13
 324813,Bertug Yildirim,F,91,2026-11-29
 324814,Rayyan Baniya,CD-R,22,2026-11-27
-324820,Jobe Bellingham,CM-R,7,2026-11-29
+324820,Jobe Bellingham,,7,2026-12-02
 324829,Jason Sraha,SUB,20,2026-11-07
 324836,Thomas Nixon,RB,16,2026-11-07
 324889,Raúl Caballero,SUB,7,2026-10-29
@@ -5648,6 +5854,7 @@ Player,Name,Pos,No,Date
 327170,Amario Cozier-Duberry,CF-R,11,2026-11-27
 327900,Lluís Recasens,CD-R,5,2026-12-01
 327907,N'Dri Koffi,CF-L,19,2026-11-30
+327982,Philipp Strompf,SUB,3,2026-12-02
 327990,Vincent Harper,SUB,24,2026-11-07
 328005,Joshua Duffus,SUB,17,2026-11-21
 328008,Ruairi McConville,CD-R,15,2026-11-28
@@ -5670,6 +5877,7 @@ Player,Name,Pos,No,Date
 328232,Kaelan Casey,CD-R,16,2026-11-07
 328238,Bradley Barcola,SUB,29,2026-12-02
 328239,Christian McFarlane,SUB,18,2026-11-06
+328247,Jonas Hubert Theuerzeit,CM-R,33,2026-08-21
 328254,Marcel Sgró,CD-R,3,2026-12-01
 328282,Aidan Francis-Clarke,CD-R,12,2026-11-07
 328286,Jokin Gabilondo,RB,2,2026-10-27
@@ -5703,7 +5911,7 @@ Player,Name,Pos,No,Date
 329484,Samson Baidoo,CD,6,2026-11-28
 329485,Julian Halwachs,SUB,40,2026-10-22
 329486,Nene Dorgeles,SUB,45,2026-11-29
-329489,Elias Havel,SUB,17,2026-11-28
+329489,Elias Havel,SUB,17,2026-12-01
 329621,Caleb Roberts,SUB,24,2026-08-25
 329644,Zak Johnson,CD,5,2026-11-07
 329646,Ben Middlemas,LM,20,2026-08-08
@@ -5727,19 +5935,21 @@ Player,Name,Pos,No,Date
 330005,Andrew Oluwabori,RM,11,2026-08-10
 330006,Sinclair Armstrong,SUB,22,2026-11-30
 330008,Enol Coto,RM,2,2026-12-01
+330036,Antonio Tikivic,CD-L,4,2026-08-21
 330041,Romano Floriani,RB,15,2026-11-28
 330042,Ilias Sebaoui,LF,10,2026-11-26
 330043,Filippo Missori,SUB,2,2026-11-30
 330045,Sindre Walle Egeli,SUB,8,2026-10-10
 330077,Guilherme Smith,LB,11,2026-11-26
+330205,Janne Sietan,LM,22,2026-10-27
 330211,Dailon Livramento,AM-R,14,2026-11-28
 330216,Zachary Guinan,CF-L,9,2026-11-07
 330220,Ciaran Mcguckin,SUB,35,2026-11-07
 330222,James Golding,CD-L,25,2026-11-07
 330231,Jack Wells-Morrison,CM-R,4,2026-11-07
-330233,Ezechiel Banzuzi,LM,6,2026-11-29
+330233,Ezechiel Banzuzi,RM,6,2026-12-02
 330236,Aron Sasu,SUB,29,2026-11-07
-330239,Hugo Bolin,CF-R,38,2026-10-23
+330239,Hugo Bolin,SUB,38,2026-12-01
 330240,Melker Widell,RM,7,2026-11-29
 330242,Iker Bravo,LM,17,2026-11-28
 330246,Pedro Alemañ,RM,8,2026-11-29
@@ -5881,6 +6091,7 @@ Player,Name,Pos,No,Date
 332246,Andrés Castrín,CD-R,5,2026-11-29
 332251,De La Llave,CD-L,4,2026-10-29
 332257,Teto,CF-R,18,2026-12-01
+332289,Mehmet Ibrahimi,SUB,39,2026-08-24
 332320,Owen Mason,G,40,2026-08-08
 332343,Mike Penders,G,39,2026-11-08
 332352,Kaique,G,30,2026-11-25
@@ -5897,13 +6108,13 @@ Player,Name,Pos,No,Date
 332563,Aden McCarthy,CD-L,4,2026-11-04
 332566,Alfonso Liceras,G,13,2026-10-27
 332573,Mika Mármol,CD-L,35,2026-11-24
-332574,Luca Jaquez,CD-R,14,2026-11-28
+332574,Luca Jaquez,CD,14,2026-12-01
 332595,Saúl del Cerro,SUB,18,2026-11-28
 332613,Marc Pubill,CD-R,18,2026-11-28
 332648,Anan Khalaili,RM,25,2026-12-02
-332656,Gyan De Regt,AM-R,11,2026-11-28
+332656,Gyan De Regt,RM,11,2026-12-01
 332684,Zé Pedro,RB,2,2026-11-30
-332689,Rodrigo Ribeiro,SUB,9,2026-11-29
+332689,Rodrigo Ribeiro,SUB,9,2026-12-02
 332739,Hacène Benali,CF-R,7,2026-11-20
 332819,Walid Bouabdelli,LM,8,2026-11-20
 332827,Milan Robin,,24,2026-08-30
@@ -5912,6 +6123,7 @@ Player,Name,Pos,No,Date
 332870,Mathis Claricia,SUB,91,2026-11-23
 332875,Julien Maggiotti,,5,2026-11-07
 332878,Martin Adeline,CM,5,2026-11-28
+332889,Tim Rossmann,RM,11,2026-10-27
 332894,Amine Hemia,CF-L,10,2026-11-20
 332947,Garang Kuol,SUB,36,2026-11-05
 332948,Ben Gannon-Doak,SUB,11,2026-12-02
@@ -5950,18 +6162,20 @@ Player,Name,Pos,No,Date
 333380,Justin Kumi,CM,24,2026-11-28
 333385,Iñaki León,CD-L,20,2026-10-29
 333399,Paul Wanner,CM-L,10,2026-11-24
-333400,Arijon Ibrahimovic,SUB,21,2026-11-29
+333400,Arijon Ibrahimovic,CF-L,21,2026-12-02
 333415,James Connolly,CD-L,4,2026-08-25
 333417,Sammy Braybrooke,CF-R,36,2026-11-06
 333419,Adam Wharton,CM-R,20,2026-12-02
 333422,Shaqai Forde,SUB,7,2026-11-06
 333424,Fraser Bryden,SUB,9,2026-11-07
 333428,Joshua Williams,SUB,22,2026-11-07
+333585,Andre Leipold,AM-L,20,2026-08-24
 333591,Emre Tezgel,CF-L,19,2026-11-07
 333598,Giorgio Cittadini,SUB,2,2026-11-28
 333609,Rogers Mato,SUB,74,2026-11-26
 333619,Jaydon Banel,SUB,34,2026-11-28
 333631,Kuryu Matsuki,AM-L,27,2026-11-27
+333646,Sota Kawasaki,SUB,24,2026-10-27
 333663,Junnosuke Suzuki,CD-R,20,2026-11-26
 333671,Riccardo Stivanello,CD-R,4,2026-11-29
 333720,Luke Baptiste,SUB,7,2026-11-07
@@ -5973,7 +6187,7 @@ Player,Name,Pos,No,Date
 333776,Henrik Melland,RM,16,2026-11-26
 333782,Kristian Eriksen,SUB,16,2026-11-26
 333820,Samuel Klein,SUB,22,2026-11-28
-333837,Anton Kade,CF-R,30,2026-11-29
+333837,Anton Kade,CF-R,30,2026-12-02
 333838,Darren Robinson,SUB,20,2026-11-07
 333840,Miguel Martín García,CD-R,11,2026-10-29
 333845,Louis Mouton,SUB,6,2026-11-28
@@ -5981,6 +6195,7 @@ Player,Name,Pos,No,Date
 333895,Yosuke Furukawa,SUB,44,2026-10-10
 333927,Jeanuël Belocian,CD-L,24,2026-11-27
 333928,Maidine Douane,CF-L,11,2026-11-20
+333930,Niko Koulis,CD,24,2026-08-21
 333936,Lelê,F,18,2026-11-05
 333938,Jacopo Fazzini,SUB,10,2026-11-30
 333970,Everton Bala,SUB,17,2026-11-26
@@ -5990,6 +6205,7 @@ Player,Name,Pos,No,Date
 334064,Lewis Schouten,CD-L,4,2026-11-05
 334103,Beckham Castro,CF-R,22,2026-11-26
 334111,Jones El-Abdellaoui,RM,39,2026-12-02
+334126,Mark Gevorgyan,SUB,24,2026-08-22
 334129,Lawrence Agyekum,SUB,77,2026-11-29
 334163,Enrique Salas,CD-L,4,2026-11-29
 334167,Nassim Zoukit,SUB,13,2026-11-26
@@ -6008,12 +6224,14 @@ Player,Name,Pos,No,Date
 334979,Théo Magnin,RB,2,2026-11-20
 334986,Enzo Tchato,LM,90,2026-11-22
 335061,Daniel Birligea,SUB,11,2026-11-22
+335078,António Fóti,SUB,26,2026-08-24
 335201,Nicolo Tresoldi,F,7,2026-11-25
 335203,Deveron Fonville,CD-L,24,2026-11-26
 335235,Juan Latasa,CF-R,9,2026-12-02
 335240,Patrick Beach,G,33,2026-10-17
 335300,Aaron Rodríguez,G,1,2026-10-29
 335320,Lamine Sy,SUB,27,2026-11-21
+335337,Emeka Oduah,RF,9,2026-08-24
 335349,Sonny Fish,SUB,15,2026-11-07
 335377,Akram Bouras,AM,47,2026-11-26
 335402,Murphy Cooper,G,1,2026-08-10
@@ -6041,10 +6259,10 @@ Player,Name,Pos,No,Date
 336494,Nelson Ishiwatari,CM,18,2026-11-26
 336530,Jakub Surovcik,G,44,2026-11-26
 336584,Isaiah Navarro,LM,16,2026-12-02
-336595,Bilal El Khannouss,SUB,11,2026-11-28
+336595,Bilal El Khannouss,AM,11,2026-12-01
 336634,Pablo Barrios,CM-R,8,2026-12-02
 336718,Mihajlo Ilic,CD-R,6,2026-11-28
-336760,Robert Wagner,CM-L,18,2026-11-28
+336760,Robert Wagner,RM,18,2026-12-01
 336780,Damir Kasabulat,CD-L,4,2026-11-26
 336794,Abdoul Ouattara,RB,42,2026-12-01
 336809,Cucho Hernández,SUB,9,2026-12-01
@@ -6056,16 +6274,17 @@ Player,Name,Pos,No,Date
 337021,Samuel Junior Kotto,CD-L,22,2026-11-21
 337058,Jay Enem,SUB,22,2026-10-17
 337078,Efe Sarikaya,LB,5,2026-11-28
-337079,Yannick Engelhardt,LM,16,2026-11-29
+337079,Yannick Engelhardt,LM,16,2026-12-02
 337083,Oliver Arblaster,SUB,4,2026-11-28
 337084,Givairo Read,RB,26,2026-11-24
 337127,Moustapha Cissé,SUB,11,2026-11-28
-337306,Farès Chaïbi,LM,8,2026-11-28
+337306,Farès Chaïbi,LM,8,2026-12-02
 337855,Basar Önal,SUB,19,2026-11-28
-337858,Jayden Addai,SUB,42,2026-10-27
+337858,Jayden Addai,AM-R,42,2026-12-02
 337893,Daniel Kyerewaa,AM-L,11,2026-11-07
 337894,Bedirhan Özyurt,CD,4,2026-11-08
-337970,Nico Paz,AM,10,2026-11-29
+337970,Nico Paz,SUB,10,2026-12-02
+338003,Lucas Mika Wolf,LM,21,2026-08-22
 338006,Yassin Belkhdim,CM-L,14,2026-11-28
 338152,Guillem Rodríguez,RB,2,2026-12-02
 338199,Amar Memic,RM,99,2026-11-26
@@ -6085,11 +6304,12 @@ Player,Name,Pos,No,Date
 338849,Oualid Mhamdi,SUB,22,2026-11-27
 338852,Mio Backhaus,G,1,2026-11-29
 338854,Adam Daghim,RM,14,2026-11-29
-338861,Milan Smit,F,36,2026-11-27
+338861,Milan Smit,CF-R,36,2026-12-01
 338873,Santiago Hidalgo,SUB,9,2026-11-29
 338876,Jair Cunha,CD-R,23,2026-12-02
 338894,Murillo,CD-L,5,2026-12-02
 338948,Alemão,CD,43,2026-11-24
+338950,Kauã Santos,G,40,2026-08-21
 338959,Weslley Patati,AM,7,2026-10-22
 339182,Lewis Billington,RB,2,2026-11-07
 339191,Gianluca Prestianni,SUB,25,2026-11-05
@@ -6097,19 +6317,21 @@ Player,Name,Pos,No,Date
 339198,Christian Ordoñez,SUB,32,2026-11-21
 339797,Julio Soler,LB,6,2026-11-26
 339879,Jamie Gittens,CF-L,11,2026-09-09
-339898,Julian Eitscberger,RB,2,2026-11-28
+339898,Julian Eitscberger,SUB,2,2026-12-01
+339944,Pascal Fallmann,SUB,28,2026-08-22
 339953,Giovane,SUB,23,2026-11-29
 340085,Hamza Akman,CM-R,18,2026-11-29
 340127,Yannis Nahounou,CD-R,77,2026-11-20
-340135,Yigit Karademir,SUB,4,2026-10-23
+340135,Yigit Karademir,CD-R,4,2026-12-02
 340136,Kevin Wiethaup,CF-R,7,2026-11-28
-340138,Federico Agazzi,G,22,2026-09-19
+340138,Federico Agazzi,G,22,2026-12-02
 340139,Okoro Obinna,CF-L,90,2026-11-24
 340184,Isak Vural,RM,21,2026-11-25
 340186,Yiğit Demir,CD-R,27,2026-11-29
 340206,Leny Yoro,RB,15,2026-12-02
 340212,Patrik Vydra,LM,26,2026-11-26
 340214,Dara Costelloe,CF-L,11,2026-08-08
+340235,Luca Wollschläger,SUB,11,2026-08-23
 340237,Daniel Bassi,RF,22,2026-10-22
 340239,Abakar Sylla,CD-L,21,2026-11-06
 340240,Noah Sadiki,LM,27,2026-12-02
@@ -6118,11 +6340,13 @@ Player,Name,Pos,No,Date
 340556,Sandro Cruz,LB,57,2026-11-24
 340560,Bernardo,G,31,2026-11-26
 340583,Junior Mwanga,CM-L,6,2026-11-28
+340622,Julian Markvoort Beke,SUB,13,2026-08-23
 340639,Justin Njinmah,AM-L,11,2026-11-22
 340640,Tyler Dibling,AM-R,20,2026-11-29
 340641,Tyrell Sellars-Fleming,SUB,16,2026-11-07
 340642,Bradley Ihionvien,F,9,2026-08-08
 340645,Malick Fofana,SUB,39,2026-11-29
+340650,Tom-Julian Kanowski,LM,23,2026-10-28
 340666,Jack Grieves,SUB,43,2026-11-28
 340677,Martim Neto,LM,16,2026-11-28
 340678,Diego Moreira,LM,22,2026-11-30
@@ -6132,7 +6356,7 @@ Player,Name,Pos,No,Date
 340691,Stav Lemkin,SUB,23,2026-11-26
 340703,Riccardo Turicchia,CD-L,16,2026-11-21
 340705,Daniele Ghilardi,SUB,87,2026-11-29
-340706,Marco Nasti,LM,19,2026-11-29
+340706,Marco Nasti,SUB,19,2026-12-02
 340707,Giacomo Faticanti,SUB,16,2026-11-22
 340709,Dominik Holly,AM,24,2026-11-26
 340723,Artur Gajdos,CM-L,8,2026-10-20
@@ -6148,20 +6372,22 @@ Player,Name,Pos,No,Date
 341333,Luca Koleosho,AM-R,15,2026-11-27
 341367,Orri Óskarsson,F,9,2026-11-29
 341375,Julien Duranville,LF,24,2026-11-26
+341378,Fabio Lohei,SUB,20,2026-08-22
 341382,Uran Bislimi,CM-L,25,2026-11-26
 341407,Brodie Spencer,RB,15,2026-08-08
 341418,Luka Stojkovic,LM,10,2026-11-26
 341441,Andrej Ilić,CF-L,23,2026-11-28
 341444,Bartlomiej Wdowik,LB,20,2026-10-15
 341445,Kacper Sezonienko,SUB,79,2026-11-28
+341489,Mladen Cvjetinovic,CD-R,21,2026-08-22
 341490,Amir Bristric,SUB,9,2026-11-06
-341494,Petar Sucic,AM,8,2026-11-28
+341494,Petar Sucic,SUB,8,2026-12-01
 341498,Diego Sanchez,CD-L,5,2026-12-02
 341501,Eldar Kuliev,,23,2026-11-26
 341627,Jonas Adjetey,SUB,18,2026-09-12
 341702,Jakub Kaluzinski,LM,18,2026-11-29
 341704,Hayate Matsuda,,27,2026-11-28
-341707,Zento Uno,CM-R,47,2026-11-27
+341707,Zento Uno,CM-R,47,2026-12-01
 341711,Anis Hadj Moussa,RF,23,2026-11-24
 341714,Niko Takahashi,SUB,3,2026-08-30
 341715,Kodai Sano,CM-R,24,2026-11-24
@@ -6169,7 +6395,12 @@ Player,Name,Pos,No,Date
 341732,Ben-Chayeel Hamada,RB,7,2026-10-16
 341736,Gustavo Puerta,RM,15,2026-11-04
 341756,Medon Berisha,RM,10,2026-11-30
+341773,Franz Stolz,G,99,2026-12-01
+341825,Jakob Lewald,SUB,26,2026-08-22
 341826,Lukas Finn Pinckert,CD-R,19,2026-11-28
+341828,Moritz Seiffert,SUB,21,2026-08-22
+341832,Fabio Maiolo,CM,8,2026-08-23
+341845,Semir Telalovic,AM,17,2026-08-23
 341956,Jalen Jones,CD-L,5,2026-11-07
 342029,Yehor Yarmoliuk,SUB,6,2026-12-02
 342101,Leonardo Cerri,CF-R,17,2026-10-30
@@ -6200,18 +6431,23 @@ Player,Name,Pos,No,Date
 343364,Fedor Lapoukhov,G,21,2026-11-26
 343368,Lev Kurgin,SUB,5,2026-10-22
 343573,Tommy Setford,G,1,2026-11-07
+343598,Marek Janssen,F,20,2026-08-23
 343629,Alex Fores,CF-L,9,2026-11-28
 343632,Diego Collado,CF-L,17,2026-12-01
 343634,Jorge Pascual Medina,F,10,2026-11-29
 343733,Mojmír Chytil,F,13,2026-11-25
-343805,Jonas Therkelsen,AM-L,10,2026-11-28
+343805,Jonas Therkelsen,LM,10,2026-12-01
 343848,Jonas Kersken,G,1,2026-11-29
+343849,Sascha Risch,LB,28,2026-08-23
+343896,Kaleb Castillo,LM,8,2026-08-14
 343924,Elijah Dijkstra,SUB,22,2026-11-05
 343950,Fabio Di-Michele-Sanchez,LM,22,2026-11-29
 343964,Ousmane Diomande,CD,2,2026-12-02
 343969,Denis Huseinbasic,SUB,23,2026-10-22
 343973,Kleis Bozhanaj,LM,17,2026-11-29
 343976,Henri Koudossou,RM,7,2026-11-29
+343989,Shawn Blum,SUB,10,2026-08-22
+343990,Enzo Leopold,SUB,8,2026-08-23
 343993,Daniel Elfadli,SUB,23,2026-11-24
 343995,Léo Scienza,AM-L,7,2026-11-07
 344231,Khalil Fayad,LM,8,2026-11-26
@@ -6221,6 +6457,7 @@ Player,Name,Pos,No,Date
 344519,Tom Pouilly,RB,2,2026-10-23
 344520,Clément Akpa,SUB,92,2026-11-07
 344576,Faysal Choaib,F,9,2026-11-26
+344590,Claudio Kammerknecht,CD-L,15,2026-08-21
 344595,Mohammed Fuseini,SUB,16,2026-11-28
 344608,David Vukovic,AM-L,10,2026-11-26
 344610,Guilaume Trani,SUB,8,2026-11-20
@@ -6228,18 +6465,20 @@ Player,Name,Pos,No,Date
 344667,Julian Rijkhoff,SUB,9,2026-12-01
 344692,Jota Silva,AM,20,2026-11-26
 344738,Marius Worl,CM-L,38,2026-11-29
-344743,Semih Sahin,CM-L,8,2026-11-28
+344743,Semih Sahin,CM-R,8,2026-12-02
 344763,Olivér Nagy,RB,54,2026-10-22
+344767,Devin Angleberger,RM,3,2026-08-22
+344796,Benno Dietze,CM-L,42,2026-08-21
 344815,Dominic Odusanya,LM,6,2026-11-07
 344843,Leonardo Lelo,LB,15,2026-11-29
 344844,Danilo Veiga,RB,17,2026-11-30
 344845,João Bravim,G,98,2026-11-05
-344856,Lasse Rosenboom,RB,23,2026-11-28
+344856,Lasse Rosenboom,RB,23,2026-12-01
 344857,Raul Florucz,RF,30,2026-11-26
 344868,Rony Jansson,SUB,2,2026-08-09
 344870,Valdemar Byskov,AM,17,2026-11-26
 344917,Vasilije Adzic,SUB,17,2026-11-07
-345106,Calvin Brackelmann,CD-L,2,2026-11-29
+345106,Calvin Brackelmann,CD-L,2,2026-12-02
 345109,Olzhas Baybek,SUB,8,2026-11-05
 345113,Matús Holícek,LM,17,2026-11-07
 345151,Nachon Nsingi,CF-R,9,2026-11-20
@@ -6254,6 +6493,7 @@ Player,Name,Pos,No,Date
 345222,Thomas Wilson-Brown,CD-L,12,2026-11-08
 345224,Ole Pohlmann,AM-R,10,2026-11-29
 345226,Donatien Gomis,CD-R,7,2026-11-20
+345231,Paul Lehmann,SUB,14,2026-08-24
 345232,Aimé Nsimba,SUB,7,2026-11-26
 345237,Metehan Baltaci,CD-L,90,2026-11-28
 345238,Ali Bülbül,SUB,81,2026-11-07
@@ -6268,8 +6508,9 @@ Player,Name,Pos,No,Date
 345372,Kouadou Assoumou,SUB,15,2026-11-21
 345390,Yanis Massolin,SUB,79,2026-11-21
 345394,Laurin Ulrich,SUB,28,2026-11-21
+345396,Timo Schlieck,G,1,2026-08-24
 345407,David Ozoh,CM-L,4,2026-11-28
-345424,Yannik Lührs,CD-R,49,2026-11-27
+345424,Yannik Lührs,CD-R,49,2026-12-01
 345431,Cem Üstündag,SUB,6,2026-11-28
 345447,Ousmane Sow,SUB,30,2026-11-26
 345470,Mory Gbane,LM,24,2026-08-08
@@ -6287,6 +6528,7 @@ Player,Name,Pos,No,Date
 345637,Davide Bartesaghi,LM,33,2026-11-22
 345645,Edan Diop,SUB,37,2026-11-29
 345652,Belmin Beganovic,SUB,26,2026-11-05
+345682,Miguel Gonçalves,SUB,18,2026-08-23
 345713,Richie Sagrado,SUB,20,2026-11-22
 345737,Vladimir Lucic,RM,37,2026-11-26
 345748,Rokas Pukstas,SUB,21,2026-09-08
@@ -6297,25 +6539,38 @@ Player,Name,Pos,No,Date
 345845,Ethan Sutherland,AM-L,23,2026-11-07
 345854,Tom Booth,G,1,2026-08-25
 345860,Emile Dorval,LM,93,2026-11-30
-345873,David Herold,SUB,20,2026-11-27
+345873,David Herold,LM,20,2026-12-01
 345887,Jonas Oehmichen,SUB,25,2026-08-29
-345905,Dzenan Pejcinovic,SUB,17,2026-11-28
+345905,Dzenan Pejcinovic,CF-R,17,2026-12-01
+345908,Maurice Hehne,SUB,6,2026-08-23
 345926,Mamadou Diop,G,23,2026-10-11
 345934,Gabriele Guarino,SUB,34,2026-11-07
+345937,Paul-Levi Wagner,LB,14,2026-08-22
+345942,Tim Heike,F,25,2026-08-24
 345974,Ronan Maher,SUB,31,2026-11-07
 345988,Ngal'ayel Mukau,CM-R,17,2026-11-25
 345991,Abde Rebbach,SUB,21,2026-12-01
+346011,Tarik Gözüsirin,CM-L,11,2026-08-22
+346026,Jost Mairose,CM-L,10,2026-08-23
+346038,Ramien Safi,SUB,19,2026-08-22
+346044,Malte Meyer,SUB,17,2026-08-22
+346056,Marin Stefotic,F,7,2026-08-23
+346093,Dominik Ahlbach,CD-R,6,2026-08-23
 346111,Alberto Costa,RB,20,2026-11-24
+346118,Max Brandt,CM-R,37,2026-08-22
+346131,Loris Maier,LM,27,2026-10-27
+346133,Nils Gans,CD,5,2026-08-23
 346142,Alessandro Dellavalle,RB,27,2026-10-31
-346208,Keisuke Goto,SUB,42,2026-11-29
+346208,Keisuke Goto,SUB,42,2026-12-02
 346210,Quilindschy Hartman,CD-L,3,2026-11-30
 346213,Yasin Ozcan,SUB,58,2026-11-26
 346269,Dave Kwakman,SUB,21,2026-11-26
+346300,Joshua Eze,RM,6,2026-08-24
 346306,Triantafyllos Tsapras,RB,19,2026-11-26
 346355,Gus Scott-Morriss,RM,2,2026-11-08
 346357,Connor O'Brien,RM,38,2026-08-08
 346359,Mouhamed Diop,CM-L,8,2026-11-28
-346374,Mats Pannewig,CM-L,24,2026-11-27
+346374,Mats Pannewig,LM,24,2026-12-02
 346376,Tim Oermann,SUB,15,2026-11-21
 346392,Dylan Durivaux,CD-R,20,2026-11-20
 346404,David González,AM,14,2026-10-18
@@ -6344,13 +6599,15 @@ Player,Name,Pos,No,Date
 346625,Fabio Abiuso,CF-R,9,2026-11-28
 346632,Sidi Sané,SUB,24,2026-10-30
 346634,Nariman Akhundzade,SUB,90,2026-11-29
-346636,Guela Doué,SUB,20,2026-11-29
+346636,Guela Doué,SUB,20,2026-12-02
 346662,Jean-Mattéo Bahoya,SUB,23,2026-10-31
 346676,Etta Eyong,CF-L,21,2026-12-01
 346706,Will Brook,G,1,2026-11-07
 346708,Regan Clayton,SUB,30,2026-11-07
 346722,Niccolò Pierozzi,RB,27,2026-10-28
+346723,Louis Lord,G,22,2026-08-23
 346749,Frans Krätzig,LB,13,2026-11-26
+346753,Justin Janitzek,CD-L,15,2026-08-22
 346756,Tom Hülsmann,G,1,2026-11-21
 346807,Aribim Pepple,CF-L,27,2026-11-07
 346820,Mateus Fernandes,SUB,18,2026-11-29
@@ -6363,7 +6620,7 @@ Player,Name,Pos,No,Date
 346840,Patrizio Masini,RM,73,2026-11-28
 346844,Tiago Santos,RB,22,2026-10-10
 346866,Giovanni Giunti,CM-L,6,2026-11-29
-346874,Alex Murphy,CD-L,3,2026-11-28
+346874,Alex Murphy,CD-L,3,2026-12-02
 346875,Isaac Westendorf,SUB,27,2026-11-06
 346882,Luca D'Andrea,RM,16,2026-11-28
 346890,Talha Ülvan,SUB,7,2026-11-29
@@ -6453,7 +6710,7 @@ Player,Name,Pos,No,Date
 349214,Ted Curd,G,22,2026-11-07
 349421,Landry Nomel,F,77,2026-11-06
 349546,Finn Delap,CD,26,2026-08-08
-349733,Ethan Nwaneri,,18,2026-11-29
+349733,Ethan Nwaneri,,18,2026-12-02
 349734,Lakyle Samuel,RB,2,2026-11-07
 349922,Aljoscha Kemlein,SUB,6,2026-11-28
 350009,Jonas Mukuna,SUB,15,2026-11-07
@@ -6495,7 +6752,7 @@ Player,Name,Pos,No,Date
 351860,Lukás Ambros,RM,18,2026-11-26
 351861,Tayt-Lemar Trusty,LM,20,2026-11-07
 351892,True Grant,G,33,2026-11-07
-352179,Noël Aséko,SUB,15,2026-11-28
+352179,Noël Aséko,CM-L,15,2026-12-02
 352196,Gideon Kodua,RM,30,2026-08-27
 352200,Gustavo Mendonça,AM,22,2026-11-26
 352285,Brian Cipenga,AM-L,17,2026-11-29
@@ -6513,6 +6770,7 @@ Player,Name,Pos,No,Date
 352804,Bailey Cadamarteri,SUB,11,2026-11-28
 352806,Logan Briggs,SUB,20,2026-11-07
 352814,Freddie Willcox,SUB,33,2026-11-07
+352818,Joey Muller,CM-R,6,2026-08-21
 352820,Jayden Meghoma,LB,16,2026-11-21
 352823,Rhys Walters,CM-R,38,2026-11-07
 352878,Dylan Morgan,AM-L,27,2026-11-08
@@ -6620,6 +6878,7 @@ Player,Name,Pos,No,Date
 354653,Juan Aspra,LM,20,2026-12-01
 354729,Sydie Peck,CM-L,42,2026-11-28
 354730,Miguel Freckleton,CD-L,3,2026-11-24
+354777,Jermain Nischalke,SUB,9,2026-08-24
 354788,Joaquín Felipe González Rodríguez,CM,15,2026-10-10
 354851,Josh Robinson,SUB,30,2026-11-07
 354865,Tuomas Ollila,SUB,5,2026-11-20
@@ -6638,7 +6897,7 @@ Player,Name,Pos,No,Date
 355359,Jay Robinson,CF-L,46,2026-11-29
 355361,Kristi Montgomery,RM,31,2026-11-28
 355367,Arif Bosluk,CD-L,3,2026-11-22
-355369,Can Uzun,AM,42,2026-11-07
+355369,Can Uzun,SUB,42,2026-12-02
 355398,Francisco Tafalla,SUB,42,2026-12-02
 355401,Arkell Jude-Boyd,RM,17,2026-08-25
 355408,Silas Andersen,CM-R,4,2026-11-25
@@ -6650,6 +6909,8 @@ Player,Name,Pos,No,Date
 355507,Neal Viereck,CD-L,27,2026-12-02
 355522,Makai Wilson-Braithwaite,CM-R,24,2026-11-07
 355859,Adam Bakoune,SUB,24,2026-11-08
+355860,Andrea Bozzolan,LB,33,2026-09-03
+355864,Franci Bouebari,LB,19,2026-10-27
 355867,Kiano Dyer,RM,27,2026-11-07
 355868,Donnell Mcneilly,SUB,19,2026-11-07
 355870,Arthur Avom,CM-L,62,2026-11-28
@@ -6723,17 +6984,18 @@ Player,Name,Pos,No,Date
 357162,Kieran Morrison,SUB,20,2026-11-08
 357204,Viktor Bergh,SUB,33,2026-11-28
 357205,Kojo Peprah Oppong,CD-L,21,2026-11-25
+357223,Jonas Saliger,LF,19,2026-08-24
 357235,Antoine Joujou,SUB,7,2026-11-23
 357236,Davide Bragantini,CF-R,30,2026-11-29
 357243,Ben Woods,LM,16,2026-08-25
-357337,Jahmai Simpson-Pusey,CD,22,2026-11-28
+357337,Jahmai Simpson-Pusey,CD,22,2026-12-01
 357340,Antonio Imputato,SUB,26,2026-11-29
 357345,Marino Illescas,LM,10,2026-12-02
 357410,Andrea Giorgini,CD,55,2026-11-29
 357425,Djibril Coulibaly,SUB,39,2026-11-28
 357477,Romelle Donovan,LM,11,2026-11-28
 357483,Max Brogan,SUB,7,2026-11-07
-357683,Brajan Gruda,AM-R,10,2026-11-29
+357683,Brajan Gruda,AM-R,10,2026-12-02
 357719,Rayan,AM-R,37,2026-12-02
 357736,Soumaïla Diabaté,RM,5,2026-11-26
 357742,Aaron Keller,AM-L,11,2026-11-29
@@ -6782,7 +7044,7 @@ Player,Name,Pos,No,Date
 359218,Calum Scanlon,RB,23,2026-11-29
 359360,Arthur Piedfort,SUB,46,2026-11-29
 359361,Enol Rodríguez,SUB,18,2026-11-29
-359370,Aleksandar Pavlovic,LM,45,2026-11-28
+359370,Aleksandar Pavlovic,LM,45,2026-12-01
 359373,Hodei Arrillaga,CD-L,3,2026-12-02
 359400,Ibrahim Osman,SUB,15,2026-11-29
 359402,Giovani Versini,SUB,10,2026-11-27
@@ -6794,13 +7056,14 @@ Player,Name,Pos,No,Date
 359648,Fabio Ruggeri,CD-R,13,2026-11-28
 359651,Matias Fernandez-Pardo,SUB,20,2026-11-07
 359679,Alessandro Seghetti,SUB,11,2026-11-29
+359689,Jannik Hofmann,AM-R,37,2026-10-27
 359710,Oscar Thorn,AM-R,27,2026-11-07
 359742,Manuel Pozo,AM-R,11,2026-11-26
 359744,Mats Rots,CD-L,39,2026-11-29
 359754,Alphadjo Cissè,SUB,70,2026-11-30
 359788,Dan Sassi,CD-L,34,2026-11-07
 359792,Mikey Lane,SUB,32,2026-11-07
-359793,Younes Ebnoutalib,CF-R,11,2026-11-28
+359793,Younes Ebnoutalib,CF-L,11,2026-12-02
 359796,El Hadji Malick Diouf,SUB,25,2026-12-02
 359797,Filip Thorvaldsen,SUB,17,2026-10-15
 359823,Yukiyoshi Karashima,DM,8,2026-11-26
@@ -6832,9 +7095,9 @@ Player,Name,Pos,No,Date
 361007,Lucien Mahovo,SUB,12,2026-11-24
 361085,Kennedy Okpala,SUB,7,2026-11-22
 361211,Relebohile Mofokeng,SUB,38,2026-11-26
-361212,Ibrahim Maza,AM,30,2026-11-29
+361212,Ibrahim Maza,AM,30,2026-12-02
 361257,Aleix Garrido,SUB,30,2026-12-02
-361258,Afonso Moreira,AM-L,9,2026-11-29
+361258,Afonso Moreira,AM-L,9,2026-12-02
 361263,Finlay Herrick,G,49,2026-11-24
 361266,Justin-Noel Kalumba,RM,30,2026-12-02
 361355,Claudio Echeverri,SUB,30,2026-11-26
@@ -6872,7 +7135,7 @@ Player,Name,Pos,No,Date
 362361,Josh Robertson,SUB,28,2026-11-07
 362376,Unai Gómez,SUB,46,2026-11-06
 362389,George Nevett,CD-L,15,2026-08-25
-362415,Mansour Ouro-Tagba,SUB,29,2026-11-27
+362415,Mansour Ouro-Tagba,SUB,29,2026-12-02
 362420,Ante Vukovic,G,1,2026-11-24
 362446,Corentin Louakima,RB,23,2026-10-27
 362476,Christ Makosso,SUB,15,2026-11-21
@@ -6888,7 +7151,7 @@ Player,Name,Pos,No,Date
 362666,Salim Lawal,SUB,7,2026-10-22
 362670,Oumar Diouf,SUB,77,2026-11-26
 362673,Shio Fukuda,F,13,2026-11-28
-362674,Pio Esposito,SUB,94,2026-11-28
+362674,Pio Esposito,CF-R,94,2026-12-01
 362691,Raki Aouani,LM,7,2026-11-26
 362717,Iván Cédric,SUB,19,2026-11-27
 362752,Dani Requena,RM,6,2026-11-27
@@ -6908,9 +7171,11 @@ Player,Name,Pos,No,Date
 362904,Rubén Quintanilla,CM-L,22,2026-12-02
 362910,Luís Balbo,LB,27,2026-11-26
 362926,Jeyland Mitchell,SUB,4,2026-11-01
+362931,Maurizio Robotta,CM-R,3,2026-08-23
 362959,Kento Shiogai,SUB,7,2026-11-21
 362961,Rion Ichihara,SUB,31,2026-11-26
 363001,Gustav Nyheim,LM,14,2026-11-26
+363018,Henrik Koch,F,9,2026-08-23
 363038,Marc Guiu,CF-R,9,2026-09-10
 363039,Héctor Fort,RB,22,2026-12-02
 363041,Daniel Rodríguez,SUB,7,2026-11-26
@@ -6948,7 +7213,7 @@ Player,Name,Pos,No,Date
 364001,Mason Melia,SUB,10,2026-09-01
 364026,Luka Topalovic,SUB,17,2026-11-28
 364040,Saku Heiskanen,SUB,3,2026-11-05
-364080,Ezequiel Fernández,LM,6,2026-11-29
+364080,Ezequiel Fernández,RM,6,2026-12-02
 364088,Rico Browne,RB,2,2026-08-25
 364090,Robin Van Duiven,CF-L,20,2026-12-02
 364127,Martim Marques,SUB,26,2026-11-26
@@ -6970,7 +7235,8 @@ Player,Name,Pos,No,Date
 364592,Johan Gómez,,44,2026-08-08
 364593,Laurin Curda,RM,17,2026-11-28
 364594,Lars Kehl,CF-R,22,2026-11-27
-364596,Philipp Treu,LB,29,2026-11-29
+364596,Philipp Treu,RB,29,2026-12-02
+364605,Leon-Oumar Wechsel,G,1,2026-08-22
 364626,Milán Vitális,LM,27,2026-11-24
 364642,Gabi Brás,SUB,73,2026-11-26
 364657,Martim Fernandes,SUB,52,2026-11-24
@@ -6978,16 +7244,20 @@ Player,Name,Pos,No,Date
 364679,Slawomir Abramowicz,G,50,2026-11-26
 364685,Luis Hasa,SUB,70,2026-11-07
 364715,Luderic Etonde,SUB,13,2026-11-20
-364742,Assane Diao,AM-R,11,2026-10-14
+364742,Assane Diao,F,11,2026-12-02
 364743,Bruno Alemán,G,1,2026-10-29
 364744,Amine Cherni,SUB,75,2026-11-07
 364746,Adama Camara,RB,17,2026-11-27
 364748,Enzo Crombez,G,30,2026-09-18
 364754,Panos Katseris,RM,77,2026-09-19
 364758,Edoardo Saporiti,AM,10,2026-11-28
-364761,Alessandro Marcandalli,CD-R,27,2026-11-28
+364761,Alessandro Marcandalli,CD-R,27,2026-12-01
+364787,Tunay Deniz,RM,10,2026-08-22
 364790,Tom Zimmerschied,SUB,29,2026-11-21
 364791,Luca Kerber,SUB,20,2026-09-20
+364795,Luca Bendel,G,32,2026-08-24
+364798,José-Enrique Ríos Alonso,CD-L,23,2026-10-27
+364800,Meiko Sponsel,RB,19,2026-08-22
 364803,Louis Oppie,LB,23,2026-11-08
 364812,Manuel Ángel,SUB,20,2026-10-10
 364814,Yarek Gasiorowski,SUB,3,2026-11-24
@@ -7001,13 +7271,16 @@ Player,Name,Pos,No,Date
 365006,Callum Stead,SUB,12,2026-11-06
 365021,Gjivai Zechiël,RM,8,2026-11-24
 365038,Emir Bars,SUB,45,2026-11-27
+365108,Patrick Franke,SUB,17,2026-08-23
+365109,Akhim Seber,SUB,7,2026-08-23
+365117,Julius Woitaschek,CM-R,6,2026-08-23
 365160,Mikel Amondarain,SUB,8,2026-11-22
 365165,Yvan Dibango,LB,25,2026-11-24
 365226,Kenny Mixtur,SUB,25,2026-11-29
 365315,Angelos Neophytou,SUB,85,2026-11-26
 365320,Hendry Blank,CD-L,34,2026-11-29
 365331,Mahamadou Susoho,RM,20,2026-11-29
-365332,Mikey Moore,CM-L,47,2026-11-28
+365332,Mikey Moore,LM,47,2026-12-01
 365333,Harvey Araujo,SUB,24,2026-11-07
 365334,Alfie Mcnally,G,1,2026-11-07
 365338,Sebastian Naylor,SUB,24,2026-11-07
@@ -7017,12 +7290,12 @@ Player,Name,Pos,No,Date
 365345,Luc de Fougerolles,CD-L,44,2026-08-27
 365346,Aaron Loupalo-Bi,CF-L,20,2026-11-07
 365351,Chibuzo Nwoko,SUB,34,2026-08-27
-365357,Farid Alfa-Ruprecht,SUB,20,2026-11-28
+365357,Farid Alfa-Ruprecht,SUB,20,2026-12-01
 365392,Essien Bassey,SUB,17,2026-10-21
 365404,Emrecan Bulut,SUB,99,2026-11-27
 365562,Noah Nartey,SUB,99,2026-11-29
 365659,Nathan Odokonyero,F,9,2026-11-07
-365686,Hiroki Sekine,CD-R,32,2026-11-28
+365686,Hiroki Sekine,CD-R,32,2026-12-01
 365688,Arlet Zé,SUB,19,2026-11-21
 365692,Axel Kayombo,SUB,11,2026-10-15
 365694,Simone D'Uffizi,CF-L,15,2026-11-28
@@ -7037,16 +7310,20 @@ Player,Name,Pos,No,Date
 365787,Rafael Lubach,AM-L,18,2026-11-27
 365788,Kjell-Arik Wätjen,CM-R,29,2026-11-05
 365789,Paris Brunner,F,29,2026-11-21
+365792,Ali-Eren Ersungur,SUB,28,2026-08-24
 365810,Wagner Pina,RB,20,2026-11-30
 365817,Prosper Obah,SUB,68,2026-11-25
 365821,Isaac Romero,SUB,16,2026-11-29
 365837,Kevin Zeroli,SUB,18,2026-11-29
 365843,Hugo Cuenca,SUB,17,2026-11-30
 365845,Vittorio Magni,SUB,23,2026-11-28
+365883,Liam Omore,RB,17,2026-08-24
+365905,Lucas Zeller,CD-R,5,2026-08-21
 365916,Robin Fabinski,CD-R,27,2026-11-28
 365932,Rabby Nzingoula,CM-R,20,2026-11-25
+365934,Gonçalo Gregório,SUB,9,2026-08-21
 365988,Tristan Degreef,LF,83,2026-10-22
-365997,Oscar Højlund,SUB,6,2026-11-21
+365997,Oscar Højlund,SUB,6,2026-12-02
 366064,Georgios Katris,CD-R,3,2026-11-26
 366131,Jaden Montnor,AM-L,7,2026-11-26
 366228,Alessandro Arena,SUB,30,2026-11-29
@@ -7062,6 +7339,7 @@ Player,Name,Pos,No,Date
 366342,Giacomo Stabile,CD-L,27,2026-11-24
 366358,Djibril Soumaré,CM-L,27,2026-11-21
 366363,Ilyas Ansah,SUB,28,2026-11-29
+366366,Yassine Bouchama,CM-R,5,2026-08-23
 366370,Jano Horst,CD-R,21,2026-11-28
 366395,Henrik Meister,SUB,19,2026-11-21
 366433,Daniel Tonoli,RM,77,2026-10-24
@@ -7086,10 +7364,11 @@ Player,Name,Pos,No,Date
 366854,Archie Crowther,CD-L,28,2026-11-06
 366885,Jon Martín,CD-R,6,2026-12-02
 366886,Alex Lebarbier,SUB,28,2026-12-02
+366900,Jannis Held,RB,2,2026-08-22
 366901,Noa Mupemba,,19,2026-08-22
 366902,Kai Payne,SUB,26,2026-08-08
 366905,Ousmane Touré,CD-L,2,2026-11-23
-366911,Tidiam Gomis,SUB,27,2026-11-29
+366911,Tidiam Gomis,F,27,2026-12-02
 366914,Jacopo Martini,SUB,28,2026-11-28
 366929,Andreas Christou,SUB,82,2026-10-22
 366930,Emmanuel Adegboyega,CD-R,16,2026-08-08
@@ -7103,15 +7382,22 @@ Player,Name,Pos,No,Date
 366996,Benn Ward,CD-L,16,2026-08-25
 367000,Zain Silcott-Duberry,AM,11,2026-11-07
 367002,Brody Peart,AM-R,21,2026-11-07
+367027,Ousman Touray,SUB,80,2026-08-23
 367045,Benjamin Zank,SUB,19,2026-11-29
 367133,Charlie Pegrum,LM,14,2026-11-07
+367145,Raphael Araoye,SUB,2,2026-08-24
 367167,Tomasso Martinelli,G,50,2026-11-30
 367168,Pietro Comuzzo,CD-R,15,2026-11-28
 367189,Vincent Ocansey,SUB,39,2026-10-18
 367197,Thibault Delphis,RB,41,2026-11-20
+367200,David Hummel,SUB,21,2026-08-21
+367208,Dean Hannawald,SUB,2,2026-08-22
 367299,Justin Obikwu,SUB,25,2026-11-07
 367327,Anton Efremov,CD-R,4,2026-12-02
 367333,Antonio David,SUB,3,2026-10-27
+367337,Namrud Embaye,CM,6,2026-08-24
+367341,Felix Deou Bauhus,SUB,5,2026-08-22
+367350,Tyron Leon Haake,RB,6,2026-08-22
 367359,Armand Rada,SUB,77,2026-11-28
 367360,Noah Edjouma,AM-R,11,2026-11-27
 367362,Xavier Benjamin,CM,33,2026-11-07
@@ -7133,8 +7419,8 @@ Player,Name,Pos,No,Date
 367502,Cian Ashford,SUB,45,2026-11-29
 367504,Leon Ayinde,SUB,11,2026-11-07
 367507,Callum Perry,SUB,3,2026-11-06
-367557,Max Rosenfelder,SUB,37,2026-11-29
-367558,Jordy Makengo,SUB,33,2026-11-26
+367557,Max Rosenfelder,CD-L,37,2026-12-02
+367558,Jordy Makengo,LB,33,2026-12-02
 367591,Camilo Durán,SUB,11,2026-11-26
 367618,Mohamed-Amine Bouchenna,SUB,19,2026-11-20
 367619,Abdellah Baallal,CM-L,2,2026-08-14
@@ -7209,7 +7495,7 @@ Player,Name,Pos,No,Date
 369509,Tom Atcheson,CD-R,6,2026-11-22
 369841,Mawuli Mensah,CM,17,2026-09-20
 369870,Ben Broggio,CF-R,27,2026-11-07
-369882,Yuri Rocchetti,LB,21,2026-09-19
+369882,Yuri Rocchetti,LB,21,2026-12-02
 369974,Ayberk Karapo,LB,45,2026-11-22
 369978,Mihajlo Cvetkovic,CF-R,9,2026-11-26
 369980,Ante Crnac,SUB,17,2026-11-28
@@ -7223,21 +7509,21 @@ Player,Name,Pos,No,Date
 370501,Urie-Michel Mboula,CD-L,4,2026-11-06
 370502,Tamimou Ouorou,RB,3,2026-11-26
 370603,Juan Sebastian Serrano,RB,2,2026-12-01
-370703,Juma Bah,CD-R,35,2026-11-29
+370703,Juma Bah,CD-R,35,2026-12-02
 370742,Christophe Kabongo,LM,25,2026-11-26
 370744,Stepán Chaloupek,SUB,2,2026-11-04
 370757,Valmir Matoshi,RM,78,2026-11-26
 370758,Zachary Athekame,RB,13,2026-11-29
 370760,Moris Valincic,RB,25,2026-11-26
 370762,Mateo Lisica,RF,21,2026-11-26
-370771,Milos Lukovic,SUB,45,2026-11-22
+370771,Milos Lukovic,F,45,2026-12-02
 371409,Jordy Bawuah,SUB,18,2026-11-26
 371434,Keyrol Figueroa,CF-L,24,2026-11-07
 371484,Alejo Sarco,CF-R,16,2026-12-02
-371500,Kouakou Gadou,CD-R,22,2026-11-29
+371500,Kouakou Gadou,,22,2026-12-02
 371514,Javier Fernández,LM,8,2026-11-27
 371532,Souza,SUB,33,2026-10-20
-371539,Abdou-Salam Konate,SUB,47,2026-08-29
+371539,Abdou-Salam Konate,RM,47,2026-09-01
 371543,Ibrahima Sow,SUB,37,2026-10-29
 371548,Mamadou Diallo,SUB,56,2026-11-26
 371556,Yaya Diémé,SUB,35,2026-10-25
@@ -7259,29 +7545,31 @@ Player,Name,Pos,No,Date
 371701,Olabade Aluko,SUB,32,2026-11-06
 371806,Tjark Scheller,CD,25,2026-11-28
 372017,Spike Brits,G,1,2026-11-07
-372026,Finn Jeltsch,CD-R,29,2026-11-25
+372026,Finn Jeltsch,CD-R,29,2026-12-01
 372032,Noah Darvich,AM,10,2026-10-17
 372033,Taylan Bulut,RB,22,2026-11-26
 372034,Almugera Kabar,SUB,66,2026-10-15
 372035,Max Moerstedt,SUB,9,2026-11-29
-372078,Ibrahim Kanate,CF-L,11,2026-11-28
+372037,Maxim Dal,SUB,5,2026-08-23
+372078,Ibrahim Kanate,CF-L,11,2026-12-02
 372081,Ange Tia,AM-R,87,2026-11-21
 372151,Juan Arango,SUB,32,2026-09-25
 372232,Andrija Maksimovic,SUB,30,2026-11-24
 372260,Mahamadou Nagida,RB,18,2026-11-29
-372317,Nicolas Verkooijen,SUB,10,2026-10-23
+372317,Nicolas Verkooijen,CM-R,10,2026-10-27
 372324,Jastin García,LM,21,2026-08-29
 372596,Reiss-Alexander Russell-Denny,LM,8,2026-11-06
 372632,Juho Lähteenmäki,LM,5,2026-11-26
 372633,Noah Markmann,CD-L,4,2026-11-26
 372786,Mattia Mannini,SUB,16,2026-11-24
-372788,Elias Baum,LB,2,2026-11-28
+372788,Elias Baum,LB,2,2026-12-02
 372804,Álvaro Killane,G,13,2026-12-01
 372851,Clement Bischoff,LM,99,2026-11-26
 372859,Mathias Ross,CD-R,2,2026-11-07
 372860,Marco Esteban,CD-L,30,2026-10-29
 372924,Sinan Alkas,SUB,23,2026-08-15
 372939,Aidan Borland,CM-R,16,2026-11-07
+372984,Jordi Paulina,SUB,27,2026-08-23
 373374,Matthew Warhurst,CF-R,9,2026-11-07
 373380,Sam Inwood,CD-L,16,2026-08-08
 373422,Siaka Bakayoko,CD-L,21,2026-11-27
@@ -7334,6 +7622,7 @@ Player,Name,Pos,No,Date
 374848,Carlos Gascó,CD-R,14,2026-11-12
 374853,José Val,RB,2,2026-11-10
 374873,Diego Herrador,LB,3,2026-10-27
+374884,Moritz Flotho,F,28,2026-08-22
 374931,Akeel Higgins,SUB,17,2026-08-08
 375015,Carlos López,CM-L,6,2026-10-27
 375046,Joselillo,SUB,11,2026-10-27
@@ -7418,10 +7707,12 @@ Player,Name,Pos,No,Date
 376166,Rafa Garrido,RB,31,2026-11-07
 376208,Joselu Pérez,SUB,32,2026-09-13
 376212,Juan Jesús Morales Silva,RB,2,2026-12-02
+376231,Lio Rothenhagen,G,41,2026-10-28
 376247,Danny Ormerod,SUB,27,2026-11-07
 376261,Manga Foe Ondoa,SUB,8,2026-11-29
 376274,Geovany Quenda,SUB,23,2026-11-27
 376333,Naoufel El Hannach,RB,3,2026-11-21
+376337,Ayoub Chaikhoun,SUB,20,2026-08-22
 376339,Abdelhamid Aït Boudlal,CD-R,48,2026-11-29
 376344,Hamza Koutoune,SUB,84,2026-10-30
 376370,Behruzjon Karimov,RM,2,2026-11-26
@@ -7440,6 +7731,7 @@ Player,Name,Pos,No,Date
 376509,Noah Dupont,CD-L,17,2026-11-07
 376514,Noahkai Banks,CD-R,40,2026-09-19
 376535,Othmane Maamma,SUB,7,2026-11-28
+376634,Bilal Yalcinkaya,AM-R,10,2026-08-24
 376638,Kyrell Wilson,SUB,14,2026-11-05
 376662,José Luis Català Vázquez,CD-R,27,2026-12-02
 376664,William Gomes,SUB,7,2026-11-24
@@ -7449,6 +7741,7 @@ Player,Name,Pos,No,Date
 376755,Ashqar Ahmed,SUB,39,2026-11-07
 376797,Isaac Solet,SUB,94,2026-11-26
 376823,Ivan Varfolomeev,LM,24,2026-11-28
+376847,Malik Talabidi,CD-L,12,2026-08-23
 376886,Micah Mbick,SUB,33,2026-10-24
 377122,Joel Mcgregor,CD-L,33,2026-11-07
 377123,Cameron Sullivan,LM,3,2026-11-08
@@ -7463,6 +7756,7 @@ Player,Name,Pos,No,Date
 377601,Vetle Auklend,SUB,24,2026-11-25
 377613,Fabio Rispoli,CF-L,10,2026-11-29
 377704,Kofi Amoako,SUB,22,2026-11-22
+377727,Martin Ens,CD-R,4,2026-08-22
 377768,David Otorbi,SUB,27,2026-11-29
 377770,Haluk Tan,SUB,29,2026-11-28
 377773,Marc Lachèvre,RB,2,2026-10-27
@@ -7489,6 +7783,7 @@ Player,Name,Pos,No,Date
 378253,Elson Mendes Da Silva,LM,51,2026-11-27
 378257,Elydjah Mendy,CD-L,21,2026-11-06
 378292,Sydney Osazuwa,SUB,20,2026-11-28
+378328,Ben Nink,RB,17,2026-08-22
 378330,Samuele Di Benedetto,,10,2026-10-25
 378369,Reigan Heskey,,11,2026-11-28
 378408,Egoitz Muñoz,SUB,27,2026-11-14
@@ -7507,6 +7802,7 @@ Player,Name,Pos,No,Date
 379022,Richard Mcintyre,RB,32,2026-11-07
 379024,Cole Campbell,SUB,39,2026-11-28
 379032,Adam Aznou,LB,39,2026-11-07
+379045,Montell Ndikom,CF-R,28,2026-08-21
 379046,Lars Gindorf,F,25,2026-11-28
 379052,Mohamed Bechikh,SUB,37,2026-11-23
 379054,Théo Chennahi,SUB,44,2026-11-06
@@ -7522,16 +7818,18 @@ Player,Name,Pos,No,Date
 379180,Francis-Ikechukwu Onyeka,AM,40,2026-11-28
 379189,Antonio Molina,RM,19,2026-10-29
 379193,Mateo Chávez,SUB,5,2026-10-15
+379224,Leonardi Simone,F,77,2026-08-14
 379227,Anthony Bermont,AM-R,26,2026-11-22
 379231,Aitor Mañas,SUB,20,2026-11-28
 379245,Maicon,SUB,3,2026-11-26
-379259,Noah Madsen,CD-L,5,2026-11-28
+379259,Noah Madsen,CD-L,5,2026-12-01
 379260,Djé Beni,SUB,15,2026-11-05
 379270,Nathan Tinsdale,SUB,28,2026-11-08
 379297,Tibe De Vlieger,CM-R,27,2026-11-05
 379326,Luca Basceanu,SUB,29,2026-10-22
 379453,Raheem Conte,LB,3,2026-11-07
 379457,Iñaki Rupérez,RB,22,2026-11-21
+379461,Niklas Castelle,CF-L,44,2026-08-22
 379514,Kain Adom,SUB,29,2026-11-07
 379583,Jack Wint,G,1,2026-11-07
 379587,Saheed Olagunju,CD-L,59,2026-08-25
@@ -7568,7 +7866,7 @@ Player,Name,Pos,No,Date
 380299,Jakob Segadal Hansen,SUB,33,2026-11-04
 380307,Luka Lynch,CF-R,20,2026-11-07
 380315,Oluwalopemiwa Aderoju,SUB,11,2026-11-08
-380318,Jacobo Ramón,CD-R,4,2026-11-29
+380318,Jacobo Ramón,SUB,4,2026-12-02
 380351,Furkan Dursun,CF-L,9,2026-11-26
 380373,Mohamed Khalil,SUB,74,2026-11-28
 380383,Gaoussou Diakité,AM,30,2026-11-26
@@ -7577,13 +7875,13 @@ Player,Name,Pos,No,Date
 380527,Adam Sevinsky,CD-R,19,2026-10-15
 380662,Cheveyo Tsawa,SUB,16,2026-11-25
 380670,Jeremía Recoba,CF-L,9,2026-12-01
-380795,Said El Mala,CF-L,10,2026-11-28
+380795,Said El Mala,CF-L,10,2026-12-01
 380822,Gastón Valles,CF-L,12,2026-12-02
 380900,Trévis Dago,SUB,11,2026-11-21
 380916,Tim Drexler,CD-R,21,2026-11-26
 380918,Iñigo Arguibide,SUB,27,2026-11-02
 380942,Ayodele Thomas,LM,77,2026-11-05
-380970,Adrian Lahdo,SUB,15,2026-11-21
+380970,Adrian Lahdo,RM,15,2026-12-02
 380983,Mattia Sala,SUB,16,2026-11-29
 381049,Álex Comparada,SUB,22,2026-10-27
 381064,Enzo Mayilla,SUB,94,2026-09-18
@@ -7595,6 +7893,7 @@ Player,Name,Pos,No,Date
 381110,Daniel Budesca,RB,30,2026-11-29
 381341,Ceadach O’Neill,AM-L,53,2026-10-27
 381354,Agustín Albarracín,CM-L,32,2026-12-01
+381470,Mateo Kritzer,LM,34,2026-08-22
 381471,Louey Farhat,SUB,19,2026-11-08
 381475,Harrison Jones,SUB,7,2026-10-27
 381545,Rogan Ravenhill,G,25,2026-08-25
@@ -7605,6 +7904,7 @@ Player,Name,Pos,No,Date
 381630,Oliver Bainbridge,LB,3,2026-11-07
 381633,Aboubaka Soumahoro,CD-L,22,2026-12-02
 381682,Adrián Liso,LM,33,2026-11-29
+381816,Alvaro Sanchez,CM-R,48,2026-08-22
 382244,Tobias Guddal,CD-L,6,2026-11-05
 382379,Gleiker Mendoza,LM,77,2026-11-03
 382432,Tawfik Bentayeb,CF-L,21,2026-11-26
@@ -7642,7 +7942,7 @@ Player,Name,Pos,No,Date
 384065,Ajay Matthews,,28,2026-08-25
 384072,Aarón González,CD-R,5,2026-10-29
 384127,Aaron Bouwman,CD-R,30,2026-10-22
-384155,Malek El Mala,SUB,19,2026-11-08
+384155,Malek El Mala,SUB,19,2026-12-01
 384156,Rafael Pedrosa,RM,36,2026-11-28
 384162,Rafik Messali,RB,22,2026-10-25
 384167,Koke,SUB,24,2026-12-01
@@ -7654,7 +7954,7 @@ Player,Name,Pos,No,Date
 384295,Gonçalo Santos Sousa,RF,11,2026-11-29
 384300,Niccolò Fortini,SUB,29,2026-11-28
 384305,Lorenzo Torriani,G,96,2026-11-05
-384367,Fellipe Jack,SUB,13,2026-11-29
+384367,Fellipe Jack,CD-L,13,2026-12-02
 384372,Sean Steur,RM,14,2026-11-21
 384380,Abdoul Koné,SUB,2,2026-11-07
 384393,Lancinet Kourouma,CM-R,29,2026-12-01
@@ -7669,6 +7969,7 @@ Player,Name,Pos,No,Date
 384519,Matteo Palma,CD-L,16,2026-11-22
 384543,Alejandro Alcira Marco,LB,3,2026-10-29
 384544,Pau Cabanes,SUB,16,2026-12-02
+384563,Noah Brdar,G,31,2026-08-22
 384570,Lucien Dähler,RB,37,2026-11-05
 384571,Marc Gutbub,SUB,33,2026-11-05
 384575,Oscar Naasei Oppong,SUB,28,2026-08-24
@@ -7699,38 +8000,45 @@ Player,Name,Pos,No,Date
 385886,Viktor Vitályos,LB,15,2026-11-26
 385889,Ákos Markgráf,CD-L,6,2026-11-26
 386132,Kane Drummond,LM,15,2026-08-08
+386138,Eliot Muteba,SUB,7,2026-08-24
 386167,Aldrine Kibet,CF-R,15,2026-11-30
 386204,Airidas Golambeckis,CD-R,58,2026-10-31
 386242,Abubakr Barry,RM,32,2026-11-05
 386251,Mathis Saka,CM-L,10,2026-11-20
 386252,Jaydee Canvot,CD-L,6,2026-12-02
 386271,Alessandro Debenedetti,F,91,2026-11-28
-386272,David Stuckler,F,7,2026-11-29
+386272,David Stuckler,SUB,7,2026-12-02
+386283,Alessandro Raimo,SUB,19,2026-08-14
 386293,Francesco Folino,RM,23,2026-11-29
 386296,Antonio Fiori,SUB,80,2026-11-28
 386301,Federico Davi,LB,23,2026-10-31
 386347,Mikkel Ladefoged,F,11,2026-11-28
-386357,Kasper Davidsen,RM,15,2026-11-28
+386357,Kasper Davidsen,CM-R,15,2026-12-01
 386378,Loni Quenabio,CD-R,24,2026-11-20
 386379,Julien Kouadio,LB,27,2026-11-20
 386384,Yanis Zouaoui,LB,28,2026-11-21
 386386,Kémo Cissé,AM-R,11,2026-11-20
 386387,Merwan Ifnaoui,RM,10,2026-11-28
 386389,Axel Drouhin,CD-L,18,2026-08-29
+386408,Tim Sausen,F,17,2026-08-22
 386420,Jan Urbich,SUB,27,2026-11-29
-386425,Mika Haas,LM,22,2026-11-28
+386425,Mika Haas,LM,22,2026-12-02
+386426,Tim Kraus,CF-L,31,2026-08-24
+386432,Tony Menzel,LM,8,2026-08-23
 386433,Max Marie,LM,15,2026-11-21
 386434,Caspar Jander,SUB,8,2026-11-27
 386442,Fabrice Montcheu,RB,2,2026-10-29
+386453,Lennart Koerdt,CF-L,27,2026-08-23
 386454,Frederik Schmahl,SUB,17,2026-11-28
 386460,Dmytro Bohdanov,F,13,2026-11-29
 386465,Vitalie Becker,LB,33,2026-11-28
 386466,Deniz Zeitler,SUB,38,2026-11-28
 386467,Pierre Nadjombe,RB,28,2026-11-29
+386468,Jaka Cuber Potocnik,SUB,9,2026-08-23
 386470,Husseyn Chakroun,LM,14,2026-11-28
 386471,Leon Robinson,SUB,37,2026-11-07
 386491,Marko Konatar,SUB,33,2026-11-26
-386505,David Puczka,SUB,31,2026-10-25
+386505,David Puczka,SUB,31,2026-12-01
 386509,Rahim Ibrahim,CM-L,5,2026-11-24
 386579,Pelayo Fernández,SUB,22,2026-12-01
 386592,Issa Doumbia,CM-L,77,2026-11-25
@@ -7744,6 +8052,7 @@ Player,Name,Pos,No,Date
 387007,Alessio Castellini,CD-L,27,2026-11-29
 387014,Alessandro Capelli,SUB,17,2026-11-29
 387016,Carlo Faedo,CD-R,72,2026-11-29
+387017,Michael Liguori,SUB,21,2026-08-14
 387018,Pietro Fusi,CM-R,8,2026-11-25
 387041,Rafinha,SUB,99,2026-10-22
 387061,Andrija Bulatovic,SUB,5,2026-11-28
@@ -7761,6 +8070,8 @@ Player,Name,Pos,No,Date
 387437,Filippo Mané,SUB,39,2026-11-24
 387439,Lorenzo Anghelè,CF-R,17,2026-11-24
 387441,Luca Di Maggio,CM-R,8,2026-11-07
+387450,Maxim Burghardt,RB,21,2026-08-22
+387452,Mika Clausen,AM,21,2026-08-24
 387460,Tymur Tutierov,F,57,2026-11-26
 387472,Berkay Yilmaz,SUB,27,2026-09-05
 387489,Chema Andrés,RM,14,2026-12-02
@@ -7780,7 +8091,7 @@ Player,Name,Pos,No,Date
 387684,Paschalis Toufakis,SUB,89,2026-11-26
 387708,Ensar Kemaloglu,SUB,8,2026-08-28
 387711,Arda Çelik,CD-R,15,2026-11-28
-387723,Mattia Liberali,SUB,30,2026-11-29
+387723,Mattia Liberali,AM,30,2026-12-02
 387743,Harry Sidwell,SUB,4,2026-11-07
 387770,Gabriel Otegbayo,SUB,22,2026-08-25
 387784,Iwan Morgan,CF-R,9,2026-11-08
@@ -7800,13 +8111,16 @@ Player,Name,Pos,No,Date
 387933,Oliver Irow,LM,14,2026-11-07
 387934,Pele Arganese-Mcdermott,SUB,4,2026-08-08
 387992,Arthur Nasta,G,1,2026-11-07
+388004,Jakob Sachse,SUB,9,2026-08-22
 388020,Tim Janisch,RB,32,2026-11-27
+388022,Nick Seidel,CD-L,5,2026-08-24
 388057,Lucas Alcázar,CD,12,2026-12-02
 388068,Valentin Zabransky,CD-L,47,2026-11-26
 388070,Dayann Methalie,SUB,6,2026-12-02
 388076,Iker Córdoba,SUB,36,2026-11-10
 388090,Victor Orakpo,SUB,12,2026-11-28
 388139,Adin Licina,SUB,10,2026-11-29
+388175,Philip Fahrner,RB,42,2026-08-22
 388179,Ismail Badjie,CF-R,10,2026-11-28
 388182,Faton Ademi,SUB,37,2026-11-29
 388196,Pape Fall,F,11,2026-11-20
@@ -7815,12 +8129,13 @@ Player,Name,Pos,No,Date
 388285,Toni Fernández,SUB,77,2026-09-19
 388286,Guille Fernández,CM-L,2,2026-12-02
 388287,Alexis Olmedo,SUB,21,2026-11-30
-388326,Selim Telib,SUB,47,2026-11-28
+388326,Selim Telib,SUB,47,2026-12-01
 388337,Lorenzo Aguado,RB,2,2026-12-01
 388352,Luka Hyryläinen,RM,38,2026-11-29
 388385,Mattia Fortin,G,14,2026-10-10
 388392,Fabio Baldé,AM-L,19,2026-10-17
 388399,Yussif Owusu,SUB,18,2026-12-02
+388401,Robert Geller,SUB,13,2026-08-23
 388421,Ibrahim Kanté,SUB,21,2026-10-23
 388441,Santiago Lencina,SUB,24,2026-11-28
 388466,Chanse Headman,SUB,2,2026-11-07
@@ -7831,7 +8146,7 @@ Player,Name,Pos,No,Date
 388538,Milton Oni,CM-L,20,2026-11-07
 388548,Che Gardner,LM,28,2026-11-08
 388551,Gabriele Parlanti,CF-L,77,2026-11-28
-388553,Dachi Lordkipanidze,RM,25,2026-11-25
+388553,Dachi Lordkipanidze,RM,25,2026-12-02
 388557,Abraham Kanu,CD-L,32,2026-11-07
 388558,Louis Leroux,AM,19,2026-11-23
 388566,Gady Beyuku,RB,27,2026-11-28
@@ -7839,6 +8154,7 @@ Player,Name,Pos,No,Date
 388602,Chupete,SUB,9,2026-11-28
 388605,Honest Ahanor,CD-L,21,2026-11-05
 388606,Jeff Ekhator,SUB,18,2026-11-29
+388610,Lorenzo Tosto,CD-L,29,2026-08-17
 388611,Bohdan Popov,CF-L,77,2026-11-07
 388617,Kim Min-Su,LF,20,2026-08-21
 388619,Yacouba Traore,SUB,6,2026-11-07
@@ -7851,8 +8167,9 @@ Player,Name,Pos,No,Date
 388707,Dhirar Brik,CM-R,46,2026-11-29
 388727,Valentín Pezzolesi,SUB,25,2026-12-01
 388737,Bahereba Guirassy,F,11,2026-08-29
+388761,Karim Zeghli,LM,17,2026-08-23
 388779,Matteo Cichella,SUB,16,2026-11-28
-388786,Andu Kelati,SUB,16,2026-11-28
+388786,Andu Kelati,SUB,16,2026-12-01
 388794,Zakaria Ariss,LB,17,2026-11-27
 388801,Dominic Vavassori,AM-R,9,2026-11-28
 388802,Aimar Duñabeitia,CD-R,24,2026-11-22
@@ -7862,17 +8179,27 @@ Player,Name,Pos,No,Date
 388826,Ronan Kpakio,RB,44,2026-11-24
 388833,Deago Nelson,RB,22,2026-11-06
 388857,Tommaso Marras,RF,23,2026-11-29
+388871,Ebrahim Farahnak,CD-L,28,2026-08-24
 388877,Owen Kouassi,CD-R,21,2026-11-23
 388878,Daren Mosengo,SUB,78,2026-11-08
 388879,Guy Zohouri,SUB,24,2026-11-28
 388880,Massimo Pessina,G,25,2026-10-11
 388881,Noam Obougou,SUB,29,2026-11-06
 388883,Favour Onukwuli,SUB,20,2026-08-08
+388890,Jan Schulz,G,32,2026-08-23
+388892,Righteous Vodi,SUB,18,2026-08-23
 388894,Heliodino Tavares,SUB,2,2026-11-20
+388899,Pascal Schmedemann,SUB,24,2026-08-24
+388920,Anton Ihde,RF,11,2026-08-23
+388922,Julius Kliti,SUB,7,2026-08-23
+388925,Jonathan Stöver,LF,10,2026-08-23
+389201,Julien Damelang,LM,43,2026-08-24
+389253,Ouassim Karada,SUB,8,2026-08-21
 389266,Carlos Guirao,CM-L,15,2026-12-02
 389282,Massiré Sylla,CD-R,29,2026-11-26
 389290,Samu Almagro,SUB,29,2026-12-01
 389327,Luke Browne,SUB,23,2026-08-08
+389339,Kelsey Meisel,SUB,31,2026-08-22
 389340,Harry Waldock,CF-R,24,2026-11-07
 389346,José Albert,SUB,12,2026-12-02
 389351,Alexi Koum,SUB,46,2026-11-22
@@ -7880,7 +8207,7 @@ Player,Name,Pos,No,Date
 389354,Ayoub Oufkir,SUB,24,2026-11-26
 389357,Victor Mayela,LB,22,2026-11-23
 389359,Iker Martínez,RB,26,2026-11-29
-389431,Lorenzo Venturino,SUB,76,2026-11-28
+389431,Lorenzo Venturino,LB,76,2026-12-01
 389432,Davide De Battisti,LB,71,2026-10-25
 389437,Stefan Dzodic,CM-R,29,2026-12-02
 389448,Matia Barzic,RB,26,2026-12-01
@@ -7888,16 +8215,17 @@ Player,Name,Pos,No,Date
 389455,Marc Domenech,SUB,10,2026-12-01
 389460,Marco Dalla Vecchia,RCF,27,2026-11-28
 389461,Sergiu Perciun,SUB,11,2026-11-28
-389628,Till Neininger,SUB,34,2026-11-01
+389628,Till Neininger,SUB,34,2026-12-01
 389637,Romeo Leandersson,CM-L,39,2026-11-26
 389654,Pascal Mozie,SUB,15,2026-11-20
 389683,Luke Alker,SUB,36,2026-09-15
 389690,Jahiem Dotse,AM-R,18,2026-11-07
 389705,Papa Magueye Gaye,SUB,3,2026-10-27
-390031,Cyriaque Irié,SUB,22,2026-11-29
+390031,Cyriaque Irié,AM-R,22,2026-12-02
 390032,Ousmane Diop,SUB,17,2026-10-23
 390042,Adrián Pereda Franco,G,13,2026-11-18
 390067,Vernon Masara,SUB,17,2026-11-07
+390084,Linus Queisser,SUB,10,2026-08-22
 390094,Kaden Braithwaite,SUB,61,2026-10-20
 390389,Yassir Zabiri,F,21,2026-11-27
 390396,Cameron Ashia,SUB,24,2026-11-07
@@ -7907,8 +8235,8 @@ Player,Name,Pos,No,Date
 390608,Luke Brooke-Smith,SUB,28,2026-09-01
 390611,Quentin Paris,SUB,77,2026-09-18
 390612,Kylian Gasnier,CM-L,90,2026-08-08
-390613,Daniel Denoon,SUB,44,2026-08-30
-390645,Oluwaseun Adewumi,AM-R,19,2026-11-28
+390613,Daniel Denoon,SUB,44,2026-09-15
+390645,Oluwaseun Adewumi,AM-R,19,2026-12-01
 390673,Eddy Kouadio,CD-R,60,2026-11-29
 390973,Oliver Rose,RB,2,2026-11-07
 390974,Crispin Mclean,CM-R,27,2026-11-07
@@ -7939,6 +8267,7 @@ Player,Name,Pos,No,Date
 392712,Edmund Baidoo,AM-R,20,2026-11-26
 392821,Rui Pedro,SUB,20,2026-10-27
 392836,David Kusso,SUB,27,2026-11-05
+392851,Daniel Gleiber,RM,5,2026-08-22
 392978,Sofus Johannesen,LM,27,2026-11-26
 393126,David Kamara,SUB,24,2026-11-07
 393321,Isaac Cossier,CD-L,26,2026-11-28
@@ -7983,6 +8312,7 @@ Player,Name,Pos,No,Date
 394460,Lucas García,G,1,2026-12-01
 394476,Marius Louãr,RB,20,2026-10-10
 394477,Amine Moussaoui,,34,2026-11-07
+394499,Wesley Adeh,CM-R,6,2026-08-21
 394519,Ander Arriola,AM,8,2026-10-29
 394520,Andrés Carral,LM,10,2026-10-29
 394521,Dani Ojeda,SUB,15,2026-10-29
@@ -8035,6 +8365,7 @@ Player,Name,Pos,No,Date
 395627,Gonzalo Pastor,SUB,24,2026-10-29
 395638,Alexej Maros,SUB,29,2026-11-24
 395678,Dominique Mendy,CM-R,15,2026-10-27
+395691,Leon Tasov,SUB,29,2026-08-21
 395772,Hakeem Sandah,AM-L,11,2026-11-07
 395774,Lucca Mendonça,RB,18,2026-11-07
 395855,Diego Espejo,CD-R,14,2026-12-01
@@ -8045,6 +8376,7 @@ Player,Name,Pos,No,Date
 395942,Ali Maamar,RB,79,2026-11-26
 396009,Sascha Britschgi,SUB,27,2026-11-28
 396011,Alessandro Vogt,SUB,18,2026-11-27
+396014,Finn Heidrich,SUB,6,2026-08-22
 396027,Diego Diaz,RM,22,2026-12-01
 396075,Rajmund Tóth,LM,66,2026-11-27
 396098,Jonah Lowes,SUB,25,2026-11-07
@@ -8092,18 +8424,21 @@ Player,Name,Pos,No,Date
 397417,Juan Díaz,RB,27,2026-12-02
 397426,Bless Aniekan,DM,24,2026-10-29
 397452,El Hadj Koné,SUB,6,2026-11-20
+397460,Dion Ajvazi,SUB,10,2026-08-23
 397490,Unax Benito,SUB,17,2026-11-10
 397492,Rayane Bounida,RM,43,2026-11-26
 397545,Víctor Muñoz,AM-R,23,2026-12-02
+397565,Noah Pesch,AM,11,2026-10-27
+397566,Niklas Swider,CM-L,20,2026-08-22
 397594,Raphaël Le Guen,CD-R,71,2026-09-20
 397595,Paul Hennrich,CF-R,8,2026-11-27
-397746,Tom Meyer,RM,34,2026-11-21
+397746,Tom Meyer,RM,34,2026-12-02
 397863,Hunor Németh,CM-R,28,2026-11-26
 397864,Mauro Costa,RF,15,2026-12-02
 397994,Mathys Detourbet,SUB,7,2026-11-26
 397997,García Pascual,CF-R,9,2026-11-29
 398004,David Mokwa,F,42,2026-11-28
-398005,Patrice Covic,RM,24,2026-11-28
+398005,Patrice Covic,AM-R,24,2026-12-01
 398040,Lukas Michelbrink,CM-R,8,2026-11-29
 398043,Maedine Makhloufi,SUB,42,2026-10-30
 398054,Eduardo Felicíssimo,CD,73,2026-11-03
@@ -8120,7 +8455,7 @@ Player,Name,Pos,No,Date
 398386,Diego Rodrigues,SUB,50,2026-11-05
 398462,Papa Daniel,SUB,13,2026-11-26
 398701,James Bogere,SUB,28,2026-11-26
-398709,Christian Kofane,SUB,35,2026-11-29
+398709,Christian Kofane,SUB,35,2026-12-02
 398720,Ismael Bekhoucha,SUB,2,2026-12-01
 398737,Oscar Lenne,SUB,26,2026-08-08
 398766,Wassim Bouziane,AM-L,27,2026-11-26
@@ -8136,7 +8471,7 @@ Player,Name,Pos,No,Date
 399191,Ivan Nekic,CD-R,13,2026-11-21
 399200,Hamza Abdelkarim,SUB,29,2026-10-10
 399213,Ruud Nijstad,CD-L,4,2026-11-26
-399214,Hennes Behrens,LM,16,2026-11-29
+399214,Hennes Behrens,LM,16,2026-12-02
 399218,Luca Erlein,RB,21,2026-11-22
 399219,Luka Djuric,,8,2026-09-12
 399240,Sergio Arribas,LB,3,2026-12-02
@@ -8211,12 +8546,13 @@ Player,Name,Pos,No,Date
 402680,Ádám Madarász,SUB,72,2026-11-05
 402711,Kien Connolly,SUB,39,2026-11-07
 402778,Matteo Lavelli,SUB,53,2026-11-28
-402841,Lennart Karl,AM-R,42,2026-11-28
+402841,Lennart Karl,SUB,42,2026-12-01
 402888,Rudy Matondo,SUB,23,2026-11-27
 402890,Otávio,SUB,5,2026-08-29
 402919,Jonlo,SUB,19,2026-12-02
 402948,Mathys De Carvalho,CM,39,2026-08-22
 402949,Alejandro Rodríguez,SUB,32,2026-11-29
+402964,Janne Berner,RB,34,2026-08-24
 402965,Magnus Baars,SUB,35,2026-11-29
 402967,Gabriel Arditi,SUB,91,2026-10-31
 402986,Renato Nhaga,SUB,74,2026-11-30
@@ -8232,7 +8568,7 @@ Player,Name,Pos,No,Date
 403187,Moses Alexander-Walker,SUB,14,2026-08-08
 403191,Bolu Shofowoke,AM-R,19,2026-11-07
 403232,Prosper Peter,CF-L,9,2026-11-28
-403234,Vitinha,SUB,9,2026-11-28
+403234,Vitinha,CF-R,9,2026-12-01
 403248,Raúl Alarcón,SUB,24,2026-10-29
 403295,Ismael Álvarez Martín,RM,16,2026-12-02
 403300,Ibrahim Fullah,SUB,22,2026-11-07
@@ -8245,7 +8581,7 @@ Player,Name,Pos,No,Date
 403411,Nael Kane,SUB,45,2026-10-14
 403419,Quentin Ndjantou,SUB,47,2026-11-28
 403445,Javison Idele,RB,41,2026-11-05
-403528,Paul Okon-Engstler,SW,23,2026-11-28
+403528,Paul Okon-Engstler,CM-R,23,2026-12-01
 403575,Brian Fariñas,SUB,4,2026-11-25
 403578,Dro Fernández,LM,27,2026-11-28
 403581,Eman Kospo,SUB,75,2026-11-25
@@ -8259,9 +8595,11 @@ Player,Name,Pos,No,Date
 403675,Dorian Derbaci,SUB,21,2026-10-22
 403702,Tom Watson,SUB,23,2026-11-06
 403741,Yanik Spalt,CM-L,47,2026-11-25
-403781,Mathis Albert,SUB,41,2026-11-21
+403767,Alexander Staff,F,29,2026-08-22
+403781,Mathis Albert,,41,2026-12-02
 403802,Natnael Abraha,RB,29,2026-11-05
 403807,Christian Comotto,SUB,28,2026-11-30
+403824,Andrea Luongo,CM,79,2026-09-01
 403832,Olivier Mambwa,LB,2,2026-11-26
 403833,Samuele Inácio,SUB,40,2026-10-31
 403842,Rémi Himbert,F,45,2026-11-26
@@ -8289,12 +8627,15 @@ Player,Name,Pos,No,Date
 404775,Fousseny Doumbia,CD-L,23,2026-11-22
 404797,Marc Delgado,RM,14,2026-12-02
 404843,Jean Nyindong Tsamouna,SUB,39,2026-10-16
+404847,Noah Le Bret,SUB,37,2026-08-22
 405177,Idris Mohamed,CM-R,98,2026-11-20
+405250,Ervin Bashi,SUB,5,2026-08-15
 405413,Cathal O'Sullivan,SUB,39,2026-11-28
 405521,Óscar Marcos,CF-L,10,2026-11-30
 405527,David Matei,SUB,30,2026-11-26
 405540,Rafael Luís,AM,83,2026-11-28
 405546,Lukas Reich,SUB,2,2026-11-29
+405585,David Daiber,SUB,47,2026-10-28
 405624,Cláudio Braga,F,10,2026-11-26
 405631,Samuel Pasanen,RM,14,2026-11-26
 405633,Amiran Dzagania,CF-R,9,2026-11-26
@@ -8306,6 +8647,7 @@ Player,Name,Pos,No,Date
 405709,Seidou Sanogo,SUB,5,2026-11-08
 405713,Matías Orozco,RM,6,2026-12-02
 405748,Tómas Magnússon,CM-R,22,2026-10-22
+405754,Kornel Lisman,SUB,56,2026-09-02
 405755,Wojciech Monka,CD,27,2026-11-26
 405772,Jean-Pierre Mboyo,CM-L,6,2026-10-31
 405885,Iago Siqueira,CM-L,8,2026-11-26
@@ -8315,14 +8657,14 @@ Player,Name,Pos,No,Date
 406061,Branimir Mlacic,SUB,29,2026-11-28
 406106,Jean-Marc Tiboue,LM,33,2026-11-05
 406125,Toumani Diakité,SUB,22,2026-10-20
-406191,Ethan Meichtry,SUB,11,2026-11-28
+406191,Ethan Meichtry,SUB,11,2026-12-01
 406203,Joseph Opoku,RF,30,2026-11-29
 406299,Ryan Merlen,SUB,14,2026-11-26
 406300,Freddie Sass,,3,2026-08-08
 406303,Paul Scholl,CD-R,15,2026-11-28
 406305,Oleksandr Pishchur,SUB,15,2026-12-01
 406347,Damian Kelvin,SUB,4,2026-11-05
-406374,Jeremiaha Maluze,CD-R,37,2026-09-12
+406374,Jeremiaha Maluze,CD-R,37,2026-10-27
 406376,Adri Suárez,G,35,2026-12-01
 406377,Unax Agote,LB,23,2026-11-21
 406379,Job Ochieng,AM-R,12,2026-12-02
@@ -8348,20 +8690,25 @@ Player,Name,Pos,No,Date
 406449,Kaan Inanoglu,SUB,11,2026-11-28
 406463,Dereck Moncada,SUB,30,2026-11-26
 406466,Ruben Müller,CF-R,2,2026-11-28
-406469,Leon Parduzi,SUB,40,2026-11-28
+406468,Marlon Faß,SUB,9,2026-10-27
+406469,Leon Parduzi,SUB,40,2026-12-01
 406472,Kristian Mandic,SUB,36,2026-09-19
 406473,Omar Sillah,SUB,42,2026-11-29
 406475,Piet Scobel,F,19,2026-11-27
 406479,Lisav Eissat,SUB,2,2026-11-28
 406537,Malte Heyde,SUB,21,2026-11-26
 406539,Jakob Jessen,LB,5,2026-11-27
+406658,Michael Kostka,RB,2,2026-10-27
+406661,Tim Kloss,CD-L,18,2026-08-22
 406663,Jannis Boziaris,CF-L,19,2026-11-29
 406680,Can Moustfa,SUB,28,2026-11-27
+406698,Yannick Tonye,RM,7,2026-08-22
 406778,Jordan Mendes,CM-R,6,2026-11-20
+406779,Owono-Darnell Keumo,LB,17,2026-08-21
 406832,Davinchi,LB,3,2026-11-26
 406835,Muharrem Cinan,SUB,3,2026-11-29
 406849,Ege Bilim,SUB,27,2026-10-31
-406851,Uchenna Ogundu,SUB,39,2026-11-22
+406851,Uchenna Ogundu,SUB,39,2026-12-02
 406933,Abdelsamad Hachem,SUB,21,2026-08-08
 406968,Azamat Tuyakbayev,SUB,17,2026-11-26
 406976,Numan Ajetovikj,CD-L,24,2026-11-26
@@ -8370,6 +8717,7 @@ Player,Name,Pos,No,Date
 407059,Zadok Yohanna,SUB,36,2026-08-23
 407089,Darko Hrka,SUB,4,2026-11-05
 407196,Salim Musah,SUB,29,2026-09-19
+407288,Adam Kölle,CD-L,28,2026-08-23
 407397,Ifeanyi Ndukwe,CD-R,3,2026-12-01
 407405,Aitor Uzkudun,F,11,2026-10-27
 407406,Álex Ibarrondo,SUB,19,2026-12-02
@@ -8400,20 +8748,25 @@ Player,Name,Pos,No,Date
 408345,Khalis Merah,F,18,2026-11-29
 408350,Kaion Lisbie,SUB,34,2026-11-07
 408354,Conor Haughey,CD-R,16,2026-11-07
+408357,Ben Hüning,CD-R,15,2026-10-27
 408359,Maxima Goffi,RB,38,2026-11-28
+408381,Marko Rajkovacic,G,33,2026-08-24
 408385,Riccardo Braschi,SUB,20,2026-10-22
 408469,Joshua Stephenson,CD-L,12,2026-11-07
 408486,Reuben Lopata-White,CD-R,21,2026-11-07
 408528,Bendegúz Kovács,F,18,2026-11-26
 408533,Ethan Clavreul,SUB,20,2026-11-21
 408534,Chafik El Hansar,SUB,45,2026-11-02
-408539,Wael Mohya,CF-L,36,2026-11-27
+408539,Wael Mohya,CF-L,36,2026-12-01
 408571,Nolan Binet,CM-L,19,2026-11-20
 408572,Jonathan Kapenga,SUB,4,2026-10-30
 408579,Enzo Cantero,CF-R,77,2026-11-20
 408609,David Kawa,SUB,22,2026-11-07
 408611,Yahya Bamba,AM-L,20,2026-11-07
 408614,Laurent Mendy,CM-L,78,2026-11-26
+408624,Salem Nouwame,LB,22,2026-08-22
+408628,Emirhan Çiftçi,CD-R,58,2026-08-22
+408638,Berkay Isik,CM,62,2026-08-22
 408682,Jarvis Thornton,RM,37,2026-08-25
 408684,Reece Johnson,LB,27,2026-11-07
 408703,Montrell Culbreath,SUB,42,2026-11-05
@@ -8433,23 +8786,44 @@ Player,Name,Pos,No,Date
 408883,Moses Sesay,AM-L,12,2026-11-07
 408886,Tylel Tati,CD-L,78,2026-08-14
 408952,Bahmed Deuff,SUB,52,2026-08-22
+408984,Moritz Polte,CD-R,3,2026-08-21
 408999,Yannik Wagner,SUB,38,2026-10-17
+409001,Alexander Echner,AM-R,11,2026-08-23
+409004,Rico Wuttke,LB,25,2026-08-23
+409008,Holger Bux,LM,6,2026-08-23
+409011,Laurin Tost,CD-R,5,2026-08-23
+409012,Marco Bauer,AM-L,20,2026-08-23
 409016,Bara Sapoko Ndiaye,AM-L,39,2026-11-28
 409019,Thiago Pitarch,SUB,27,2026-11-07
 409032,Joe Mwaro,RB,40,2026-08-25
 409045,Will Gray,CM-L,21,2026-08-08
+409094,Jan Elias Rahn,RB,8,2026-10-27
+409101,Arbnor Nuraj,CD-L,25,2026-10-27
+409102,Christian Mistl,SUB,6,2026-10-27
+409104,Luca Molinari,LB,21,2026-10-27
+409105,Lukas Stoppel,SUB,10,2026-10-27
+409106,Marius Kunde,CM-R,16,2026-10-27
 409108,Niklas Mohr,SUB,24,2026-09-05
+409109,Niklas Pollex,CF-R,18,2026-10-27
+409110,Volkan Celiktas,CM-L,5,2026-10-27
 409112,Bruno Verrengia,CD-L,26,2026-09-12
 409129,Jay Smith-Sway,LM,27,2026-11-07
 409131,Ernie Weaver,SUB,30,2026-11-08
 409133,Will Grainger,SUB,19,2026-11-08
 409145,Yigit Hamza Aydar,LB,3,2026-11-28
 409157,Max Lott,SUB,35,2026-11-28
+409172,Louis Kolbe,RM,2,2026-08-21
 409213,Florian Hellstern,G,1,2026-11-29
+409223,Christoph Pauling,SUB,19,2026-08-22
+409226,Justin Fietz,G,22,2026-08-23
 409249,José Luis Aranda,CD-R,14,2026-12-01
+409266,Vin Kastull,CD-L,27,2026-08-24
+409267,Emilio Stobbe,SUB,29,2026-08-24
+409270,Bocar Baró,SUB,9,2026-08-24
 409290,Gibert Jordana,RB,28,2026-12-01
 409298,Efe Ugiagbe,RF,8,2026-12-02
 409312,Max Dickov,RM,7,2026-11-07
+409313,Fynn Lienert,CD-L,30,2026-08-23
 409318,Sergio Martínez,RM,36,2026-08-23
 409371,Emanuele Lulli,RM,77,2026-11-29
 409376,Hugo García,CF-R,11,2026-12-02
@@ -8471,6 +8845,8 @@ Player,Name,Pos,No,Date
 409602,Thanasis Sitmalidis,SUB,71,2026-11-26
 409625,Nico Pinto,SUB,4,2026-10-22
 409632,George Gryba,SUB,30,2026-08-26
+409634,Lorenzo Paratici,SUB,17,2026-08-17
+409635,Giuseppe Forte,LF,21,2026-08-17
 409636,Karim Diop,SUB,38,2026-10-27
 409658,Yassin Moslih,SUB,42,2026-10-15
 409660,Nordan Mukiele,AM-L,19,2026-11-21
@@ -8481,7 +8857,7 @@ Player,Name,Pos,No,Date
 409871,Franck Tchaouna,SUB,25,2026-11-30
 409872,Franky Tchaouna,CM-R,28,2026-11-30
 409907,Logan Dobbs,CD-R,26,2026-11-07
-409944,Soufian Gouram,SUB,33,2026-11-22
+409944,Soufian Gouram,SUB,33,2026-12-01
 410093,Wiktor Nowak,CM-L,30,2026-11-25
 410123,Kristiyan Balov,SUB,8,2026-10-15
 410135,Murad Mammadov,SUB,47,2026-11-26
@@ -8521,6 +8897,7 @@ Player,Name,Pos,No,Date
 411758,Ibon Sánchez,RM,24,2026-11-29
 411877,Javier Sarasa,AM-L,36,2026-10-04
 411878,Rob Tankiewicz,SUB,33,2026-08-25
+411903,David Abrangao,LB,3,2026-08-24
 411950,Urko Collado,AM-R,14,2026-11-18
 411953,Antonio Moreno,SUB,44,2026-09-12
 411954,Peru Ruiz,F,9,2026-11-18
@@ -8548,7 +8925,7 @@ Player,Name,Pos,No,Date
 412112,Moha Bassele,LM,19,2026-10-29
 412120,Nazar Domchak,G,29,2026-11-04
 412135,David Ruiz Montero,LB,21,2026-11-28
-412139,Adrian Lickunas,SUB,17,2026-10-17
+412139,Adrian Lickunas,AM-R,17,2026-12-02
 412174,Óscar Vacas,F,15,2026-10-27
 412188,Ousmane Camara,F,9,2026-11-29
 412217,Mezian Soares,CF-L,38,2026-11-28
@@ -8632,6 +9009,7 @@ Player,Name,Pos,No,Date
 413818,Simone Lontani,SUB,76,2026-11-21
 413833,Dion Hofmeister,,44,2026-10-31
 413839,Samba Konate,SUB,45,2026-09-20
+413841,Melih Sayin,LM,30,2026-08-23
 413851,Ylann Marie-Rose,G,1,2026-08-08
 413856,Tidiane Diarrassouba,SUB,7,2026-10-16
 414033,Julián Rivas,G,13,2026-10-29
@@ -8642,6 +9020,7 @@ Player,Name,Pos,No,Date
 414085,Iván Medina,LM,30,2026-12-01
 414123,Flávio Gonçalves,SUB,58,2026-10-21
 414124,Salvador Blopa,SUB,70,2026-11-03
+414161,Ale Gomes,CD-R,95,2026-09-02
 414170,Michael Oladipupo,CD-R,6,2026-10-27
 414177,Christian Ferreres,SUB,35,2026-12-02
 414191,Kilian Belazzoug,G,60,2026-11-29
@@ -8651,13 +9030,13 @@ Player,Name,Pos,No,Date
 414295,Huseini Nakoha,CD-L,35,2026-12-01
 414299,Bil Nsongo,SUB,32,2026-12-02
 414328,Mervan Müjdeci,SUB,83,2026-11-01
-414334,Luca Vozar,SUB,38,2026-09-05
+414334,Luca Vozar,CM-R,38,2026-10-28
 414340,Ed Nolan,SUB,32,2026-11-21
 414350,Selton Sánchez,SUB,44,2026-10-29
 414396,Amir Bouhamdi,SUB,37,2026-10-20
 414398,Noah Donkor,SUB,31,2026-10-17
 414466,Ange Lago,,90,2026-11-20
-414492,Friedrich Müller,CD-L,42,2026-11-28
+414492,Friedrich Müller,CD-L,42,2026-12-01
 414501,Marouane Admar,CM-L,22,2026-10-10
 414502,Pharell Hensel,SUB,14,2026-09-18
 414523,Barnaby Williams,SUB,53,2026-10-31
@@ -8706,7 +9085,9 @@ Player,Name,Pos,No,Date
 416399,Mathys Houdayer,AM,31,2026-11-21
 416401,Maël Gernigon,CD-L,34,2026-11-22
 416403,Mathis Lainé,SUB,32,2026-10-23
-416416,Tim Schnitzer,SUB,37,2026-11-29
+416412,Albert Millgramm,CF-R,19,2026-08-23
+416413,Felix Vogler,CD-R,27,2026-08-24
+416416,Tim Schnitzer,SUB,37,2026-12-02
 416422,Nathan Mbala,SUB,22,2026-11-20
 416429,Mamadou Koné,F,42,2026-11-28
 416456,Noah Engelbreth,,22,2026-11-08
@@ -8718,7 +9099,7 @@ Player,Name,Pos,No,Date
 416515,Mathis Mout,CM-L,80,2026-11-08
 416520,Mattia Pellini,CD-R,19,2026-11-24
 416559,Linus Alperud,SUB,7,2026-11-26
-416636,Ayoube Amaimouni,SUB,29,2026-11-28
+416636,Ayoube Amaimouni,RM,29,2026-12-02
 416639,Mwisho Mhango,,21,2026-11-08
 416646,Max Nielsen,SUB,25,2026-11-26
 417256,Matah Yondjio,SUB,33,2026-10-25
@@ -8730,6 +9111,7 @@ Player,Name,Pos,No,Date
 417375,Mattia Alborghetti,CD-L,27,2026-10-31
 417377,Ali Diabaté,CD-L,6,2026-08-22
 417378,Saikuba Jarju,SUB,30,2026-11-01
+417396,Gianluca Pelzer,CD-R,25,2026-08-22
 417402,Wisdom Acquah,SUB,32,2026-11-08
 417605,Youssoupha Niang,CF-R,7,2026-11-28
 417615,Briar Bateman,SUB,20,2026-11-06
@@ -8744,6 +9126,7 @@ Player,Name,Pos,No,Date
 418014,Rodrigo Marina,SUB,29,2026-11-12
 418030,Malik Pimpong,SUB,35,2026-11-21
 418089,Andrews Adjabeng,SUB,34,2026-11-28
+418165,Ibrahim Ati Allah,SUB,45,2026-08-22
 418182,Lapo Deli,SUB,44,2026-10-23
 418212,Elijah Gift,AM-R,27,2026-10-24
 418374,Marko Soldic,SUB,16,2026-11-21
@@ -8769,8 +9152,9 @@ Player,Name,Pos,No,Date
 419048,Aaron Mayol,SUB,33,2026-11-21
 419060,Rubén Catalá,CF-L,17,2026-10-29
 419262,Alfie Merritt,SUB,17,2026-08-08
+419269,Niklas Varelmann,SUB,36,2026-08-21
 419831,Arda Özyar,SUB,17,2026-09-13
-419914,Ikem Ugoh,SUB,27,2026-11-28
+419914,Ikem Ugoh,SUB,27,2026-12-01
 419920,Ibrahim Diabaté,SUB,8,2026-11-26
 419943,Steeve Kango,RB,37,2026-11-26
 419964,Gabriel Okoro,CM,32,2026-12-02
@@ -8779,13 +9163,14 @@ Player,Name,Pos,No,Date
 420872,Matej Deket,AM,89,2026-11-26
 420882,Andria Bartishvili,SUB,11,2026-10-22
 420913,Pavel Kacor,SUB,32,2026-11-25
+420938,Lenny Borges,AM-L,9,2026-08-22
 420982,Amin Cosic,SUB,19,2026-11-25
 421172,Brahima Magassa,CD-R,28,2026-10-22
 421249,Miguel Conde,SUB,28,2026-11-22
 421310,Javier Morcillo,SUB,47,2026-12-01
 421480,Leon Scarlett,SUB,33,2026-10-17
 421694,Abdoulaye Mbaye,CF-L,56,2026-10-23
-421697,Simone Lottici Tessadri,SUB,8,2026-11-25
+421697,Simone Lottici Tessadri,AM,8,2026-12-02
 421735,Linus Güther,,49,2026-11-21
 421740,Bané Diatta,SUB,36,2026-10-18
 421762,Alejandro Morante,SUB,32,2026-12-02
@@ -8799,19 +9184,22 @@ Player,Name,Pos,No,Date
 422015,Sullivan Booth,SUB,30,2026-08-08
 422029,Mata,CF-L,34,2026-12-02
 422046,Rafa Cruz,SUB,32,2026-10-11
-422093,David Schramm,SUB,41,2026-09-05
+422093,David Schramm,SUB,41,2026-12-02
 422095,Kelyann Bezahaf,SUB,74,2026-11-29
 422110,Adam Baallal,SUB,32,2026-10-10
 422137,Nico Guillén,LM,27,2026-10-29
+422146,Fadih Vasic,SUB,43,2026-10-27
 422169,Stefan Amarandei,SUB,37,2026-11-29
 422177,Jaime Tobajas,SUB,31,2026-10-27
 422178,Pape Dieng,SUB,17,2026-09-18
 422183,Miguel Calatayud,SUB,34,2026-11-29
+422188,Mikail Demirhan,SUB,19,2026-08-21
 422250,Tom Hobrecht,,26,2026-11-28
 422327,Marvin Nasnas,SUB,34,2026-10-15
 422929,Christian Imga,SUB,33,2026-10-29
 422939,Holmes Zamorano,CD-L,38,2026-11-08
 422950,Djibril Diallo,SUB,7,2026-10-19
+422953,Federico Croci,SUB,70,2026-08-14
 422954,Edoardo Biondini,SUB,39,2026-11-28
 422969,Aymen Ammaouch,SUB,49,2026-11-06
 423018,Fabio Garcia-Moreno,SUB,39,2026-12-01
@@ -8828,13 +9216,46 @@ Player,Name,Pos,No,Date
 3096765,Hamza Kadamani,SUB,38,2026-10-30
 3097520,Matej Strika,SUB,27,2026-10-15
 3097934,Itay Rotman,CD-L,12,2026-10-22
+3098167,Manimeldura Leon Perera,LM,12,2026-08-22
 3098218,Alessandro Di Nunzio,SUB,63,2026-10-17
+3098250,Tristan Sören Teuber,SUB,20,2026-08-23
+3098252,Lennard Becker,CM-L,25,2026-08-24
+3098262,Philippe Markvoort Beke,CD-L,22,2026-08-23
+3098264,Can Beklan Coşkun,LB,27,2026-08-22
+3098275,Timon Burmeister,RB,28,2026-08-23
+3098276,Lasse Faßmann,CD-L,33,2026-08-22
+3098281,Sean Horozović,SUB,20,2026-08-23
+3098284,Maximilian Braune,G,1,2026-08-22
+3098288,Omar Rahimić,LM,18,2026-08-23
 3098290,Theo Janotta,SUB,20,2026-11-28
+3098295,Lovis Frederik Bierschenk,LM,7,2026-08-21
+3098296,Jan-Simon Symalla,SUB,23,2026-08-22
+3098304,Xaver Kiefersauer,SUB,27,2026-08-24
+3098306,Kushtrim Asallari,RM,20,2026-08-21
 3098307,Bernd Riesselmann,SUB,22,2026-11-28
+3098318,Emre Erdoğan,AM-L,19,2026-08-22
+3098320,Emilio Munser,CM-R,16,2026-08-23
+3098327,Benedikt Patrick Blum,SUB,2,2026-08-23
 3098332,Tayar Tasdelen,SUB,30,2026-09-05
+3098333,Abdellatif El Mahaoui,CF-L,19,2026-08-23
 3098337,Clemens Lippmann,SUB,29,2026-11-07
+3098340,Ömer Yavuz,SUB,6,2026-08-22
+3098343,Samuel Moïse Althaus,SUB,44,2026-08-21
+3098346,Frederik Rahn,RM,23,2026-08-22
+3098354,Christopher Wähling,AM-L,8,2026-08-22
+3098361,Robin Krolikowski,CM-R,16,2026-10-28
+3098362,Hugo Brandes,SUB,15,2026-10-28
+3098365,Tom Gaida,AM-R,7,2026-08-22
+3098366,Tobias Bothe,F,11,2026-10-28
+3098367,Moritz Ben Onken,G,1,2026-10-28
+3098368,Keita Taguchi,CM-L,5,2026-10-28
+3098371,Philip Gramberg,SUB,4,2026-10-28
+3098378,Noah Can Kardam,SUB,27,2026-08-24
+3098380,David Kébé,CD-R,5,2026-08-24
+3098388,Jonas Hartl,RM,21,2026-08-24
 3098400,Gbemi Kingslyn Arubi,SUB,9,2026-11-07
 3098491,Tyris Dong,,9,2026-11-20
+3098519,Moritz Reimers,SUB,22,2026-08-22
 3098543,Asuma Ikari,SUB,32,2026-09-20
 3098560,Tony Reitz,SUB,14,2026-11-29
 3098579,Marko Zrilic,CM-R,41,2026-11-27
@@ -8846,8 +9267,10 @@ Player,Name,Pos,No,Date
 3098720,Adam Abdelilah Guram,SUB,26,2026-11-26
 3098820,Stephen Jighjigh Ende,,17,2026-11-26
 3098868,Jack Reagan Maskell,F,9,2026-11-07
+3098873,Bernie Lennemann,SUB,7,2026-08-21
 3098895,Josué Yamir Vergara Ortega,F,47,2026-11-26
 3098951,Baboucarr Faal,SUB,23,2026-10-22
+3099037,Julian Ulbricht,F,10,2026-08-21
 3099044,Leo Hofstädter,SUB,7,2026-11-03
 3099164,Ilari Akseli Kangasniemi,CD-L,24,2026-11-06
 3099337,Daniel Claude Junior Adjessa,F,2,2026-11-26
@@ -8855,12 +9278,16 @@ Player,Name,Pos,No,Date
 3099457,Diego Marcolini,SUB,74,2026-11-29
 3099459,Guglielmo Mignani,F,32,2026-10-31
 3099462,Enrico Silletti,CD,18,2026-11-29
+3099474,Andrea Allegretto,CD-L,6,2026-08-14
+3099475,Marco Giugliano,AM-L,24,2026-08-14
 3099476,Mohammed Amine Chakir,SUB,9,2026-11-28
 3099478,Raffaele Romano,RB,25,2026-11-28
 3099491,Daniel Perin,LB,18,2026-11-24
 3099514,Emiliano Pattarello,AM-R,10,2026-11-29
 3099515,Matteo Gilli,CD-L,13,2026-11-29
 3099524,Oskar Kubiak,SUB,8,2026-11-25
+3099539,Leon Prosche,SUB,13,2026-08-22
+3099569,Hjalte Morel Lærke,SUB,34,2026-08-17
 3099572,Alfred Gøthler,SUB,19,2026-12-01
 3099575,Jykese Fields,SUB,46,2026-11-05
 3099576,Taycan Macid Etcibasi,,28,2026-10-10
@@ -8874,8 +9301,10 @@ Player,Name,Pos,No,Date
 3100434,Sebastián Alejandro Flores,LM,27,2026-12-01
 3100684,Luca Bacchin,SUB,29,2026-11-29
 3100692,Simon Lengen,SUB,80,2026-10-22
+3100694,Yannick Michaelis,RM,41,2026-08-21
+3100702,Yunus Ünal,SUB,24,2026-08-22
 3100707,Manolo Merx,SUB,48,2026-08-30
-3100709,Jason Manuel Ponente Ramirez,SUB,37,2026-10-18
+3100709,Jason Manuel Ponente Ramirez,SUB,37,2026-10-27
 3100788,Hugo Pérez Sañudo,RB,38,2026-12-01
 3100789,Bernard Sarppong Somuah,F,7,2026-09-20
 3100790,Sergio Beltrán Santander,SUB,27,2026-10-27
@@ -8913,6 +9342,7 @@ Player,Name,Pos,No,Date
 3102818,Robbie Gallagher,LM,12,2026-11-07
 3102992,Bright Ede,CD-L,22,2026-10-16
 3103155,Louis Immanuel Passavant,SUB,54,2026-10-15
+3103172,Leo Eberle,CD-R,5,2026-08-24
 3103587,John Otomewo,SUB,5,2026-10-26
 3103632,Gianmarco Di Biase,F,14,2026-08-08
 3103767,Hugo García Fernández,CM-R,18,2026-12-02
@@ -8922,15 +9352,17 @@ Player,Name,Pos,No,Date
 3104059,James Potter,SUB,30,2026-11-07
 3104060,Leigh Whelan,CM,4,2026-11-07
 3104061,Harry Huby,SUB,20,2026-11-07
-3104145,Noah Codjo-Evora,F,36,2026-11-28
-3104151,Tim Binder,SUB,46,2026-11-25
+3104145,Noah Codjo-Evora,F,36,2026-12-01
+3104151,Tim Binder,SUB,46,2026-12-01
 3104269,David Pecellin Garcia,SUB,33,2026-10-27
 3104278,Antonio Arcos García,LM,19,2026-10-29
 3104298,Godlove Oppong,SUB,18,2026-11-09
 3104614,Remi Efunnuga,CF-L,19,2026-11-08
 3104884,Daryll Benlahlou,SUB,23,2026-11-21
+3104923,Franz Xaver Bleicher,SUB,4,2026-08-22
 3105065,Dominik Spath,SUB,49,2026-11-21
 3105335,Tobias Heß,SUB,43,2026-09-11
+3105350,Nils Lihsek,LM,8,2026-08-22
 3105616,Miraç Acer,SUB,3,2026-11-28
 3105656,Manuel Rivera Domínguez,CD-L,33,2026-11-29
 3105657,Roberto Rosado Márquez,SUB,32,2026-08-15
@@ -8943,10 +9375,12 @@ Player,Name,Pos,No,Date
 3106473,Louis Millard,SUB,39,2026-11-07
 3106474,Lucas Griffiths-Brown,SUB,38,2026-08-08
 3106502,Leon Noel Mergner,SUB,33,2026-11-20
+3106510,Willi Alfons Kamm,AM-L,22,2026-08-22
 3106512,Jesús Vizcay Hurtado,SUB,34,2026-12-01
 3106679,Alonso Nyada Villacañas,SUB,14,2026-10-29
 3106689,Arda Hilmi Şengül,SUB,15,2026-11-29
 3106690,Kenan Fakılı,SUB,42,2026-08-22
+3106847,Kilian Skolik,F,23,2026-08-23
 3106924,Paul Bright Max Erevbenagie,AM-L,38,2026-11-27
 3107017,Merlin Sinanović,SUB,49,2026-11-01
 3107238,Charlie Wooding,RM,17,2026-11-08
@@ -8957,11 +9391,13 @@ Player,Name,Pos,No,Date
 3107643,Samuel Pedraja Díez,CF-R,23,2026-12-01
 3107644,Álvaro Santamaría De Blas,RB,2,2026-10-29
 3107949,Angel Davila Outerelo,SUB,19,2026-11-30
+3108131,Moritz Kretzer,RM,14,2026-08-23
 3108144,Hasan Jannis Zaydan,SUB,42,2026-10-24
 3108151,Vique Domingos Gomes,RM,22,2026-10-29
 3108501,Víctor García Mingo,SUB,18,2026-11-14
 3109216,Joan Mascaró Amer,LM,19,2026-12-01
 3109554,Niko Iličević,SUB,23,2026-11-28
+3109719,Anas Slimani,SUB,34,2026-08-23
 3109879,Isaac Abankwah,RB,2,2026-11-07
 3109983,George Kattah,SUB,19,2026-11-07
 3110074,Freddie Cowin,SUB,34,2026-11-07
@@ -8983,6 +9419,7 @@ Player,Name,Pos,No,Date
 3111586,Xavello Djave Lyam Druiventak,SUB,14,2026-11-24
 3111590,Giulio Scuderi,LB,73,2026-09-12
 3111598,Romeo Sandrucci,RM,30,2026-10-28
+3111867,Jean Miguel Boog,CD,25,2026-08-23
 3112088,Mustafa Kuzey Akçay,SUB,81,2026-10-22
 3113344,Mekhi Anthony Gray,SUB,32,2026-11-28
 3113464,Flinto Augusto Patrão Da Costa,SUB,98,2026-11-26
@@ -8994,6 +9431,16 @@ Player,Name,Pos,No,Date
 3113855,Adrián Expósito López,SUB,11,2026-12-01
 3113856,Flavio André Ribeiro Guimaraes,SUB,7,2026-12-01
 3114182,Marwane Kritta,SUB,70,2026-11-28
+3114423,Julian Matthias Boccaccio,SUB,19,2026-08-23
+3114526,Jonas Singer,AM,31,2026-08-22
+3114704,Philipp Ratz,CD-L,5,2026-08-23
+3114705,Finn Schubert,SUB,4,2026-08-23
+3114706,Elias Opoku Boadi,SUB,22,2026-08-23
+3114707,Keanu Diskau,CD,12,2026-08-23
+3114813,Elias Kourouma,RM,33,2026-08-23
+3114814,Lars Warschewski,CM-L,10,2026-08-23
+3114816,Jonah-Frederik Wagner,CF-R,8,2026-08-23
+3114840,Lamine Kourouma Mohamed,SUB,25,2026-08-23
 3114852,Jean-Guy Akpa Akpro,AM-R,92,2026-11-23
 3114977,Emi̇Rhan Boz,SUB,66,2026-11-22
 3115001,Grégory Ayem,SUB,90,2026-10-31
@@ -9004,7 +9451,11 @@ Player,Name,Pos,No,Date
 3115984,Gnangoro Bouare Samake,SUB,36,2026-12-01
 3116071,Iaia Manco Danfa,SUB,39,2026-10-18
 3116167,Till Wegener,SUB,42,2026-09-04
+3116245,Kingsley Helmut Marcinek,SUB,2,2026-08-23
+3116475,Cristian Leone,SUB,17,2026-08-22
+3116476,Raphael Wach,SUB,8,2026-08-22
 3116518,Evan Humphries,LB,3,2026-11-06
+3116557,Benedikt Hoppe,CD-R,6,2026-08-22
 3116691,Mario Peregrina Vargas,SUB,18,2026-10-29
 3116725,Kaïs Houdoussi Barry,SUB,50,2026-11-05
 3117261,Xavier Junior Mandza Tsiendi,CD-L,35,2026-11-21
@@ -9015,10 +9466,14 @@ Player,Name,Pos,No,Date
 3117859,Javier Entrecanales Monasterio,CD-R,4,2026-11-10
 3117861,Asier Hernáiz Tejada,LB,3,2026-11-10
 3118183,Alejo Garnica,SUB,18,2026-09-12
+3118243,Arian Ortivero Calderon,SUB,12,2026-08-22
+3118244,Fabio Wagner,AM-R,9,2026-08-22
+3118247,Lance Fiedler,LB,47,2026-08-22
 3118252,Ezequiel Díaz Romero,CF-L,10,2026-10-29
 3118253,Marcos Alconchel García,G,13,2026-10-29
 3118260,Thomas Bradley,SUB,54,2026-08-01
 3118261,Noah Dafydd Anyadike,CD-R,40,2026-08-25
+3118327,Adrian Asani,SUB,19,2026-10-28
 3118459,Jasper Fynn Reinhold,SUB,38,2026-09-20
 3118603,Jorge Maceira González,SUB,19,2026-12-02
 3118648,Guillem Badía Gutiérrez,LB,39,2026-12-01
@@ -9059,6 +9514,7 @@ Player,Name,Pos,No,Date
 3121488,Owen Dean,SUB,18,2026-11-07
 3121766,Ibrahima Danfakha Keita,CF-R,36,2026-10-29
 3121808,Rael-Tshimbela Nakuzola,,47,2026-11-22
+3121864,Elia Dittrich,LB,21,2026-08-22
 3122033,Christ Dorian Okou,F,90,2026-10-23
 3122146,Alan Mondesir,SUB,7,2026-11-20
 3122203,Bryan Rigobert Song Bahanag,SUB,39,2026-11-06
@@ -9107,6 +9563,7 @@ Player,Name,Pos,No,Date
 3124795,Anis Soubeir,SUB,46,2026-11-29
 3124903,Rubén Ávila Acosta,RB,12,2026-10-27
 3124980,Marc Kornwachs Barjuan,SUB,35,2026-11-07
+3125450,Gianmarco Cipriani,SUB,29,2026-08-14
 3125566,Gabriel Jiménez Carpintero,SUB,39,2026-10-29
 3125568,Manuel González González,SUB,17,2026-12-01
 3125569,Christian Laguëra Cagigas,RB,24,2026-12-01
@@ -9134,7 +9591,21 @@ Player,Name,Pos,No,Date
 3127401,Alassane Sy,SUB,27,2026-11-20
 3127508,Iñaki Saenz De Viteri Barrado,SUB,23,2026-12-02
 3127512,Jon Ander Barriga Román,CM-L,23,2026-11-13
+3127753,Nils Ahmann,SUB,1,2026-09-01
+3127773,Julius Emil Stegemann,CD-R,24,2026-09-01
+3127774,Jorma Rudolf Gerhard Eggers,CD-L,18,2026-09-01
+3127776,Janek Wrede,CD,15,2026-09-01
+3127779,Christopher Grünewald,RB,33,2026-09-01
 3127782,Mustafa Coşkun Tosun,SUB,80,2026-11-08
+3127784,Laurel Glen Aug,SUB,3,2026-09-01
+3127786,Piet Ole Oldag,CM-R,8,2026-09-01
+3127787,Semir Demirovic,SUB,5,2026-09-01
+3127810,Hammed Umer Nawaz,CM-L,11,2026-09-01
+3127811,Malte Wilhelm,SUB,10,2026-09-01
+3127812,Tjorven Bastian Dan Köhler,F,7,2026-09-01
+3127815,Moses Magens,SUB,22,2026-09-01
+3127816,Lionel Aloilela Coelestin Edward Von Zitzewitz,LB,27,2026-09-01
+3127819,Fabian Lemke,LM,21,2026-09-01
 3127908,David Hernáiz García,AM-L,39,2026-10-29
 3127967,Tommaso Annoni,CM-R,18,2026-11-24
 3127968,Edoardo Torrielli,G,12,2026-10-24
@@ -9142,6 +9613,18 @@ Player,Name,Pos,No,Date
 3127975,Hatem Mimoune,,30,2026-08-14
 3127976,Chamsedin Kouranfal,CM-L,61,2026-10-26
 3128000,Tiago Olmedo Vila,LB,28,2026-11-28
+3128139,Julian Andres Suaterna,SUB,16,2026-08-21
+3128140,Farid Omorou,CF-L,15,2026-08-21
+3128143,Simon Sell,G,1,2026-08-21
+3128147,Kohei Nakano,LM,14,2026-08-21
+3128148,Fumito Okihara,CD-L,28,2026-08-21
+3128152,Eghosa Aaron Ogbeide,SUB,17,2026-08-21
+3128154,Memlan Darwish,CD,4,2026-08-21
+3128156,Luca Esposito,SUB,6,2026-08-21
+3128157,Morten Heffungs,F,12,2026-08-21
+3128158,Tyler Nkamanyi,CF-R,11,2026-08-21
+3128163,Maximilian Pohlig,CD-R,24,2026-08-21
+3128165,Niklas Withofs,SUB,5,2026-08-21
 3128223,Javier Rubio Alberquilla,LM,21,2026-10-29
 3128324,Luis Jimeno Pérez,SUB,4,2026-11-12
 3128492,Daniel Mas Soria,CD-L,34,2026-10-10
@@ -9152,14 +9635,25 @@ Player,Name,Pos,No,Date
 3128636,Ángelo García Hidalgo,LB,33,2026-12-02
 3128637,Chinaza Marvellous Onouha Okonyia,SUB,19,2026-12-02
 3128651,Iván Alonso Martín,RB,34,2026-10-27
+3128680,Toby Michalski,LM,19,2026-08-23
+3128684,Giulio Baroncelli,SUB,71,2026-08-15
 3128685,Juan Carlos González Godinez,RM,14,2026-10-29
 3128689,Diego Robles Cuesta,SUB,17,2026-10-27
+3128703,Luis Bürger,RM,15,2026-08-23
+3128706,Manuel Seibt,SUB,17,2026-08-23
+3128708,Maximilian Tesche,SUB,6,2026-08-23
+3128709,Aaron Stephan,SUB,14,2026-08-23
+3128711,Bastian Dreßler,LB,4,2026-08-23
+3128717,Miguel Pereira Rodrigues,CF-L,10,2026-08-23
+3128719,Valentino Schubert,SUB,16,2026-08-23
 3128726,Matthew Crowther,SUB,35,2026-11-07
+3128729,Paul Pahlow,CM-L,33,2026-08-23
 3128976,Jorge Castellanos Del Olmo,RM,33,2026-12-01
 3129002,Asier Bonel Aicua,SUB,30,2026-10-29
 3129042,Manel Usedo Domingo,CM-R,34,2026-12-01
 3129043,Marc Santos Gavilán,LB,33,2026-11-27
 3129045,Alberto Calatrava Ragull,SUB,38,2026-12-01
+3129110,Noe Mael Tagne,SUB,33,2026-08-16
 3129134,Joan Anaya Balaña,RB,17,2026-10-27
 3129214,Yacouba Kone,SUB,39,2026-09-19
 3129222,Hugo García Garabal,F,18,2026-11-12
@@ -9176,6 +9670,28 @@ Player,Name,Pos,No,Date
 3130135,Michael Williams,CD-L,7,2026-11-09
 3130303,Richard Ilara,SUB,76,2026-11-08
 3130312,Jackson King,SUB,2,2026-11-08
+3130343,Jonas Sträßer,SUB,21,2026-08-23
+3130351,Daniel Rudi,SUB,7,2026-08-23
+3130359,Ledjon Fikaj,CF-L,27,2026-08-22
+3130361,Jerome Albritton,SUB,42,2026-08-22
+3130362,Karim Bockau,SUB,19,2026-08-22
+3130364,Diyar Saka,CF-R,30,2026-08-22
+3130394,Hiroya Suguro,CM-L,47,2026-08-21
+3130395,Lenni Castrop,RM,26,2026-08-21
+3130452,Julien Pascal Gründker,RM,5,2026-08-22
+3130464,Arne Exner,G,30,2026-08-22
+3130465,Tom Joshua Muhlack,CD-R,4,2026-08-22
+3130467,Wilson Alex Pinto Coelho Junior,CD-L,16,2026-08-22
+3130469,Raphael Thinius,RB,19,2026-08-22
+3130495,Nevio Scheuer,AM,18,2026-08-22
+3130496,Max Ratzeburg,SUB,24,2026-08-22
+3130497,Nick Tappe,SUB,6,2026-08-22
+3130498,Bo Weishaupt,SUB,80,2026-08-22
+3130499,Tjark Etienne Dörr,F,20,2026-08-22
+3130608,Fabian Schmid,RB,2,2026-08-23
+3130609,Christian Cernenchi,SUB,3,2026-08-23
+3130611,Silas Drumm,SUB,34,2026-08-23
+3130612,Nikita Ebel,SUB,9,2026-08-23
 3130648,Javier González Diaz,SUB,36,2026-09-19
 3130900,Marcos Sanz Romero,SUB,30,2026-10-29
 3130908,Jules Bouffandeau,SUB,37,2026-11-22
@@ -9183,11 +9699,13 @@ Player,Name,Pos,No,Date
 3131034,Guillermo Castrillejo Manso,SUB,7,2026-10-29
 3131039,Marcos Lopes Marqués,RB,22,2026-12-01
 3131176,Iker Burgos López,CF-R,20,2026-12-01
+3131361,Dominik Dohmen,SUB,8,2026-08-21
 3131879,Manuel Ángel Castillo Rodríguez,SUB,26,2026-10-29
 3131916,Idrissa Soukouna,SUB,36,2026-11-28
 3131927,Aboulaye Camara,SUB,38,2026-09-05
 3132073,Diego Monzón,CM-R,26,2026-10-27
 3132074,Gonzalo Arantegui Marín,SUB,28,2026-10-27
+3132169,Christian Wojenmaster,SUB,27,2026-08-23
 3132216,Djibril Ouziad,LB,20,2026-11-28
 3132268,Pablo Carmona García,CD-L,5,2026-10-27
 3132290,Alejandro Hurtado Giner,SUB,23,2026-10-27
@@ -9370,7 +9888,7 @@ Player,Name,Pos,No,Date
 3143913,Joan Company Gregori,G,1,2026-10-27
 3143915,Rubén Gabriel Murcia Chaparro,SUB,14,2026-10-27
 3143916,Fernando Sastre Pastor,CM-R,24,2026-10-27
-3144056,Gabriel Herzuah,SUB,26,2026-10-17
+3144056,Gabriel Herzuah,AM-L,26,2026-12-02
 3144268,Adrián Rodríguez Del Rosario,LB,44,2026-12-01
 3144478,Iker Vives Hidalgo,SUB,26,2026-10-27
 3144483,Jj Briggs,G,1,2026-11-08

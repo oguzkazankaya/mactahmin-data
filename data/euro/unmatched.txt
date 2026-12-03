@@ -1,14 +1,29 @@
+1. FC Heidenheim 1846
+1. FC Lokomotive Leipzig
+1. FC Magdeburg
+1. FC Nürnberg
+1. FC Phönix Lübeck
+1. FC Schweinfurt 05
+1. FC Union Berlin
 AC Milan
 AE Prat
 AEK Athens
+AF Virois
 AFC Bournemouth
 AFC Fylde
 AFC Hornchurch
 AFC Rushden & Diamonds
 AFC Wimbledon
 AGF
+AJ Auxerre
+AS Cannes
+AS Etoile Matoury
+AS Le Gosier
 AS Monaco
+AS Nancy Lorraine
 AS Roma
+AS Tefana
+ASD Torres
 AZ Alkmaar
 Accrington Stanley
 Aguilas
@@ -18,19 +33,33 @@ Albacete
 Alcalá
 Alcoyano
 Aldershot Town
+Alemannia Aachen
 Almería
 Altrincham
 Alvechurch
+Am. du Personnel Municipal Metz
+Amneville
 Amorebieta
 Anaitasuna
 Anderlecht
+Angers
+Anglet Genets
+Angouleme
+Annecy
 Antequera CF
 Ararat-Armenia
+Arcachon
+Arezzo
+Arminia Bielefeld
 Arosa
 Arsenal
+Ascoli
+Asptt Dijon
+Association Still-Mutzig
 Aston Villa
 Atalanta
 Athletic Club
+Atlas Paillade
 Atlético Baleares
 Atlético Calatayud
 Atlético Madrid
@@ -39,36 +68,65 @@ Atlético Paso
 Atlético Pinatarense
 Atlético Tordesillas
 Atlético Unión Güímar
+Audace Cerignola
 Auriense Cented Academy
+Avenir Foot Lozere
+Avranches
+BFC Dynamo Berlin
 Badajoz
+Bahlinger SC 1929
+Balagne
+Balma
 Barakaldo
 Barcelona
+Bari
 Barnet
 Barnsley
 Barrow
+Bastia
+Baume-Les-Dames
 Bayer Leverkusen
 Bayern Munich
+Bayeux
+Bayonne
+Benevento
 Benfica
 Berkhamsted
 Besiktas
+Biesheim
 Birmingham City
 Blackburn Rovers
 Blackpool
+Blois Foot 41
+Bobigny AC
 Bodo/Glimt
+Bologna
 Bolton Wanderers
 Borac Banja Luka
+Bordeaux
 Boreham Wood
 Borussia Dortmund
+Borussia Mönchengladbach
+Boulazac
+Boulogne
+Bourg-Peronnas
+Bourges Foot
 Bradford City
 Braga
+Bremer SV
 Brentford
+Brescia
+Bressuire
+Brest
 Brighton & Hove Albion
 Bristol City
 Bristol Rovers
+Brive
 Bromley
 Burgos
 Burnley
 Burton Albion
+CA Boulay
 CD Artistico Navalcarnero
 CD Baztán
 CD Cuarte
@@ -88,30 +146,59 @@ CF San Rafael
 CP Talayuela
 CS Puertollano
 CSKA Sofia
+Caen
+Cagliari
+Calais
 Cambridge United
+Canet Roussillon FC
 Cardiff City
 Carlisle United
+Carrarese
+Castanet
 Castellón
+Catania
+Catanzaro
 Celta Vigo
 Celtic
+Cercle Paul Bert Brequigny Football
+Cesena
 Ceuta
 Ceuta 6 de Junio
+Chalon-sur-Saone
+Chambéry Savoie
+Chamois Niortais FC
+Chantilly
 Charlton Athletic
+Chassieu Declines FC
+Chateaubriant
+Chatou
+Chauny
 Chelsea
 Cheltenham Town
 Chesterfield
+Choisy Au Bac
 Cieza
+Cittadella
 Ciudad De Lucena
+Claira / St Laurent
+Clermont Foot
 Club Brugge
+Club Franciscain
 Colchester United
 Como
+Concarneau
 Conquense
+Contres
 Coria
+Corte
 Coruxo
+Cosenza
+Cournon
 Covadonga
 Coventry City
 Crawley Town
 Cray Wanderers
+Cremonese
 Crewe Alexandra
 Crystal Palace
 Cultural Leonesa
@@ -119,71 +206,159 @@ Cádiz
 Córdoba
 Deportivo
 Derby County
+Diables Noirs
+Dieppe
+Dijon FCO
 Dinamo Zagreb
 Don Benito
 Doncaster Rovers
 Dover Athletic
+Drancy
+Dunkerque
+Dynamo Dresden
+ES Buxerolles
+ES Thaon
+ESA Linas-Montlhery
+ESAP Metz
 Eastleigh
 Egnatia
 Eibar
+Eintracht Frankfurt
+Eintracht Trier
 Elche
 Eldense
+Empoli
+Energie Cottbus
+Entente Crest-Aouste
+Epinal
+Espaly
 Espanyol
 Everton
 Exeter City
 F.C. København
+FC 08 Homburg
+FC 08 Villingen
 FC Andorra
+FC Augsburg
+FC Bourgoin-Jallieu
+FC Carl Zeiss Jena
 FC Cartagena
+FC Challans
+FC Chambly
+FC Cologne
+FC Eintracht Norderstedt
+FC Erzgebirge Aue
+FC Fleury 91
+FC Freyming
+FC Gütersloh 2000
 FC Halifax Town
+FC Ingolstadt 04
+FC Istres
+FC Limonest
+FC Lourdes
 FC Lugano
 FC Midtjylland
 FC Nordsjælland
 FC Porto
+FC Périgny
 FC Thun
 FC Twente
+FC Viktoria 1889 Berlin
+FCSR Haguenau
+FK Pirmasens
+FV Engers 07
+FV Illertissen
+Feignies
 Fenerbahce
 Ferencvaros
 Feyenoord Rotterdam
+Fiorentina
+Firminy
 Fleetwood Town
+Fontenay Foot
 Forest Green Rovers
+Fortuna Düsseldorf
+Frejus
+Frosinone
 Fulham
+Furiani-Agliani
+GOAL FC
+GSI Pontivy
 Galatasaray
+Genoa
 Getafe
 Gillingham
 Gimnastica Segoviana
 Gimnástica Torrelavega
 Girona
 Granada
+Grau-Du-Roi
+Greifswalder SC
+Grenoble
 Grimsby Town
 Guijuelo
+Guingamp
 Guiseley
+HEBC Hamburg
 Hajduk Split
+Hallescher FC
+Hamburg SV
+Hannover 96
+Hansa Rostock
 Hapoel Be'er
 Harborough Town
 Harrogate Town
+Hauts Lyonnais
 Heart of Midlothian
+Hellas Verona
+Hemelingen
+Hertha Berlin
+Holstein Kiel
+Horizon Patho
 Huddersfield Town
 Huesca
 Hull City
+IC Croix
 Iberia 1999
 Inter D'Escaldes
 Internazionale
 Ipswich Town
 Jablonec
 Jagiellonia Bialystok
+Juve Stabia
 Juventus
+Juventus Papus
 KAA Gent
 Kairat Almaty
+Kaiserslautern
+Karlsruher SC
 Kauno Zalgiris
+Kickers Offenbach
 Kidderminster Harriers
+Koetzingue
 KuPS Kuopio
 LASK Linz
+La Baule-Le Pouliguen
+La Roche-sur-Yon
+La Tamponnaise
+Lannion
 Las Palmas
+Lazio
+Le Havre AC
+Le Mans
+Le Pays Du Valois
+Le Poire SV
+Le Puy
+Le Touquet
+Lecce
 Lech Poznan
 Leeds United
 Leganés
 Leicester City
 Lens
+Les Herbiers
+Les Sables
+Les Ulis
 Levante
 Levski Sofia
 Leyton Orient
@@ -193,61 +368,118 @@ Lincoln City
 Lincoln Red Imps
 Liverpool
 Llanera
+Lohne
+Loon Plage FC
+Lorient
 Luton Town
 Lyon
+Lyon-Duchère
+Lyon-la-Duchere
+Lüneburger SK Hansa
+MSV Duisburg
 Macclesfield FC
+Mainz
+Maisons-Alfort
 Mallorca
 Manacor
 Manchester City
 Manchester United
 Manresa
 Mansfield Town
+Mantova
 Maracena
 Marine
+Marmande
 Marseille
+Martigues
+Massay
+Mazeres Uzos Rontignon
+Metz
 Middlesbrough
 Mijas Las Lagunas
 Millwall
 Milton Keynes Dons
 Mirandés
 Mjällby AIF
+Modena
+Montigny-Les-Metz
+Montlouis
+Montlucon Football
+Montpellier
+Montreuil FC
+Monza
 Málaga
 NEC Nijmegen
 NK Celje
+Nantes
 Napoli
+Neslois
+Neuvillette-Jamin
 Newcastle United
 Newport County
+Nice
+Nimes
 Northampton Town
 Norwich City
 Nottingham Forest
 Notts County
+Nueillaubiers
 Numancia
 OFI Crete
+Oberlauterbach
 Oldham Athletic
 Olympiacos
+Olympique Charleville Prix AM
+Olympique De Cayenne
+Olympique Marcquois
+Olympique des Membres de Cambrai Amerique
 Omonia Nicosia
+Orléans
 Osasuna
 Oxford City
 Oxford United
 PSV Eindhoven
+Padova
 Pafos
+Palermo
 Panathinaikos
+Paris 13 Atletico
+Paris FC
 Paris Saint-Germain
+Parma
+Pau
+Pays de Saint-Omer
+Perros-Louannec
+Pescara
 Peterborough United
 Peña Sport
+Pisa
+Plabennec
 Plymouth Argyle
 Plymouth Parkway
 Poblense
 Ponferradina
+Pont-de-Cheruy
+Pontarlier
 Pontevedra
 Port Vale
 Portsmouth
 Portugalete
+Potenza
 Preston North End
+Preußen Münster
+Puissalicon Magalas
 Queens Park Rangers
 RB Leipzig
 RB Salzburg
+RC Saint-Joseph
+RSV Eintracht
+Racing Besancon
+Racing Chambery
+Racing Club de France
 Racing Santander
+Raon-l'Etape
+Ravenna
 Rayo Majadahonda
 Rayo Vallecano
 Reading
@@ -262,80 +494,216 @@ Real Zaragoza
 Real Ávila
 Recreativo Huelva
 Red Star Belgrade
+Red Star FC 93
+Reggiana
+Reipertswiller
+Rennes TA
 Reus FC Reddis
+Rhone Crussol Foot
 Ribadesella
 Riga FC
+Rimini
+Riom
+Rives 82
+Riviera
 Rochdale
+Rochefort FC
+Rodez Aveyron
+Rot-Weiss Essen
 Rotherham United
+Rouen
+Rumilly Vallières
+SC Amiens
 SC Freiburg
+SC Paderborn 07
+SC St. Tönis
+SC Toulon
+SC Verl 1924
 SD Noja
+SG Sonnenhof Großaspch
 SK Brann
 SK Sturm Graz
+SSV Jahn Regensburg
+SSV Jeddeloh II
+SSV Ulm 1846
+SU Dives-Cabourg
+SV Atlas Delmenhorst
+SV Darmstadt 98
+SV Elversberg
+SV Meppen
+SV Sandhausen
+SV Waldhof Mannheim
+SV Wehen Wiesbaden
+Saarbrücken
 Sabah FK
+Sablé FC
+Sag Cestas
+Saint Denis FC
+Saint Sebastien
+Saint-Brieuc
+Saint-Cyr Collonges
+Saint-Die Kellermann
+Saint-Pauloise FC
+Saint-Pierre Milizac
+Saint-Pryvé Saint Hilaire
+Saint-Renan
+Saint-Étienne
 Salamanca UDS
+Salernitana
 Salford City
 Salisbury FC
+Sampdoria
 San Sebastián de los Reyes
 Sant Andreu
+Sassuolo
+Schalke 04
+Schott
 Scunthorpe United
+Sedan
+Selongey
+Senlis
 Sestao
 Sevilla
+Seyssinet
 Shakhtar Donetsk
 Sheffield United
 Sheffield Wednesday
 Sholing
 Shrewsbury Town
 Sint-Truidense
+Siroco Les Abymes
 Slavia Prague
 Slovan Bratislava
+Sochaux
 Southampton
+SpVgg Greuther Fürth
 Sparta Prague
+Spezia
+Sport Athlétique Mérignacais
+Sportfreunde Lotte
 Sporting CP
+Sporting Club Baie-Mahault
 Sporting Gijón
 Sporting Hortaleza
 Sporting de Alcázar
+St Andre St Macaire
+St Martin Tatinghem
+St Paul en Jarez
+St-Ouen L'Aumone
+St. Pauli
+Stade Bordelais
+Stade Briochin
+Stade Béthunois
+Stade Castelbourgeois
+Stade Laval
+Stade Pontivy
 Stade Rennais
+Stade Sotteville
+Stade de Reims
 Stafford Rangers
 Stevenage
 Stockport County
 Stoke City
+Strasbourg
+Strasbourg Koenigshoffen
+Sudtirol
 Sunderland
+Sundhoffen
 Sutton United
 Swansea City
 Swindon Town
+TBD Away
+TBD Home
 TSG Hoffenheim
+TSV 1860 Munich
+TSV Eintracht Braunschweig
+TUS Koblenz
+Talange
 Tavernes de la Valldigna
 Tenerife
+Ternana
+Teutonia Ottensen
+Thionville
+Tinteniac St Domineuc
+Torino
 Torreense
 Tottenham Hotspur
+Toulouse
+Tourcoing
+Tours
 Trabzonspor
 Tranmere Rovers
+Trelissac FC
+Tremblay
 Trival Valderas
+Troyes
 UB Lebrijana
 UD Castellonense
 UD Logroñés
 UD Ourense
+US Avellino
+US Chauvigny
+US Cheminots Paray-Foot
+US Feurs
+US Lusitanos Saint-Maur
+US Marseille Endoume
+US Quevilly
+US Saint-Philbert-de-Grand-Lieu
+USF Fecamp
+Udinese
+Union Brescia
+Union Cosnoise
+Union Saint-Jean FC
 Union St.-Gilloise
 Unionistas de Salamanca
 Universitatea Craiova
 Utebo
+VFB Krieschow
+VSG Altglienicke
+Val Yerres Crosne
 Valencia
+Valenciennes
+Vandruvre
+Vannes OC
+Veauche
+Venezia
+Vermelles
+Versailles 78
+Verson
+Vertou
+Vesoul
+VfB Lübeck
 VfB Stuttgart
+VfL Bochum
+VfL Osnabruck
+VfL Wolfsburg
+VfR Aalen
+VfV Hildesheim
+Vicenza
 Viking FK
+Viktoria Köln
 Viktoria Plzen
 Villarreal
+Villefranche
+Violaines
+Virtus Entella
+Vitre
 Walsall
 Watford
 Wealdstone
+Werder Bremen
 West Bromwich Albion
 West Ham United
+Westfalia Rhynern
 Wigan Athletic
 Wimborne Town
 Wolverhampton Wanderers
 Worcester City
 Wrexham
 Wycombe Wanderers
+Würzburger Kickers
 Xerez
 Yeovil Town
 York City
+ZFC Meuselwitz
 Zamora CF

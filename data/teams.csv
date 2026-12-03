@@ -1,8 +1,11 @@
 Name,Espn,Id,Short,Abbr,Logo,Comps
-AD Alcorcón,AD Alcorcón,11121,AD Alcorcón,,https://a.espncdn.com/i/teamlogos/soccer/500/11121.png,
+1. FC Lokomotive Leipzig,1. FC Lokomotive Leipzig,20987,1. FC Lokomotive Leipzig,,https://a.espncdn.com/i/teamlogos/soccer/500/20987.png,
+1. FC Phönix Lübeck,1. FC Phönix Lübeck,22272,1. FC Phönix Lübeck,,https://a.espncdn.com/i/teamlogos/soccer/500/22272.png,DFB
+1. FC Schweinfurt 05,1. FC Schweinfurt 05,18745,1. FC Schweinfurt 05,,https://a.espncdn.com/i/teamlogos/soccer/500/18745.png,
 AE Prat,AE Prat,18334,AE Prat,,,CDR
 AEK Athens,AEK Athens,887,AEK Athens,,https://a.espncdn.com/i/teamlogos/soccer/500/887.png,UCL
 AEK Larnaca,AEK Larnaca,4039,AEK Larnaca,,https://a.espncdn.com/i/teamlogos/soccer/500/4039.png,
+AF Virois,AF Virois,21817,AF Virois,,https://a.espncdn.com/i/teamlogos/soccer/500/21817.png,CDF
 AFC Fylde,AFC Fylde,13884,AFC Fylde,,https://a.espncdn.com/i/teamlogos/soccer/500/13884.png,FAC
 AFC Hornchurch,AFC Hornchurch,10167,AFC Hornchurch,,,FAC
 AFC Rushden & Diamonds,AFC Rushden & Diamonds,132415,AFC Rushden & Diamonds,,,FAC
@@ -10,43 +13,63 @@ AFC Telford United,AFC Telford United,10183,AFC Telford United,,,
 AFC Totton,AFC Totton,3857,AFC Totton,,,
 AFC Wimbledon,AFC Wimbledon,3802,AFC Wimbledon,,https://a.espncdn.com/i/teamlogos/soccer/500/3802.png,EFL|FAC
 AGF,AGF,7853,AGF,,https://a.espncdn.com/i/teamlogos/soccer/500/7853.png,UECL
+AS Cannes,AS Cannes,21306,AS Cannes,,https://a.espncdn.com/i/teamlogos/soccer/500/21306.png,CDF
+AS Etoile Matoury,AS Etoile Matoury,134137,AS Etoile Matoury,,https://a.espncdn.com/i/teamlogos/soccer/500/134137.png,CDF
+AS Le Gosier,AS Le Gosier,131568,AS Le Gosier,,https://a.espncdn.com/i/teamlogos/soccer/500/131568.png,
+AS Tefana,AS Tefana,134076,AS Tefana,,https://a.espncdn.com/i/teamlogos/soccer/500/134076.png,CDF
+ASD Torres,ASD Torres,22320,ASD Torres,,https://a.espncdn.com/i/teamlogos/soccer/500/22320.png,
 AZ Alkmaar,AZ Alkmaar,140,AZ Alkmaar,,https://a.espncdn.com/i/teamlogos/soccer/500/140.png,UEL
 Aberdeen,Aberdeen,263,Aberdeen,,https://a.espncdn.com/i/teamlogos/soccer/500/263.png,
 Accrington Stanley,Accrington Stanley,2731,Accrington Stanley,,https://a.espncdn.com/i/teamlogos/soccer/500/2731.png,EFL|FAC
+Ad. Demirspor,Adana Demirspor,20765,Adana Demirspor,ADD,https://a.espncdn.com/i/teamlogos/soccer/500/20765.png,
 Aguilas,Aguilas,21299,Aguilas,,,CDR
+Ajaccio,AC Ajaccio,2503,AC Ajaccio,ACA,https://a.espncdn.com/i/teamlogos/soccer/500/2503.png,
 Ajax Amsterdam,Ajax Amsterdam,139,Ajax Amsterdam,,https://a.espncdn.com/i/teamlogos/soccer/500/139.png,UECL
 Alanyaspor,Alanyaspor,9078,Alanyaspor,ALA,https://a.espncdn.com/i/teamlogos/soccer/500/9078.png,T1
 Alaves,Alavés,96,Alavés,ALA,https://a.espncdn.com/i/teamlogos/soccer/500/96.png,CDR|SP1
 Albacete,Albacete,2737,Albacete,ALB,https://a.espncdn.com/i/teamlogos/soccer/500/2737.png,CDR|SP2
 Alberite,Alberite,131405,Alberite,,,
 Alcalá,Alcalá,131463,Alcalá,,,CDR
+Alcorcon,AD Alcorcón,11121,AD Alcorcón,ADA,https://a.espncdn.com/i/teamlogos/soccer/500/11121.png,
 Alcoyano,Alcoyano,6827,Alcoyano,,,CDR
 Aldershot Town,Aldershot Town,632,Aldershot Town,,https://a.espncdn.com/i/teamlogos/soccer/500/632.png,FAC
+Alemannia Aachen,Alemannia Aachen,2997,Alemannia Aachen,,https://a.espncdn.com/i/teamlogos/soccer/500/2997.png,
 Alfaro,Alfaro,21714,Alfaro,,,
 Alfreton Town,Alfreton Town,3165,Alfreton Town,,,
 Almeria,Almería,6832,Almería,ALM,https://a.espncdn.com/i/teamlogos/soccer/500/6832.png,CDR|SP2
 Altrincham,Altrincham,633,Altrincham,,https://a.espncdn.com/i/teamlogos/soccer/500/633.png,FAC
 Alvechurch,Alvechurch,21711,Alvechurch,,,FAC
+Am. du Personnel Municipal Metz,Am. du Personnel Municipal Metz,18120,Am. du Personnel Municipal Metz,,https://a.espncdn.com/i/teamlogos/soccer/500/18120.png,CDF
 Amedspor,Amed SFK,132335,Amed SFK,AMED,https://a.espncdn.com/i/teamlogos/soccer/500/132335.png,T1
+Amiens,SC Amiens,3335,SC Amiens,AMI,https://a.espncdn.com/i/teamlogos/soccer/500/3335.png,CDF
+Amneville,Amneville,7725,Amneville,,https://a.espncdn.com/i/teamlogos/soccer/500/7725.png,CDF
 Amorebieta,Amorebieta,12587,Amorebieta,,https://a.espncdn.com/i/teamlogos/soccer/500/12587.png,CDR
 Anaitasuna,Anaitasuna,20776,Anaitasuna,,,CDR
 Anderlecht,Anderlecht,441,Anderlecht,,https://a.espncdn.com/i/teamlogos/soccer/500/441.png,UEL
 Andorra,FC Andorra,20179,FC Andorra,AND,https://a.espncdn.com/i/teamlogos/soccer/500/20179.png,CDR|SP2
-Angers,Angers,7868,Angers,ANG,https://a.espncdn.com/i/teamlogos/soccer/500/7868.png,F1
-Annecy,Annecy,18066,Annecy,ANN,https://a.espncdn.com/i/teamlogos/soccer/500/18066.png,F2
+Angers,Angers,7868,Angers,ANG,https://a.espncdn.com/i/teamlogos/soccer/500/7868.png,CDF|F1
+Anglet Genets,Anglet Genets,17621,Anglet Genets,,https://a.espncdn.com/i/teamlogos/soccer/500/17621.png,CDF
+Angouleme,Angouleme,7720,Angouleme,,https://a.espncdn.com/i/teamlogos/soccer/500/7720.png,CDF
+Ankaragucu,Ankaragucu,2429,Ankaragucu,ANK,https://a.espncdn.com/i/teamlogos/soccer/500/2429.png,
+Annecy,Annecy,18066,Annecy,ANN,https://a.espncdn.com/i/teamlogos/soccer/500/18066.png,CDF|F2
+Antalyaspor,Antalyaspor,3794,Antalyaspor,ANT,https://a.espncdn.com/i/teamlogos/soccer/500/3794.png,
 Antequera CF,Antequera CF,9449,Antequera CF,,,CDR
 Apoel Nicosia,Apoel Nicosia,2497,Apoel Nicosia,,https://a.espncdn.com/i/teamlogos/soccer/500/2497.png,
 Ararat-Armenia,Ararat-Armenia,20024,Ararat-Armenia,,https://a.espncdn.com/i/teamlogos/soccer/500/20024.png,UEL
+Arcachon,Arcachon,131573,Arcachon,,https://a.espncdn.com/i/teamlogos/soccer/500/131573.png,
 Arenas Club,Arenas Club,18388,Arenas Club,,,
-Arezzo,Arezzo,3345,Arezzo,ARE,https://a.espncdn.com/i/teamlogos/soccer/500/3345.png,I2
+Arezzo,Arezzo,3345,Arezzo,ARE,https://a.espncdn.com/i/teamlogos/soccer/500/3345.png,CIT|I2
 Arosa,Arosa,22080,Arosa,,,CDR
 Arsenal,Arsenal,359,Arsenal,ARS,https://a.espncdn.com/i/teamlogos/soccer/500/359.png,E0|EFL|UCL
-Ascoli,Ascoli,3346,Ascoli,ASC,https://a.espncdn.com/i/teamlogos/soccer/500/3346.png,I2
+Ascoli,Ascoli,3346,Ascoli,ASC,https://a.espncdn.com/i/teamlogos/soccer/500/3346.png,CIT|I2
+Asptt Dijon,Asptt Dijon,134090,Asptt Dijon,,https://a.espncdn.com/i/teamlogos/soccer/500/134090.png,CDF
+Association Still-Mutzig,Association Still-Mutzig,22478,Association Still-Mutzig,,https://a.espncdn.com/i/teamlogos/soccer/500/22478.png,
 Aston Villa,Aston Villa,362,Aston Villa,AVL,https://a.espncdn.com/i/teamlogos/soccer/500/362.png,E0|EFL|UCL
 Astur CF,Astur CF,22370,Astur CF,,,
-Atalanta,Atalanta,105,Atalanta,ATA,https://a.espncdn.com/i/teamlogos/soccer/500/105.png,I1|UECL
+Atalanta,Atalanta,105,Atalanta,ATA,https://a.espncdn.com/i/teamlogos/soccer/500/105.png,CIT|I1|UECL
 Ath Bilbao,Athletic Club,93,Athletic,ATH,https://a.espncdn.com/i/teamlogos/soccer/500/93.png,CDR|SP1
 Ath Madrid,Atlético Madrid,1068,Atlético,ATM,https://a.espncdn.com/i/teamlogos/soccer/500/1068.png,SP1|UCL
+Atlas Paillade,Atlas Paillade,134096,Atlas Paillade,,https://a.espncdn.com/i/teamlogos/soccer/500/134096.png,CDF
 Atletico Astorga,Atletico Astorga,17567,Atletico Astorga,,,
 Atlètic Lleida,Atlètic Lleida,131464,Atlètic Lleida,,,
 Atlètic Sant Just,Atlètic Sant Just,131402,Atlètic Sant Just,,,
@@ -57,59 +80,84 @@ Atlético Paso,Atlético Paso,21717,Atlético Paso,,,CDR
 Atlético Pinatarense,Atlético Pinatarense,133832,Atlético Pinatarense,,,CDR
 Atlético Tordesillas,Atlético Tordesillas,131465,Atlético Tordesillas,,,CDR
 Atlético Unión Güímar,Atlético Unión Güímar,133833,Atlético Unión Güímar,,,CDR
-Augsburg,FC Augsburg,3841,Augsburg,FCA,https://a.espncdn.com/i/teamlogos/soccer/500/3841.png,D1
+Audace Cerignola,Audace Cerignola,131246,Audace Cerignola,,https://a.espncdn.com/i/teamlogos/soccer/500/131246.png,
+Augsburg,FC Augsburg,3841,Augsburg,FCA,https://a.espncdn.com/i/teamlogos/soccer/500/3841.png,D1|DFB
 Auriense Cented Academy,Auriense Cented Academy,133847,Auriense Cented Academy,,,CDR
 Aurrerá Vitoria,Aurrerá Vitoria,22377,Aurrerá Vitoria,,,
-Auxerre,AJ Auxerre,172,Auxerre,AUX,https://a.espncdn.com/i/teamlogos/soccer/500/172.png,F1
-Avellino,US Avellino,4055,Avellino,AVE,https://a.espncdn.com/i/teamlogos/soccer/500/4055.png,I2
+Auxerre,AJ Auxerre,172,Auxerre,AUX,https://a.espncdn.com/i/teamlogos/soccer/500/172.png,CDF|F1
+Avellino,US Avellino,4055,Avellino,AVE,https://a.espncdn.com/i/teamlogos/soccer/500/4055.png,CIT|I2
+Avenir Foot Lozere,Avenir Foot Lozere,14381,Avenir Foot Lozere,,https://a.espncdn.com/i/teamlogos/soccer/500/14381.png,CDF
+Avranches,Avranches,9017,Avranches,,https://a.espncdn.com/i/teamlogos/soccer/500/9017.png,CDF
 Azuaga,Azuaga,22082,Azuaga,,,
+BFC Dynamo Berlin,BFC Dynamo Berlin,6396,BFC Dynamo Berlin,,https://a.espncdn.com/i/teamlogos/soccer/500/6396.png,
 BK Häcken,BK Häcken,7834,BK Häcken,,https://a.espncdn.com/i/teamlogos/soccer/500/7834.png,
 Badajoz,Badajoz,5535,Badajoz,,,CDR
 Badalona,Badalona,5412,Badalona,,,
+Bahlinger SC 1929,Bahlinger SC 1929,7277,Bahlinger SC 1929,,https://a.espncdn.com/i/teamlogos/soccer/500/7277.png,DFB
+Balagne,Balagne,134128,Balagne,,https://a.espncdn.com/i/teamlogos/soccer/500/134128.png,CDF
+Balma,Balma,10680,Balma,,https://a.espncdn.com/i/teamlogos/soccer/500/10680.png,CDF
 Barakaldo,Barakaldo,5421,Barakaldo,,,CDR
 Barbastro,Barbastro,22083,Barbastro,,,
 Barcelona,Barcelona,83,Barcelona,BAR,https://a.espncdn.com/i/teamlogos/soccer/500/83.png,SP1|UCL
+Bari,Bari,106,Bari,BAR,https://a.espncdn.com/i/teamlogos/soccer/500/106.png,
 Barnet,Barnet,280,Barnet,,https://a.espncdn.com/i/teamlogos/soccer/500/280.png,EFL|FAC
 Barnsley,Barnsley,397,Barnsley,,https://a.espncdn.com/i/teamlogos/soccer/500/397.png,EFL|FAC
 Barrow,Barrow,642,Barrow,,https://a.espncdn.com/i/teamlogos/soccer/500/642.png,FAC
-Bayern Munich,Bayern Munich,132,Bayern,MUN,https://a.espncdn.com/i/teamlogos/soccer/500/132.png,D1|UCL
+Bastia,Bastia,173,Bastia,BAS,https://a.espncdn.com/i/teamlogos/soccer/500/173.png,
+Baume-Les-Dames,Baume-Les-Dames,134110,Baume-Les-Dames,,https://a.espncdn.com/i/teamlogos/soccer/500/134110.png,CDF
+Bayern Munich,Bayern Munich,132,Bayern,MUN,https://a.espncdn.com/i/teamlogos/soccer/500/132.png,D1|DFB|UCL
+Bayeux,Bayeux,11305,Bayeux,,https://a.espncdn.com/i/teamlogos/soccer/500/11305.png,
+Bayonne,Bayonne,7733,Bayonne,,https://a.espncdn.com/i/teamlogos/soccer/500/7733.png,CDF
 Beasain,Beasain,21718,Beasain,,,
-Benevento,Benevento,4059,Benevento,BEN,https://a.espncdn.com/i/teamlogos/soccer/500/4059.png,I2
+Benevento,Benevento,4059,Benevento,BEN,https://a.espncdn.com/i/teamlogos/soccer/500/4059.png,CIT|I2
 Benfica,Benfica,1929,Benfica,,https://a.espncdn.com/i/teamlogos/soccer/500/1929.png,UEL
 Bergantiños,Bergantiños,20228,Bergantiños,,,
 Berkhamsted,Berkhamsted,132350,Berkhamsted,,,FAC
 Besiktas,Besiktas,1895,Besiktas,BES,https://a.espncdn.com/i/teamlogos/soccer/500/1895.png,T1|UEL
 Betis,Real Betis,244,Betis,BET,https://a.espncdn.com/i/teamlogos/soccer/500/244.png,CDR|SP1|UCL
 Betis CF,Betis CF,131411,Betis CF,,,
-Bielefeld,Arminia Bielefeld,2506,Bielefeld,DSC,https://a.espncdn.com/i/teamlogos/soccer/500/2506.png,D2
+Bielefeld,Arminia Bielefeld,2506,Bielefeld,DSC,https://a.espncdn.com/i/teamlogos/soccer/500/2506.png,D2|DFB
+Biesheim,Biesheim,18901,Biesheim,,https://a.espncdn.com/i/teamlogos/soccer/500/18901.png,CDF
 Birmingham,Birmingham City,392,Birmingham,BIR,https://a.espncdn.com/i/teamlogos/soccer/500/392.png,E1|EFL
 Blackburn,Blackburn Rovers,365,Blackburn,BLK,https://a.espncdn.com/i/teamlogos/soccer/500/365.png,E1|EFL
 Blackpool,Blackpool,346,Blackpool,,https://a.espncdn.com/i/teamlogos/soccer/500/346.png,EFL|FAC
-Bochum,VfL Bochum,121,Bochum,BOC,https://a.espncdn.com/i/teamlogos/soccer/500/121.png,D2
+Blois Foot 41,Blois Foot 41,18403,Blois Foot 41,,https://a.espncdn.com/i/teamlogos/soccer/500/18403.png,
+Bobigny AC,Bobigny AC,22481,Bobigny AC,,https://a.espncdn.com/i/teamlogos/soccer/500/22481.png,
+Bochum,VfL Bochum,121,Bochum,BOC,https://a.espncdn.com/i/teamlogos/soccer/500/121.png,D2|DFB
 Bodo/Glimt,Bodo/Glimt,2980,Bodo/Glimt,,https://a.espncdn.com/i/teamlogos/soccer/500/2980.png,UCL
-Bologna,Bologna,107,Bologna,BOL,https://a.espncdn.com/i/teamlogos/soccer/500/107.png,I1
+Bodrumspor,Bodrum FK,22321,Bodrum,BOD,https://a.espncdn.com/i/teamlogos/soccer/500/22321.png,
+Bologna,Bologna,107,Bologna,BOL,https://a.espncdn.com/i/teamlogos/soccer/500/107.png,CIT|I1
 Bolton,Bolton Wanderers,358,Bolton,BOL,https://a.espncdn.com/i/teamlogos/soccer/500/358.png,E1|EFL
 Borac Banja Luka,Borac Banja Luka,20710,Borac Banja Luka,,https://a.espncdn.com/i/teamlogos/soccer/500/20710.png,UECL
+Bordeaux,Bordeaux,159,Bordeaux,BOR,https://a.espncdn.com/i/teamlogos/soccer/500/159.png,
 Boreham Wood,Boreham Wood,2595,Boreham Wood,,https://a.espncdn.com/i/teamlogos/soccer/500/2595.png,FAC
-Boulogne,Boulogne,7869,Boulogne,BOU,https://a.espncdn.com/i/teamlogos/soccer/500/7869.png,F2
+Boulazac,Boulazac,134107,Boulazac,,https://a.espncdn.com/i/teamlogos/soccer/500/134107.png,CDF
+Boulogne,Boulogne,7869,Boulogne,BOU,https://a.espncdn.com/i/teamlogos/soccer/500/7869.png,CDF|F2
+Bourg-Peronnas,Bourg-Peronnas,11895,Bourg-Peronnas,,https://a.espncdn.com/i/teamlogos/soccer/500/11895.png,CDF
+Bourges Foot,Bourges Foot,18085,Bourges Foot,,https://a.espncdn.com/i/teamlogos/soccer/500/18085.png,CDF
 Bournemouth,AFC Bournemouth,349,Bournemouth,BOU,https://a.espncdn.com/i/teamlogos/soccer/500/349.png,E0|EFL|UEL
 Brackley Town,Brackley Town,3109,Brackley Town,,,
 Bradford City,Bradford City,387,Bradford City,,https://a.espncdn.com/i/teamlogos/soccer/500/387.png,EFL|FAC
 Braga,Braga,2994,Braga,,https://a.espncdn.com/i/teamlogos/soccer/500/2994.png,UECL
 Braintree Town,Braintree Town,3828,Braintree Town,,,
-Braunschweig,TSV Eintracht Braunschweig,3067,E Braunschweig,EBS,https://a.espncdn.com/i/teamlogos/soccer/500/3067.png,D2
+Braunschweig,TSV Eintracht Braunschweig,3067,E Braunschweig,EBS,https://a.espncdn.com/i/teamlogos/soccer/500/3067.png,D2|DFB
 Breidablik,Breidablik,8250,Breidablik,,https://a.espncdn.com/i/teamlogos/soccer/500/8250.png,
+Bremer SV,Bremer SV,17489,Bremer SV,,https://a.espncdn.com/i/teamlogos/soccer/500/17489.png,
 Brentford,Brentford,337,Brentford,BRE,https://a.espncdn.com/i/teamlogos/soccer/500/337.png,E0|EFL
-Brest,Brest,6997,Brest,BRE,https://a.espncdn.com/i/teamlogos/soccer/500/6997.png,F1
+Brescia,Brescia,108,Brescia,BRE,https://a.espncdn.com/i/teamlogos/soccer/500/108.png,
+Bressuire,Bressuire,16925,Bressuire,,https://a.espncdn.com/i/teamlogos/soccer/500/16925.png,CDF
+Brest,Brest,6997,Brest,BRE,https://a.espncdn.com/i/teamlogos/soccer/500/6997.png,CDF|F1
 Brighton,Brighton & Hove Albion,331,Brighton,BHA,https://a.espncdn.com/i/teamlogos/soccer/500/331.png,E0|EFL|UECL
 Bristol City,Bristol City,333,Bristol City,BRC,https://a.espncdn.com/i/teamlogos/soccer/500/333.png,E1|EFL
 Bristol Rovers,Bristol Rovers,308,Bristol Rovers,,https://a.espncdn.com/i/teamlogos/soccer/500/308.png,EFL|FAC
+Brive,Brive,134149,Brive,,https://a.espncdn.com/i/teamlogos/soccer/500/134149.png,CDF
 Bromley,Bromley,3129,Bromley,,https://a.espncdn.com/i/teamlogos/soccer/500/3129.png,EFL|FAC
 Burgos,Burgos,12597,Burgos,BUR,https://a.espncdn.com/i/teamlogos/soccer/500/12597.png,CDR|SP2
 Burnley,Burnley,379,Burnley,BUR,https://a.espncdn.com/i/teamlogos/soccer/500/379.png,E1|EFL
 Burton Albion,Burton Albion,2567,Burton Albion,,https://a.espncdn.com/i/teamlogos/soccer/500/2567.png,EFL|FAC
 Buxton,Buxton,5767,Buxton,,https://a.espncdn.com/i/teamlogos/soccer/500/5767.png,
 Buyuksehyr,Istanbul Basaksehir,7914,Istanbul BB,IBFK,https://a.espncdn.com/i/teamlogos/soccer/500/7914.png,T1
+CA Boulay,CA Boulay,134069,CA Boulay,,https://a.espncdn.com/i/teamlogos/soccer/500/134069.png,CDF
 CD 6 de Junio,CD 6 de Junio,21190,CD 6 de Junio,,,
 CD Artistico Navalcarnero,CD Artistico Navalcarnero,19288,CD Artistico Navalcarnero,,,CDR
 CD Baztán,CD Baztán,22372,CD Baztán,,,CDR
@@ -141,24 +189,39 @@ CS Puertollano,CS Puertollano,21291,CS Puertollano,,,CDR
 CSKA Sofia,CSKA Sofia,10834,CSKA Sofia,,https://a.espncdn.com/i/teamlogos/soccer/500/10834.png,UECL
 Cacereno,Cacereno,8807,Cacereno,,,
 Cadiz,Cádiz,3842,Cádiz,CAD,https://a.espncdn.com/i/teamlogos/soccer/500/3842.png,CDR|SP2
-Cagliari,Cagliari,2925,Cagliari,CAG,https://a.espncdn.com/i/teamlogos/soccer/500/2925.png,I1
+Caen,Caen,2927,Caen,CAN,https://a.espncdn.com/i/teamlogos/soccer/500/2927.png,CDF
+Cagliari,Cagliari,2925,Cagliari,CAG,https://a.espncdn.com/i/teamlogos/soccer/500/2925.png,CIT|I1
+Calais,Calais,4744,Calais,,https://a.espncdn.com/i/teamlogos/soccer/500/4744.png,CDF
 Cambridge United,Cambridge United,351,Cambridge United,,https://a.espncdn.com/i/teamlogos/soccer/500/351.png,EFL|FAC
 Campanario,Campanario,131414,Campanario,,,
+Canet Roussillon FC,Canet Roussillon FC,18909,Canet Roussillon FC,,https://a.espncdn.com/i/teamlogos/soccer/500/18909.png,
 Cardiff,Cardiff City,347,Cardiff,CAR,https://a.espncdn.com/i/teamlogos/soccer/500/347.png,E1|EFL
 Carlisle United,Carlisle United,322,Carlisle United,,https://a.espncdn.com/i/teamlogos/soccer/500/322.png,FAC
-Carrarese,Carrarese,3988,Carrarese,CAR,https://a.espncdn.com/i/teamlogos/soccer/500/3988.png,I2
+Carrarese,Carrarese,3988,Carrarese,CAR,https://a.espncdn.com/i/teamlogos/soccer/500/3988.png,CIT|I2
+Cartagena,FC Cartagena,5419,FC Cartagena,CAR,https://a.espncdn.com/i/teamlogos/soccer/500/5419.png,CDR
+Castanet,Castanet,134106,Castanet,,https://a.espncdn.com/i/teamlogos/soccer/500/134106.png,CDF
 Castellon,Castellón,4438,Castellón,CAS,https://a.espncdn.com/i/teamlogos/soccer/500/4438.png,CDR|SP2
-Catanzaro,Catanzaro,3257,Catanzaro,CAT,https://a.espncdn.com/i/teamlogos/soccer/500/3257.png,I2
+Catania,Catania,3258,Catania,,https://a.espncdn.com/i/teamlogos/soccer/500/3258.png,CIT
+Catanzaro,Catanzaro,3257,Catanzaro,CAT,https://a.espncdn.com/i/teamlogos/soccer/500/3257.png,CIT|I2
 Caudal Deportivo,Caudal Deportivo,8991,Caudal Deportivo,,,
 Celta,Celta Vigo,85,Celta Vigo,CEL,https://a.espncdn.com/i/teamlogos/soccer/500/85.png,CDR|SP1|UEL
 Celta B,RC Celta Fortuna,131858,Celta Fortuna,CEL,https://a.espncdn.com/i/teamlogos/soccer/500/131858.png,SP2
 Celtic,Celtic,256,Celtic,,https://a.espncdn.com/i/teamlogos/soccer/500/256.png,UEL
 Cercle Brugge KSV,Cercle Brugge KSV,3610,Cercle Brugge KSV,,https://a.espncdn.com/i/teamlogos/soccer/500/3610.png,
-Cesena,Cesena,3337,Cesena,CES,https://a.espncdn.com/i/teamlogos/soccer/500/3337.png,I2
+Cercle Paul Bert Brequigny Football,Cercle Paul Bert Brequigny Football,134068,Cercle Paul Bert Brequigny Football,,https://a.espncdn.com/i/teamlogos/soccer/500/134068.png,CDF
+Cesena,Cesena,3337,Cesena,CES,https://a.espncdn.com/i/teamlogos/soccer/500/3337.png,CIT|I2
 Ceuta,Ceuta,5404,Ceuta,CEU,https://a.espncdn.com/i/teamlogos/soccer/500/5404.png,CDR|SP2
 Ceuta 6 de Junio,Ceuta 6 de Junio,133851,Ceuta 6 de Junio,,,CDR
+Chalon-sur-Saone,Chalon-sur-Saone,134147,Chalon-sur-Saone,,https://a.espncdn.com/i/teamlogos/soccer/500/134147.png,CDF
+Chambéry Savoie,Chambéry Savoie,134117,Chambéry Savoie,,https://a.espncdn.com/i/teamlogos/soccer/500/134117.png,CDF
+Chamois Niortais FC,Chamois Niortais FC,3200,Chamois Niortais FC,,https://a.espncdn.com/i/teamlogos/soccer/500/3200.png,CDF
+Chantilly,Chantilly,11883,Chantilly,,https://a.espncdn.com/i/teamlogos/soccer/500/11883.png,
 Charlton,Charlton Athletic,372,Charlton,CHA,https://a.espncdn.com/i/teamlogos/soccer/500/372.png,E1|EFL
+Chassieu Declines FC,Chassieu Declines FC,134063,Chassieu Declines FC,,https://a.espncdn.com/i/teamlogos/soccer/500/134063.png,CDF
+Chateaubriant,Chateaubriant,7729,Chateaubriant,,https://a.espncdn.com/i/teamlogos/soccer/500/7729.png,CDF
 Chatham Town,Chatham Town,131495,Chatham Town,,,
+Chatou,Chatou,134123,Chatou,,https://a.espncdn.com/i/teamlogos/soccer/500/134123.png,CDF
+Chauny,Chauny,10225,Chauny,,https://a.espncdn.com/i/teamlogos/soccer/500/10225.png,CDF
 Chelmsford,Chelmsford,7155,Chelmsford,,https://a.espncdn.com/i/teamlogos/soccer/500/7155.png,
 Chelsea,Chelsea,363,Chelsea,CHE,https://a.espncdn.com/i/teamlogos/soccer/500/363.png,E0|EFL
 Cheltenham Town,Cheltenham Town,320,Cheltenham Town,,https://a.espncdn.com/i/teamlogos/soccer/500/320.png,EFL|FAC
@@ -166,94 +229,144 @@ Chesham United,Chesham United,4181,Chesham United,,,
 Chester FC,Chester FC,292,Chester FC,,https://a.espncdn.com/i/teamlogos/soccer/500/292.png,
 Chesterfield,Chesterfield,343,Chesterfield,,https://a.espncdn.com/i/teamlogos/soccer/500/343.png,EFL|FAC
 Chiclana,Chiclana,22044,Chiclana,,,
+Choisy Au Bac,Choisy Au Bac,134091,Choisy Au Bac,,https://a.espncdn.com/i/teamlogos/soccer/500/134091.png,CDF
 Cieza,Cieza,131466,Cieza,,,CDR
+Cittadella,Cittadella,3943,Cittadella,CIT,https://a.espncdn.com/i/teamlogos/soccer/500/3943.png,
 Ciudad De Lucena,Ciudad De Lucena,133834,Ciudad De Lucena,,,CDR
-Clermont,Clermont Foot,3171,Clermont Foot,CLE,https://a.espncdn.com/i/teamlogos/soccer/500/3171.png,F2
+Claira / St Laurent,Claira / St Laurent,134130,Claira / St Laurent,,https://a.espncdn.com/i/teamlogos/soccer/500/134130.png,CDF
+Clermont,Clermont Foot,3171,Clermont Foot,CLE,https://a.espncdn.com/i/teamlogos/soccer/500/3171.png,CDF|F2
 Club Atlético Antoniano,Club Atlético Antoniano,20181,Club Atlético Antoniano,,,
 Club Brugge,Club Brugge,570,Club Brugge,,https://a.espncdn.com/i/teamlogos/soccer/500/570.png,UCL
+Club Franciscain,Club Franciscain,17657,Club Franciscain,,https://a.espncdn.com/i/teamlogos/soccer/500/17657.png,CDF
 Colchester United,Colchester United,339,Colchester United,,https://a.espncdn.com/i/teamlogos/soccer/500/339.png,EFL|FAC
-Como,Como,2572,Como,COMO,https://a.espncdn.com/i/teamlogos/soccer/500/2572.png,I1|UCL
+Como,Como,2572,Como,COMO,https://a.espncdn.com/i/teamlogos/soccer/500/2572.png,CIT|I1|UCL
+Concarneau,Concarneau,7718,Concarneau,CON,https://a.espncdn.com/i/teamlogos/soccer/500/7718.png,CDF
 Conquense,Conquense,4475,Conquense,,,CDR
 Constancia,Constancia,131467,Constancia,,,
+Contres,Contres,134080,Contres,,https://a.espncdn.com/i/teamlogos/soccer/500/134080.png,CDF
 Cordoba,Córdoba,8447,Córdoba,COR,https://a.espncdn.com/i/teamlogos/soccer/500/8447.png,CDR|SP2
 Coria,Coria,20821,Coria,,,CDR
+Corte,Corte,22482,Corte,,https://a.espncdn.com/i/teamlogos/soccer/500/22482.png,
 Corum,Çorum FK,132334,Çorum FK,COR,https://a.espncdn.com/i/teamlogos/soccer/500/132334.png,T1
 Coruxo,Coruxo,8961,Coruxo,,,CDR
-Cottbus,Energie Cottbus,123,Cottbus,COT,https://a.espncdn.com/i/teamlogos/soccer/500/123.png,D2
+Cosenza,Cosenza,8683,Cosenza,COS,https://a.espncdn.com/i/teamlogos/soccer/500/8683.png,
+Cottbus,Energie Cottbus,123,Cottbus,COT,https://a.espncdn.com/i/teamlogos/soccer/500/123.png,D2|DFB
+Cournon,Cournon,134134,Cournon,,https://a.espncdn.com/i/teamlogos/soccer/500/134134.png,CDF
 Covadonga,Covadonga,22084,Covadonga,,,CDR
 Coventry,Coventry City,388,Coventry,COV,https://a.espncdn.com/i/teamlogos/soccer/500/388.png,E0|EFL
 Crawley Town,Crawley Town,2594,Crawley Town,,https://a.espncdn.com/i/teamlogos/soccer/500/2594.png,EFL|FAC
 Cray Wanderers,Cray Wanderers,20770,Cray Wanderers,,,FAC
-Cremonese,Cremonese,4050,Cremonese,CRE,https://a.espncdn.com/i/teamlogos/soccer/500/4050.png,I2
+Cremonese,Cremonese,4050,Cremonese,CRE,https://a.espncdn.com/i/teamlogos/soccer/500/4050.png,CIT|I2
 Crewe Alexandra,Crewe Alexandra,396,Crewe Alexandra,,https://a.espncdn.com/i/teamlogos/soccer/500/396.png,EFL|FAC
 Crystal Palace,Crystal Palace,384,C Palace,CRY,https://a.espncdn.com/i/teamlogos/soccer/500/384.png,E0|EFL|UEL
 Cultural Leonesa,Cultural Leonesa,10629,Cultural Leonesa,,https://a.espncdn.com/i/teamlogos/soccer/500/10629.png,CDR
 Curzon Ashton,Curzon Ashton,10182,Curzon Ashton,,,
 Dagenham & Redbridge,Dagenham & Redbridge,275,Dagenham & Redbridge,,https://a.espncdn.com/i/teamlogos/soccer/500/275.png,
-Darmstadt,SV Darmstadt 98,3812,Darmstadt,SVD,https://a.espncdn.com/i/teamlogos/soccer/500/3812.png,D2
+Darmstadt,SV Darmstadt 98,3812,Darmstadt,SVD,https://a.espncdn.com/i/teamlogos/soccer/500/3812.png,D2|DFB
 Derby,Derby County,374,Derby,DER,https://a.espncdn.com/i/teamlogos/soccer/500/374.png,E1|EFL
-Dijon,Dijon FCO,3170,Dijon FCO,DIJO,https://a.espncdn.com/i/teamlogos/soccer/500/3170.png,F2
+Diables Noirs,Diables Noirs,21804,Diables Noirs,,https://a.espncdn.com/i/teamlogos/soccer/500/21804.png,CDF
+Dieppe,Dieppe,14445,Dieppe,,https://a.espncdn.com/i/teamlogos/soccer/500/14445.png,
+Dijon,Dijon FCO,3170,Dijon FCO,DIJO,https://a.espncdn.com/i/teamlogos/soccer/500/3170.png,CDF|F2
 Dinamo Minsk,Dinamo Minsk,2539,Dinamo Minsk,,https://a.espncdn.com/i/teamlogos/soccer/500/2539.png,
 Dinamo Zagreb,Dinamo Zagreb,597,Dinamo Zagreb,,https://a.espncdn.com/i/teamlogos/soccer/500/597.png,UEL
 Djurgården,Djurgården,2339,Djurgården,,https://a.espncdn.com/i/teamlogos/soccer/500/2339.png,
 Don Benito,Don Benito,9141,Don Benito,,,CDR
 Doncaster Rovers,Doncaster Rovers,279,Doncaster Rovers,,https://a.espncdn.com/i/teamlogos/soccer/500/279.png,EFL|FAC
-Dortmund,Borussia Dortmund,124,Dortmund,DOR,https://a.espncdn.com/i/teamlogos/soccer/500/124.png,D1|UCL
+Dortmund,Borussia Dortmund,124,Dortmund,DOR,https://a.espncdn.com/i/teamlogos/soccer/500/124.png,D1|DFB|UCL
 Dover Athletic,Dover Athletic,293,Dover Athletic,,https://a.espncdn.com/i/teamlogos/soccer/500/293.png,FAC
-Dresden,Dynamo Dresden,7017,D Dresden,SGD,https://a.espncdn.com/i/teamlogos/soccer/500/7017.png,D2
+Drancy,Drancy,18402,Drancy,,https://a.espncdn.com/i/teamlogos/soccer/500/18402.png,
+Dresden,Dynamo Dresden,7017,D Dresden,SGD,https://a.espncdn.com/i/teamlogos/soccer/500/7017.png,D2|DFB
 Drita Gjilan,Drita Gjilan,19243,Drita Gjilan,,https://a.espncdn.com/i/teamlogos/soccer/500/19243.png,
-Dunkerque,Dunkerque,7732,Dunkerque,DUN,https://a.espncdn.com/i/teamlogos/soccer/500/7732.png,F2
+Dunkerque,Dunkerque,7732,Dunkerque,DUN,https://a.espncdn.com/i/teamlogos/soccer/500/7732.png,CDF|F2
 Dynamo Kyiv,Dynamo Kyiv,440,Dynamo Kyiv,,https://a.espncdn.com/i/teamlogos/soccer/500/440.png,
 EF Dolorense,EF Dolorense,22374,EF Dolorense,,,
+ES Buxerolles,ES Buxerolles,134118,ES Buxerolles,,https://a.espncdn.com/i/teamlogos/soccer/500/134118.png,CDF
+ES Thaon,ES Thaon,21303,ES Thaon,,https://a.espncdn.com/i/teamlogos/soccer/500/21303.png,CDF
+ESA Linas-Montlhery,ESA Linas-Montlhery,20275,ESA Linas-Montlhery,,https://a.espncdn.com/i/teamlogos/soccer/500/20275.png,CDF
+ESAP Metz,ESAP Metz,134066,ESAP Metz,,https://a.espncdn.com/i/teamlogos/soccer/500/134066.png,CDF
 Eastleigh,Eastleigh,3897,Eastleigh,,https://a.espncdn.com/i/teamlogos/soccer/500/3897.png,FAC
 Ebbsfleet United,Ebbsfleet United,640,Ebbsfleet United,,https://a.espncdn.com/i/teamlogos/soccer/500/640.png,
 Egnatia,Egnatia,21943,Egnatia,,https://a.espncdn.com/i/teamlogos/soccer/500/21943.png,UECL
 Egüés,Egüés,22088,Egüés,,,
 Eibar,Eibar,3752,Eibar,EIB,https://a.espncdn.com/i/teamlogos/soccer/500/3752.png,CDR|SP2
-Ein Frankfurt,Eintracht Frankfurt,125,Frankfurt,SGE,https://a.espncdn.com/i/teamlogos/soccer/500/125.png,D1
+Ein Frankfurt,Eintracht Frankfurt,125,Frankfurt,SGE,https://a.espncdn.com/i/teamlogos/soccer/500/125.png,D1|DFB
+Eintracht Trier,Eintracht Trier,7891,Eintracht Trier,,https://a.espncdn.com/i/teamlogos/soccer/500/7891.png,DFB
 Ejea,Ejea,22433,Ejea,,,
 Elche,Elche,3751,Elche,ELC,https://a.espncdn.com/i/teamlogos/soccer/500/3751.png,CDR|SP1
 Eldense,Eldense,7320,Eldense,ELD,https://a.espncdn.com/i/teamlogos/soccer/500/7320.png,CDR|SP2
-Elversberg,SV Elversberg,10388,Elversberg,ELV,https://a.espncdn.com/i/teamlogos/soccer/500/10388.png,D1
-Empoli,Empoli,2574,Empoli,EMP,https://a.espncdn.com/i/teamlogos/soccer/500/2574.png,I2
+Elversberg,SV Elversberg,10388,Elversberg,ELV,https://a.espncdn.com/i/teamlogos/soccer/500/10388.png,D1|DFB
+Empoli,Empoli,2574,Empoli,EMP,https://a.espncdn.com/i/teamlogos/soccer/500/2574.png,CIT|I2
+Entente Crest-Aouste,Entente Crest-Aouste,134067,Entente Crest-Aouste,,https://a.espncdn.com/i/teamlogos/soccer/500/134067.png,CDF
+Epinal,Epinal,9010,Epinal,,https://a.espncdn.com/i/teamlogos/soccer/500/9010.png,CDF
 Erzurumspor,Erzurum BB,19267,Erzurum,ERZ,https://a.espncdn.com/i/teamlogos/soccer/500/19267.png,T1
 Escobedo,Escobedo,20226,Escobedo,,,
+Espaly,Espaly,18067,Espaly,,https://a.espncdn.com/i/teamlogos/soccer/500/18067.png,
 Espanol,Espanyol,88,Espanyol,ESP,https://a.espncdn.com/i/teamlogos/soccer/500/88.png,CDR|SP1
 Everton,Everton,368,Everton,EVE,https://a.espncdn.com/i/teamlogos/soccer/500/368.png,E0|EFL
 Exeter City,Exeter City,324,Exeter City,,https://a.espncdn.com/i/teamlogos/soccer/500/324.png,EFL|FAC
 Eyupspor,Eyupspor,20729,Eyupspor,EYU,https://a.espncdn.com/i/teamlogos/soccer/500/20729.png,T1
 F.C. København,F.C. København,909,F.C. København,,https://a.espncdn.com/i/teamlogos/soccer/500/909.png,UECL
+FC 08 Homburg,FC 08 Homburg,7026,FC 08 Homburg,,https://a.espncdn.com/i/teamlogos/soccer/500/7026.png,
+FC 08 Villingen,FC 08 Villingen,10385,FC 08 Villingen,,https://a.espncdn.com/i/teamlogos/soccer/500/10385.png,
 FC Astana,FC Astana,12124,FC Astana,,https://a.espncdn.com/i/teamlogos/soccer/500/12124.png,
 FC Basel,FC Basel,989,FC Basel,,https://a.espncdn.com/i/teamlogos/soccer/500/989.png,
-FC Cartagena,FC Cartagena,5419,FC Cartagena,,https://a.espncdn.com/i/teamlogos/soccer/500/5419.png,CDR
+FC Bourgoin-Jallieu,FC Bourgoin-Jallieu,22480,FC Bourgoin-Jallieu,,https://a.espncdn.com/i/teamlogos/soccer/500/22480.png,
+FC Carl Zeiss Jena,FC Carl Zeiss Jena,9865,FC Carl Zeiss Jena,,https://a.espncdn.com/i/teamlogos/soccer/500/9865.png,DFB
+FC Challans,FC Challans,20272,FC Challans,,https://a.espncdn.com/i/teamlogos/soccer/500/20272.png,CDF
+FC Chambly,FC Chambly,11880,FC Chambly,,https://a.espncdn.com/i/teamlogos/soccer/500/11880.png,CDF
+FC Eintracht Norderstedt,FC Eintracht Norderstedt,18282,FC Eintracht Norderstedt,,https://a.espncdn.com/i/teamlogos/soccer/500/18282.png,
+FC Erzgebirge Aue,FC Erzgebirge Aue,3849,FC Erzgebirge Aue,,https://a.espncdn.com/i/teamlogos/soccer/500/3849.png,DFB
+FC Fleury 91,FC Fleury 91,18400,FC Fleury 91,,https://a.espncdn.com/i/teamlogos/soccer/500/18400.png,CDF
+FC Freyming,FC Freyming,131567,FC Freyming,,https://a.espncdn.com/i/teamlogos/soccer/500/131567.png,
+FC Gütersloh 2000,FC Gütersloh 2000,21935,FC Gütersloh 2000,,https://a.espncdn.com/i/teamlogos/soccer/500/21935.png,
 FC Halifax Town,FC Halifax Town,312,FC Halifax Town,,https://a.espncdn.com/i/teamlogos/soccer/500/312.png,FAC
-FC Koln,FC Cologne,122,Cologne,KOE,https://a.espncdn.com/i/teamlogos/soccer/500/122.png,D1
+FC Ingolstadt 04,FC Ingolstadt 04,6367,FC Ingolstadt 04,,https://a.espncdn.com/i/teamlogos/soccer/500/6367.png,
+FC Istres,FC Istres,3207,FC Istres,,https://a.espncdn.com/i/teamlogos/soccer/500/3207.png,
+FC Koln,FC Cologne,122,Cologne,KOE,https://a.espncdn.com/i/teamlogos/soccer/500/122.png,D1|DFB
+FC Limonest,FC Limonest,19388,FC Limonest,,https://a.espncdn.com/i/teamlogos/soccer/500/19388.png,CDF
+FC Lourdes,FC Lourdes,134122,FC Lourdes,,https://a.espncdn.com/i/teamlogos/soccer/500/134122.png,CDF
 FC Lugano,FC Lugano,7672,FC Lugano,,https://a.espncdn.com/i/teamlogos/soccer/500/7672.png,UECL
 FC Midtjylland,FC Midtjylland,572,FC Midtjylland,,https://a.espncdn.com/i/teamlogos/soccer/500/572.png,UECL
 FC Noah,FC Noah,20712,FC Noah,,https://a.espncdn.com/i/teamlogos/soccer/500/20712.png,
 FC Nordsjælland,FC Nordsjælland,3101,FC Nordsjælland,,https://a.espncdn.com/i/teamlogos/soccer/500/3101.png,UECL
 FC Porto,FC Porto,437,FC Porto,,https://a.espncdn.com/i/teamlogos/soccer/500/437.png,UCL
+FC Périgny,FC Périgny,131570,FC Périgny,,https://a.espncdn.com/i/teamlogos/soccer/500/131570.png,
 FC Thun,FC Thun,3024,FC Thun,,https://a.espncdn.com/i/teamlogos/soccer/500/3024.png,UECL
 FC Twente,FC Twente,152,FC Twente,,https://a.espncdn.com/i/teamlogos/soccer/500/152.png,UECL
 FC Utrecht,FC Utrecht,153,FC Utrecht,,https://a.espncdn.com/i/teamlogos/soccer/500/153.png,
+FC Viktoria 1889 Berlin,FC Viktoria 1889 Berlin,17490,FC Viktoria 1889 Berlin,,https://a.espncdn.com/i/teamlogos/soccer/500/17490.png,
 FCSB,FCSB,484,FCSB,,https://a.espncdn.com/i/teamlogos/soccer/500/484.png,
+FCSR Haguenau,FCSR Haguenau,22484,FCSR Haguenau,,https://a.espncdn.com/i/teamlogos/soccer/500/22484.png,
+FK Pirmasens,FK Pirmasens,6664,FK Pirmasens,,https://a.espncdn.com/i/teamlogos/soccer/500/6664.png,
 FK Qarabag,FK Qarabag,10414,FK Qarabag,,https://a.espncdn.com/i/teamlogos/soccer/500/10414.png,
 FK TSC,FK TSC,20713,FK TSC,,https://a.espncdn.com/i/teamlogos/soccer/500/20713.png,
+FV Engers 07,FV Engers 07,20732,FV Engers 07,,https://a.espncdn.com/i/teamlogos/soccer/500/20732.png,
+FV Illertissen,FV Illertissen,15601,FV Illertissen,,https://a.espncdn.com/i/teamlogos/soccer/500/15601.png,
+Feignies,Feignies,7723,Feignies,,https://a.espncdn.com/i/teamlogos/soccer/500/7723.png,
 Fenerbahce,Fenerbahce,436,Fenerbahce,FEN,https://a.espncdn.com/i/teamlogos/soccer/500/436.png,T1|UCL
+FeralpiSalo,FeralpiSalo,11140,FeralpiSalo,FER,https://a.espncdn.com/i/teamlogos/soccer/500/11140.png,
 Ferencvaros,Ferencvaros,622,Ferencvaros,,https://a.espncdn.com/i/teamlogos/soccer/500/622.png,UEL
+Ferrol,Racing Ferrol,8448,Racing Ferro,FER,https://a.espncdn.com/i/teamlogos/soccer/500/8448.png,
 Feyenoord Rotterdam,Feyenoord Rotterdam,142,Feyenoord Rotterdam,,https://a.espncdn.com/i/teamlogos/soccer/500/142.png,UCL
-Fiorentina,Fiorentina,109,Fiorentina,FIO,https://a.espncdn.com/i/teamlogos/soccer/500/109.png,I1
+Fiorentina,Fiorentina,109,Fiorentina,FIO,https://a.espncdn.com/i/teamlogos/soccer/500/109.png,CIT|I1
+Firminy,Firminy,134108,Firminy,,https://a.espncdn.com/i/teamlogos/soccer/500/134108.png,CDF
 Fleetwood Town,Fleetwood Town,3891,Fleetwood Town,,https://a.espncdn.com/i/teamlogos/soccer/500/3891.png,EFL|FAC
+Fontenay Foot,Fontenay Foot,11313,Fontenay Foot,,https://a.espncdn.com/i/teamlogos/soccer/500/11313.png,CDF
 Forest Green Rovers,Forest Green Rovers,282,Forest Green Rovers,,https://a.espncdn.com/i/teamlogos/soccer/500/282.png,FAC
-Freiburg,SC Freiburg,126,Freiburg,SCF,https://a.espncdn.com/i/teamlogos/soccer/500/126.png,D1|UECL
-Frosinone,Frosinone,4057,Frosinone,FRO,https://a.espncdn.com/i/teamlogos/soccer/500/4057.png,I1
+Fortuna Dusseldorf,Fortuna Düsseldorf,9707,Düsseldorf,F95,https://a.espncdn.com/i/teamlogos/soccer/500/9707.png,DFB
+Freiburg,SC Freiburg,126,Freiburg,SCF,https://a.espncdn.com/i/teamlogos/soccer/500/126.png,D1|DFB|UECL
+Frejus,Frejus,9021,Frejus,,https://a.espncdn.com/i/teamlogos/soccer/500/9021.png,CDF
+Frosinone,Frosinone,4057,Frosinone,FRO,https://a.espncdn.com/i/teamlogos/soccer/500/4057.png,CIT|I1
 Fulham,Fulham,370,Fulham,FUL,https://a.espncdn.com/i/teamlogos/soccer/500/370.png,E0|EFL
+Furiani-Agliani,Furiani-Agliani,134119,Furiani-Agliani,,https://a.espncdn.com/i/teamlogos/soccer/500/134119.png,CDF
+GOAL FC,GOAL FC,22483,GOAL FC,,https://a.espncdn.com/i/teamlogos/soccer/500/22483.png,
+GSI Pontivy,GSI Pontivy,19393,GSI Pontivy,,https://a.espncdn.com/i/teamlogos/soccer/500/19393.png,CDF
 Gainsborough Trinity,Gainsborough Trinity,18035,Gainsborough Trinity,,https://a.espncdn.com/i/teamlogos/soccer/500/18035.png,
 Galatasaray,Galatasaray,432,Galatasaray,GAL,https://a.espncdn.com/i/teamlogos/soccer/500/432.png,T1|UCL
 Gateshead,Gateshead,3138,Gateshead,,https://a.espncdn.com/i/teamlogos/soccer/500/3138.png,
 Gaziantep,Gaziantep FK,20070,Gaziantep,GAZ,https://a.espncdn.com/i/teamlogos/soccer/500/20070.png,T1
 Genclerbirligi,Genclerbirligi,996,Genclerbirli,GEN,https://a.espncdn.com/i/teamlogos/soccer/500/996.png,T1
-Genoa,Genoa,3263,Genoa,GEN,https://a.espncdn.com/i/teamlogos/soccer/500/3263.png,I1
+Genoa,Genoa,3263,Genoa,GEN,https://a.espncdn.com/i/teamlogos/soccer/500/3263.png,CIT|I1
 Getafe,Getafe,2922,Getafe,GET,https://a.espncdn.com/i/teamlogos/soccer/500/2922.png,CDR|SP1|UECL
 Getxo,Getxo,131409,Getxo,,,
 Gillingham,Gillingham,389,Gillingham,,https://a.espncdn.com/i/teamlogos/soccer/500/389.png,EFL|FAC
@@ -264,102 +377,137 @@ Girona,Girona,9812,Girona,GIR,https://a.espncdn.com/i/teamlogos/soccer/500/9812.
 Go Ahead Eagles,Go Ahead Eagles,3706,Go Ahead Eagles,,https://a.espncdn.com/i/teamlogos/soccer/500/3706.png,
 Goztep,Goztepe,789,Goztepe,GOZ,https://a.espncdn.com/i/teamlogos/soccer/500/789.png,T1
 Granada,Granada,3747,Granada,GRA,https://a.espncdn.com/i/teamlogos/soccer/500/3747.png,CDR|SP2
-Grenoble,Grenoble,6994,Grenoble,GRE,https://a.espncdn.com/i/teamlogos/soccer/500/6994.png,F2
-Greuther Furth,SpVgg Greuther Fürth,3070,Greuther Furth,SGF,https://a.espncdn.com/i/teamlogos/soccer/500/3070.png,D2
+Grau-Du-Roi,Grau-Du-Roi,134127,Grau-Du-Roi,,https://a.espncdn.com/i/teamlogos/soccer/500/134127.png,CDF
+Greifswalder SC,Greifswalder SC,20988,Greifswalder SC,,https://a.espncdn.com/i/teamlogos/soccer/500/20988.png,
+Grenoble,Grenoble,6994,Grenoble,GRE,https://a.espncdn.com/i/teamlogos/soccer/500/6994.png,CDF|F2
+Greuther Furth,SpVgg Greuther Fürth,3070,Greuther Furth,SGF,https://a.espncdn.com/i/teamlogos/soccer/500/3070.png,D2|DFB
 Grimsby Town,Grimsby Town,386,Grimsby Town,,https://a.espncdn.com/i/teamlogos/soccer/500/386.png,EFL|FAC
 Guijuelo,Guijuelo,6858,Guijuelo,,,CDR
-Guingamp,Guingamp,171,Guingamp,EAG,https://a.espncdn.com/i/teamlogos/soccer/500/171.png,F2
+Guingamp,Guingamp,171,Guingamp,EAG,https://a.espncdn.com/i/teamlogos/soccer/500/171.png,CDF|F2
 Guiseley,Guiseley,2588,Guiseley,,https://a.espncdn.com/i/teamlogos/soccer/500/2588.png,FAC
+HEBC Hamburg,HEBC Hamburg,131785,HEBC Hamburg,,https://a.espncdn.com/i/teamlogos/soccer/500/131785.png,DFB
 HJK Helsinki,HJK Helsinki,502,HJK Helsinki,,https://a.espncdn.com/i/teamlogos/soccer/500/502.png,
 Hajduk Split,Hajduk Split,489,Hajduk Split,,https://a.espncdn.com/i/teamlogos/soccer/500/489.png,UECL
-Hamburg,Hamburg SV,127,Hamburg,HSV,https://a.espncdn.com/i/teamlogos/soccer/500/127.png,D1
+Hallescher FC,Hallescher FC,6318,Hallescher FC,,https://a.espncdn.com/i/teamlogos/soccer/500/6318.png,DFB
+Hamburg,Hamburg SV,127,Hamburg,HSV,https://a.espncdn.com/i/teamlogos/soccer/500/127.png,D1|DFB
 Hamrun Spartans,Hamrun Spartans,7858,Hamrun Spartans,,https://a.espncdn.com/i/teamlogos/soccer/500/7858.png,
-Hannover,Hannover 96,2428,Hannover,H96,https://a.espncdn.com/i/teamlogos/soccer/500/2428.png,D2
+Hannover,Hannover 96,2428,Hannover,H96,https://a.espncdn.com/i/teamlogos/soccer/500/2428.png,D2|DFB
+Hansa Rostock,Hansa Rostock,128,Hansa Rostock,FCH,https://a.espncdn.com/i/teamlogos/soccer/500/128.png,DFB
 Hapoel Be'er,Hapoel Be'er,13083,Hapoel Be'er,,https://a.espncdn.com/i/teamlogos/soccer/500/13083.png,UEL
 Harborough Town,Harborough Town,22468,Harborough Town,,,FAC
 Harrogate Town,Harrogate Town,19262,Harrogate Town,,https://a.espncdn.com/i/teamlogos/soccer/500/19262.png,FAC
+Hatayspor,Hatayspor,20737,Hatayspor,HAY,https://a.espncdn.com/i/teamlogos/soccer/500/20737.png,
+Hauts Lyonnais,Hauts Lyonnais,18101,Hauts Lyonnais,,https://a.espncdn.com/i/teamlogos/soccer/500/18101.png,CDF
 Heart of Midlothian,Heart of Midlothian,262,Heart of Midlothian,,https://a.espncdn.com/i/teamlogos/soccer/500/262.png,UECL
 Hednesford,Hednesford,5543,Hednesford,,https://a.espncdn.com/i/teamlogos/soccer/500/5543.png,
-Heidenheim,1. FC Heidenheim 1846,6418,Heidenheim,HDH,https://a.espncdn.com/i/teamlogos/soccer/500/6418.png,D2
+Heidenheim,1. FC Heidenheim 1846,6418,Heidenheim,HDH,https://a.espncdn.com/i/teamlogos/soccer/500/6418.png,D2|DFB
 Hemel Hempstead Town,Hemel Hempstead Town,3915,Hemel Hempstead Town,,https://a.espncdn.com/i/teamlogos/soccer/500/3915.png,
+Hemelingen,Hemelingen,131218,Hemelingen,,https://a.espncdn.com/i/teamlogos/soccer/500/131218.png,DFB
 Hercules,Hercules,6833,Hercules,,https://a.espncdn.com/i/teamlogos/soccer/500/6833.png,
-Hertha,Hertha Berlin,129,Hertha,BSC,https://a.espncdn.com/i/teamlogos/soccer/500/129.png,D2
-Hoffenheim,TSG Hoffenheim,7911,Hoffenheim,TSG,https://a.espncdn.com/i/teamlogos/soccer/500/7911.png,D1|UEL
-Holstein Kiel,Holstein Kiel,7884,Holstein Kiel,KSV,https://a.espncdn.com/i/teamlogos/soccer/500/7884.png,D2
+Hertha,Hertha Berlin,129,Hertha,BSC,https://a.espncdn.com/i/teamlogos/soccer/500/129.png,D2|DFB
+Hoffenheim,TSG Hoffenheim,7911,Hoffenheim,TSG,https://a.espncdn.com/i/teamlogos/soccer/500/7911.png,D1|DFB|UEL
+Holstein Kiel,Holstein Kiel,7884,Holstein Kiel,KSV,https://a.espncdn.com/i/teamlogos/soccer/500/7884.png,D2|DFB
+Horizon Patho,Horizon Patho,134074,Horizon Patho,,https://a.espncdn.com/i/teamlogos/soccer/500/134074.png,CDF
 Horsham,Horsham,8706,Horsham,,https://a.espncdn.com/i/teamlogos/soccer/500/8706.png,
 Hospitalet,Hospitalet,5459,Hospitalet,,https://a.espncdn.com/i/teamlogos/soccer/500/5459.png,
-Huddersfield Town,Huddersfield Town,335,Huddersfield Town,,https://a.espncdn.com/i/teamlogos/soccer/500/335.png,EFL|FAC
+Huddersfield,Huddersfield Town,335,Huddersfield,HUD,https://a.espncdn.com/i/teamlogos/soccer/500/335.png,EFL|FAC
 Huesca,Huesca,5413,Huesca,,https://a.espncdn.com/i/teamlogos/soccer/500/5413.png,CDR
 Hull,Hull City,306,Hull,HUL,https://a.espncdn.com/i/teamlogos/soccer/500/306.png,E0|EFL
+IC Croix,IC Croix,16916,IC Croix,,https://a.espncdn.com/i/teamlogos/soccer/500/16916.png,CDF
 IF Elfsborg,IF Elfsborg,529,IF Elfsborg,,https://a.espncdn.com/i/teamlogos/soccer/500/529.png,
 Iberia 1999,Iberia 1999,20025,Iberia 1999,,https://a.espncdn.com/i/teamlogos/soccer/500/20025.png,UECL
 Ibiza Islas Pitiusas,Ibiza Islas Pitiusas,20823,Ibiza Islas Pitiusas,,https://a.espncdn.com/i/teamlogos/soccer/500/20823.png,
-Inter,Internazionale,110,Inter Milan,INT,https://a.espncdn.com/i/teamlogos/soccer/500/110.png,I1|UCL
+Inter,Internazionale,110,Inter Milan,INT,https://a.espncdn.com/i/teamlogos/soccer/500/110.png,CIT|I1|UCL
 Inter D'Escaldes,Inter D'Escaldes,20703,Inter D'Escaldes,,https://a.espncdn.com/i/teamlogos/soccer/500/20703.png,UECL
 Inter de Valdemoro,Inter de Valdemoro,131418,Inter de Valdemoro,,https://a.espncdn.com/i/teamlogos/soccer/500/131418.png,
 Ipswich,Ipswich Town,373,Ipswich,IPS,https://a.espncdn.com/i/teamlogos/soccer/500/373.png,E0|EFL
+Istanbulspor,Istanbulspor,8841,Istanbulspor,IST,https://a.espncdn.com/i/teamlogos/soccer/500/8841.png,
 Jablonec,Jablonec,7922,Jablonec,,https://a.espncdn.com/i/teamlogos/soccer/500/7922.png,UECL
 Jagiellonia Bialystok,Jagiellonia Bialystok,11505,Jagiellonia Bialystok,,https://a.espncdn.com/i/teamlogos/soccer/500/11505.png,UEL
 Jove Español,Jove Español,22435,Jove Español,,https://a.espncdn.com/i/teamlogos/soccer/500/22435.png,
-Juve Stabia,Juve Stabia,3975,Juve Stabia,JVS,https://a.espncdn.com/i/teamlogos/soccer/500/3975.png,I2
+Juve Stabia,Juve Stabia,3975,Juve Stabia,JVS,https://a.espncdn.com/i/teamlogos/soccer/500/3975.png,CIT|I2
 Juventud Torremolinos,Juventud Torremolinos,21721,Juventud Torremolinos,,https://a.espncdn.com/i/teamlogos/soccer/500/21721.png,
-Juventus,Juventus,111,Juventus,JUV,https://a.espncdn.com/i/teamlogos/soccer/500/111.png,I1|UEL
+Juventus,Juventus,111,Juventus,JUV,https://a.espncdn.com/i/teamlogos/soccer/500/111.png,CIT|I1|UEL
+Juventus Papus,Juventus Papus,134093,Juventus Papus,,https://a.espncdn.com/i/teamlogos/soccer/500/134093.png,CDF
 KAA Gent,KAA Gent,3611,KAA Gent,,https://a.espncdn.com/i/teamlogos/soccer/500/3611.png,UECL
 KF Shkëndija,KF Shkëndija,8151,KF Shkëndija,,https://a.espncdn.com/i/teamlogos/soccer/500/8151.png,
 Kairat Almaty,Kairat Almaty,2528,Kairat Almaty,,https://a.espncdn.com/i/teamlogos/soccer/500/2528.png,UECL
-Kaiserslautern,Kaiserslautern,130,Kaiserslautern,FCK,https://a.espncdn.com/i/teamlogos/soccer/500/130.png,D2
-Karlsruhe,Karlsruher SC,4471,Karlsruher,KSC,https://a.espncdn.com/i/teamlogos/soccer/500/4471.png,D2
+Kaiserslautern,Kaiserslautern,130,Kaiserslautern,FCK,https://a.espncdn.com/i/teamlogos/soccer/500/130.png,D2|DFB
+Karagumruk,Fatih Karagümrük,20736,Karagümrük,KAR,https://a.espncdn.com/i/teamlogos/soccer/500/20736.png,
+Karlsruhe,Karlsruher SC,4471,Karlsruher,KSC,https://a.espncdn.com/i/teamlogos/soccer/500/4471.png,D2|DFB
 Kasimpasa,Kasimpasa,6870,Kasimpasa,KAS,https://a.espncdn.com/i/teamlogos/soccer/500/6870.png,T1
 Kauno Zalgiris,Kauno Zalgiris,20028,Kauno Zalgiris,,https://a.espncdn.com/i/teamlogos/soccer/500/20028.png,UECL
+Kayserispor,Kayserispor,3643,Kayserispor,KAY,https://a.espncdn.com/i/teamlogos/soccer/500/3643.png,
 Kettering Town,Kettering Town,641,Kettering Town,,https://a.espncdn.com/i/teamlogos/soccer/500/641.png,
+Kickers Offenbach,Kickers Offenbach,9864,Kickers Offenbach,,https://a.espncdn.com/i/teamlogos/soccer/500/9864.png,
 Kidderminster Harriers,Kidderminster Harriers,319,Kidderminster Harriers,,https://a.espncdn.com/i/teamlogos/soccer/500/319.png,FAC
 Kocaelispor,Kocaelispor,995,Kocaelispor,KOC,https://a.espncdn.com/i/teamlogos/soccer/500/995.png,T1
+Koetzingue,Koetzingue,134088,Koetzingue,,https://a.espncdn.com/i/teamlogos/soccer/500/134088.png,CDF
 Konyaspor,Konyaspor,7648,Konyaspor,KNY,https://a.espncdn.com/i/teamlogos/soccer/500/7648.png,T1
 KuPS Kuopio,KuPS Kuopio,8169,KuPS Kuopio,,https://a.espncdn.com/i/teamlogos/soccer/500/8169.png,UECL
 LASK Linz,LASK Linz,4411,LASK Linz,,https://a.espncdn.com/i/teamlogos/soccer/500/4411.png,UCL
+La Baule-Le Pouliguen,La Baule-Le Pouliguen,134121,La Baule-Le Pouliguen,,https://a.espncdn.com/i/teamlogos/soccer/500/134121.png,CDF
 La Coruna,Deportivo,90,Deportivo,DEP,https://a.espncdn.com/i/teamlogos/soccer/500/90.png,CDR|SP1
+La Roche-sur-Yon,La Roche-sur-Yon,16917,La Roche-sur-Yon,,https://a.espncdn.com/i/teamlogos/soccer/500/16917.png,CDF
+La Tamponnaise,La Tamponnaise,21769,La Tamponnaise,,https://a.espncdn.com/i/teamlogos/soccer/500/21769.png,CDF
 La Unión Atlético,La Unión Atlético,131468,La Unión Atlético,,https://a.espncdn.com/i/teamlogos/soccer/500/131468.png,
 Langreo,Langreo,19290,Langreo,,https://a.espncdn.com/i/teamlogos/soccer/500/19290.png,
+Lannion,Lannion,21772,Lannion,,https://a.espncdn.com/i/teamlogos/soccer/500/21772.png,CDF
 Larne,Larne,20039,Larne,,https://a.espncdn.com/i/teamlogos/soccer/500/20039.png,
 Las Palmas,Las Palmas,98,Las Palmas,LPA,https://a.espncdn.com/i/teamlogos/soccer/500/98.png,CDR|SP2
 Las Rozas CF,Las Rozas CF,20225,Las Rozas CF,,https://a.espncdn.com/i/teamlogos/soccer/500/20225.png,
 Lausanne Sports,Lausanne Sports,11551,Lausanne Sports,,https://a.espncdn.com/i/teamlogos/soccer/500/11551.png,
-Laval,Stade Laval,3266,Stade Laval,SLFC,https://a.espncdn.com/i/teamlogos/soccer/500/3266.png,F2
-Lazio,Lazio,112,Lazio,LAZ,https://a.espncdn.com/i/teamlogos/soccer/500/112.png,I1
-Le Havre,Le Havre AC,3236,Le Havre AC,HAC,https://a.espncdn.com/i/teamlogos/soccer/500/3236.png,F1
-Le Mans,Le Mans,2697,Le Mans,MNS,https://a.espncdn.com/i/teamlogos/soccer/500/2697.png,F1
-Lecce,Lecce,113,Lecce,LEC,https://a.espncdn.com/i/teamlogos/soccer/500/113.png,I1
+Laval,Stade Laval,3266,Stade Laval,SLFC,https://a.espncdn.com/i/teamlogos/soccer/500/3266.png,CDF|F2
+Lazio,Lazio,112,Lazio,LAZ,https://a.espncdn.com/i/teamlogos/soccer/500/112.png,CIT|I1
+Le Havre,Le Havre AC,3236,Le Havre AC,HAC,https://a.espncdn.com/i/teamlogos/soccer/500/3236.png,CDF|F1
+Le Mans,Le Mans,2697,Le Mans,MNS,https://a.espncdn.com/i/teamlogos/soccer/500/2697.png,CDF|F1
+Le Pays Du Valois,Le Pays Du Valois,134113,Le Pays Du Valois,,https://a.espncdn.com/i/teamlogos/soccer/500/134113.png,CDF
+Le Poire SV,Le Poire SV,9024,Le Poire SV,,https://a.espncdn.com/i/teamlogos/soccer/500/9024.png,CDF
+Le Puy,Le Puy,18906,Le Puy,,https://a.espncdn.com/i/teamlogos/soccer/500/18906.png,CDF
+Le Touquet,Le Touquet,134126,Le Touquet,,https://a.espncdn.com/i/teamlogos/soccer/500/134126.png,CDF
+Lecce,Lecce,113,Lecce,LEC,https://a.espncdn.com/i/teamlogos/soccer/500/113.png,CIT|I1
+Lecco,Lecco,6009,Lecco,LEC,https://a.espncdn.com/i/teamlogos/soccer/500/6009.png,
 Lech Poznan,Lech Poznan,2990,Lech Poznan,,https://a.espncdn.com/i/teamlogos/soccer/500/2990.png,UEL
 Leeds,Leeds United,357,Leeds,LEE,https://a.espncdn.com/i/teamlogos/soccer/500/357.png,E0|EFL
 Leganes,Leganés,17534,Leganés,LEG,https://a.espncdn.com/i/teamlogos/soccer/500/17534.png,CDR|SP2
 Legia Warsaw,Legia Warsaw,555,Legia Warsaw,,https://a.espncdn.com/i/teamlogos/soccer/500/555.png,
 Leicester,Leicester City,375,Leicester City,,https://a.espncdn.com/i/teamlogos/soccer/500/375.png,EFL|FAC
-Lens,Lens,175,Lens,RCL,https://a.espncdn.com/i/teamlogos/soccer/500/175.png,F1|UCL
+Lens,Lens,175,Lens,RCL,https://a.espncdn.com/i/teamlogos/soccer/500/175.png,CDF|F1|UCL
+Les Herbiers,Les Herbiers,10691,Les Herbiers,,https://a.espncdn.com/i/teamlogos/soccer/500/10691.png,
+Les Sables,Les Sables,131569,Les Sables,,https://a.espncdn.com/i/teamlogos/soccer/500/131569.png,
+Les Ulis,Les Ulis,134085,Les Ulis,,https://a.espncdn.com/i/teamlogos/soccer/500/134085.png,CDF
 Levante,Levante,1538,Levante,LEV,https://a.espncdn.com/i/teamlogos/soccer/500/1538.png,CDR|SP1
-Leverkusen,Bayer Leverkusen,131,Leverkusen,B04,https://a.espncdn.com/i/teamlogos/soccer/500/131.png,D1|UEL
+Leverkusen,Bayer Leverkusen,131,Leverkusen,B04,https://a.espncdn.com/i/teamlogos/soccer/500/131.png,D1|DFB|UEL
 Levski Sofia,Levski Sofia,490,Levski Sofia,,https://a.espncdn.com/i/teamlogos/soccer/500/490.png,UEL
 Leyton Orient,Leyton Orient,309,Leyton Orient,,https://a.espncdn.com/i/teamlogos/soccer/500/309.png,EFL|FAC
-Lille,Lille,166,Lille,LILL,https://a.espncdn.com/i/teamlogos/soccer/500/166.png,F1|UCL
+Lille,Lille,166,Lille,LILL,https://a.espncdn.com/i/teamlogos/soccer/500/166.png,CDF|F1|UCL
 Lillestrom,Lillestrom,987,Lillestrom,,https://a.espncdn.com/i/teamlogos/soccer/500/987.png,UEL
 Lincoln,Lincoln City,314,Lincoln City,LCN,https://a.espncdn.com/i/teamlogos/soccer/500/314.png,E1|EFL
 Lincoln Red Imps,Lincoln Red Imps,17856,Lincoln Red Imps,,https://a.espncdn.com/i/teamlogos/soccer/500/17856.png,UECL
 Liverpool,Liverpool,364,Liverpool,LIV,https://a.espncdn.com/i/teamlogos/soccer/500/364.png,E0|EFL|UCL
 Llanera,Llanera,20824,Llanera,,https://a.espncdn.com/i/teamlogos/soccer/500/20824.png,CDR
 Lleida,Lleida,16785,Lleida,,https://a.espncdn.com/i/teamlogos/soccer/500/16785.png,
+Lohne,Lohne,21513,Lohne,,https://a.espncdn.com/i/teamlogos/soccer/500/21513.png,
+Loon Plage FC,Loon Plage FC,20876,Loon Plage FC,,https://a.espncdn.com/i/teamlogos/soccer/500/20876.png,CDF
 Lorca Deportiva,Lorca Deportiva,18337,Lorca Deportiva,,https://a.espncdn.com/i/teamlogos/soccer/500/18337.png,
-Lorient,Lorient,273,Lorient,LOR,https://a.espncdn.com/i/teamlogos/soccer/500/273.png,F1
+Lorient,Lorient,273,Lorient,LOR,https://a.espncdn.com/i/teamlogos/soccer/500/273.png,CDF|F1
 Lourdes,Lourdes,131417,Lourdes,,https://a.espncdn.com/i/teamlogos/soccer/500/131417.png,
 Lucena CF,Lucena CF,20817,Lucena CF,,https://a.espncdn.com/i/teamlogos/soccer/500/20817.png,
 Ludogorets Razgrad,Ludogorets Razgrad,13018,Ludogorets Razgrad,,https://a.espncdn.com/i/teamlogos/soccer/500/13018.png,
 Luton,Luton Town,301,Luton Town,,https://a.espncdn.com/i/teamlogos/soccer/500/301.png,EFL|FAC
-Lyon,Lyon,167,Lyon,LYON,https://a.espncdn.com/i/teamlogos/soccer/500/167.png,F1|UEL
-M'gladbach,Borussia Mönchengladbach,268,Gladbach,BMG,https://a.espncdn.com/i/teamlogos/soccer/500/268.png,D1
+Lyon,Lyon,167,Lyon,LYON,https://a.espncdn.com/i/teamlogos/soccer/500/167.png,CDF|F1|UEL
+Lyon-Duchère,Lyon-Duchère,19392,Lyon-Duchère,,https://a.espncdn.com/i/teamlogos/soccer/500/19392.png,
+Lyon-la-Duchere,Lyon-la-Duchere,134150,Lyon-la-Duchere,,https://a.espncdn.com/i/teamlogos/soccer/500/134150.png,CDF
+Lüneburger SK Hansa,Lüneburger SK Hansa,18747,Lüneburger SK Hansa,,https://a.espncdn.com/i/teamlogos/soccer/500/18747.png,DFB
+M'gladbach,Borussia Mönchengladbach,268,Gladbach,BMG,https://a.espncdn.com/i/teamlogos/soccer/500/268.png,D1|DFB
+MSV Duisburg,MSV Duisburg,3308,MSV Duisburg,,https://a.espncdn.com/i/teamlogos/soccer/500/3308.png,DFB
 Maccabi Tel-Aviv,Maccabi Tel-Aviv,524,Maccabi Tel-Aviv,,https://a.espncdn.com/i/teamlogos/soccer/500/524.png,
 Macclesfield FC,Macclesfield FC,131494,Macclesfield FC,,https://a.espncdn.com/i/teamlogos/soccer/500/131494.png,FAC
-Magdeburg,1. FC Magdeburg,10382,Magdeburg,FCM,https://a.espncdn.com/i/teamlogos/soccer/500/10382.png,D2
+Magdeburg,1. FC Magdeburg,10382,Magdeburg,FCM,https://a.espncdn.com/i/teamlogos/soccer/500/10382.png,D2|DFB
 Maidenhead United,Maidenhead United,7156,Maidenhead United,,https://a.espncdn.com/i/teamlogos/soccer/500/7156.png,
 Maidstone United,Maidstone United,3110,Maidstone United,,https://a.espncdn.com/i/teamlogos/soccer/500/3110.png,
-Mainz,Mainz,2950,Mainz,M05,https://a.espncdn.com/i/teamlogos/soccer/500/2950.png,D1
+Mainz,Mainz,2950,Mainz,M05,https://a.espncdn.com/i/teamlogos/soccer/500/2950.png,D1|DFB
+Maisons-Alfort,Maisons-Alfort,134077,Maisons-Alfort,,https://a.espncdn.com/i/teamlogos/soccer/500/134077.png,CDF
 Malaga,Málaga,99,Málaga,MCF,https://a.espncdn.com/i/teamlogos/soccer/500/99.png,CDR|SP1
 Maldon & Tiptree,Maldon & Tiptree,20198,Maldon & Tiptree,,https://a.espncdn.com/i/teamlogos/soccer/500/20198.png,
 Mallorca,Mallorca,84,Mallorca,MLL,https://a.espncdn.com/i/teamlogos/soccer/500/84.png,CDR|SP2
@@ -370,97 +518,133 @@ Manacor,Manacor,21713,Manacor,,https://a.espncdn.com/i/teamlogos/soccer/500/2171
 Manises CF,Manises CF,22375,Manises CF,,https://a.espncdn.com/i/teamlogos/soccer/500/22375.png,
 Manresa,Manresa,21722,Manresa,,https://a.espncdn.com/i/teamlogos/soccer/500/21722.png,CDR
 Mansfield Town,Mansfield Town,304,Mansfield Town,,https://a.espncdn.com/i/teamlogos/soccer/500/304.png,EFL|FAC
-Mantova,Mantova,3991,Mantova,MAN,https://a.espncdn.com/i/teamlogos/soccer/500/3991.png,I2
+Mantova,Mantova,3991,Mantova,MAN,https://a.espncdn.com/i/teamlogos/soccer/500/3991.png,CIT|I2
 Maracena,Maracena,131412,Maracena,,https://a.espncdn.com/i/teamlogos/soccer/500/131412.png,CDR
 Marbella FC,Marbella FC,10627,Marbella FC,,https://a.espncdn.com/i/teamlogos/soccer/500/10627.png,
 Marine,Marine,20771,Marine,,https://a.espncdn.com/i/teamlogos/soccer/500/20771.png,FAC
-Marseille,Marseille,176,Marseille,OLM,https://a.espncdn.com/i/teamlogos/soccer/500/176.png,F1|UEL
+Marmande,Marmande,22516,Marmande,,https://a.espncdn.com/i/teamlogos/soccer/500/22516.png,
+Marseille,Marseille,176,Marseille,OLM,https://a.espncdn.com/i/teamlogos/soccer/500/176.png,CDF|F1|UEL
+Martigues,Martigues,11312,Martigues,MAR,https://a.espncdn.com/i/teamlogos/soccer/500/11312.png,
+Massay,Massay,134102,Massay,,https://a.espncdn.com/i/teamlogos/soccer/500/134102.png,CDF
+Mazeres Uzos Rontignon,Mazeres Uzos Rontignon,134105,Mazeres Uzos Rontignon,,https://a.espncdn.com/i/teamlogos/soccer/500/134105.png,CDF
 Melilla CD,Melilla CD,20189,Melilla CD,,https://a.espncdn.com/i/teamlogos/soccer/500/20189.png,
-Metz,Metz,177,Metz,METZ,https://a.espncdn.com/i/teamlogos/soccer/500/177.png,F2
+Metz,Metz,177,Metz,METZ,https://a.espncdn.com/i/teamlogos/soccer/500/177.png,CDF|F2
 Middlesbrough,Middlesbrough,369,Boro,MID,https://a.espncdn.com/i/teamlogos/soccer/500/369.png,E1|EFL
 Mijas Las Lagunas,Mijas Las Lagunas,22043,Mijas Las Lagunas,,https://a.espncdn.com/i/teamlogos/soccer/500/22043.png,CDR
-Milan,AC Milan,103,Milan,MIL,https://a.espncdn.com/i/teamlogos/soccer/500/103.png,I1|UEL
+Milan,AC Milan,103,Milan,MIL,https://a.espncdn.com/i/teamlogos/soccer/500/103.png,CIT|I1|UEL
 Millwall,Millwall,391,Millwall,MIL,https://a.espncdn.com/i/teamlogos/soccer/500/391.png,E1|EFL
 Milton Keynes Dons,Milton Keynes Dons,390,Milton Keynes Dons,,https://a.espncdn.com/i/teamlogos/soccer/500/390.png,EFL|FAC
 Mirandes,Mirandés,4515,Mirandés,,https://a.espncdn.com/i/teamlogos/soccer/500/4515.png,CDR
 Mjällby AIF,Mjällby AIF,20301,Mjällby AIF,,https://a.espncdn.com/i/teamlogos/soccer/500/20301.png,UECL
 Mlada Boleslav,Mlada Boleslav,6758,Mlada Boleslav,,https://a.espncdn.com/i/teamlogos/soccer/500/6758.png,
-Modena,Modena,2573,Modena,MOD,https://a.espncdn.com/i/teamlogos/soccer/500/2573.png,I2
+Modena,Modena,2573,Modena,MOD,https://a.espncdn.com/i/teamlogos/soccer/500/2573.png,CIT|I2
 Molde,Molde,2715,Molde,,https://a.espncdn.com/i/teamlogos/soccer/500/2715.png,
-Monaco,AS Monaco,174,Monaco,MON,https://a.espncdn.com/i/teamlogos/soccer/500/174.png,F1|UECL
-Montpellier,Montpellier,274,Montpellier,MON,https://a.espncdn.com/i/teamlogos/soccer/500/274.png,F2
-Monza,Monza,4007,Monza,MON,https://a.espncdn.com/i/teamlogos/soccer/500/4007.png,I1
+Monaco,AS Monaco,174,Monaco,MON,https://a.espncdn.com/i/teamlogos/soccer/500/174.png,CDF|F1|UECL
+Montigny-Les-Metz,Montigny-Les-Metz,134131,Montigny-Les-Metz,,https://a.espncdn.com/i/teamlogos/soccer/500/134131.png,CDF
+Montlouis,Montlouis,134098,Montlouis,,https://a.espncdn.com/i/teamlogos/soccer/500/134098.png,CDF
+Montlucon Football,Montlucon Football,134071,Montlucon Football,,https://a.espncdn.com/i/teamlogos/soccer/500/134071.png,CDF
+Montpellier,Montpellier,274,Montpellier,MON,https://a.espncdn.com/i/teamlogos/soccer/500/274.png,CDF|F2
+Montreuil FC,Montreuil FC,131576,Montreuil FC,,https://a.espncdn.com/i/teamlogos/soccer/500/131576.png,CDF
+Monza,Monza,4007,Monza,MON,https://a.espncdn.com/i/teamlogos/soccer/500/4007.png,CIT|I1
 Morecambe,Morecambe,278,Morecambe,,https://a.espncdn.com/i/teamlogos/soccer/500/278.png,
 Mutilvera,Mutilvera,19292,Mutilvera,,https://a.espncdn.com/i/teamlogos/soccer/500/19292.png,
 Mérida,Mérida,17886,Mérida,,https://a.espncdn.com/i/teamlogos/soccer/500/17886.png,
 Móstoles URJC,Móstoles URJC,22438,Móstoles URJC,,https://a.espncdn.com/i/teamlogos/soccer/500/22438.png,
 NEC Nijmegen,NEC Nijmegen,147,NEC Nijmegen,,https://a.espncdn.com/i/teamlogos/soccer/500/147.png,UEL
 NK Celje,NK Celje,3362,NK Celje,,https://a.espncdn.com/i/teamlogos/soccer/500/3362.png,UEL
-Nancy,AS Nancy Lorraine,3267,Nancy,ASNL,https://a.espncdn.com/i/teamlogos/soccer/500/3267.png,F2
-Nantes,Nantes,165,Nantes,NAN,https://a.espncdn.com/i/teamlogos/soccer/500/165.png,F2
-Napoli,Napoli,114,Napoli,NAP,https://a.espncdn.com/i/teamlogos/soccer/500/114.png,I1|UCL
+Nancy,AS Nancy Lorraine,3267,Nancy,ASNL,https://a.espncdn.com/i/teamlogos/soccer/500/3267.png,CDF|F2
+Nantes,Nantes,165,Nantes,NAN,https://a.espncdn.com/i/teamlogos/soccer/500/165.png,CDF|F2
+Napoli,Napoli,114,Napoli,NAP,https://a.espncdn.com/i/teamlogos/soccer/500/114.png,CIT|I1|UCL
 Naxara,Naxara,21295,Naxara,,https://a.espncdn.com/i/teamlogos/soccer/500/21295.png,
 Negreira,Negreira,131407,Negreira,,https://a.espncdn.com/i/teamlogos/soccer/500/131407.png,
+Neslois,Neslois,16735,Neslois,,https://a.espncdn.com/i/teamlogos/soccer/500/16735.png,CDF
+Neuvillette-Jamin,Neuvillette-Jamin,134079,Neuvillette-Jamin,,https://a.espncdn.com/i/teamlogos/soccer/500/134079.png,CDF
 Newcastle,Newcastle United,361,Newcastle,NEW,https://a.espncdn.com/i/teamlogos/soccer/500/361.png,E0|EFL
 Newport County,Newport County,635,Newport County,,https://a.espncdn.com/i/teamlogos/soccer/500/635.png,EFL|FAC
-Nice,Nice,2502,Nice,NICE,https://a.espncdn.com/i/teamlogos/soccer/500/2502.png,F1
+Nice,Nice,2502,Nice,NICE,https://a.espncdn.com/i/teamlogos/soccer/500/2502.png,CDF|F1
+Nimes,Nimes,7730,Nimes,,https://a.espncdn.com/i/teamlogos/soccer/500/7730.png,CDF
 Northampton Town,Northampton Town,353,Northampton Town,,https://a.espncdn.com/i/teamlogos/soccer/500/353.png,EFL|FAC
 Norwich,Norwich City,381,Norwich City,NOR,https://a.espncdn.com/i/teamlogos/soccer/500/381.png,E1|EFL
 Nott'm Forest,Nottingham Forest,393,Nottm Forest,NFO,https://a.espncdn.com/i/teamlogos/soccer/500/393.png,E0|EFL
 Notts County,Notts County,340,Notts County,,https://a.espncdn.com/i/teamlogos/soccer/500/340.png,EFL|FAC
+Nueillaubiers,Nueillaubiers,134103,Nueillaubiers,,https://a.espncdn.com/i/teamlogos/soccer/500/134103.png,CDF
 Numancia,Numancia,100,Numancia,,https://a.espncdn.com/i/teamlogos/soccer/500/100.png,CDR
-Nurnberg,1. FC Nürnberg,269,1. FC Nürnberg,FCN,https://a.espncdn.com/i/teamlogos/soccer/500/269.png,D2
+Nurnberg,1. FC Nürnberg,269,1. FC Nürnberg,FCN,https://a.espncdn.com/i/teamlogos/soccer/500/269.png,D2|DFB
 OFI Crete,OFI Crete,1010,OFI Crete,,https://a.espncdn.com/i/teamlogos/soccer/500/1010.png,UEL
+Oberlauterbach,Oberlauterbach,134120,Oberlauterbach,,https://a.espncdn.com/i/teamlogos/soccer/500/134120.png,CDF
 Oldham Athletic,Oldham Athletic,332,Oldham Athletic,,https://a.espncdn.com/i/teamlogos/soccer/500/332.png,EFL|FAC
 Olimpija Ljubljana,Olimpija Ljubljana,500,Olimpija Ljubljana,,https://a.espncdn.com/i/teamlogos/soccer/500/500.png,
 Olot,Olot,15967,Olot,,https://a.espncdn.com/i/teamlogos/soccer/500/15967.png,
 Olympiacos,Olympiacos,435,Olympiacos,,https://a.espncdn.com/i/teamlogos/soccer/500/435.png,UEL
+Olympique Charleville Prix AM,Olympique Charleville Prix AM,134064,Olympique Charleville Prix AM,,https://a.espncdn.com/i/teamlogos/soccer/500/134064.png,CDF
+Olympique De Cayenne,Olympique De Cayenne,134139,Olympique De Cayenne,,https://a.espncdn.com/i/teamlogos/soccer/500/134139.png,CDF
+Olympique Marcquois,Olympique Marcquois,16913,Olympique Marcquois,,https://a.espncdn.com/i/teamlogos/soccer/500/16913.png,CDF
+Olympique des Membres de Cambrai Amerique,Olympique des Membres de Cambrai Amerique,134065,Olympique des Membres de Cambrai Amerique,,https://a.espncdn.com/i/teamlogos/soccer/500/134065.png,CDF
 Omonia Nicosia,Omonia Nicosia,617,Omonia Nicosia,,https://a.espncdn.com/i/teamlogos/soccer/500/617.png,UEL
 Ontiñena CF,Ontiñena CF,22373,Ontiñena CF,,https://a.espncdn.com/i/teamlogos/soccer/500/22373.png,
 Orihuela,Orihuela,7302,Orihuela,,https://a.espncdn.com/i/teamlogos/soccer/500/7302.png,
+Orléans,Orléans,17483,Orléans,,https://a.espncdn.com/i/teamlogos/soccer/500/17483.png,CDF
 Osasuna,Osasuna,97,Osasuna,OSA,https://a.espncdn.com/i/teamlogos/soccer/500/97.png,CDR|SP1
-Osnabruck,VfL Osnabruck,7013,Osnabruck,OSN,https://a.espncdn.com/i/teamlogos/soccer/500/7013.png,D2
+Osnabruck,VfL Osnabruck,7013,Osnabruck,OSN,https://a.espncdn.com/i/teamlogos/soccer/500/7013.png,D2|DFB
 Ourense CF,Ourense CF,20825,Ourense CF,,https://a.espncdn.com/i/teamlogos/soccer/500/20825.png,
 Oviedo,Real Oviedo,92,Real Oviedo,OVI,https://a.espncdn.com/i/teamlogos/soccer/500/92.png,CDR|SP2
+Oxford,Oxford United,311,Oxford Utd,OXF,https://a.espncdn.com/i/teamlogos/soccer/500/311.png,EFL|FAC
 Oxford City,Oxford City,4489,Oxford City,,https://a.espncdn.com/i/teamlogos/soccer/500/4489.png,FAC
-Oxford United,Oxford United,311,Oxford United,,https://a.espncdn.com/i/teamlogos/soccer/500/311.png,EFL|FAC
 PAOK,PAOK,605,PAOK,,https://a.espncdn.com/i/teamlogos/soccer/500/605.png,
 PSV Eindhoven,PSV Eindhoven,148,PSV Eindhoven,,https://a.espncdn.com/i/teamlogos/soccer/500/148.png,UCL
-Paderborn,SC Paderborn 07,3307,Paderborn,SCP,https://a.espncdn.com/i/teamlogos/soccer/500/3307.png,D1
-Padova,Padova,3952,Padova,PAD,https://a.espncdn.com/i/teamlogos/soccer/500/3952.png,I2
+Paderborn,SC Paderborn 07,3307,Paderborn,SCP,https://a.espncdn.com/i/teamlogos/soccer/500/3307.png,D1|DFB
+Padova,Padova,3952,Padova,PAD,https://a.espncdn.com/i/teamlogos/soccer/500/3952.png,CIT|I2
 Pafos,Pafos,22281,Pafos,,https://a.espncdn.com/i/teamlogos/soccer/500/22281.png,UECL
-Palermo,Palermo,2923,Palermo,PAL,https://a.espncdn.com/i/teamlogos/soccer/500/2923.png,I2
+Palermo,Palermo,2923,Palermo,PAL,https://a.espncdn.com/i/teamlogos/soccer/500/2923.png,CIT|I2
 Palma del Río,Palma del Río,131404,Palma del Río,,https://a.espncdn.com/i/teamlogos/soccer/500/131404.png,
 Panathinaikos,Panathinaikos,443,Panathinaikos,,https://a.espncdn.com/i/teamlogos/soccer/500/443.png,UECL
-Paris FC,Paris FC,6851,Paris FC,PAR,https://a.espncdn.com/i/teamlogos/soccer/500/6851.png,F1
-Paris SG,Paris Saint-Germain,160,PSG,PSG,https://a.espncdn.com/i/teamlogos/soccer/500/160.png,F1|UCL
-Parma,Parma,115,Parma,PAR,https://a.espncdn.com/i/teamlogos/soccer/500/115.png,I1
-Pau FC,Pau,10678,Pau,PAU,https://a.espncdn.com/i/teamlogos/soccer/500/10678.png,F2
+Paris 13 Atletico,Paris 13 Atletico,132434,Paris 13 Atletico,,https://a.espncdn.com/i/teamlogos/soccer/500/132434.png,CDF
+Paris FC,Paris FC,6851,Paris FC,PAR,https://a.espncdn.com/i/teamlogos/soccer/500/6851.png,CDF|F1
+Paris SG,Paris Saint-Germain,160,PSG,PSG,https://a.espncdn.com/i/teamlogos/soccer/500/160.png,CDF|F1|UCL
+Parma,Parma,115,Parma,PAR,https://a.espncdn.com/i/teamlogos/soccer/500/115.png,CIT|I1
+Pau FC,Pau,10678,Pau,PAU,https://a.espncdn.com/i/teamlogos/soccer/500/10678.png,CDF|F2
+Pays de Saint-Omer,Pays de Saint-Omer,134101,Pays de Saint-Omer,,https://a.espncdn.com/i/teamlogos/soccer/500/134101.png,CDF
+Pendikspor,Pendikspor,9104,Pendikspor,PEN,https://a.espncdn.com/i/teamlogos/soccer/500/9104.png,
+Perros-Louannec,Perros-Louannec,134083,Perros-Louannec,,https://a.espncdn.com/i/teamlogos/soccer/500/134083.png,CDF
+Pescara,Pescara,3290,Pescara,PES,https://a.espncdn.com/i/teamlogos/soccer/500/3290.png,
 Peterborough United,Peterborough United,342,Peterborough United,,https://a.espncdn.com/i/teamlogos/soccer/500/342.png,EFL|FAC
 Petrocub,Petrocub,19250,Petrocub,,https://a.espncdn.com/i/teamlogos/soccer/500/19250.png,
 Peña Sport,Peña Sport,7041,Peña Sport,,https://a.espncdn.com/i/teamlogos/soccer/500/7041.png,CDR
-Pisa,Pisa,3956,Pisa,PIS,https://a.espncdn.com/i/teamlogos/soccer/500/3956.png,I2
-Plymouth Argyle,Plymouth Argyle,307,Plymouth Argyle,,https://a.espncdn.com/i/teamlogos/soccer/500/307.png,EFL|FAC
+Pisa,Pisa,3956,Pisa,PIS,https://a.espncdn.com/i/teamlogos/soccer/500/3956.png,CIT|I2
+Plabennec,Plabennec,10693,Plabennec,,https://a.espncdn.com/i/teamlogos/soccer/500/10693.png,CDF
+Plymouth,Plymouth Argyle,307,Plymouth,PLY,https://a.espncdn.com/i/teamlogos/soccer/500/307.png,EFL|FAC
 Plymouth Parkway,Plymouth Parkway,132948,Plymouth Parkway,,https://a.espncdn.com/i/teamlogos/soccer/500/132948.png,FAC
 Poblense,Poblense,9414,Poblense,,https://a.espncdn.com/i/teamlogos/soccer/500/9414.png,CDR
 Ponferradina,Ponferradina,5463,Ponferradina,,https://a.espncdn.com/i/teamlogos/soccer/500/5463.png,CDR
+Pont-de-Cheruy,Pont-de-Cheruy,134146,Pont-de-Cheruy,,https://a.espncdn.com/i/teamlogos/soccer/500/134146.png,CDF
+Pontarlier,Pontarlier,14439,Pontarlier,,https://a.espncdn.com/i/teamlogos/soccer/500/14439.png,CDF
 Pontevedra,Pontevedra,3748,Pontevedra,,https://a.espncdn.com/i/teamlogos/soccer/500/3748.png,CDR
 Port Vale,Port Vale,348,Port Vale,,https://a.espncdn.com/i/teamlogos/soccer/500/348.png,EFL|FAC
 Portsmouth,Portsmouth,385,Portsmouth,POR,https://a.espncdn.com/i/teamlogos/soccer/500/385.png,E1|EFL
 Portugalete,Portugalete,5464,Portugalete,,https://a.espncdn.com/i/teamlogos/soccer/500/5464.png,CDR
+Potenza,Potenza,4002,Potenza,,https://a.espncdn.com/i/teamlogos/soccer/500/4002.png,CIT
 Preston,Preston North End,394,Preston,PNE,https://a.espncdn.com/i/teamlogos/soccer/500/394.png,E1|EFL
+Preußen Münster,Preußen Münster,9867,Preußen Münster,PRM,https://a.espncdn.com/i/teamlogos/soccer/500/9867.png,DFB
 Promesas EDF,Promesas EDF,22371,Promesas EDF,,https://a.espncdn.com/i/teamlogos/soccer/500/22371.png,
 Puente Genil,Puente Genil,131469,Puente Genil,,https://a.espncdn.com/i/teamlogos/soccer/500/131469.png,
 Puerto De Vega,Puerto De Vega,131413,Puerto De Vega,,https://a.espncdn.com/i/teamlogos/soccer/500/131413.png,
+Puissalicon Magalas,Puissalicon Magalas,134144,Puissalicon Magalas,,https://a.espncdn.com/i/teamlogos/soccer/500/134144.png,CDF
 QPR,Queens Park Rangers,334,QPR,QPR,https://a.espncdn.com/i/teamlogos/soccer/500/334.png,E1|EFL
+Quevilly Rouen,US Quevilly,7721,US Quevilly,USQR,https://a.espncdn.com/i/teamlogos/soccer/500/7721.png,CDF
 Quintanar del Rey,Quintanar del Rey,20827,Quintanar del Rey,,https://a.espncdn.com/i/teamlogos/soccer/500/20827.png,
-RB Leipzig,RB Leipzig,11420,RB Leipzig,RBL,https://a.espncdn.com/i/teamlogos/soccer/500/11420.png,D1|UCL
+RB Leipzig,RB Leipzig,11420,RB Leipzig,RBL,https://a.espncdn.com/i/teamlogos/soccer/500/11420.png,D1|DFB|UCL
 RB Salzburg,RB Salzburg,2790,RB Salzburg,,https://a.espncdn.com/i/teamlogos/soccer/500/2790.png,UEL
-Racing Ferrol,Racing Ferrol,8448,Racing Ferrol,,https://a.espncdn.com/i/teamlogos/soccer/500/8448.png,
+RC Saint-Joseph,RC Saint-Joseph,22479,RC Saint-Joseph,,https://a.espncdn.com/i/teamlogos/soccer/500/22479.png,
+RSV Eintracht,RSV Eintracht,131219,RSV Eintracht,,https://a.espncdn.com/i/teamlogos/soccer/500/131219.png,
+Racing Besancon,Racing Besancon,18064,Racing Besancon,,https://a.espncdn.com/i/teamlogos/soccer/500/18064.png,CDF
+Racing Chambery,Racing Chambery,134078,Racing Chambery,,https://a.espncdn.com/i/teamlogos/soccer/500/134078.png,CDF
+Racing Club de France,Racing Club de France,22139,Racing Club de France,,https://a.espncdn.com/i/teamlogos/soccer/500/22139.png,CDF
 Racing Genk,Racing Genk,938,Racing Genk,,https://a.espncdn.com/i/teamlogos/soccer/500/938.png,
 Raków Czestochowa,Raków Czestochowa,21005,Raków Czestochowa,,https://a.espncdn.com/i/teamlogos/soccer/500/21005.png,
 Rangers,Rangers,257,Rangers,,https://a.espncdn.com/i/teamlogos/soccer/500/257.png,
+Raon-l'Etape,Raon-l'Etape,9023,Raon-l'Etape,,https://a.espncdn.com/i/teamlogos/soccer/500/9023.png,
 Rapid Vienna,Rapid Vienna,519,Rapid Vienna,,https://a.espncdn.com/i/teamlogos/soccer/500/519.png,
+Ravenna,Ravenna,4347,Ravenna,,https://a.espncdn.com/i/teamlogos/soccer/500/4347.png,CIT
 Rayo Majadahonda,Rayo Majadahonda,9028,Rayo Majadahonda,,https://a.espncdn.com/i/teamlogos/soccer/500/9028.png,CDR
 Reading,Reading,338,Reading,,https://a.espncdn.com/i/teamlogos/soccer/500/338.png,EFL|FAC
 Real Aviles Industrial,Real Aviles Industrial,9138,Real Aviles Industrial,,https://a.espncdn.com/i/teamlogos/soccer/500/9138.png,
@@ -468,61 +652,103 @@ Real Jaen CF,Real Jaen CF,5401,Real Jaen CF,,https://a.espncdn.com/i/teamlogos/s
 Real Madrid,Real Madrid,86,Real Madrid,RMA,https://a.espncdn.com/i/teamlogos/soccer/500/86.png,SP1|UCL
 Real Murcia,Real Murcia,2738,Real Murcia,,https://a.espncdn.com/i/teamlogos/soccer/500/2738.png,
 Real Unión Irun,Real Unión Irun,8678,Real Unión Irun,,https://a.espncdn.com/i/teamlogos/soccer/500/8678.png,CDR
-Real Zaragoza,Real Zaragoza,91,Real Zaragoza,,https://a.espncdn.com/i/teamlogos/soccer/500/91.png,CDR
 Real Ávila,Real Ávila,22439,Real Ávila,,https://a.espncdn.com/i/teamlogos/soccer/500/22439.png,CDR
 Recreativo Huelva,Recreativo Huelva,2571,Recreativo Huelva,,https://a.espncdn.com/i/teamlogos/soccer/500/2571.png,CDR
-Red Star,Red Star FC 93,11884,Red Star FC ,RSFC,https://a.espncdn.com/i/teamlogos/soccer/500/11884.png,F2
+Red Star,Red Star FC 93,11884,Red Star FC ,RSFC,https://a.espncdn.com/i/teamlogos/soccer/500/11884.png,CDF|F2
 Red Star Belgrade,Red Star Belgrade,2290,Red Star Belgrade,,https://a.espncdn.com/i/teamlogos/soccer/500/2290.png,UECL
-Reims,Stade de Reims,3243,Reims,REIM,https://a.espncdn.com/i/teamlogos/soccer/500/3243.png,F2
-Rennes,Stade Rennais,169,Rennes,REN,https://a.espncdn.com/i/teamlogos/soccer/500/169.png,F1|UEL
+Regensburg,SSV Jahn Regensburg,11017,J Regensburg,REG,https://a.espncdn.com/i/teamlogos/soccer/500/11017.png,
+Reggiana,Reggiana,3942,Reggiana,REG,https://a.espncdn.com/i/teamlogos/soccer/500/3942.png,
+Reims,Stade de Reims,3243,Reims,REIM,https://a.espncdn.com/i/teamlogos/soccer/500/3243.png,CDF|F2
+Reipertswiller,Reipertswiller,134129,Reipertswiller,,https://a.espncdn.com/i/teamlogos/soccer/500/134129.png,CDF
+Rennes,Stade Rennais,169,Rennes,REN,https://a.espncdn.com/i/teamlogos/soccer/500/169.png,CDF|F1|UEL
+Rennes TA,Rennes TA,10677,Rennes TA,,https://a.espncdn.com/i/teamlogos/soccer/500/10677.png,CDF
 Reus FC Reddis,Reus FC Reddis,131470,Reus FC Reddis,,https://a.espncdn.com/i/teamlogos/soccer/500/131470.png,CDR
+Rhone Crussol Foot,Rhone Crussol Foot,134153,Rhone Crussol Foot,,https://a.espncdn.com/i/teamlogos/soccer/500/134153.png,CDF
 Ribadesella,Ribadesella,133842,Ribadesella,,https://a.espncdn.com/i/teamlogos/soccer/500/133842.png,CDR
 Riga FC,Riga FC,19246,Riga FC,,https://a.espncdn.com/i/teamlogos/soccer/500/19246.png,UECL
 Rigas Futbola Skola,Rigas Futbola Skola,12030,Rigas Futbola Skola,,https://a.espncdn.com/i/teamlogos/soccer/500/12030.png,
 Rijeka,Rijeka,2988,Rijeka,,https://a.espncdn.com/i/teamlogos/soccer/500/2988.png,
+Rimini,Rimini,3961,Rimini,,https://a.espncdn.com/i/teamlogos/soccer/500/3961.png,
+Riom,Riom,134133,Riom,,https://a.espncdn.com/i/teamlogos/soccer/500/134133.png,CDF
+Rives 82,Rives 82,134115,Rives 82,,https://a.espncdn.com/i/teamlogos/soccer/500/134115.png,CDF
+Riviera,Riviera,134135,Riviera,,https://a.espncdn.com/i/teamlogos/soccer/500/134135.png,CDF
 Rizespor,Caykur Rizespor,7656,Caykur Rizespor,CAY,https://a.espncdn.com/i/teamlogos/soccer/500/7656.png,T1
 Rochdale,Rochdale,303,Rochdale,,https://a.espncdn.com/i/teamlogos/soccer/500/303.png,EFL|FAC
+Rochefort FC,Rochefort FC,134070,Rochefort FC,,https://a.espncdn.com/i/teamlogos/soccer/500/134070.png,CDF
 Roda,Roda,131471,Roda,,https://a.espncdn.com/i/teamlogos/soccer/500/131471.png,
-Rodez,Rodez Aveyron,7719,Rodez Aveyron,AVE,https://a.espncdn.com/i/teamlogos/soccer/500/7719.png,F2
-Roma,AS Roma,104,AS Roma,ROMA,https://a.espncdn.com/i/teamlogos/soccer/500/104.png,I1|UCL
-Rotherham United,Rotherham United,402,Rotherham United,,https://a.espncdn.com/i/teamlogos/soccer/500/402.png,EFL|FAC
+Rodez,Rodez Aveyron,7719,Rodez Aveyron,AVE,https://a.espncdn.com/i/teamlogos/soccer/500/7719.png,CDF|F2
+Roma,AS Roma,104,AS Roma,ROMA,https://a.espncdn.com/i/teamlogos/soccer/500/104.png,CIT|I1|UCL
+Rot-Weiss Essen,Rot-Weiss Essen,9705,Rot-Weiss Essen,,https://a.espncdn.com/i/teamlogos/soccer/500/9705.png,DFB
+Rotherham,Rotherham United,402,Rotherham,ROT,https://a.espncdn.com/i/teamlogos/soccer/500/402.png,EFL|FAC
+Rouen,Rouen,9009,Rouen,,https://a.espncdn.com/i/teamlogos/soccer/500/9009.png,CDF
+Rumilly Vallières,Rumilly Vallières,20871,Rumilly Vallières,,https://a.espncdn.com/i/teamlogos/soccer/500/20871.png,CDF
 Rushall Olympic,Rushall Olympic,22469,Rushall Olympic,,https://a.espncdn.com/i/teamlogos/soccer/500/22469.png,
+SC St. Tönis,SC St. Tönis,131787,SC St. Tönis,,https://a.espncdn.com/i/teamlogos/soccer/500/131787.png,DFB
+SC Toulon,SC Toulon,132785,SC Toulon,,https://a.espncdn.com/i/teamlogos/soccer/500/132785.png,CDF
+SC Verl 1924,SC Verl 1924,6325,SC Verl 1924,,https://a.espncdn.com/i/teamlogos/soccer/500/6325.png,DFB
 SD Compostela,SD Compostela,17892,SD Compostela,,https://a.espncdn.com/i/teamlogos/soccer/500/17892.png,
 SD Logroñés,SD Logroñés,14257,SD Logroñés,,https://a.espncdn.com/i/teamlogos/soccer/500/14257.png,
 SD Noja,SD Noja,133850,SD Noja,,https://a.espncdn.com/i/teamlogos/soccer/500/133850.png,CDR
+SG Sonnenhof Großaspch,SG Sonnenhof Großaspch,6631,SG Sonnenhof Großaspch,,https://a.espncdn.com/i/teamlogos/soccer/500/6631.png,DFB
 SK Brann,SK Brann,620,SK Brann,,https://a.espncdn.com/i/teamlogos/soccer/500/620.png,UECL
 SK Sturm Graz,SK Sturm Graz,3746,SK Sturm Graz,,https://a.espncdn.com/i/teamlogos/soccer/500/3746.png,UEL
+SSV Jeddeloh II,SSV Jeddeloh II,19233,SSV Jeddeloh II,,https://a.espncdn.com/i/teamlogos/soccer/500/19233.png,DFB
+SU Dives-Cabourg,SU Dives-Cabourg,18073,SU Dives-Cabourg,,https://a.espncdn.com/i/teamlogos/soccer/500/18073.png,
+SV Atlas Delmenhorst,SV Atlas Delmenhorst,20023,SV Atlas Delmenhorst,,https://a.espncdn.com/i/teamlogos/soccer/500/20023.png,
+SV Meppen,SV Meppen,6302,SV Meppen,,https://a.espncdn.com/i/teamlogos/soccer/500/6302.png,
+SV Sandhausen,SV Sandhausen,6392,SV Sandhausen,,https://a.espncdn.com/i/teamlogos/soccer/500/6392.png,
+SV Waldhof Mannheim,SV Waldhof Mannheim,6610,SV Waldhof Mannheim,,https://a.espncdn.com/i/teamlogos/soccer/500/6610.png,DFB
+Saarbrücken,Saarbrücken,18741,Saarbrücken,,https://a.espncdn.com/i/teamlogos/soccer/500/18741.png,DFB
 Sabadell,CD Sabadell,11487,CD Sabadell,CDS,https://a.espncdn.com/i/teamlogos/soccer/500/11487.png,CDR|SP2
 Sabah FK,Sabah FK,21922,Sabah FK,,https://a.espncdn.com/i/teamlogos/soccer/500/21922.png,UCL
+Sablé FC,Sablé FC,12957,Sablé FC,,https://a.espncdn.com/i/teamlogos/soccer/500/12957.png,CDF
+Sag Cestas,Sag Cestas,134082,Sag Cestas,,https://a.espncdn.com/i/teamlogos/soccer/500/134082.png,CDF
+Saint Denis FC,Saint Denis FC,21309,Saint Denis FC,,https://a.espncdn.com/i/teamlogos/soccer/500/21309.png,
+Saint Sebastien,Saint Sebastien,134152,Saint Sebastien,,https://a.espncdn.com/i/teamlogos/soccer/500/134152.png,CDF
+Saint-Brieuc,Saint-Brieuc,18068,Saint-Brieuc,,https://a.espncdn.com/i/teamlogos/soccer/500/18068.png,CDF
+Saint-Cyr Collonges,Saint-Cyr Collonges,131571,Saint-Cyr Collonges,,https://a.espncdn.com/i/teamlogos/soccer/500/131571.png,
+Saint-Die Kellermann,Saint-Die Kellermann,134114,Saint-Die Kellermann,,https://a.espncdn.com/i/teamlogos/soccer/500/134114.png,CDF
+Saint-Pauloise FC,Saint-Pauloise FC,134138,Saint-Pauloise FC,,https://a.espncdn.com/i/teamlogos/soccer/500/134138.png,CDF
+Saint-Pierre Milizac,Saint-Pierre Milizac,134087,Saint-Pierre Milizac,,https://a.espncdn.com/i/teamlogos/soccer/500/134087.png,CDF
+Saint-Pryvé Saint Hilaire,Saint-Pryvé Saint Hilaire,19386,Saint-Pryvé Saint Hilaire,,https://a.espncdn.com/i/teamlogos/soccer/500/19386.png,CDF
+Saint-Renan,Saint-Renan,134151,Saint-Renan,,https://a.espncdn.com/i/teamlogos/soccer/500/134151.png,CDF
 Salamanca UDS,Salamanca UDS,22440,Salamanca UDS,,https://a.espncdn.com/i/teamlogos/soccer/500/22440.png,CDR
+Salernitana,Salernitana,3240,Salernitana,SAL,https://a.espncdn.com/i/teamlogos/soccer/500/3240.png,
 Salford City,Salford City,4703,Salford City,,https://a.espncdn.com/i/teamlogos/soccer/500/4703.png,EFL|FAC
 Salisbury FC,Salisbury FC,132144,Salisbury FC,,https://a.espncdn.com/i/teamlogos/soccer/500/132144.png,FAC
-Sampdoria,Sampdoria,2734,Sampdoria,SAM,https://a.espncdn.com/i/teamlogos/soccer/500/2734.png,I2
+Sampdoria,Sampdoria,2734,Sampdoria,SAM,https://a.espncdn.com/i/teamlogos/soccer/500/2734.png,CIT|I2
 Samsunspor,Samsunspor,11429,Samsunspor,SAM,https://a.espncdn.com/i/teamlogos/soccer/500/11429.png,T1
 San Sebastián de los Reyes,San Sebastián de los Reyes,18342,San Sebastián de los Reyes,,https://a.espncdn.com/i/teamlogos/soccer/500/18342.png,CDR
 San Tirso SD,San Tirso SD,22378,San Tirso SD,,https://a.espncdn.com/i/teamlogos/soccer/500/22378.png,
 Sant Andreu,Sant Andreu,5424,Sant Andreu,,https://a.espncdn.com/i/teamlogos/soccer/500/5424.png,CDR
 Santander,Racing Santander,87,Racing,RAC,https://a.espncdn.com/i/teamlogos/soccer/500/87.png,CDR|SP1
-Sassuolo,Sassuolo,3997,Sassuolo,SAS,https://a.espncdn.com/i/teamlogos/soccer/500/3997.png,I1
+Sassuolo,Sassuolo,3997,Sassuolo,SAS,https://a.espncdn.com/i/teamlogos/soccer/500/3997.png,CIT|I1
 Scarborough Athletic,Scarborough Athletic,22090,Scarborough Athletic,,https://a.espncdn.com/i/teamlogos/soccer/500/22090.png,
-Schalke 04,Schalke 04,133,Schalke,S04,https://a.espncdn.com/i/teamlogos/soccer/500/133.png,D1
+Schalke 04,Schalke 04,133,Schalke,S04,https://a.espncdn.com/i/teamlogos/soccer/500/133.png,D1|DFB
+Schott,Schott,21508,Schott,,https://a.espncdn.com/i/teamlogos/soccer/500/21508.png,DFB
 Scunthorpe United,Scunthorpe United,313,Scunthorpe United,,https://a.espncdn.com/i/teamlogos/soccer/500/313.png,FAC
+Sedan,Sedan,168,Sedan,,https://a.espncdn.com/i/teamlogos/soccer/500/168.png,CDF
 Selaya FC,Selaya FC,22379,Selaya FC,,https://a.espncdn.com/i/teamlogos/soccer/500/22379.png,
+Selongey,Selongey,9011,Selongey,,https://a.espncdn.com/i/teamlogos/soccer/500/9011.png,CDF
+Senlis,Senlis,18907,Senlis,,https://a.espncdn.com/i/teamlogos/soccer/500/18907.png,CDF
 Sestao,Sestao,6856,Sestao,,https://a.espncdn.com/i/teamlogos/soccer/500/6856.png,CDR
 Sevilla,Sevilla,243,Sevilla,SEV,https://a.espncdn.com/i/teamlogos/soccer/500/243.png,CDR|SP1
+Seyssinet,Seyssinet,134072,Seyssinet,,https://a.espncdn.com/i/teamlogos/soccer/500/134072.png,CDF
 Shakhtar Donetsk,Shakhtar Donetsk,493,Shakhtar Donetsk,,https://a.espncdn.com/i/teamlogos/soccer/500/493.png,UCL
 Shamrock Rovers,Shamrock Rovers,2564,Shamrock Rovers,,https://a.espncdn.com/i/teamlogos/soccer/500/2564.png,
 Sheffield United,Sheffield United,398,Sheffield Utd,SHU,https://a.espncdn.com/i/teamlogos/soccer/500/398.png,E1|EFL
-Sheffield Wednesday,Sheffield Wednesday,399,Sheffield Wednesday,,https://a.espncdn.com/i/teamlogos/soccer/500/399.png,EFL|FAC
+Sheffield Weds,Sheffield Wednesday,399,Sheffield Wed,SHW,https://a.espncdn.com/i/teamlogos/soccer/500/399.png,EFL|FAC
 Shelbourne,Shelbourne,20297,Shelbourne,,https://a.espncdn.com/i/teamlogos/soccer/500/20297.png,
 Sholing,Sholing,133366,Sholing,,https://a.espncdn.com/i/teamlogos/soccer/500/133366.png,FAC
 Shrewsbury Town,Shrewsbury Town,302,Shrewsbury Town,,https://a.espncdn.com/i/teamlogos/soccer/500/302.png,EFL|FAC
 Sigma Olomouc,Sigma Olomouc,609,Sigma Olomouc,,https://a.espncdn.com/i/teamlogos/soccer/500/609.png,
 Sint-Truidense,Sint-Truidense,936,Sint-Truidense,,https://a.espncdn.com/i/teamlogos/soccer/500/936.png,UECL
+Siroco Les Abymes,Siroco Les Abymes,134141,Siroco Les Abymes,,https://a.espncdn.com/i/teamlogos/soccer/500/134141.png,CDF
+Sivasspor,Sivasspor,3691,Sivasspor,SIV,https://a.espncdn.com/i/teamlogos/soccer/500/3691.png,
 Slavia Prague,Slavia Prague,494,Slavia Prague,,https://a.espncdn.com/i/teamlogos/soccer/500/494.png,UCL
 Slough Town,Slough Town,3806,Slough Town,,https://a.espncdn.com/i/teamlogos/soccer/500/3806.png,
 Slovan Bratislava,Slovan Bratislava,521,Slovan Bratislava,,https://a.espncdn.com/i/teamlogos/soccer/500/521.png,UCL
-Sochaux,Sochaux,272,Sochaux,SOC,https://a.espncdn.com/i/teamlogos/soccer/500/272.png,F2
+Sochaux,Sochaux,272,Sochaux,SOC,https://a.espncdn.com/i/teamlogos/soccer/500/272.png,CDF|F2
 Sociedad,Real Sociedad,89,Real Sociedad,RSO,https://a.espncdn.com/i/teamlogos/soccer/500/89.png,SP1|UEL
 Sociedad B,Real Sociedad II,20983,Real Sociedad II,RSO2,https://a.espncdn.com/i/teamlogos/soccer/500/20983.png,SP2
 Solihull Moors,Solihull Moors,13061,Solihull Moors,,https://a.espncdn.com/i/teamlogos/soccer/500/13061.png,
@@ -532,46 +758,75 @@ Southend United,Southend United,310,Southend United,,https://a.espncdn.com/i/tea
 Sp Gijon,Sporting Gijón,3788,Gijón,RSG,https://a.espncdn.com/i/teamlogos/soccer/500/3788.png,CDR|SP2
 Sparta Prague,Sparta Prague,433,Sparta Prague,,https://a.espncdn.com/i/teamlogos/soccer/500/433.png,UEL
 Spennymoor Town,Spennymoor Town,3535,Spennymoor Town,,https://a.espncdn.com/i/teamlogos/soccer/500/3535.png,
+Spezia,Spezia,4056,Spezia,SPE,https://a.espncdn.com/i/teamlogos/soccer/500/4056.png,
+Sport Athlétique Mérignacais,Sport Athlétique Mérignacais,22485,Sport Athlétique Mérignacais,,https://a.espncdn.com/i/teamlogos/soccer/500/22485.png,
+Sportfreunde Lotte,Sportfreunde Lotte,6324,Sportfreunde Lotte,,https://a.espncdn.com/i/teamlogos/soccer/500/6324.png,
 Sporting CP,Sporting CP,2250,Sporting CP,,https://a.espncdn.com/i/teamlogos/soccer/500/2250.png,UCL
 Sporting Ceuta,Sporting Ceuta,131410,Sporting Ceuta,,https://a.espncdn.com/i/teamlogos/soccer/500/131410.png,
+Sporting Club Baie-Mahault,Sporting Club Baie-Mahault,134140,Sporting Club Baie-Mahault,,https://a.espncdn.com/i/teamlogos/soccer/500/134140.png,CDF
 Sporting Hortaleza,Sporting Hortaleza,133831,Sporting Hortaleza,,https://a.espncdn.com/i/teamlogos/soccer/500/133831.png,CDR
 Sporting de Alcázar,Sporting de Alcázar,133843,Sporting de Alcázar,,https://a.espncdn.com/i/teamlogos/soccer/500/133843.png,CDR
 St Albans City,St Albans City,12271,St Albans City,,https://a.espncdn.com/i/teamlogos/soccer/500/12271.png,
-St Etienne,Saint-Étienne,178,St. Étienne,ASSE,https://a.espncdn.com/i/teamlogos/soccer/500/178.png,F2
-St Pauli,St. Pauli,270,St. Pauli,STP,https://a.espncdn.com/i/teamlogos/soccer/500/270.png,D2
+St Andre St Macaire,St Andre St Macaire,134132,St Andre St Macaire,,https://a.espncdn.com/i/teamlogos/soccer/500/134132.png,CDF
+St Etienne,Saint-Étienne,178,St. Étienne,ASSE,https://a.espncdn.com/i/teamlogos/soccer/500/178.png,CDF|F2
+St Martin Tatinghem,St Martin Tatinghem,134124,St Martin Tatinghem,,https://a.espncdn.com/i/teamlogos/soccer/500/134124.png,CDF
+St Paul en Jarez,St Paul en Jarez,134089,St Paul en Jarez,,https://a.espncdn.com/i/teamlogos/soccer/500/134089.png,CDF
+St Pauli,St. Pauli,270,St. Pauli,STP,https://a.espncdn.com/i/teamlogos/soccer/500/270.png,D2|DFB
+St-Ouen L'Aumone,St-Ouen L'Aumone,10689,St-Ouen L'Aumone,,https://a.espncdn.com/i/teamlogos/soccer/500/10689.png,CDF
 St. Gallen,St. Gallen,557,St. Gallen,,https://a.espncdn.com/i/teamlogos/soccer/500/557.png,
+Stade Bordelais,Stade Bordelais,134148,Stade Bordelais,,https://a.espncdn.com/i/teamlogos/soccer/500/134148.png,CDF
+Stade Briochin,Stade Briochin,18908,Stade Briochin,,https://a.espncdn.com/i/teamlogos/soccer/500/18908.png,
+Stade Béthunois,Stade Béthunois,131572,Stade Béthunois,,https://a.espncdn.com/i/teamlogos/soccer/500/131572.png,CDF
+Stade Castelbourgeois,Stade Castelbourgeois,134111,Stade Castelbourgeois,,https://a.espncdn.com/i/teamlogos/soccer/500/134111.png,CDF
+Stade Pontivy,Stade Pontivy,19390,Stade Pontivy,,https://a.espncdn.com/i/teamlogos/soccer/500/19390.png,CDF
+Stade Sotteville,Stade Sotteville,134099,Stade Sotteville,,https://a.espncdn.com/i/teamlogos/soccer/500/134099.png,CDF
 Stafford Rangers,Stafford Rangers,2589,Stafford Rangers,,https://a.espncdn.com/i/teamlogos/soccer/500/2589.png,FAC
 Stevenage,Stevenage,285,Stevenage,,https://a.espncdn.com/i/teamlogos/soccer/500/285.png,EFL|FAC
 Stockport County,Stockport County,400,Stockport County,,https://a.espncdn.com/i/teamlogos/soccer/500/400.png,EFL|FAC
 Stoke,Stoke City,336,Stoke,STK,https://a.espncdn.com/i/teamlogos/soccer/500/336.png,E1|EFL
-Strasbourg,Strasbourg,180,Strasbourg,STR,https://a.espncdn.com/i/teamlogos/soccer/500/180.png,F1
-Stuttgart,VfB Stuttgart,134,Stuttgart,VFB,https://a.espncdn.com/i/teamlogos/soccer/500/134.png,D1|UCL
-Sudtirol,Sudtirol,11139,Sudtirol,SUD,https://a.espncdn.com/i/teamlogos/soccer/500/11139.png,I2
+Strasbourg,Strasbourg,180,Strasbourg,STR,https://a.espncdn.com/i/teamlogos/soccer/500/180.png,CDF|F1
+Strasbourg Koenigshoffen,Strasbourg Koenigshoffen,21773,Strasbourg Koenigshoffen,,https://a.espncdn.com/i/teamlogos/soccer/500/21773.png,CDF
+Stuttgart,VfB Stuttgart,134,Stuttgart,VFB,https://a.espncdn.com/i/teamlogos/soccer/500/134.png,D1|DFB|UCL
+Sudtirol,Sudtirol,11139,Sudtirol,SUD,https://a.espncdn.com/i/teamlogos/soccer/500/11139.png,CIT|I2
 Sunderland,Sunderland,366,Sunderland,SUN,https://a.espncdn.com/i/teamlogos/soccer/500/366.png,E0|EFL|UEL
+Sundhoffen,Sundhoffen,134097,Sundhoffen,,https://a.espncdn.com/i/teamlogos/soccer/500/134097.png,CDF
 Sutton United,Sutton United,3231,Sutton United,,https://a.espncdn.com/i/teamlogos/soccer/500/3231.png,FAC
 Swansea,Swansea City,318,Swansea,SWA,https://a.espncdn.com/i/teamlogos/soccer/500/318.png,E1|EFL
 Swindon Town,Swindon Town,341,Swindon Town,,https://a.espncdn.com/i/teamlogos/soccer/500/341.png,EFL|FAC
 Sámano,Sámano,131472,Sámano,,https://a.espncdn.com/i/teamlogos/soccer/500/131472.png,
+TBD Away,TBD Away,131554,TBD Away,,https://a.espncdn.com/i/teamlogos/soccer/500/131554.png,CIT
+TBD Home,TBD Home,131556,TBD Home,,https://a.espncdn.com/i/teamlogos/soccer/500/131556.png,CIT
+TSV 1860 Munich,TSV 1860 Munich,135,TSV 1860 Munich,,https://a.espncdn.com/i/teamlogos/soccer/500/135.png,DFB
+TUS Koblenz,TUS Koblenz,3784,TUS Koblenz,,https://a.espncdn.com/i/teamlogos/soccer/500/3784.png,
+Talange,Talange,134116,Talange,,https://a.espncdn.com/i/teamlogos/soccer/500/134116.png,CDF
 Talavera,Talavera,5428,Talavera,,https://a.espncdn.com/i/teamlogos/soccer/500/5428.png,
 Tamworth,Tamworth,645,Tamworth,,https://a.espncdn.com/i/teamlogos/soccer/500/645.png,
 Tarazona,Tarazona,9136,Tarazona,,https://a.espncdn.com/i/teamlogos/soccer/500/9136.png,
 Tavernes de la Valldigna,Tavernes de la Valldigna,133846,Tavernes de la Valldigna,,https://a.espncdn.com/i/teamlogos/soccer/500/133846.png,CDR
 Tenerife,Tenerife,245,Tenerife,TEN,https://a.espncdn.com/i/teamlogos/soccer/500/245.png,CDR|SP2
+Ternana,Ternana,3175,Ternana,TER,https://a.espncdn.com/i/teamlogos/soccer/500/3175.png,
 Teruel,Teruel,9553,Teruel,,https://a.espncdn.com/i/teamlogos/soccer/500/9553.png,
+Teutonia Ottensen,Teutonia Ottensen,21510,Teutonia Ottensen,,https://a.espncdn.com/i/teamlogos/soccer/500/21510.png,
 Textil Escudo,Textil Escudo,131406,Textil Escudo,,https://a.espncdn.com/i/teamlogos/soccer/500/131406.png,
 The New Saints,The New Saints,576,The New Saints,,https://a.espncdn.com/i/teamlogos/soccer/500/576.png,
+Thionville,Thionville,10683,Thionville,,https://a.espncdn.com/i/teamlogos/soccer/500/10683.png,CDF
+Tinteniac St Domineuc,Tinteniac St Domineuc,134125,Tinteniac St Domineuc,,https://a.espncdn.com/i/teamlogos/soccer/500/134125.png,CDF
 Toledo,Toledo,17564,Toledo,,https://a.espncdn.com/i/teamlogos/soccer/500/17564.png,
 Tonbridge Angels,Tonbridge Angels,20768,Tonbridge Angels,,https://a.espncdn.com/i/teamlogos/soccer/500/20768.png,
-Torino,Torino,239,Torino,TOR,https://a.espncdn.com/i/teamlogos/soccer/500/239.png,I1
+Torino,Torino,239,Torino,TOR,https://a.espncdn.com/i/teamlogos/soccer/500/239.png,CIT|I1
 Torreense,Torreense,21615,Torreense,,https://a.espncdn.com/i/teamlogos/soccer/500/21615.png,UEL
 Torrent,Torrent,131473,Torrent,,https://a.espncdn.com/i/teamlogos/soccer/500/131473.png,
 Tottenham,Tottenham Hotspur,367,Spurs,TOT,https://a.espncdn.com/i/teamlogos/soccer/500/367.png,E0|EFL
-Toulouse,Toulouse,179,Toulouse,TOU,https://a.espncdn.com/i/teamlogos/soccer/500/179.png,F1
+Toulouse,Toulouse,179,Toulouse,TOU,https://a.espncdn.com/i/teamlogos/soccer/500/179.png,CDF|F1
+Tourcoing,Tourcoing,134109,Tourcoing,,https://a.espncdn.com/i/teamlogos/soccer/500/134109.png,CDF
+Tours,Tours,6992,Tours,,https://a.espncdn.com/i/teamlogos/soccer/500/6992.png,
 Trabzonspor,Trabzonspor,997,Trabzonspor,TRAB,https://a.espncdn.com/i/teamlogos/soccer/500/997.png,T1|UECL
 Tranmere Rovers,Tranmere Rovers,345,Tranmere Rovers,,https://a.espncdn.com/i/teamlogos/soccer/500/345.png,EFL|FAC
+Trelissac FC,Trelissac FC,10685,Trelissac FC,,https://a.espncdn.com/i/teamlogos/soccer/500/10685.png,CDF
+Tremblay,Tremblay,134086,Tremblay,,https://a.espncdn.com/i/teamlogos/soccer/500/134086.png,CDF
 Trival Valderas,Trival Valderas,17573,Trival Valderas,,https://a.espncdn.com/i/teamlogos/soccer/500/17573.png,CDR
 Tropezón,Tropezón,131462,Tropezón,,https://a.espncdn.com/i/teamlogos/soccer/500/131462.png,
-Troyes,Troyes,170,Troyes,TRY,https://a.espncdn.com/i/teamlogos/soccer/500/170.png,F1
+Troyes,Troyes,170,Troyes,TRY,https://a.espncdn.com/i/teamlogos/soccer/500/170.png,CDF|F1
 UB Lebrijana,UB Lebrijana,133844,UB Lebrijana,,https://a.espncdn.com/i/teamlogos/soccer/500/133844.png,CDR
 UCAM Murcia,UCAM Murcia,12594,UCAM Murcia,,https://a.espncdn.com/i/teamlogos/soccer/500/12594.png,
 UD Castellonense,UD Castellonense,133845,UD Castellonense,,https://a.espncdn.com/i/teamlogos/soccer/500/133845.png,CDR
@@ -583,47 +838,83 @@ UD Playas de Sotavento,UD Playas de Sotavento,22386,UD Playas de Sotavento,,http
 UD San Fernando,UD San Fernando,18808,UD San Fernando,,https://a.espncdn.com/i/teamlogos/soccer/500/18808.png,
 UD San Pedro,UD San Pedro,22382,UD San Pedro,,https://a.espncdn.com/i/teamlogos/soccer/500/22382.png,
 UE Vic,UE Vic,22383,UE Vic,,https://a.espncdn.com/i/teamlogos/soccer/500/22383.png,
-Udinese,Udinese,118,Udinese,UDI,https://a.espncdn.com/i/teamlogos/soccer/500/118.png,I1
-Union Berlin,1. FC Union Berlin,598,Union Berlin,FCU,https://a.espncdn.com/i/teamlogos/soccer/500/598.png,D1
+US Chauvigny,US Chauvigny,21307,US Chauvigny,,https://a.espncdn.com/i/teamlogos/soccer/500/21307.png,
+US Cheminots Paray-Foot,US Cheminots Paray-Foot,134142,US Cheminots Paray-Foot,,https://a.espncdn.com/i/teamlogos/soccer/500/134142.png,CDF
+US Feurs,US Feurs,22138,US Feurs,,https://a.espncdn.com/i/teamlogos/soccer/500/22138.png,CDF
+US Lusitanos Saint-Maur,US Lusitanos Saint-Maur,17655,US Lusitanos Saint-Maur,,https://a.espncdn.com/i/teamlogos/soccer/500/17655.png,
+US Marseille Endoume,US Marseille Endoume,17623,US Marseille Endoume,,https://a.espncdn.com/i/teamlogos/soccer/500/17623.png,CDF
+US Saint-Philbert-de-Grand-Lieu,US Saint-Philbert-de-Grand-Lieu,22476,US Saint-Philbert-de-Grand-Lieu,,https://a.espncdn.com/i/teamlogos/soccer/500/22476.png,CDF
+USF Fecamp,USF Fecamp,134104,USF Fecamp,,https://a.espncdn.com/i/teamlogos/soccer/500/134104.png,CDF
+Udinese,Udinese,118,Udinese,UDI,https://a.espncdn.com/i/teamlogos/soccer/500/118.png,CIT|I1
+Ulm,SSV Ulm 1846,15710,SSV Ulm ,ULM,https://a.espncdn.com/i/teamlogos/soccer/500/15710.png,
+Union Berlin,1. FC Union Berlin,598,Union Berlin,FCU,https://a.espncdn.com/i/teamlogos/soccer/500/598.png,D1|DFB
+Union Brescia,Union Brescia,131836,Union Brescia,,https://a.espncdn.com/i/teamlogos/soccer/500/131836.png,CIT
+Union Cosnoise,Union Cosnoise,134092,Union Cosnoise,,https://a.espncdn.com/i/teamlogos/soccer/500/134092.png,CDF
+Union Saint-Jean FC,Union Saint-Jean FC,22477,Union Saint-Jean FC,,https://a.espncdn.com/i/teamlogos/soccer/500/22477.png,
 Union St.-Gilloise,Union St.-Gilloise,5807,Union St.-Gilloise,,https://a.espncdn.com/i/teamlogos/soccer/500/5807.png,UEL
 Unionistas de Salamanca,Unionistas de Salamanca,19294,Unionistas de Salamanca,,https://a.espncdn.com/i/teamlogos/soccer/500/19294.png,CDR
 Universitario FC,Universitario FC,21681,Universitario FC,,https://a.espncdn.com/i/teamlogos/soccer/500/21681.png,
 Universitatea Craiova,Universitatea Craiova,8089,Universitatea Craiova,,https://a.espncdn.com/i/teamlogos/soccer/500/8089.png,UECL
 Unión Deportiva Los Garres,Unión Deportiva Los Garres,131408,Unión Deportiva Los Garres,,https://a.espncdn.com/i/teamlogos/soccer/500/131408.png,
 Utebo,Utebo,21723,Utebo,,https://a.espncdn.com/i/teamlogos/soccer/500/21723.png,CDR
+VFB Krieschow,VFB Krieschow,131786,VFB Krieschow,,https://a.espncdn.com/i/teamlogos/soccer/500/131786.png,DFB
+VSG Altglienicke,VSG Altglienicke,20735,VSG Altglienicke,,https://a.espncdn.com/i/teamlogos/soccer/500/20735.png,DFB
+Val Yerres Crosne,Val Yerres Crosne,134094,Val Yerres Crosne,,https://a.espncdn.com/i/teamlogos/soccer/500/134094.png,CDF
 Valencia,Valencia,94,Valencia,VAL,https://a.espncdn.com/i/teamlogos/soccer/500/94.png,CDR|SP1
+Valenciennes,Valenciennes,6732,Valenciennes,VAFC,https://a.espncdn.com/i/teamlogos/soccer/500/6732.png,CDF
 Valladolid,Real Valladolid,95,Valladolid,VLL,https://a.espncdn.com/i/teamlogos/soccer/500/95.png,CDR|SP2
 Vallecano,Rayo Vallecano,101,Rayo,RAY,https://a.espncdn.com/i/teamlogos/soccer/500/101.png,CDR|SP1
-Venezia,Venezia,17530,Venezia,VEN,https://a.espncdn.com/i/teamlogos/soccer/500/17530.png,I1
-Verona,Hellas Verona,119,Verona,VER,https://a.espncdn.com/i/teamlogos/soccer/500/119.png,I2
-Vicenza,Vicenza,120,Vicenza,VIC,https://a.espncdn.com/i/teamlogos/soccer/500/120.png,I2
+Vandruvre,Vandruvre,134084,Vandruvre,,https://a.espncdn.com/i/teamlogos/soccer/500/134084.png,CDF
+Vannes OC,Vannes OC,7574,Vannes OC,,https://a.espncdn.com/i/teamlogos/soccer/500/7574.png,CDF
+Veauche,Veauche,134081,Veauche,,https://a.espncdn.com/i/teamlogos/soccer/500/134081.png,CDF
+Venezia,Venezia,17530,Venezia,VEN,https://a.espncdn.com/i/teamlogos/soccer/500/17530.png,CIT|I1
+Vermelles,Vermelles,134145,Vermelles,,https://a.espncdn.com/i/teamlogos/soccer/500/134145.png,CDF
+Verona,Hellas Verona,119,Verona,VER,https://a.espncdn.com/i/teamlogos/soccer/500/119.png,CIT|I2
+Versailles 78,Versailles 78,10675,Versailles 78,,https://a.espncdn.com/i/teamlogos/soccer/500/10675.png,CDF
+Verson,Verson,134075,Verson,,https://a.espncdn.com/i/teamlogos/soccer/500/134075.png,CDF
+Vertou,Vertou,11303,Vertou,,https://a.espncdn.com/i/teamlogos/soccer/500/11303.png,CDF
+Vesoul,Vesoul,7296,Vesoul,,https://a.espncdn.com/i/teamlogos/soccer/500/7296.png,CDF
+VfB Lübeck,VfB Lübeck,10387,VfB Lübeck,,https://a.espncdn.com/i/teamlogos/soccer/500/10387.png,
+VfR Aalen,VfR Aalen,3770,VfR Aalen,,https://a.espncdn.com/i/teamlogos/soccer/500/3770.png,
+VfV Hildesheim,VfV Hildesheim,22273,VfV Hildesheim,,https://a.espncdn.com/i/teamlogos/soccer/500/22273.png,
+Vicenza,Vicenza,120,Vicenza,VIC,https://a.espncdn.com/i/teamlogos/soccer/500/120.png,CIT|I2
 Viking FK,Viking FK,510,Viking FK,,https://a.espncdn.com/i/teamlogos/soccer/500/510.png,UCL
 Vikingur Reykjavik,Vikingur Reykjavik,8249,Vikingur Reykjavik,,https://a.espncdn.com/i/teamlogos/soccer/500/8249.png,
+Viktoria Köln,Viktoria Köln,17492,Viktoria Köln,,https://a.espncdn.com/i/teamlogos/soccer/500/17492.png,DFB
 Viktoria Plzen,Viktoria Plzen,11706,Viktoria Plzen,,https://a.espncdn.com/i/teamlogos/soccer/500/11706.png,UEL
 Villarreal,Villarreal,102,Villarreal,VIL,https://a.espncdn.com/i/teamlogos/soccer/500/102.png,CDR|SP1|UCL
-Virtus Entella,Virtus Entella,11137,Virtus Entella,ENT,https://a.espncdn.com/i/teamlogos/soccer/500/11137.png,I2
+Villarreal B,Villarreal B,9322,Villarreal B,VLB,https://a.espncdn.com/i/teamlogos/soccer/500/9322.png,
+Villefranche,Villefranche,10235,Villefranche,,https://a.espncdn.com/i/teamlogos/soccer/500/10235.png,CDF
+Violaines,Violaines,134112,Violaines,,https://a.espncdn.com/i/teamlogos/soccer/500/134112.png,CDF
+Virtus Entella,Virtus Entella,11137,Virtus Entella,ENT,https://a.espncdn.com/i/teamlogos/soccer/500/11137.png,CIT|I2
+Vitre,Vitre,10232,Vitre,,https://a.espncdn.com/i/teamlogos/soccer/500/10232.png,CDF
 Vitória de Guimaraes,Vitória de Guimaraes,5309,Vitória de Guimaraes,,https://a.espncdn.com/i/teamlogos/soccer/500/5309.png,
 Walsall,Walsall,401,Walsall,,https://a.espncdn.com/i/teamlogos/soccer/500/401.png,EFL|FAC
 Watford,Watford,395,Watford,WAT,https://a.espncdn.com/i/teamlogos/soccer/500/395.png,E1|EFL
 Wealdstone,Wealdstone,3887,Wealdstone,,https://a.espncdn.com/i/teamlogos/soccer/500/3887.png,FAC
-Werder Bremen,Werder Bremen,137,Bremen,SVW,https://a.espncdn.com/i/teamlogos/soccer/500/137.png,D1
+Wehen,SV Wehen Wiesbaden,3769,Wiesbaden,WEH,https://a.espncdn.com/i/teamlogos/soccer/500/3769.png,DFB
+Werder Bremen,Werder Bremen,137,Bremen,SVW,https://a.espncdn.com/i/teamlogos/soccer/500/137.png,D1|DFB
 West Brom,West Bromwich Albion,383,West Brom,WBA,https://a.espncdn.com/i/teamlogos/soccer/500/383.png,E1|EFL
 West Ham,West Ham United,371,West Ham,WHU,https://a.espncdn.com/i/teamlogos/soccer/500/371.png,E1|EFL
+Westfalia Rhynern,Westfalia Rhynern,21957,Westfalia Rhynern,,https://a.espncdn.com/i/teamlogos/soccer/500/21957.png,DFB
 Weston-super-Mare,Weston-super-Mare,2804,Weston-super-Mare,,https://a.espncdn.com/i/teamlogos/soccer/500/2804.png,
 Wigan Athletic,Wigan Athletic,350,Wigan Athletic,,https://a.espncdn.com/i/teamlogos/soccer/500/350.png,EFL|FAC
 Wimborne Town,Wimborne Town,133370,Wimborne Town,,https://a.espncdn.com/i/teamlogos/soccer/500/133370.png,FAC
 Woking,Woking,290,Woking,,https://a.espncdn.com/i/teamlogos/soccer/500/290.png,
-Wolfsburg,VfL Wolfsburg,138,Wolfsburg,WOB,https://a.espncdn.com/i/teamlogos/soccer/500/138.png,D2
+Wolfsburg,VfL Wolfsburg,138,Wolfsburg,WOB,https://a.espncdn.com/i/teamlogos/soccer/500/138.png,D2|DFB
 Wolves,Wolverhampton Wanderers,380,Wolves,WOL,https://a.espncdn.com/i/teamlogos/soccer/500/380.png,E1|EFL
 Worcester City,Worcester City,649,Worcester City,,https://a.espncdn.com/i/teamlogos/soccer/500/649.png,FAC
 Worthing,Worthing,128663,Worthing,,https://a.espncdn.com/i/teamlogos/soccer/500/128663.png,
 Wrexham,Wrexham,352,Wrexham,WXM,https://a.espncdn.com/i/teamlogos/soccer/500/352.png,E1|EFL
 Wycombe Wanderers,Wycombe Wanderers,344,Wycombe Wanderers,,https://a.espncdn.com/i/teamlogos/soccer/500/344.png,EFL|FAC
+Würzburger Kickers,Würzburger Kickers,17491,Würzburger Kickers,,https://a.espncdn.com/i/teamlogos/soccer/500/17491.png,DFB
 Xerez,Xerez,3835,Xerez,,https://a.espncdn.com/i/teamlogos/soccer/500/3835.png,CDR
 Yeclano Deportivo,Yeclano Deportivo,19291,Yeclano Deportivo,,https://a.espncdn.com/i/teamlogos/soccer/500/19291.png,
 Yeovil Town,Yeovil Town,284,Yeovil Town,,https://a.espncdn.com/i/teamlogos/soccer/500/284.png,FAC
 York City,York City,315,York City,,https://a.espncdn.com/i/teamlogos/soccer/500/315.png,EFL|FAC
 Young Boys,Young Boys,2722,Young Boys,,https://a.espncdn.com/i/teamlogos/soccer/500/2722.png,
 Yuncos,Yuncos,131415,Yuncos,,https://a.espncdn.com/i/teamlogos/soccer/500/131415.png,
+ZFC Meuselwitz,ZFC Meuselwitz,6422,ZFC Meuselwitz,,https://a.espncdn.com/i/teamlogos/soccer/500/6422.png,
 Zamora CF,Zamora CF,17565,Zamora CF,,https://a.espncdn.com/i/teamlogos/soccer/500/17565.png,CDR
+Zaragoza,Real Zaragoza,91,Real Zaragoza,ZAR,https://a.espncdn.com/i/teamlogos/soccer/500/91.png,CDR
 Zrinjski Mostar,Zrinjski Mostar,5239,Zrinjski Mostar,,https://a.espncdn.com/i/teamlogos/soccer/500/5239.png,
