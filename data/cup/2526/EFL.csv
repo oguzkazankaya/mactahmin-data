@@ -1,0 +1,94 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+746256,EFL,29/07/2025,19:30,Barnet,Newport County,2,2,0,2,22,8,8,4,8,1,1,2,0,0,post,,,,,,,preliminary-round,,,,A,Newport County advance 4-2 on penalties,0,,,,4,280,635
+746257,EFL,05/08/2025,19:45,Accrington Stanley,Oldham Athletic,3,1,3,0,11,12,4,1,2,6,2,1,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,4,2731,332
+746283,EFL,12/08/2025,19:00,Swansea City,Crawley Town,3,1,1,0,21,7,8,2,8,7,0,1,0,1,post,,,,,,,first-round,,,,H,,0,,,,4,318,2594
+746290,EFL,12/08/2025,19:30,Barrow,Preston North End,0,1,0,0,9,22,3,5,1,13,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,642,394
+746275,EFL,12/08/2025,19:30,Middlesbrough,Doncaster Rovers,0,4,0,2,18,18,5,5,7,2,1,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,369,279
+746285,EFL,12/08/2025,19:30,Newport County,Millwall,0,1,0,0,14,20,2,7,2,7,0,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,635,391
+746281,EFL,12/08/2025,19:30,Stockport County,Crewe Alexandra,3,1,0,0,21,12,10,4,5,4,2,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,400,396
+746284,EFL,12/08/2025,19:45,Accrington Stanley,Peterborough United,2,1,2,0,10,14,7,3,2,8,6,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,2731,342
+746259,EFL,12/08/2025,19:45,Blackburn Rovers,Bradford City,1,2,1,2,15,9,4,5,4,3,3,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,365,387
+746260,EFL,12/08/2025,19:45,Blackpool,Port Vale,0,1,0,0,11,10,2,3,7,7,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,346,348
+746262,EFL,12/08/2025,19:45,Bristol City,Milton Keynes Dons,2,0,1,0,14,5,2,0,5,3,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,333,390
+746263,EFL,12/08/2025,19:45,Bristol Rovers,Cambridge United,0,2,0,1,7,11,1,2,6,5,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,308,351
+746265,EFL,12/08/2025,19:45,Cardiff City,Swindon Town,2,1,2,0,17,8,10,1,12,2,1,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,347,341
+746266,EFL,12/08/2025,19:45,Charlton Athletic,Stevenage,3,1,2,0,11,8,4,2,4,2,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,372,285
+746268,EFL,12/08/2025,19:45,Chesterfield,Mansfield Town,0,2,0,1,12,10,5,5,9,3,2,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,343,304
+746269,EFL,12/08/2025,19:45,Coventry City,Luton Town,1,0,0,0,12,13,3,1,5,5,0,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,388,301
+746270,EFL,12/08/2025,19:45,Gillingham,AFC Wimbledon,1,1,0,1,11,10,4,2,5,3,0,2,0,0,post,,,,,,,first-round,,,,A,AFC Wimbledon advance 4-2 on penalties,0,,,,4,389,3802
+746271,EFL,12/08/2025,19:45,Grimsby Town,Shrewsbury Town,3,1,1,0,19,8,6,3,10,3,0,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,386,302
+746292,EFL,12/08/2025,19:45,Harrogate Town,Lincoln City,1,3,0,1,8,21,3,5,2,10,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,19262,314
+746274,EFL,12/08/2025,19:45,Leyton Orient,Wycombe Wanderers,0,1,0,0,14,14,2,4,11,5,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,309,344
+746276,EFL,12/08/2025,19:45,Northampton Town,Southampton,0,1,0,0,16,13,4,3,4,8,3,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,353,376
+746277,EFL,12/08/2025,19:45,Oxford United,Colchester United,1,0,1,0,13,14,6,3,8,5,3,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,311,339
+746278,EFL,12/08/2025,19:45,Plymouth Argyle,Queens Park Rangers,3,2,0,2,28,6,10,4,15,2,0,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,307,334
+746279,EFL,12/08/2025,19:45,Portsmouth,Reading,1,2,0,2,11,11,3,6,6,6,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,385,338
+746280,EFL,12/08/2025,19:45,Salford City,Rotherham United,0,0,0,0,17,14,4,4,8,6,2,1,0,0,post,,,,,,,first-round,,,,A,Rotherham United advance 3-2 on penalties,0,,,,4,4703,402
+746282,EFL,12/08/2025,19:45,Stoke City,Walsall,0,0,0,0,8,11,1,1,4,6,2,1,0,0,post,,,,,,,first-round,,,,H,Stoke City advance 4-3 on penalties,0,,,,4,336,401
+746287,EFL,12/08/2025,19:45,Watford,Norwich City,1,2,0,2,10,11,2,6,8,3,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,395,381
+746288,EFL,12/08/2025,19:45,West Bromwich Albion,Derby County,1,1,0,0,20,4,6,1,8,2,1,4,0,0,post,,,,,,,first-round,,,,A,Derby County advance 3-2 on penalties,0,,,,4,383,374
+746289,EFL,12/08/2025,19:45,Wigan Athletic,Notts County,1,0,1,0,10,10,3,3,5,7,4,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,350,340
+746272,EFL,12/08/2025,19:45,Wrexham,Hull City,3,3,1,1,16,14,6,6,6,4,0,3,0,0,post,,,,,,,first-round,,,,H,Wrexham advance 5-3 on penalties,0,,,,4,352,306
+746264,EFL,12/08/2025,20:00,Bromley,Ipswich Town,1,1,1,0,9,18,2,5,6,8,1,0,0,0,post,,,,,,,first-round,,,,H,Bromley advance 5-4 on penalties,0,,,,4,3129,373
+746291,EFL,13/08/2025,19:45,Barnsley,Fleetwood Town,2,2,1,1,8,11,1,4,3,4,1,0,0,0,post,,,,,,,first-round,,,,H,Barnsley advance 5-4 on penalties,0,,,,4,397,3891
+746261,EFL,13/08/2025,19:45,Bolton Wanderers,Sheffield Wednesday,3,3,1,2,10,8,8,4,4,0,1,1,1,0,post,,,,,,,first-round,,,,A,Sheffield Wednesday advance 4-2 on penalties,0,,,,4,358,399
+746267,EFL,13/08/2025,19:45,Cheltenham Town,Exeter City,2,0,1,0,19,9,9,1,5,8,3,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,320,324
+746273,EFL,13/08/2025,19:45,Huddersfield Town,Leicester City,2,2,0,0,11,12,6,3,3,6,2,1,0,0,post,,,,,,,first-round,,,,H,Huddersfield Town advance 3-2 on penalties,0,,,,4,335,375
+746258,EFL,13/08/2025,20:00,Birmingham City,Sheffield United,2,1,1,0,20,5,5,1,5,2,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,392,398
+746286,EFL,19/08/2025,19:45,Tranmere Rovers,Burton Albion,1,1,1,1,13,6,5,2,1,6,1,2,0,0,post,,,,,,,first-round,,,,A,Burton Albion advance 5-4 on penalties,0,,,,4,345,2567
+756234,EFL,26/08/2025,19:00,Reading,AFC Wimbledon,2,1,1,1,9,14,4,5,2,6,0,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,338,3802
+756244,EFL,26/08/2025,19:30,Cambridge United,Charlton Athletic,3,1,2,1,12,13,5,4,3,4,0,3,0,1,post,,,,,,,second-round,,,,H,,0,,,,4,351,372
+756240,EFL,26/08/2025,19:30,Wolverhampton Wanderers,West Ham United,3,2,1,0,19,7,6,4,7,0,2,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,380,371
+756248,EFL,26/08/2025,19:45,Accrington Stanley,Doncaster Rovers,0,2,0,0,6,14,3,5,1,12,0,0,1,0,post,,,,,,,second-round,,,,A,,0,,,,4,2731,279
+756247,EFL,26/08/2025,19:45,AFC Bournemouth,Brentford,0,2,0,1,18,6,4,2,4,3,1,3,1,0,post,,,,,,,second-round,,,,A,,0,,,,4,349,337
+756238,EFL,26/08/2025,19:45,Barnsley,Rotherham United,2,1,0,1,15,13,4,8,2,4,2,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,397,402
+756241,EFL,26/08/2025,19:45,Birmingham City,Port Vale,0,1,0,1,9,11,0,3,10,7,3,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,392,348
+756246,EFL,26/08/2025,19:45,Bromley,Wycombe Wanderers,1,1,1,1,16,15,6,5,4,5,0,0,0,0,post,,,,,,,second-round,,,,A,Wycombe Wanderers advance 5-4 on penalties,0,,,,4,3129,344
+756245,EFL,26/08/2025,19:45,Burnley,Derby County,2,1,1,1,13,8,5,2,5,3,1,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,379,374
+756239,EFL,26/08/2025,19:45,Burton Albion,Lincoln City,0,1,0,0,7,16,2,8,3,2,3,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,2567,314
+756243,EFL,26/08/2025,19:45,Cardiff City,Cheltenham Town,3,0,2,0,23,14,10,4,7,3,2,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,347,320
+756231,EFL,26/08/2025,19:45,Norwich City,Southampton,0,3,0,1,10,9,4,5,5,5,0,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,381,376
+756233,EFL,26/08/2025,19:45,Preston North End,Wrexham,2,3,2,1,14,11,6,3,5,7,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,394,352
+756235,EFL,26/08/2025,19:45,Stoke City,Bradford City,0,3,0,2,13,15,2,4,4,7,0,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,336,387
+756236,EFL,26/08/2025,19:45,Sunderland,Huddersfield Town,1,1,0,1,17,11,4,4,11,2,2,1,0,0,post,,,,,,,second-round,,,,A,Huddersfield Town advance 6-5 on penalties,0,,,,4,366,335
+756237,EFL,26/08/2025,19:45,Swansea City,Plymouth Argyle,1,1,1,1,15,15,3,4,3,8,1,1,0,0,post,,,,,,,second-round,,,,H,Swansea City advance 5-3 on penalties,0,,,,4,318,307
+756249,EFL,26/08/2025,19:45,Wigan Athletic,Stockport County,1,0,0,0,6,10,3,1,2,7,0,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,350,400
+756230,EFL,26/08/2025,20:00,Millwall,Coventry City,2,1,1,0,9,15,2,5,6,8,2,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,391,388
+756242,EFL,26/08/2025,20:00,Sheffield Wednesday,Leeds United,1,1,0,0,6,25,3,7,1,8,2,0,0,0,post,,,,,,,second-round,,,,H,Sheffield Wednesday advance 3-0 on penalties,0,,,,4,399,357
+756250,EFL,27/08/2025,19:45,Fulham,Bristol City,2,0,2,0,11,7,4,0,3,8,1,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,370,333
+756232,EFL,27/08/2025,19:45,Oxford United,Brighton & Hove Albion,0,6,0,2,19,19,11,9,7,5,1,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,311,331
+756228,EFL,27/08/2025,20:00,Everton,Mansfield Town,2,0,0,0,14,4,6,1,5,1,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,368,304
+756229,EFL,27/08/2025,20:00,Grimsby Town,Manchester United,2,2,2,0,10,28,4,9,6,4,2,2,0,0,post,,,,,,,second-round,,,,H,Grimsby Town advance 12-11 on penalties,0,,,,4,386,360
+758184,EFL,16/09/2025,19:45,Sheffield Wednesday,Grimsby Town,0,1,0,0,3,10,0,6,4,3,2,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,399,386
+758186,EFL,16/09/2025,20:00,Brentford,Aston Villa,1,1,0,1,10,12,3,6,3,3,0,2,0,0,post,,,,,,,third-round,,,,H,Brentford advance 4-2 on penalties,0,,,,4,337,362
+758185,EFL,16/09/2025,20:00,Crystal Palace,Millwall,1,1,0,0,17,8,6,3,8,2,1,4,0,0,post,,,,,,,third-round,,,,H,Crystal Palace advance 4-2 on penalties,0,,,,4,384,391
+758187,EFL,17/09/2025,20:00,Swansea City,Nottingham Forest,3,2,0,2,14,17,4,3,3,6,4,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,318,393
+758194,EFL,23/09/2025,19:45,Barnsley,Brighton & Hove Albion,0,6,0,3,6,16,0,12,2,6,0,3,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,397,331
+758188,EFL,23/09/2025,19:45,Burnley,Cardiff City,1,2,0,2,15,9,8,3,2,5,2,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,379,347
+758193,EFL,23/09/2025,19:45,Fulham,Cambridge United,1,0,0,0,16,6,7,0,7,5,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,370,351
+758189,EFL,23/09/2025,19:45,Lincoln City,Chelsea,1,2,1,0,16,14,2,4,3,2,3,4,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,314,363
+758191,EFL,23/09/2025,19:45,Wigan Athletic,Wycombe Wanderers,0,2,0,1,4,8,0,4,2,8,2,3,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,350,344
+758192,EFL,23/09/2025,19:45,Wolverhampton Wanderers,Everton,2,0,1,0,13,18,4,4,3,5,2,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,380,368
+758190,EFL,23/09/2025,19:45,Wrexham,Reading,2,0,0,0,18,11,7,4,3,4,1,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,352,338
+758195,EFL,23/09/2025,20:00,Liverpool,Southampton,2,1,1,0,10,13,4,3,3,6,0,2,1,0,post,,,,,,,third-round,,,,H,,0,,,,4,364,376
+758198,EFL,24/09/2025,19:45,Huddersfield Town,Manchester City,0,2,0,1,5,17,0,7,1,5,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,335,382
+758196,EFL,24/09/2025,19:45,Newcastle United,Bradford City,4,1,2,0,27,6,11,3,6,4,0,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,361,387
+758197,EFL,24/09/2025,19:45,Tottenham Hotspur,Doncaster Rovers,3,0,2,0,18,10,5,2,9,4,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,367,279
+758199,EFL,24/09/2025,20:00,Port Vale,Arsenal,0,2,0,1,3,11,0,4,1,6,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,348,359
+759238,EFL,28/10/2025,19:45,Grimsby Town,Brentford,0,5,0,3,4,13,2,5,2,3,2,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,386,337
+759239,EFL,28/10/2025,19:45,Wycombe Wanderers,Fulham,1,1,1,0,6,21,1,8,1,9,2,1,0,0,post,,,,,,,fourth-round,,,,A,Fulham advance 5-4 on penalties,0,,,,4,344,370
+759240,EFL,28/10/2025,20:00,Wrexham,Cardiff City,1,2,0,1,14,23,5,9,3,10,0,3,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,352,347
+759241,EFL,29/10/2025,19:45,Arsenal,Brighton & Hove Albion,2,0,0,0,16,18,5,6,8,2,0,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,4,359,331
+759242,EFL,29/10/2025,19:45,Liverpool,Crystal Palace,0,3,0,2,8,15,1,9,3,2,2,2,1,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,364,384
+759243,EFL,29/10/2025,19:45,Swansea City,Manchester City,1,3,1,1,2,24,2,6,3,8,1,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,318,382
+759244,EFL,29/10/2025,19:45,Wolverhampton Wanderers,Chelsea,3,4,0,3,15,12,4,4,4,1,3,4,0,1,post,,,,,,,fourth-round,,,,A,,0,,,,4,380,363
+759245,EFL,29/10/2025,20:00,Newcastle United,Tottenham Hotspur,2,0,1,0,10,11,3,6,7,2,4,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,4,361,367
+760342,EFL,16/12/2025,20:00,Cardiff City,Chelsea,1,3,0,0,10,20,4,7,2,8,2,1,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,4,347,363
+760343,EFL,17/12/2025,19:30,Manchester City,Brentford,2,0,1,0,15,3,7,3,5,1,2,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,382,337
+760344,EFL,17/12/2025,20:15,Newcastle United,Fulham,2,1,1,1,14,6,6,3,5,5,2,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,361,370
+760341,EFL,23/12/2025,20:00,Arsenal,Crystal Palace,1,1,0,0,25,8,7,1,8,2,1,0,0,0,post,,,,,,,quarterfinals,,,,H,Arsenal advance 8-7 on penalties,0,,,,4,359,384
+401842433,EFL,13/01/2026,20:00,Newcastle United,Manchester City,0,2,0,0,10,11,2,4,5,6,4,4,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,361,382
+401842432,EFL,14/01/2026,20:00,Chelsea,Arsenal,2,3,0,1,10,17,5,6,6,9,4,4,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,363,359
+401842435,EFL,03/02/2026,20:00,Arsenal,Chelsea,1,0,0,0,5,14,2,2,2,5,1,3,0,0,post,,,,,,,semifinals,2,4,2,H,2nd Leg - Arsenal advance 4-2 on aggregate,0,,,,4,359,363
+401842434,EFL,04/02/2026,20:00,Manchester City,Newcastle United,3,1,3,0,18,12,8,5,5,4,3,0,0,0,post,,,,,,,semifinals,2,5,1,H,2nd Leg - Manchester City advance 5-1 on aggregate,0,,,,4,382,361
+401859837,EFL,22/03/2026,16:30,Arsenal,Manchester City,0,2,0,0,10,10,4,2,3,3,3,2,0,0,post,,,,,,,final,,,,A,,1,,,,4,359,382

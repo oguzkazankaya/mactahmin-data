@@ -1,0 +1,124 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+722390,FAC,01/11/2024,19:45,Notts County,Alfreton Town,5,1,1,1,20,7,10,4,3,1,2,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,340,3165
+722405,FAC,01/11/2024,19:45,Tamworth,Huddersfield Town,1,0,1,0,11,19,3,4,3,7,3,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,645,335
+722412,FAC,02/11/2024,15:00,Barrow,Doncaster Rovers,0,1,0,0,10,10,5,4,9,2,3,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,642,279
+722404,FAC,02/11/2024,15:00,Brackley Town,Braintree Town,0,0,0,0,8,4,2,2,,,4,2,0,0,post,,,,,,,first-round,,,,H,Brackley Town advance 5-4 on penalties,0,1,0,0,4,3109,3828
+722414,FAC,02/11/2024,15:00,Bradford City,Aldershot Town,3,1,0,1,17,6,6,2,9,3,1,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,387,632
+722415,FAC,02/11/2024,15:00,Bristol Rovers,Weston-super-Mare,3,1,1,0,25,15,8,7,,,0,3,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,4,308,2804
+722416,FAC,02/11/2024,15:00,Burton Albion,Scarborough Athletic,1,0,0,0,12,7,5,1,6,2,4,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,2567,22090
+722417,FAC,02/11/2024,15:00,Carlisle United,Wigan Athletic,0,2,0,0,9,27,5,14,,,2,2,1,0,post,,,,,,,first-round,,,,A,,0,1,0,0,4,322,350
+722419,FAC,02/11/2024,15:00,Chesterfield,Horsham,3,1,1,0,7,5,4,1,6,4,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,343,8706
+722420,FAC,02/11/2024,15:00,Crewe Alexandra,Dagenham & Redbridge,0,1,0,0,7,10,2,3,9,1,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,396,275
+722422,FAC,02/11/2024,15:00,Exeter City,Barnet,5,3,1,1,21,3,10,3,5,4,1,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,324,280
+722423,FAC,02/11/2024,15:00,Gillingham,Blackpool,0,2,0,1,9,7,2,4,7,7,0,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,389,346
+722424,FAC,02/11/2024,15:00,Grimsby Town,Wealdstone,0,1,0,0,10,4,2,2,5,2,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,386,3887
+722472,FAC,02/11/2024,15:00,Hednesford,Gainsborough Trinity,4,4,2,0,9,17,5,10,,,2,2,0,0,post,,,,,,,first-round,,,,A,Gainsborough Trinity advance 5-4 on penalties,0,1,3,3,4,5543,18035
+722403,FAC,02/11/2024,15:00,Maidenhead United,Crawley Town,1,2,0,0,10,11,3,5,,,3,1,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,7156,2594
+722388,FAC,02/11/2024,15:00,Newport County,Peterborough United,2,4,2,1,5,17,3,9,4,14,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,635,342
+722391,FAC,02/11/2024,15:00,Port Vale,Barnsley,1,3,1,1,10,15,3,5,0,4,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,348,397
+722392,FAC,02/11/2024,15:00,Reading,Fleetwood Town,2,0,0,0,20,12,11,5,5,4,1,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,338,3891
+722393,FAC,02/11/2024,15:00,Rochdale,Bromley,3,4,1,2,12,12,6,8,3,4,2,2,0,1,post,,,,,,,first-round,,,,A,,0,,,,4,303,3129
+722394,FAC,02/11/2024,15:00,Rotherham United,Cheltenham Town,1,3,1,2,6,6,2,3,2,1,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,402,320
+722402,FAC,02/11/2024,15:00,Rushall Olympic,Accrington Stanley,0,2,0,0,4,16,2,4,3,3,2,1,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,22469,2731
+722395,FAC,02/11/2024,15:00,Salford City,Shrewsbury Town,2,1,2,1,11,8,5,5,6,2,2,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,4703,302
+722401,FAC,02/11/2024,15:00,Solihull Moors,Maidstone United,3,0,0,0,8,8,4,0,0,6,2,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,13061,3110
+722396,FAC,02/11/2024,15:00,Southend United,Charlton Athletic,3,4,1,2,18,12,8,6,,,0,1,0,0,post,,,,,,,first-round,,,,A,,0,1,3,3,4,310,372
+722397,FAC,02/11/2024,15:00,Stevenage,Guiseley,1,1,0,0,17,8,4,3,,,3,3,0,0,post,,,,,,,first-round,,,,H,Stevenage advance 5-4 on penalties,0,1,1,1,4,285,2588
+722398,FAC,02/11/2024,15:00,Stockport County,Forest Green Rovers,2,1,0,0,17,10,9,3,,,1,2,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,4,400,282
+722400,FAC,02/11/2024,15:00,Swindon Town,Colchester United,2,1,0,0,16,8,6,1,,,2,6,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,4,341,339
+722411,FAC,02/11/2024,15:00,Tonbridge Angels,Harborough Town,1,4,0,1,13,12,6,7,11,6,3,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,20768,22468
+722406,FAC,02/11/2024,15:00,Tranmere Rovers,Oldham Athletic,1,2,1,1,17,6,6,3,10,2,3,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,345,332
+722407,FAC,02/11/2024,15:00,Walsall,Bolton Wanderers,2,1,0,0,11,9,6,3,7,6,3,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,401,358
+722408,FAC,02/11/2024,15:00,Woking,Cambridge United,0,1,0,0,9,2,2,2,4,5,4,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,290,351
+722409,FAC,02/11/2024,15:00,Worthing,Morecambe,0,2,0,1,13,10,5,4,6,5,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,128663,278
+722413,FAC,02/11/2024,15:00,Wycombe Wanderers,York City,3,2,2,1,3,2,3,2,0,0,2,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,344,315
+722389,FAC,02/11/2024,17:30,Northampton Town,Kettering Town,1,2,1,0,24,11,5,5,,,0,2,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,353,641
+722426,FAC,03/11/2024,12:30,Milton Keynes Dons,AFC Wimbledon,0,2,0,1,2,18,2,9,3,6,4,4,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,390,3802
+722399,FAC,03/11/2024,12:30,Sutton United,Birmingham City,0,1,0,1,3,13,0,3,2,10,2,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,3231,392
+722410,FAC,03/11/2024,14:00,Boreham Wood,Leyton Orient,2,2,0,1,14,16,7,6,,,1,1,0,0,post,,,,,,,first-round,,,,A,Leyton Orient advance 3-1 on penalties,0,1,2,2,4,2595,309
+722421,FAC,03/11/2024,14:00,Curzon Ashton,Mansfield Town,0,4,0,2,5,17,1,7,0,6,2,3,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,10182,304
+722425,FAC,03/11/2024,15:30,Harrogate Town,Wrexham,1,0,1,0,9,21,1,5,4,2,1,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,19262,352
+722418,FAC,04/11/2024,19:15,Chesham United,Lincoln City,0,4,0,1,10,18,3,9,3,9,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,4181,314
+723163,FAC,29/11/2024,19:45,Harrogate Town,Gainsborough Trinity,1,0,0,0,0,0,0,0,0,0,2,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,19262,18035
+723176,FAC,30/11/2024,11:30,Wealdstone,Wycombe Wanderers,0,2,0,1,0,0,0,0,0,0,2,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,3887,344
+723173,FAC,30/11/2024,15:00,Accrington Stanley,Swindon Town,2,2,1,1,16,12,6,5,,,0,1,0,1,post,,,,,,,second-round,,,,H,Accrington Stanley advance 4-1 on penalties,0,1,2,2,4,2731,341
+723172,FAC,30/11/2024,15:00,Barnsley,Bristol Rovers,0,0,0,0,30,6,9,1,,,0,0,0,0,post,,,,,,,second-round,,,,A,Bristol Rovers advance 4-3 on penalties,0,1,0,0,4,397,308
+723166,FAC,30/11/2024,15:00,Cambridge United,Wigan Athletic,1,2,0,0,13,10,4,6,,,3,1,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,4,351,350
+723165,FAC,30/11/2024,15:00,Crawley Town,Lincoln City,3,4,2,2,6,24,3,14,2,8,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,2594,314
+723164,FAC,30/11/2024,15:00,Exeter City,Chesterfield,2,0,1,0,14,4,11,3,7,2,2,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,324,343
+723162,FAC,30/11/2024,15:00,Leyton Orient,Oldham Athletic,2,1,0,0,28,14,7,4,,,2,6,0,0,post,,,,,,,second-round,,,,H,,0,1,1,1,4,309,332
+723161,FAC,30/11/2024,15:00,Morecambe,Bradford City,1,0,0,0,8,5,5,3,6,3,1,1,0,1,post,,,,,,,second-round,,,,H,,0,,,,4,278,387
+723160,FAC,30/11/2024,15:00,Peterborough United,Notts County,4,3,1,2,17,5,10,3,8,5,0,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,342,340
+723158,FAC,30/11/2024,15:00,Salford City,Cheltenham Town,2,0,2,0,13,4,7,1,3,3,4,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,4703,320
+723170,FAC,30/11/2024,15:00,Stevenage,Mansfield Town,0,1,0,0,13,5,4,3,6,3,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,285,304
+723171,FAC,30/11/2024,15:00,Stockport County,Brackley Town,3,1,2,0,15,8,5,3,9,5,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,400,3109
+723175,FAC,30/11/2024,15:00,Walsall,Charlton Athletic,0,4,0,2,7,8,3,6,5,3,1,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,401,372
+723174,FAC,30/11/2024,19:15,AFC Wimbledon,Dagenham & Redbridge,1,2,1,1,15,7,4,2,5,5,3,5,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,3802,275
+723177,FAC,01/12/2024,12:00,Kettering Town,Doncaster Rovers,1,2,1,0,13,24,7,8,,,0,2,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,4,641,279
+723168,FAC,01/12/2024,13:00,Blackpool,Birmingham City,1,2,0,2,5,11,3,7,3,5,2,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,346,392
+723167,FAC,01/12/2024,14:00,Burton Albion,Tamworth,1,1,0,0,12,15,5,9,,,4,2,0,0,post,,,,,,,second-round,,,,A,Tamworth advance 4-3 on penalties,0,1,0,0,4,2567,645
+723159,FAC,01/12/2024,14:00,Reading,Harborough Town,5,3,1,2,22,11,13,4,,,1,1,1,0,post,,,,,,,second-round,,,,H,,0,1,3,3,4,338,22468
+723169,FAC,01/12/2024,15:15,Solihull Moors,Bromley,1,2,1,1,10,9,1,3,7,4,4,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,13061,3129
+724006,FAC,09/01/2025,19:00,Sheffield United,Cardiff City,0,1,0,1,16,10,7,4,5,6,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,398,347
+723988,FAC,09/01/2025,19:45,Everton,Peterborough United,2,0,1,0,13,5,5,1,6,4,1,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,368,342
+723990,FAC,09/01/2025,19:45,Fulham,Watford,4,1,1,1,27,5,8,2,13,0,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,370,395
+723991,FAC,10/01/2025,19:45,Wycombe Wanderers,Portsmouth,2,0,2,0,8,7,5,2,1,3,1,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,344,385
+724014,FAC,10/01/2025,20:00,Aston Villa,West Ham United,2,1,0,1,16,11,5,2,9,4,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,362,371
+724013,FAC,11/01/2025,12:00,Birmingham City,Lincoln City,2,1,1,0,6,10,4,2,2,2,0,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,392,314
+724010,FAC,11/01/2025,12:00,Bristol City,Wolverhampton Wanderers,1,2,1,2,6,12,3,6,1,2,1,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,333,380
+723999,FAC,11/01/2025,12:00,Middlesbrough,Blackburn Rovers,0,1,0,0,10,7,2,1,6,1,1,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,369,365
+723996,FAC,11/01/2025,12:15,Liverpool,Accrington Stanley,4,0,2,0,22,8,9,1,8,6,0,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,364,2731
+723994,FAC,11/01/2025,14:00,Leicester City,Queens Park Rangers,6,2,3,2,10,8,6,4,2,6,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,375,334
+724012,FAC,11/01/2025,15:00,AFC Bournemouth,West Bromwich Albion,5,1,3,1,17,6,6,2,5,3,1,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,349,383
+724011,FAC,11/01/2025,15:00,Brentford,Plymouth Argyle,0,1,0,0,9,5,2,2,13,3,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,337,307
+723985,FAC,11/01/2025,15:00,Chelsea,Morecambe,5,0,1,0,28,7,8,4,11,2,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,363,278
+723989,FAC,11/01/2025,15:00,Exeter City,Oxford United,3,1,2,1,7,8,6,4,5,5,1,3,0,1,post,,,,,,,third-round,,,,H,,0,,,,4,324,311
+724002,FAC,11/01/2025,15:00,Norwich City,Brighton & Hove Albion,0,4,0,2,6,21,1,8,3,4,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,381,331
+724003,FAC,11/01/2025,15:00,Nottingham Forest,Luton Town,2,0,1,0,11,8,3,6,8,5,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,393,301
+724005,FAC,11/01/2025,15:00,Reading,Burnley,1,3,0,0,11,20,3,7,,,0,1,0,0,post,,,,,,,third-round,,,,A,,0,1,1,1,4,338,379
+724008,FAC,11/01/2025,15:00,Sunderland,Stoke City,1,2,0,1,19,13,8,5,,,1,2,0,0,post,,,,,,,third-round,,,,A,,0,1,1,1,4,366,336
+723993,FAC,11/01/2025,17:45,Leeds United,Harrogate Town,1,0,0,0,21,5,5,2,11,3,2,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,357,19262
+723997,FAC,11/01/2025,17:45,Manchester City,Salford City,8,0,3,0,20,10,10,2,6,2,0,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,382,4703
+723986,FAC,11/01/2025,18:00,Coventry City,Sheffield Wednesday,1,1,1,0,12,7,3,2,,,2,1,0,0,post,,,,,,,third-round,,,,H,Coventry City advance 4-3 on penalties,0,1,1,1,4,388,399
+724016,FAC,12/01/2025,12:00,Hull City,Doncaster Rovers,1,1,0,0,19,6,8,2,,,1,7,0,0,post,,,,,,,third-round,,,,A,Doncaster Rovers advance 5-4 on penalties,0,1,1,1,4,306,279
+724009,FAC,12/01/2025,12:30,Tamworth,Tottenham Hotspur,0,3,0,0,13,17,2,7,,,4,2,0,0,post,,,,,,,third-round,,,,A,,0,1,0,0,4,645,367
+724015,FAC,12/01/2025,15:00,Arsenal,Manchester United,1,1,0,0,26,7,7,4,,,3,4,0,1,post,,,,,,,third-round,,,,A,Manchester United advance 5-3 on penalties,0,1,1,1,4,359,360
+723987,FAC,12/01/2025,15:00,Crystal Palace,Stockport County,1,0,1,0,13,6,3,4,7,3,1,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,384,400
+723992,FAC,12/01/2025,15:00,Ipswich Town,Bristol Rovers,3,0,3,0,16,3,5,1,7,2,0,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,373,308
+724001,FAC,12/01/2025,15:00,Newcastle United,Bromley,3,1,1,1,17,3,3,1,7,1,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,361,3129
+724007,FAC,12/01/2025,16:30,Southampton,Swansea City,3,0,2,0,19,6,7,1,3,3,1,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,376,318
+724000,FAC,13/01/2025,19:30,Millwall,Dagenham & Redbridge,3,0,1,0,15,4,4,1,10,3,0,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,391,275
+723995,FAC,14/01/2025,19:45,Leyton Orient,Derby County,1,1,1,1,11,11,1,6,,,3,1,0,0,post,,,,,,,third-round,,,,H,Leyton Orient advance 6-5 on penalties,0,1,1,1,4,309,374
+723998,FAC,14/01/2025,19:45,Mansfield Town,Wigan Athletic,0,2,0,0,8,7,4,3,4,0,2,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,304,350
+724004,FAC,14/01/2025,19:45,Preston North End,Charlton Athletic,2,1,1,1,10,14,2,7,2,6,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,394,372
+730040,FAC,07/02/2025,20:00,Manchester United,Leicester City,2,1,0,1,13,6,4,3,6,1,1,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,4,360,375
+730041,FAC,08/02/2025,12:15,Leeds United,Millwall,0,2,0,1,13,9,8,2,5,4,1,2,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,357,391
+730051,FAC,08/02/2025,12:15,Leyton Orient,Manchester City,1,2,1,0,13,24,3,10,2,10,2,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,309,382
+730045,FAC,08/02/2025,15:00,Coventry City,Ipswich Town,1,4,1,3,14,11,6,6,11,5,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,388,373
+730043,FAC,08/02/2025,15:00,Everton,AFC Bournemouth,0,2,0,2,11,18,1,8,6,6,1,4,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,368,349
+730050,FAC,08/02/2025,15:00,Preston North End,Wycombe Wanderers,0,0,0,0,19,10,7,3,,,2,1,0,0,post,,,,,,,fourth-round,,,,H,Preston North End advance 4-2 on penalties,0,1,0,0,4,394,344
+730039,FAC,08/02/2025,15:00,Southampton,Burnley,0,1,0,0,10,6,3,5,2,0,2,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,376,379
+730038,FAC,08/02/2025,15:00,Stoke City,Cardiff City,3,3,1,2,13,23,5,10,,,1,2,0,0,post,,,,,,,fourth-round,,,,A,Cardiff City advance 4-2 on penalties,0,1,3,3,4,336,347
+730052,FAC,08/02/2025,15:00,Wigan Athletic,Fulham,1,2,0,1,10,15,5,5,7,7,2,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,350,370
+730048,FAC,08/02/2025,17:45,Birmingham City,Newcastle United,2,3,2,2,11,16,6,9,3,3,4,3,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,392,361
+730046,FAC,08/02/2025,20:00,Brighton & Hove Albion,Chelsea,2,1,1,1,6,7,3,1,4,3,2,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,4,331,363
+730047,FAC,09/02/2025,12:30,Blackburn Rovers,Wolverhampton Wanderers,0,2,0,2,11,16,4,7,3,4,2,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,365,380
+730037,FAC,09/02/2025,15:00,Plymouth Argyle,Liverpool,1,0,0,0,10,14,2,4,4,7,4,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,4,307,364
+730049,FAC,09/02/2025,17:35,Aston Villa,Tottenham Hotspur,2,1,1,0,16,11,7,5,4,5,0,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,4,362,367
+730044,FAC,10/02/2025,19:45,Doncaster Rovers,Crystal Palace,0,2,0,1,15,11,4,5,3,1,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,279,384
+730042,FAC,11/02/2025,20:00,Exeter City,Nottingham Forest,2,2,1,2,12,31,7,12,,,1,0,1,0,post,,,,,,,fourth-round,,,,A,Nottingham Forest advance 4-2 on penalties,0,1,2,2,4,324,393
+732572,FAC,28/02/2025,20:00,Aston Villa,Cardiff City,2,0,0,0,25,4,10,1,12,0,0,0,0,0,post,,,,,,,fifth-round,,,,H,,0,,,,4,362,347
+732570,FAC,01/03/2025,12:15,Crystal Palace,Millwall,3,1,2,1,17,6,6,2,3,4,0,2,0,1,post,,,,,,,fifth-round,,,,H,,0,,,,4,384,391
+732569,FAC,01/03/2025,12:15,Preston North End,Burnley,3,0,2,0,10,10,4,2,2,5,3,1,0,0,post,,,,,,,fifth-round,,,,H,,0,,,,4,394,379
+732571,FAC,01/03/2025,15:00,AFC Bournemouth,Wolverhampton Wanderers,1,1,1,0,31,9,10,3,,,2,4,0,0,post,,,,,,,fifth-round,,,,H,AFC Bournemouth advance 5-4 on penalties,0,1,1,1,4,349,380
+732573,FAC,01/03/2025,17:45,Manchester City,Plymouth Argyle,3,1,1,1,29,1,9,1,20,1,0,0,0,0,post,,,,,,,fifth-round,,,,H,,0,,,,4,382,307
+732568,FAC,02/03/2025,13:45,Newcastle United,Brighton & Hove Albion,1,2,1,1,15,21,5,5,,,1,2,1,1,post,,,,,,,fifth-round,,,,A,,0,1,1,1,4,361,331
+732567,FAC,02/03/2025,16:30,Manchester United,Fulham,1,1,0,1,20,12,9,5,,,1,2,0,0,post,,,,,,,fifth-round,,,,A,Fulham advance 4-3 on penalties,0,1,1,1,4,360,370
+732566,FAC,03/03/2025,19:30,Nottingham Forest,Ipswich Town,1,1,0,0,22,11,4,4,,,2,2,0,0,post,,,,,,,fifth-round,,,,H,Nottingham Forest advance 5-4 on penalties,0,1,1,1,4,393,373
+733958,FAC,29/03/2025,12:15,Fulham,Crystal Palace,0,3,0,2,16,8,3,6,12,2,0,4,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,4,370,384
+733960,FAC,29/03/2025,17:15,Brighton & Hove Albion,Nottingham Forest,0,0,0,0,13,13,2,5,,,1,1,0,0,post,,,,,,,quarterfinals,,,,A,Nottingham Forest advance 4-3 on penalties,0,1,0,0,4,331,393
+733957,FAC,30/03/2025,13:30,Preston North End,Aston Villa,0,3,0,0,4,16,1,7,0,9,2,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,4,394,362
+733959,FAC,30/03/2025,16:30,AFC Bournemouth,Manchester City,1,2,1,0,5,17,2,7,2,4,3,4,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,4,349,382
+735088,FAC,26/04/2025,17:15,Crystal Palace,Aston Villa,3,0,1,0,9,16,4,5,1,12,3,1,0,0,post,,,,,,,semifinals,,,,H,,1,,,,4,384,362
+735089,FAC,27/04/2025,16:30,Nottingham Forest,Manchester City,0,2,0,1,8,14,1,6,2,6,2,3,0,0,post,,,,,,,semifinals,,,,A,,1,,,,4,393,382
+735531,FAC,17/05/2025,16:30,Crystal Palace,Manchester City,1,0,1,0,7,23,2,6,1,7,1,5,0,0,post,,,,,,,final,,,,H,,1,,,,4,384,382

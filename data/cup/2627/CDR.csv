@@ -1,0 +1,105 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+401918750,CDR,26/09/2026,17:00,Anaitasuna,CD Tedeón,5,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,1,,,,1st Leg,0,,,,4,20776,133838
+401918755,CDR,26/09/2026,17:00,Atlético Calatayud,CD Baztán,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,1,,,,1st Leg,0,,,,4,131403,22372
+401918765,CDR,26/09/2026,17:00,UB Lebrijana,Ceuta 6 de Junio,5,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,1,,,,1st Leg,0,,,,4,133844,133851
+401918756,CDR,26/09/2026,18:00,Ribadesella,SD Noja,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,1,,,,1st Leg,0,,,,4,133842,133850
+401918764,CDR,26/09/2026,19:00,Atlético Pinatarense,Atlético Melilla,8,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,1,,,,1st Leg,0,,,,4,133832,131419
+401918749,CDR,27/09/2026,11:00,Auriense Cented Academy,CD San José,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,1,,,,1st Leg,0,,,,4,133847,133836
+401918763,CDR,27/09/2026,11:00,Sporting Hortaleza,Atlético Unión Güímar,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,1,,,,1st Leg,0,,,,4,133831,133833
+401918754,CDR,27/09/2026,15:00,CF San Rafael,AE Prat,1,5,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,1,,,,1st Leg,0,,,,4,133840,18334
+401918762,CDR,27/09/2026,16:30,CP Talayuela,Sporting de Alcázar,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,1,,,,1st Leg,0,,,,4,133841,133843
+401918766,CDR,27/09/2026,17:00,Maracena,Tavernes de la Valldigna,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,1,,,,1st Leg,0,,,,4,131412,133846
+401918751,CDR,03/10/2026,16:30,CD Baztán,Atlético Calatayud,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,2,1,4,A,2nd Leg - Atlético Calatayud win 4-1 on aggregate,0,,,,4,22372,131403
+401918748,CDR,03/10/2026,17:00,CD Tedeón,Anaitasuna,2,5,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,2,2,10,A,2nd Leg - Anaitasuna win 10-2 on aggregate,0,,,,4,133838,20776
+401918760,CDR,03/10/2026,17:00,Ceuta 6 de Junio,UB Lebrijana,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,2,1,7,A,2nd Leg - UB Lebrijana win 7-1 on aggregate,0,,,,4,133851,133844
+401918510,CDR,04/10/2026,15:00,CD San José,Auriense Cented Academy,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,2,1,2,A,2nd Leg - Auriense Cented Academy win 2-1 on aggregate,0,,,,4,133836,133847
+401918753,CDR,04/10/2026,15:00,SD Noja,Ribadesella,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,2,1,2,A,2nd Leg - Ribadesella win 2-1 on aggregate,0,,,,4,133850,133842
+401918757,CDR,04/10/2026,16:30,Sporting de Alcázar,CP Talayuela,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,2,3,1,H,2nd Leg - Sporting de Alcázar win 3-1 on aggregate,0,,,,4,133843,133841
+401918759,CDR,04/10/2026,17:00,Atlético Melilla,Atlético Pinatarense,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,2,0,11,A,2nd Leg - Atlético Pinatarense win 11-0 on aggregate,0,,,,4,131419,133832
+401918761,CDR,04/10/2026,17:00,Tavernes de la Valldigna,Maracena,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,2,1,1,H,2nd Leg - Tied on aggregate - UET win 4-2 on penalties,0,1,0,0,4,133846,131412
+401918758,CDR,11/10/2026,12:00,Atlético Unión Güímar,Sporting Hortaleza,3,3,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,2,3,4,A,2nd Leg - Sporting Hortaleza win 4-3 on aggregate,0,1,0,0,4,133833,133831
+401918752,CDR,11/10/2026,15:00,AE Prat,CF San Rafael,5,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,2,10,1,H,2nd Leg - AE Prat win 10-1 on aggregate,0,,,,4,18334,133840
+401928493,CDR,27/10/2026,17:30,CD Cuarte,Girona,0,2,0,1,0,0,0,0,0,0,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22432,9812
+401928501,CDR,27/10/2026,18:00,Atlético Pinatarense,Elche,1,3,1,1,2,28,1,7,0,10,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,133832,3751
+401928520,CDR,27/10/2026,18:00,CF Calamocha,CE Europa,0,3,0,0,0,0,0,0,0,0,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,133839,21290
+401928495,CDR,27/10/2026,18:00,Sestao,Espanyol,4,3,2,1,17,16,9,6,,,2,3,0,0,post,,,,,,,first-round,,,,H,,0,1,2,2,4,6856,88
+401928521,CDR,27/10/2026,18:45,UD Castellonense,Almería,1,2,0,0,0,0,0,0,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,1,0,0,4,133845,6832
+401928549,CDR,27/10/2026,19:00,Alcalá,Las Palmas,1,3,0,0,0,0,0,0,,,6,1,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,131463,98
+401928509,CDR,27/10/2026,19:00,Atlético Tordesillas,Mirandés,3,3,2,0,0,0,0,0,,,2,2,0,0,post,,,,,,,first-round,,,,A,Mirandés win 4-2 on penalties,0,1,3,3,4,131465,4515
+401928534,CDR,27/10/2026,19:00,Ciudad De Lucena,Rayo Majadahonda,0,1,0,0,0,0,0,0,0,0,0,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,133834,9028
+401928508,CDR,27/10/2026,19:00,Gimnastica Segoviana,Cultural Leonesa,0,1,0,1,0,0,0,0,0,0,1,1,1,1,post,,,,,,,first-round,,,,A,,0,,,,4,6825,10629
+401928510,CDR,27/10/2026,19:00,Llanera,Ponferradina,1,1,0,1,0,0,0,0,,,2,4,0,0,post,,,,,,,first-round,,,,A,Ponferradina win 5-3 on penalties,0,1,1,1,4,20824,5463
+401928553,CDR,27/10/2026,19:30,Don Benito,CD Extremadura,2,4,2,0,0,0,0,0,,,3,4,1,0,post,,,,,,,first-round,,,,A,,0,1,2,2,4,9141,22430
+401928502,CDR,27/10/2026,19:30,Manresa,Sant Andreu,2,2,0,0,0,0,0,0,,,0,3,0,0,post,,,,,,,first-round,,,,A,Sant Andreu win 4-1 on penalties,0,1,0,0,4,21722,5424
+401928488,CDR,27/10/2026,20:00,Arosa,Pontevedra,2,0,0,0,0,0,0,0,0,0,3,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,22080,3748
+401928547,CDR,27/10/2026,20:00,Atlético Paso,Córdoba,3,1,0,1,0,0,0,0,0,0,1,3,0,1,post,,,,,,,first-round,,,,H,,0,,,,4,21717,8447
+401928503,CDR,27/10/2026,20:00,CD Tudelano,Real Zaragoza,0,4,0,4,0,0,0,0,0,0,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,12585,91
+401928522,CDR,27/10/2026,20:00,Manacor,Villarreal,0,5,0,2,6,18,1,12,5,5,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21713,102
+401928533,CDR,27/10/2026,20:00,Recreativo Huelva,Rayo Vallecano,2,3,1,1,13,35,6,8,,,2,2,1,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,2571,101
+401928499,CDR,27/10/2026,20:00,Sporting de Alcázar,Málaga,0,3,0,0,1,24,0,3,0,7,3,2,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,133843,99
+401928490,CDR,29/10/2026,17:00,Numancia,Real Oviedo,3,3,1,0,0,0,0,0,,,4,1,0,0,post,,,,,,,first-round,,,,H,Numancia win 4-2 on penalties,0,1,3,3,4,100,92
+401928515,CDR,29/10/2026,17:00,Peña Sport,Huesca,1,5,0,0,0,0,0,0,0,0,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,7041,5413
+401928529,CDR,29/10/2026,18:00,Atlético Baleares,Eldense,0,1,0,0,0,0,0,0,0,0,5,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,14263,7320
+401928496,CDR,29/10/2026,18:00,Atlético Calatayud,Osasuna,0,6,0,3,4,26,0,12,1,7,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,131403,97
+401928494,CDR,29/10/2026,18:00,Coruxo,Zamora CF,0,2,0,0,0,0,0,0,0,0,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,8961,17565
+401928525,CDR,29/10/2026,18:00,Poblense,Ceuta,1,2,0,0,0,0,0,0,0,0,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,9414,5404
+401928535,CDR,29/10/2026,18:00,San Sebastián de los Reyes,Coria,1,2,0,1,0,0,0,0,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,18342,20821
+401928526,CDR,29/10/2026,18:00,UB Lebrijana,Getafe,2,3,2,2,13,19,7,10,2,8,2,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,133844,2922
+401928530,CDR,29/10/2026,18:30,Cieza,Granada,0,3,0,1,0,0,0,0,0,0,2,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,131466,3747
+401928523,CDR,29/10/2026,19:00,Antequera CF,Aguilas,2,0,1,0,0,0,0,0,0,0,3,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,9449,21299
+401928491,CDR,29/10/2026,19:00,CD Laredo,Burgos,2,4,0,1,0,0,0,0,0,0,5,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,17888,12597
+401928498,CDR,29/10/2026,19:00,CD Varea,FC Andorra,0,3,0,1,0,0,0,0,0,0,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,17569,20179
+401928531,CDR,29/10/2026,19:00,Conquense,Castellón,0,3,0,2,0,0,0,0,0,0,1,2,1,1,post,,,,,,,first-round,,,,A,,0,,,,4,4475,4438
+401928511,CDR,29/10/2026,19:00,Covadonga,Real Valladolid,0,1,0,1,0,0,0,0,0,0,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22084,95
+401928492,CDR,29/10/2026,19:00,Guijuelo,Sporting Gijón,1,3,1,0,0,0,0,0,0,0,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,6858,3788
+401928512,CDR,29/10/2026,19:00,Real Ávila,Unionistas de Salamanca,1,0,0,0,0,0,0,0,,,3,1,0,0,post,,,,,,,first-round,,,,H,,0,1,0,0,4,22439,19294
+401928517,CDR,29/10/2026,19:30,Gimnástica Torrelavega,UD Ourense,3,1,1,0,0,0,0,0,,,5,0,0,2,post,,,,,,,first-round,,,,H,,0,1,1,1,4,17570,131474
+401928513,CDR,29/10/2026,20:00,AE Prat,Athletic Club,1,6,1,3,6,25,2,12,1,7,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,18334,93
+401928507,CDR,29/10/2026,20:00,Auriense Cented Academy,Deportivo,0,3,0,1,3,28,1,7,1,13,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,133847,90
+401928489,CDR,29/10/2026,20:00,Ribadesella,Racing Santander,0,2,0,0,3,29,0,7,0,9,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,133842,87
+401928552,CDR,29/10/2026,20:00,Sporting Hortaleza,Sevilla,0,3,0,2,6,30,2,8,3,9,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,133831,243
+401928548,CDR,29/10/2026,20:00,Xerez,Cádiz,1,3,1,1,0,0,0,0,0,0,2,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,3835,3842
+401928514,CDR,10/11/2026,18:00,Anaitasuna,Alavés,1,6,1,2,8,23,3,11,2,5,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,20776,96
+401928516,CDR,10/11/2026,18:00,CD Pamplona,Eibar,0,3,0,2,0,0,0,0,0,0,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,133835,3752
+401928519,CDR,10/11/2026,19:00,Amorebieta,UD Logroñés,1,0,0,0,0,0,0,0,0,0,1,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,12587,7206
+401928528,CDR,10/11/2026,19:00,Mijas Las Lagunas,Real Jaen CF,1,2,0,1,0,0,0,0,0,0,2,5,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22043,5401
+401928550,CDR,10/11/2026,19:00,Trival Valderas,Leganés,0,1,0,0,0,0,0,0,0,0,3,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,17573,17534
+401928504,CDR,10/11/2026,20:00,Tavernes de la Valldigna,Valencia,0,6,0,4,4,22,1,11,3,7,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,133846,94
+401928506,CDR,12/11/2026,17:30,CS Puertollano,Albacete,0,3,0,2,0,0,0,0,0,0,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21291,2737
+401928551,CDR,12/11/2026,18:00,CD Artistico Navalcarnero,Real Betis,2,3,0,1,12,29,4,11,,,2,2,0,0,post,,,,,,,first-round,,,,A,,0,1,2,2,4,19288,244
+401928527,CDR,12/11/2026,18:00,CD Tarancon,Levante,1,2,0,0,10,27,2,6,,,1,1,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,133837,1538
+401928487,CDR,13/11/2026,20:00,Salamanca UDS,Celta Vigo,0,5,0,3,3,18,1,8,2,4,2,1,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,22440,85
+401928518,CDR,18/11/2026,18:00,Portugalete,Real Unión Irun,0,0,0,0,0,0,0,0,,,1,4,0,0,post,,,,,,,first-round,,,,H,Portugalete win 4-1 on penalties,0,1,0,0,4,5464,8678
+401928497,CDR,18/11/2026,18:00,Utebo,CD Sabadell,0,3,0,3,0,0,0,0,0,0,1,1,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,21723,11487
+401928505,CDR,18/11/2026,19:00,Alcoyano,Mallorca,1,3,1,1,0,0,0,0,,,1,2,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,6827,84
+401928532,CDR,18/11/2026,19:00,Badajoz,Tenerife,2,5,0,3,0,0,0,0,0,0,3,1,0,1,post,,,,,,,first-round,,,,A,,0,,,,4,5535,245
+401928524,CDR,18/11/2026,19:30,CD Minera,FC Cartagena,1,2,0,0,0,0,0,0,,,0,1,1,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,22437,5419
+401928500,CDR,18/11/2026,19:30,Reus FC Reddis,Barakaldo,1,1,0,0,0,0,0,0,,,3,2,0,0,post,,,,,,,first-round,,,,H,Reus FC Reddis win 4-3 on penalties,0,1,1,1,4,131470,5421
+401936411,CDR,01/12/2026,18:00,Antequera CF,Levante,2,0,0,0,9,8,2,4,4,2,2,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,9449,1538
+401936401,CDR,01/12/2026,18:00,Reus FC Reddis,Racing Santander,3,1,2,0,18,20,9,9,8,7,3,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,131470,87
+401936417,CDR,01/12/2026,18:30,Huesca,Girona,2,3,1,2,0,0,0,0,0,0,1,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,5413,9812
+401936424,CDR,01/12/2026,19:00,Albacete,Las Palmas,2,1,2,0,0,0,0,0,0,0,2,6,1,1,post,,,,,,,second-round,,,,H,,0,,,,4,2737,98
+401936422,CDR,01/12/2026,19:00,Ponferradina,FC Andorra,1,2,0,0,0,0,0,0,,,2,3,1,0,post,,,,,,,second-round,,,,A,,0,1,0,0,4,5463,20179
+401936406,CDR,01/12/2026,20:00,CD Extremadura,Real Betis,1,3,1,1,13,25,3,7,3,4,4,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,22430,244
+401936400,CDR,01/12/2026,20:00,CE Europa,Rayo Vallecano,4,4,1,2,6,4,5,4,,,1,3,0,0,post,,,,,,,second-round,,,,H,CE Europa advance 4-3 on penalties,0,1,4,4,4,21290,101
+401936408,CDR,01/12/2026,20:00,FC Cartagena,Elche,4,3,1,3,18,29,5,14,,,3,5,0,1,post,,,,,,,second-round,,,,H,,0,1,3,3,4,5419,3751
+401936397,CDR,01/12/2026,20:00,Gimnástica Torrelavega,Alavés,0,2,0,1,15,23,2,10,4,4,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,17570,96
+401936399,CDR,01/12/2026,20:00,Numancia,Athletic Club,0,2,0,1,7,21,0,6,2,6,3,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,100,93
+401936412,CDR,02/12/2026,17:30,Ceuta,Cádiz,1,2,1,0,0,0,0,0,,,4,2,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,4,5404,3842
+401936415,CDR,02/12/2026,18:00,Portugalete,Deportivo,2,3,2,3,16,10,5,4,8,2,3,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,5464,90
+401936423,CDR,02/12/2026,18:00,Sant Andreu,Eibar,3,0,2,0,0,0,0,0,0,0,1,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,5424,3752
+401936425,CDR,02/12/2026,19:00,Almería,Granada,0,2,0,2,0,0,0,0,0,0,2,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,6832,3747
+401936402,CDR,02/12/2026,19:00,CD Sabadell,Sporting Gijón,0,3,0,1,0,0,0,0,0,0,5,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,11487,3788
+401936405,CDR,02/12/2026,19:00,Cultural Leonesa,Castellón,0,4,0,1,0,0,0,0,0,0,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,10629,4438
+401936433,CDR,02/12/2026,19:00,Eldense,Tenerife,1,2,0,1,0,0,0,0,0,0,1,1,1,0,post,,,,,,,second-round,,,,A,,0,,,,4,7320,245
+401936403,CDR,02/12/2026,19:00,Mirandés,Leganés,5,4,1,3,0,0,0,0,,,2,1,0,0,post,,,,,,,second-round,,,,H,,0,1,4,4,4,4515,17534
+401936404,CDR,02/12/2026,19:00,Zamora CF,Real Valladolid,1,0,0,0,0,0,0,0,,,4,4,0,0,post,,,,,,,second-round,,,,H,,0,1,0,0,4,17565,95
+401936416,CDR,02/12/2026,20:00,Arosa,Celta Vigo,1,0,0,0,5,21,4,6,1,9,3,1,0,1,post,,,,,,,second-round,,,,H,,0,,,,4,22080,85
+401936421,CDR,02/12/2026,20:00,Rayo Majadahonda,Mallorca,1,1,0,0,0,0,0,0,,,3,3,0,0,post,,,,,,,second-round,,,,H,Rayo Majadahonda advance 4-3 on penalties,0,1,0,0,4,9028,84
+401936398,CDR,02/12/2026,20:00,Sestao,Villarreal,1,2,0,2,6,12,2,5,3,8,4,6,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,6856,102
+401936409,CDR,03/12/2026,18:00,Atlético Paso,Sevilla,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,21717,243
+401936420,CDR,03/12/2026,18:00,Real Ávila,Getafe,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,22439,2922
+401936418,CDR,03/12/2026,20:00,Amorebieta,Osasuna,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,12587,97
+401936407,CDR,03/12/2026,20:00,Coria,Málaga,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,20821,99
+401936410,CDR,03/12/2026,20:00,Real Jaen CF,Valencia,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,5401,94
+401936419,CDR,03/12/2026,20:00,Real Zaragoza,Burgos,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,91,12597

@@ -1,109 +1,109 @@
-Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv
-401915855,UECL,15/10/2026,17:45,CSKA Sofia,AS Monaco,1,2,0,2,21,10,5,5,12,1,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915859,UECL,15/10/2026,17:45,Egnatia,FC Midtjylland,1,1,1,1,12,13,5,5,2,6,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915748,UECL,15/10/2026,17:45,FC Lugano,Red Star Belgrade,3,2,1,1,18,20,5,5,5,3,2,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915861,UECL,15/10/2026,17:45,Hajduk Split,Ajax Amsterdam,2,1,1,0,14,12,8,4,4,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915860,UECL,15/10/2026,17:45,KAA Gent,AGF,1,0,0,0,22,4,4,1,11,2,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915858,UECL,15/10/2026,17:45,KuPS Kuopio,Trabzonspor,2,4,0,2,15,22,8,8,9,6,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915857,UECL,15/10/2026,17:45,Mjällby AIF,Inter D'Escaldes,2,0,0,0,13,9,7,0,6,3,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915856,UECL,15/10/2026,17:45,Panathinaikos,Borac Banja Luka,2,1,1,0,31,4,9,2,11,0,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915747,UECL,15/10/2026,17:45,Riga FC,Kairat Almaty,1,1,1,1,18,14,8,4,2,3,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915854,UECL,15/10/2026,17:45,Universitatea Craiova,Getafe,1,1,0,0,12,13,4,3,4,4,5,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915746,UECL,15/10/2026,20:00,Atalanta,Pafos,3,1,3,0,20,8,7,5,6,2,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915853,UECL,15/10/2026,20:00,Brighton & Hove Albion,Kauno Zalgiris,4,0,2,0,35,4,9,1,13,1,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915852,UECL,15/10/2026,20:00,F.C. København,Braga,3,0,0,0,9,6,6,1,3,3,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915851,UECL,15/10/2026,20:00,FC Twente,FC Thun,1,0,0,0,22,6,5,0,6,1,1,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
-401915850,UECL,15/10/2026,20:00,Heart of Midlothian,FC Nordsjælland,1,1,1,0,20,11,7,3,6,7,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915848,UECL,15/10/2026,20:00,SC Freiburg,Jablonec,3,2,1,1,23,11,9,2,5,1,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915849,UECL,15/10/2026,20:00,Sint-Truidense,Iberia 1999,2,0,1,0,20,4,5,1,4,0,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915847,UECL,15/10/2026,20:00,SK Brann,Lincoln Red Imps,2,1,0,0,19,7,10,3,17,2,1,0,1,1,post,,,,,,,league-phase,,,,,,0,,,,2
-401915846,UECL,22/10/2026,15:30,Kairat Almaty,Panathinaikos,1,5,0,2,12,11,2,6,5,4,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915844,UECL,22/10/2026,17:45,FC Nordsjælland,CSKA Sofia,2,2,0,1,13,18,6,7,5,2,4,4,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915840,UECL,22/10/2026,17:45,Getafe,FC Lugano,2,5,1,3,26,10,8,7,15,2,1,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915845,UECL,22/10/2026,17:45,Iberia 1999,Mjällby AIF,1,1,0,0,7,23,1,5,2,7,5,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915839,UECL,22/10/2026,17:45,Inter D'Escaldes,Universitatea Craiova,1,3,0,2,7,16,5,7,3,6,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915842,UECL,22/10/2026,17:45,Jablonec,Brighton & Hove Albion,0,0,0,0,9,26,4,4,2,7,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915841,UECL,22/10/2026,17:45,Kauno Zalgiris,SK Brann,1,4,1,3,12,21,2,8,1,4,5,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915838,UECL,22/10/2026,17:45,Pafos,Riga FC,1,1,0,0,17,16,4,3,10,4,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915843,UECL,22/10/2026,17:45,Red Star Belgrade,F.C. København,2,2,2,1,12,8,5,2,4,6,2,2,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915745,UECL,22/10/2026,17:45,Trabzonspor,Heart of Midlothian,2,0,1,0,11,10,5,1,6,1,1,4,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915744,UECL,22/10/2026,20:00,AGF,Egnatia,1,1,0,1,9,13,2,7,5,5,1,4,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915837,UECL,22/10/2026,20:00,Ajax Amsterdam,Atalanta,2,0,0,0,21,16,7,1,8,9,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915836,UECL,22/10/2026,20:00,AS Monaco,SC Freiburg,3,0,1,0,11,12,7,1,6,11,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915743,UECL,22/10/2026,20:00,Borac Banja Luka,KuPS Kuopio,2,0,1,0,24,12,12,3,10,2,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915832,UECL,22/10/2026,20:00,Braga,KAA Gent,2,0,1,0,22,10,10,1,6,3,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915835,UECL,22/10/2026,20:00,FC Midtjylland,Sint-Truidense,0,1,0,1,19,18,4,7,6,7,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915834,UECL,22/10/2026,20:00,FC Thun,Hajduk Split,0,1,0,1,12,11,4,4,2,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915833,UECL,22/10/2026,20:00,Lincoln Red Imps,FC Twente,1,4,1,2,5,26,2,8,1,6,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915831,UECL,05/11/2026,17:45,AGF,Braga,0,0,0,0,14,26,5,8,2,7,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915830,UECL,05/11/2026,17:45,Atalanta,Kairat Almaty,1,1,0,0,16,7,7,3,9,2,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915829,UECL,05/11/2026,17:45,FC Midtjylland,Ajax Amsterdam,1,6,1,1,10,24,4,11,1,8,1,0,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915828,UECL,05/11/2026,17:45,FC Thun,Heart of Midlothian,3,1,2,0,18,15,8,4,4,5,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915826,UECL,05/11/2026,17:45,KuPS Kuopio,KAA Gent,0,0,0,0,6,20,1,3,3,7,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915742,UECL,05/11/2026,17:45,Lincoln Red Imps,Hajduk Split,1,0,0,0,5,15,0,1,0,8,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915741,UECL,05/11/2026,17:45,Mjällby AIF,Borac Banja Luka,2,0,0,0,11,15,5,4,4,6,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915827,UECL,05/11/2026,17:45,Red Star Belgrade,Inter D'Escaldes,2,1,0,0,29,6,8,3,6,3,2,3,1,1,post,,,,,,,league-phase,,,,,,0,,,,2
-401915825,UECL,05/11/2026,17:45,Trabzonspor,SC Freiburg,0,1,0,1,15,12,2,5,7,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915824,UECL,05/11/2026,20:00,AS Monaco,FC Nordsjælland,2,0,1,0,11,3,5,1,4,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915740,UECL,05/11/2026,20:00,F.C. København,Iberia 1999,2,1,2,1,12,5,4,2,3,2,2,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915823,UECL,05/11/2026,20:00,FC Lugano,Kauno Zalgiris,3,0,3,0,14,5,5,1,4,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915822,UECL,05/11/2026,20:00,FC Twente,Pafos,3,1,0,1,29,6,13,4,12,1,1,0,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
-401915821,UECL,05/11/2026,20:00,Getafe,Brighton & Hove Albion,0,1,0,0,8,15,4,3,5,5,1,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915819,UECL,05/11/2026,20:00,Panathinaikos,CSKA Sofia,2,1,1,1,24,9,12,5,12,4,4,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915818,UECL,05/11/2026,20:00,Riga FC,Jablonec,1,1,1,0,13,11,2,3,5,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915820,UECL,05/11/2026,20:00,Sint-Truidense,SK Brann,1,1,0,0,17,9,5,5,4,7,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915817,UECL,05/11/2026,20:00,Universitatea Craiova,Egnatia,2,0,2,0,19,9,9,4,5,6,4,0,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
-401915816,UECL,26/11/2026,15:30,Kairat Almaty,Mjällby AIF,1,0,1,0,16,14,6,6,3,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915815,UECL,26/11/2026,17:45,Ajax Amsterdam,FC Thun,4,0,2,0,21,11,9,4,6,5,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915814,UECL,26/11/2026,17:45,Brighton & Hove Albion,Universitatea Craiova,4,0,2,0,27,4,10,2,9,0,2,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
-401915810,UECL,26/11/2026,17:45,Egnatia,Lincoln Red Imps,2,1,0,0,19,6,9,3,10,0,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915811,UECL,26/11/2026,17:45,Heart of Midlothian,AS Monaco,2,3,2,2,15,16,7,6,4,7,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915813,UECL,26/11/2026,17:45,Iberia 1999,Getafe,1,0,1,0,12,18,6,5,3,5,2,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
-401915812,UECL,26/11/2026,17:45,Jablonec,FC Lugano,2,0,0,0,19,14,4,4,6,3,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915739,UECL,26/11/2026,17:45,Kauno Zalgiris,Riga FC,2,0,0,0,14,9,7,3,4,3,1,1,0,2,post,,,,,,,league-phase,,,,,,0,,,,2
-401915809,UECL,26/11/2026,17:45,Pafos,FC Midtjylland,0,2,0,1,14,15,3,9,5,5,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915808,UECL,26/11/2026,17:45,SK Brann,AGF,1,4,0,2,12,14,3,6,3,5,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915806,UECL,26/11/2026,20:00,Borac Banja Luka,Atalanta,2,3,2,0,13,22,2,7,4,6,2,3,2,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915802,UECL,26/11/2026,20:00,Braga,KuPS Kuopio,4,0,2,0,23,4,10,2,7,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915803,UECL,26/11/2026,20:00,CSKA Sofia,Trabzonspor,1,2,1,0,17,10,4,6,4,1,3,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915807,UECL,26/11/2026,20:00,FC Nordsjælland,Panathinaikos,3,2,0,1,12,17,2,8,5,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915805,UECL,26/11/2026,20:00,Hajduk Split,Sint-Truidense,0,2,0,1,9,9,4,4,6,2,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915738,UECL,26/11/2026,20:00,Inter D'Escaldes,F.C. København,2,0,1,0,4,5,2,2,1,5,1,0,0,2,post,,,,,,,league-phase,,,,,,0,,,,2
-401915804,UECL,26/11/2026,20:00,KAA Gent,Red Star Belgrade,1,1,1,0,10,25,3,3,3,10,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915801,UECL,26/11/2026,20:00,SC Freiburg,FC Twente,2,1,1,0,15,10,4,5,2,2,4,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
-401915737,UECL,10/12/2026,15:30,Kairat Almaty,Universitatea Craiova,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915800,UECL,10/12/2026,17:45,F.C. København,FC Lugano,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915736,UECL,10/12/2026,17:45,Getafe,Inter D'Escaldes,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915799,UECL,10/12/2026,17:45,Iberia 1999,Red Star Belgrade,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915735,UECL,10/12/2026,17:45,KuPS Kuopio,CSKA Sofia,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915798,UECL,10/12/2026,17:45,Lincoln Red Imps,FC Midtjylland,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915734,UECL,10/12/2026,17:45,Riga FC,Atalanta,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915733,UECL,10/12/2026,17:45,SC Freiburg,Panathinaikos,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915797,UECL,10/12/2026,17:45,SK Brann,Braga,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915796,UECL,10/12/2026,17:45,Trabzonspor,Jablonec,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915795,UECL,10/12/2026,20:00,AGF,FC Twente,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915732,UECL,10/12/2026,20:00,Brighton & Hove Albion,AS Monaco,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915629,UECL,10/12/2026,20:00,Egnatia,Kauno Zalgiris,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915794,UECL,10/12/2026,20:00,FC Thun,KAA Gent,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915792,UECL,10/12/2026,20:00,Hajduk Split,FC Nordsjælland,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915793,UECL,10/12/2026,20:00,Heart of Midlothian,Borac Banja Luka,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915628,UECL,10/12/2026,20:00,Mjällby AIF,Pafos,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915630,UECL,10/12/2026,20:00,Sint-Truidense,Ajax Amsterdam,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915731,UECL,17/12/2026,20:00,Ajax Amsterdam,Getafe,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915627,UECL,17/12/2026,20:00,AS Monaco,Lincoln Red Imps,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915626,UECL,17/12/2026,20:00,Atalanta,Mjällby AIF,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915623,UECL,17/12/2026,20:00,Borac Banja Luka,Riga FC,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915614,UECL,17/12/2026,20:00,Braga,Egnatia,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915615,UECL,17/12/2026,20:00,CSKA Sofia,FC Thun,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915625,UECL,17/12/2026,20:00,FC Lugano,Sint-Truidense,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915730,UECL,17/12/2026,20:00,FC Midtjylland,Hajduk Split,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915729,UECL,17/12/2026,20:00,FC Nordsjælland,KuPS Kuopio,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915624,UECL,17/12/2026,20:00,FC Twente,Kairat Almaty,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915619,UECL,17/12/2026,20:00,Inter D'Escaldes,AGF,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915621,UECL,17/12/2026,20:00,Jablonec,Iberia 1999,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915618,UECL,17/12/2026,20:00,KAA Gent,SK Brann,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915620,UECL,17/12/2026,20:00,Kauno Zalgiris,SC Freiburg,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915617,UECL,17/12/2026,20:00,Pafos,Heart of Midlothian,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915616,UECL,17/12/2026,20:00,Panathinaikos,Brighton & Hove Albion,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915622,UECL,17/12/2026,20:00,Red Star Belgrade,Trabzonspor,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
-401915613,UECL,17/12/2026,20:00,Universitatea Craiova,F.C. København,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+401915855,UECL,15/10/2026,17:45,CSKA Sofia,AS Monaco,1,2,0,2,21,10,5,5,12,1,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,10834,174
+401915859,UECL,15/10/2026,17:45,Egnatia,FC Midtjylland,1,1,1,1,12,13,5,5,2,6,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,21943,572
+401915748,UECL,15/10/2026,17:45,FC Lugano,Red Star Belgrade,3,2,1,1,18,20,5,5,5,3,2,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,7672,2290
+401915861,UECL,15/10/2026,17:45,Hajduk Split,Ajax Amsterdam,2,1,1,0,14,12,8,4,4,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,489,139
+401915860,UECL,15/10/2026,17:45,KAA Gent,AGF,1,0,0,0,22,4,4,1,11,2,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,3611,7853
+401915858,UECL,15/10/2026,17:45,KuPS Kuopio,Trabzonspor,2,4,0,2,15,22,8,8,9,6,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,8169,997
+401915857,UECL,15/10/2026,17:45,Mjällby AIF,Inter D'Escaldes,2,0,0,0,13,9,7,0,6,3,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,20301,20703
+401915856,UECL,15/10/2026,17:45,Panathinaikos,Borac Banja Luka,2,1,1,0,31,4,9,2,11,0,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,443,20710
+401915747,UECL,15/10/2026,17:45,Riga FC,Kairat Almaty,1,1,1,1,18,14,8,4,2,3,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,19246,2528
+401915854,UECL,15/10/2026,17:45,Universitatea Craiova,Getafe,1,1,0,0,12,13,4,3,4,4,5,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,8089,2922
+401915746,UECL,15/10/2026,20:00,Atalanta,Pafos,3,1,3,0,20,8,7,5,6,2,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,105,22281
+401915853,UECL,15/10/2026,20:00,Brighton & Hove Albion,Kauno Zalgiris,4,0,2,0,35,4,9,1,13,1,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,331,20028
+401915852,UECL,15/10/2026,20:00,F.C. København,Braga,3,0,0,0,9,6,6,1,3,3,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,909,2994
+401915851,UECL,15/10/2026,20:00,FC Twente,FC Thun,1,0,0,0,22,6,5,0,6,1,1,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,4,152,3024
+401915850,UECL,15/10/2026,20:00,Heart of Midlothian,FC Nordsjælland,1,1,1,0,20,11,7,3,6,7,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,262,3101
+401915848,UECL,15/10/2026,20:00,SC Freiburg,Jablonec,3,2,1,1,23,11,9,2,5,1,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,126,7922
+401915849,UECL,15/10/2026,20:00,Sint-Truidense,Iberia 1999,2,0,1,0,20,4,5,1,4,0,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,936,20025
+401915847,UECL,15/10/2026,20:00,SK Brann,Lincoln Red Imps,2,1,0,0,19,7,10,3,17,2,1,0,1,1,post,,,,,,,league-phase,,,,,,0,,,,4,620,17856
+401915846,UECL,22/10/2026,15:30,Kairat Almaty,Panathinaikos,1,5,0,2,12,11,2,6,5,4,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,2528,443
+401915844,UECL,22/10/2026,17:45,FC Nordsjælland,CSKA Sofia,2,2,0,1,13,18,6,7,5,2,4,4,1,0,post,,,,,,,league-phase,,,,,,0,,,,4,3101,10834
+401915840,UECL,22/10/2026,17:45,Getafe,FC Lugano,2,5,1,3,26,10,8,7,15,2,1,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,2922,7672
+401915845,UECL,22/10/2026,17:45,Iberia 1999,Mjällby AIF,1,1,0,0,7,23,1,5,2,7,5,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,20025,20301
+401915839,UECL,22/10/2026,17:45,Inter D'Escaldes,Universitatea Craiova,1,3,0,2,7,16,5,7,3,6,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,20703,8089
+401915842,UECL,22/10/2026,17:45,Jablonec,Brighton & Hove Albion,0,0,0,0,9,26,4,4,2,7,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,7922,331
+401915841,UECL,22/10/2026,17:45,Kauno Zalgiris,SK Brann,1,4,1,3,12,21,2,8,1,4,5,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,20028,620
+401915838,UECL,22/10/2026,17:45,Pafos,Riga FC,1,1,0,0,17,16,4,3,10,4,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,22281,19246
+401915843,UECL,22/10/2026,17:45,Red Star Belgrade,F.C. København,2,2,2,1,12,8,5,2,4,6,2,2,1,0,post,,,,,,,league-phase,,,,,,0,,,,4,2290,909
+401915745,UECL,22/10/2026,17:45,Trabzonspor,Heart of Midlothian,2,0,1,0,11,10,5,1,6,1,1,4,1,0,post,,,,,,,league-phase,,,,,,0,,,,4,997,262
+401915744,UECL,22/10/2026,20:00,AGF,Egnatia,1,1,0,1,9,13,2,7,5,5,1,4,1,0,post,,,,,,,league-phase,,,,,,0,,,,4,7853,21943
+401915837,UECL,22/10/2026,20:00,Ajax Amsterdam,Atalanta,2,0,0,0,21,16,7,1,8,9,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,139,105
+401915836,UECL,22/10/2026,20:00,AS Monaco,SC Freiburg,3,0,1,0,11,12,7,1,6,11,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,174,126
+401915743,UECL,22/10/2026,20:00,Borac Banja Luka,KuPS Kuopio,2,0,1,0,24,12,12,3,10,2,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,20710,8169
+401915832,UECL,22/10/2026,20:00,Braga,KAA Gent,2,0,1,0,22,10,10,1,6,3,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,2994,3611
+401915835,UECL,22/10/2026,20:00,FC Midtjylland,Sint-Truidense,0,1,0,1,19,18,4,7,6,7,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,572,936
+401915834,UECL,22/10/2026,20:00,FC Thun,Hajduk Split,0,1,0,1,12,11,4,4,2,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,3024,489
+401915833,UECL,22/10/2026,20:00,Lincoln Red Imps,FC Twente,1,4,1,2,5,26,2,8,1,6,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,17856,152
+401915831,UECL,05/11/2026,17:45,AGF,Braga,0,0,0,0,14,26,5,8,2,7,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,7853,2994
+401915830,UECL,05/11/2026,17:45,Atalanta,Kairat Almaty,1,1,0,0,16,7,7,3,9,2,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,105,2528
+401915829,UECL,05/11/2026,17:45,FC Midtjylland,Ajax Amsterdam,1,6,1,1,10,24,4,11,1,8,1,0,1,0,post,,,,,,,league-phase,,,,,,0,,,,4,572,139
+401915828,UECL,05/11/2026,17:45,FC Thun,Heart of Midlothian,3,1,2,0,18,15,8,4,4,5,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,3024,262
+401915826,UECL,05/11/2026,17:45,KuPS Kuopio,KAA Gent,0,0,0,0,6,20,1,3,3,7,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,8169,3611
+401915742,UECL,05/11/2026,17:45,Lincoln Red Imps,Hajduk Split,1,0,0,0,5,15,0,1,0,8,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,17856,489
+401915741,UECL,05/11/2026,17:45,Mjällby AIF,Borac Banja Luka,2,0,0,0,11,15,5,4,4,6,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,20301,20710
+401915827,UECL,05/11/2026,17:45,Red Star Belgrade,Inter D'Escaldes,2,1,0,0,29,6,8,3,6,3,2,3,1,1,post,,,,,,,league-phase,,,,,,0,,,,4,2290,20703
+401915825,UECL,05/11/2026,17:45,Trabzonspor,SC Freiburg,0,1,0,1,15,12,2,5,7,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,997,126
+401915824,UECL,05/11/2026,20:00,AS Monaco,FC Nordsjælland,2,0,1,0,11,3,5,1,4,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,174,3101
+401915740,UECL,05/11/2026,20:00,F.C. København,Iberia 1999,2,1,2,1,12,5,4,2,3,2,2,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,909,20025
+401915823,UECL,05/11/2026,20:00,FC Lugano,Kauno Zalgiris,3,0,3,0,14,5,5,1,4,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,7672,20028
+401915822,UECL,05/11/2026,20:00,FC Twente,Pafos,3,1,0,1,29,6,13,4,12,1,1,0,0,1,post,,,,,,,league-phase,,,,,,0,,,,4,152,22281
+401915821,UECL,05/11/2026,20:00,Getafe,Brighton & Hove Albion,0,1,0,0,8,15,4,3,5,5,1,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,2922,331
+401915819,UECL,05/11/2026,20:00,Panathinaikos,CSKA Sofia,2,1,1,1,24,9,12,5,12,4,4,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,443,10834
+401915818,UECL,05/11/2026,20:00,Riga FC,Jablonec,1,1,1,0,13,11,2,3,5,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,19246,7922
+401915820,UECL,05/11/2026,20:00,Sint-Truidense,SK Brann,1,1,0,0,17,9,5,5,4,7,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,936,620
+401915817,UECL,05/11/2026,20:00,Universitatea Craiova,Egnatia,2,0,2,0,19,9,9,4,5,6,4,0,0,1,post,,,,,,,league-phase,,,,,,0,,,,4,8089,21943
+401915816,UECL,26/11/2026,15:30,Kairat Almaty,Mjällby AIF,1,0,1,0,16,14,6,6,3,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,2528,20301
+401915815,UECL,26/11/2026,17:45,Ajax Amsterdam,FC Thun,4,0,2,0,21,11,9,4,6,5,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,139,3024
+401915814,UECL,26/11/2026,17:45,Brighton & Hove Albion,Universitatea Craiova,4,0,2,0,27,4,10,2,9,0,2,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,4,331,8089
+401915810,UECL,26/11/2026,17:45,Egnatia,Lincoln Red Imps,2,1,0,0,19,6,9,3,10,0,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,21943,17856
+401915811,UECL,26/11/2026,17:45,Heart of Midlothian,AS Monaco,2,3,2,2,15,16,7,6,4,7,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,262,174
+401915813,UECL,26/11/2026,17:45,Iberia 1999,Getafe,1,0,1,0,12,18,6,5,3,5,2,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,4,20025,2922
+401915812,UECL,26/11/2026,17:45,Jablonec,FC Lugano,2,0,0,0,19,14,4,4,6,3,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,7922,7672
+401915739,UECL,26/11/2026,17:45,Kauno Zalgiris,Riga FC,2,0,0,0,14,9,7,3,4,3,1,1,0,2,post,,,,,,,league-phase,,,,,,0,,,,4,20028,19246
+401915809,UECL,26/11/2026,17:45,Pafos,FC Midtjylland,0,2,0,1,14,15,3,9,5,5,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,22281,572
+401915808,UECL,26/11/2026,17:45,SK Brann,AGF,1,4,0,2,12,14,3,6,3,5,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,620,7853
+401915806,UECL,26/11/2026,20:00,Borac Banja Luka,Atalanta,2,3,2,0,13,22,2,7,4,6,2,3,2,0,post,,,,,,,league-phase,,,,,,0,,,,4,20710,105
+401915802,UECL,26/11/2026,20:00,Braga,KuPS Kuopio,4,0,2,0,23,4,10,2,7,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,2994,8169
+401915803,UECL,26/11/2026,20:00,CSKA Sofia,Trabzonspor,1,2,1,0,17,10,4,6,4,1,3,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,10834,997
+401915807,UECL,26/11/2026,20:00,FC Nordsjælland,Panathinaikos,3,2,0,1,12,17,2,8,5,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,3101,443
+401915805,UECL,26/11/2026,20:00,Hajduk Split,Sint-Truidense,0,2,0,1,9,9,4,4,6,2,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,489,936
+401915738,UECL,26/11/2026,20:00,Inter D'Escaldes,F.C. København,2,0,1,0,4,5,2,2,1,5,1,0,0,2,post,,,,,,,league-phase,,,,,,0,,,,4,20703,909
+401915804,UECL,26/11/2026,20:00,KAA Gent,Red Star Belgrade,1,1,1,0,10,25,3,3,3,10,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,3611,2290
+401915801,UECL,26/11/2026,20:00,SC Freiburg,FC Twente,2,1,1,0,15,10,4,5,2,2,4,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,4,126,152
+401915737,UECL,10/12/2026,15:30,Kairat Almaty,Universitatea Craiova,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,2528,8089
+401915800,UECL,10/12/2026,17:45,F.C. København,FC Lugano,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,909,7672
+401915736,UECL,10/12/2026,17:45,Getafe,Inter D'Escaldes,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,2922,20703
+401915799,UECL,10/12/2026,17:45,Iberia 1999,Red Star Belgrade,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,20025,2290
+401915735,UECL,10/12/2026,17:45,KuPS Kuopio,CSKA Sofia,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,8169,10834
+401915798,UECL,10/12/2026,17:45,Lincoln Red Imps,FC Midtjylland,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,17856,572
+401915734,UECL,10/12/2026,17:45,Riga FC,Atalanta,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,19246,105
+401915733,UECL,10/12/2026,17:45,SC Freiburg,Panathinaikos,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,126,443
+401915797,UECL,10/12/2026,17:45,SK Brann,Braga,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,620,2994
+401915796,UECL,10/12/2026,17:45,Trabzonspor,Jablonec,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,997,7922
+401915795,UECL,10/12/2026,20:00,AGF,FC Twente,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,7853,152
+401915732,UECL,10/12/2026,20:00,Brighton & Hove Albion,AS Monaco,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,331,174
+401915629,UECL,10/12/2026,20:00,Egnatia,Kauno Zalgiris,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,21943,20028
+401915794,UECL,10/12/2026,20:00,FC Thun,KAA Gent,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,3024,3611
+401915792,UECL,10/12/2026,20:00,Hajduk Split,FC Nordsjælland,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,489,3101
+401915793,UECL,10/12/2026,20:00,Heart of Midlothian,Borac Banja Luka,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,262,20710
+401915628,UECL,10/12/2026,20:00,Mjällby AIF,Pafos,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,20301,22281
+401915630,UECL,10/12/2026,20:00,Sint-Truidense,Ajax Amsterdam,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,936,139
+401915731,UECL,17/12/2026,20:00,Ajax Amsterdam,Getafe,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,139,2922
+401915627,UECL,17/12/2026,20:00,AS Monaco,Lincoln Red Imps,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,174,17856
+401915626,UECL,17/12/2026,20:00,Atalanta,Mjällby AIF,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,105,20301
+401915623,UECL,17/12/2026,20:00,Borac Banja Luka,Riga FC,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,20710,19246
+401915614,UECL,17/12/2026,20:00,Braga,Egnatia,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,2994,21943
+401915615,UECL,17/12/2026,20:00,CSKA Sofia,FC Thun,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,10834,3024
+401915625,UECL,17/12/2026,20:00,FC Lugano,Sint-Truidense,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,7672,936
+401915730,UECL,17/12/2026,20:00,FC Midtjylland,Hajduk Split,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,572,489
+401915729,UECL,17/12/2026,20:00,FC Nordsjælland,KuPS Kuopio,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,3101,8169
+401915624,UECL,17/12/2026,20:00,FC Twente,Kairat Almaty,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,152,2528
+401915619,UECL,17/12/2026,20:00,Inter D'Escaldes,AGF,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,20703,7853
+401915621,UECL,17/12/2026,20:00,Jablonec,Iberia 1999,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,7922,20025
+401915618,UECL,17/12/2026,20:00,KAA Gent,SK Brann,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,3611,620
+401915620,UECL,17/12/2026,20:00,Kauno Zalgiris,SC Freiburg,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,20028,126
+401915617,UECL,17/12/2026,20:00,Pafos,Heart of Midlothian,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,22281,262
+401915616,UECL,17/12/2026,20:00,Panathinaikos,Brighton & Hove Albion,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,443,331
+401915622,UECL,17/12/2026,20:00,Red Star Belgrade,Trabzonspor,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,2290,997
+401915613,UECL,17/12/2026,20:00,Universitatea Craiova,F.C. København,,,,,,,,,,,,,,,pre,,,,,,,league-phase,,,,,,0,,,,,8089,909

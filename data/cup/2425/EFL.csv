@@ -1,0 +1,94 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+710327,EFL,13/08/2024,19:30,Carlisle United,Stoke City,0,2,0,0,12,12,3,6,7,3,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,322,336
+710317,EFL,13/08/2024,19:30,Leyton Orient,Newport County,4,1,2,0,10,5,6,1,5,2,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,309,635
+710305,EFL,13/08/2024,19:30,Stockport County,Blackburn Rovers,1,6,0,4,3,24,1,12,2,8,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,400,365
+710334,EFL,13/08/2024,19:45,Barrow,Port Vale,3,2,1,1,20,6,6,5,11,4,2,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,642,348
+710300,EFL,13/08/2024,19:45,Bolton Wanderers,Mansfield Town,1,1,0,0,19,11,5,3,6,3,3,4,0,0,post,,,,,,,first-round,,,,H,Bolton Wanderers advance 5-4 on penalties,0,,,,4,358,304
+710332,EFL,13/08/2024,19:45,Bristol City,Coventry City,0,1,0,0,15,11,6,4,9,8,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,333,388
+710331,EFL,13/08/2024,19:45,Bromley,AFC Wimbledon,1,2,1,1,11,13,4,7,4,5,0,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,3129,3802
+710330,EFL,13/08/2024,19:45,Burton Albion,Blackpool,0,4,0,0,6,26,2,11,7,6,1,0,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,2567,346
+710329,EFL,13/08/2024,19:45,Cambridge United,Queens Park Rangers,1,2,0,2,16,13,4,4,3,5,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,351,334
+710328,EFL,13/08/2024,19:45,Cardiff City,Bristol Rovers,2,0,0,0,17,7,8,2,10,2,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,347,308
+710326,EFL,13/08/2024,19:45,Charlton Athletic,Birmingham City,0,1,0,1,11,16,1,6,3,3,2,1,0,1,post,,,,,,,first-round,,,,A,,0,,,,4,372,392
+710325,EFL,13/08/2024,19:45,Colchester United,Reading,2,2,1,0,12,14,4,4,7,3,2,2,0,0,post,,,,,,,first-round,,,,H,Colchester United advance 4-3 on penalties,0,,,,4,339,338
+710324,EFL,13/08/2024,19:45,Crawley Town,Swindon Town,4,2,1,0,13,13,8,6,2,5,3,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,2594,341
+710323,EFL,13/08/2024,19:45,Derby County,Chesterfield,2,1,1,1,18,6,4,2,7,1,0,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,374,343
+710322,EFL,13/08/2024,19:45,Fleetwood Town,West Bromwich Albion,2,1,2,1,5,14,3,3,3,4,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,3891,383
+710321,EFL,13/08/2024,19:45,Grimsby Town,Bradford City,1,1,1,0,8,22,3,9,4,7,1,2,0,0,post,,,,,,,first-round,,,,H,Grimsby Town advance 9-8 on penalties,0,,,,4,386,387
+710320,EFL,13/08/2024,19:45,Huddersfield Town,Morecambe,3,0,3,0,24,5,7,0,8,2,0,1,0,1,post,,,,,,,first-round,,,,H,,0,,,,4,335,278
+710316,EFL,13/08/2024,19:45,Lincoln City,Harrogate Town,1,2,0,0,18,9,3,4,6,6,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,314,19262
+710315,EFL,13/08/2024,19:45,Northampton Town,Wycombe Wanderers,0,2,0,2,7,13,1,7,2,5,1,0,0,1,post,,,,,,,first-round,,,,A,,0,,,,4,353,344
+710314,EFL,13/08/2024,19:45,Norwich City,Stevenage,4,3,2,2,12,7,6,3,8,3,2,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,381,285
+710313,EFL,13/08/2024,19:45,Oxford United,Peterborough United,2,0,2,0,10,11,7,6,8,6,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,311,342
+710311,EFL,13/08/2024,19:45,Portsmouth,Millwall,0,1,0,1,10,8,0,2,10,4,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,385,391
+710310,EFL,13/08/2024,19:45,Preston North End,Sunderland,2,0,1,0,14,12,7,6,5,6,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,394,366
+710309,EFL,13/08/2024,19:45,Rotherham United,Crewe Alexandra,2,1,0,0,27,7,10,4,11,5,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,402,396
+710308,EFL,13/08/2024,19:45,Salford City,Doncaster Rovers,0,2,0,1,19,14,2,4,12,4,5,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,4703,279
+710306,EFL,13/08/2024,19:45,Shrewsbury Town,Notts County,3,3,0,2,20,12,7,5,13,4,2,1,0,0,post,,,,,,,first-round,,,,H,Shrewsbury Town advance 4-3 on penalties,0,,,,4,302,340
+710304,EFL,13/08/2024,19:45,Swansea City,Gillingham,3,1,1,0,13,4,9,2,8,0,2,0,0,1,post,,,,,,,first-round,,,,H,,0,,,,4,318,389
+710303,EFL,13/08/2024,19:45,Tranmere Rovers,Accrington Stanley,3,0,2,0,12,14,4,4,4,7,1,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,345,2731
+710302,EFL,13/08/2024,19:45,Walsall,Exeter City,1,1,0,1,15,9,5,2,3,6,1,1,0,0,post,,,,,,,first-round,,,,H,Walsall advance 4-3 on penalties,0,,,,4,401,324
+710301,EFL,13/08/2024,19:45,Watford,Milton Keynes Dons,5,0,2,0,24,9,12,2,12,2,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,395,390
+710333,EFL,13/08/2024,19:45,Wigan Athletic,Barnsley,1,1,1,0,9,19,4,5,5,10,1,2,0,0,post,,,,,,,first-round,,,,A,Barnsley advance 4-2 on penalties,0,,,,4,350,397
+710307,EFL,13/08/2024,20:00,Sheffield United,Wrexham,4,2,1,1,20,12,8,5,7,6,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,398,352
+710319,EFL,14/08/2024,19:45,Hull City,Sheffield Wednesday,1,2,1,2,12,9,4,3,12,2,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,306,399
+710312,EFL,14/08/2024,19:45,Plymouth Argyle,Cheltenham Town,3,0,0,0,32,9,8,2,14,5,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,307,320
+710318,EFL,14/08/2024,20:00,Leeds United,Middlesbrough,0,3,0,0,12,17,2,7,4,3,3,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,357,369
+718807,EFL,27/08/2024,19:15,Middlesbrough,Stoke City,0,5,0,1,16,12,3,5,4,3,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,369,336
+718817,EFL,27/08/2024,19:45,Barnsley,Sheffield United,1,0,0,0,9,18,2,4,4,7,1,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,397,398
+718816,EFL,27/08/2024,19:45,Barrow,Derby County,0,0,0,0,12,11,3,3,2,4,0,2,0,0,post,,,,,,,second-round,,,,H,Barrow advance 3-2 on penalties,0,,,,4,642,374
+718797,EFL,27/08/2024,19:45,Blackburn Rovers,Blackpool,1,2,1,0,14,10,5,5,10,3,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,365,346
+718798,EFL,27/08/2024,19:45,Brighton & Hove Albion,Crawley Town,4,0,1,0,17,9,8,3,7,6,3,3,0,1,post,,,,,,,second-round,,,,H,,0,,,,4,331,2594
+718801,EFL,27/08/2024,19:45,Coventry City,Oxford United,1,0,0,0,17,8,5,0,9,2,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,388,311
+718820,EFL,27/08/2024,19:45,Everton,Doncaster Rovers,3,0,0,0,16,8,4,3,9,4,2,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,368,279
+718803,EFL,27/08/2024,19:45,Fleetwood Town,Rotherham United,2,1,2,1,14,16,4,5,3,4,4,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,3891,402
+718804,EFL,27/08/2024,19:45,Grimsby Town,Sheffield Wednesday,1,5,1,0,8,11,2,5,5,11,2,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,386,399
+718805,EFL,27/08/2024,19:45,Harrogate Town,Preston North End,0,5,0,4,6,15,3,6,3,7,2,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,19262,394
+718806,EFL,27/08/2024,19:45,Leicester City,Tranmere Rovers,4,0,1,0,22,3,8,0,9,1,0,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,375,345
+718808,EFL,27/08/2024,19:45,Millwall,Leyton Orient,0,1,0,1,5,7,0,1,3,2,2,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,391,309
+718815,EFL,27/08/2024,19:45,Queens Park Rangers,Luton Town,1,1,1,1,10,21,6,7,1,12,3,2,0,0,post,,,,,,,second-round,,,,H,Queens Park Rangers advance 4-1 on penalties,0,,,,4,334,301
+718813,EFL,27/08/2024,19:45,Shrewsbury Town,Bolton Wanderers,0,2,0,0,10,21,1,6,6,4,2,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,302,358
+718811,EFL,27/08/2024,19:45,Walsall,Huddersfield Town,3,2,0,1,22,11,7,2,3,2,1,2,0,1,post,,,,,,,second-round,,,,H,,0,,,,4,401,335
+718810,EFL,27/08/2024,19:45,Watford,Plymouth Argyle,2,0,1,0,17,6,7,2,9,2,3,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,395,307
+718796,EFL,27/08/2024,20:00,Birmingham City,Fulham,0,2,0,2,16,8,4,2,11,3,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,392,370
+718802,EFL,27/08/2024,20:00,Crystal Palace,Norwich City,4,0,1,0,14,8,5,3,4,0,2,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,384,381
+718814,EFL,28/08/2024,19:30,Wolverhampton Wanderers,Burnley,2,0,1,0,17,3,6,0,4,0,0,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,380,379
+718818,EFL,28/08/2024,19:45,AFC Wimbledon,Ipswich Town,2,2,1,1,2,20,2,5,1,7,2,2,0,0,post,,,,,,,second-round,,,,H,AFC Wimbledon advance 4-2 on penalties,0,,,,4,3802,373
+718799,EFL,28/08/2024,19:45,Cardiff City,Southampton,3,5,1,2,10,13,4,8,3,6,2,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,347,376
+718800,EFL,28/08/2024,19:45,Colchester United,Brentford,0,1,0,1,5,10,3,4,2,2,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,339,337
+718812,EFL,28/08/2024,19:45,Swansea City,Wycombe Wanderers,0,1,0,1,7,5,0,2,6,0,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,318,344
+718819,EFL,28/08/2024,19:45,West Ham United,AFC Bournemouth,1,0,0,0,15,12,4,4,4,5,3,5,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,371,349
+718809,EFL,28/08/2024,20:00,Nottingham Forest,Newcastle United,1,1,0,1,12,14,3,7,3,5,5,2,0,0,post,,,,,,,second-round,,,,A,Newcastle United advance 4-3 on penalties,0,,,,4,393,361
+720272,EFL,17/09/2024,19:30,Stoke City,Fleetwood Town,1,1,0,0,21,7,4,2,12,2,4,3,0,0,post,,,,,,,third-round,,,,H,Stoke City advance 2-1 on penalties,0,,,,4,336,3891
+720280,EFL,17/09/2024,19:45,Blackpool,Sheffield Wednesday,0,1,0,1,7,11,1,3,1,8,2,4,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,346,399
+720283,EFL,17/09/2024,19:45,Brentford,Leyton Orient,3,1,3,1,15,12,8,3,9,5,1,1,0,1,post,,,,,,,third-round,,,,H,,0,,,,4,337,309
+720275,EFL,17/09/2024,19:45,Everton,Southampton,1,1,1,1,14,11,4,4,9,4,3,1,0,0,post,,,,,,,third-round,,,,A,Southampton advance 6-5 on penalties,0,,,,4,368,376
+720270,EFL,17/09/2024,19:45,Preston North End,Fulham,1,1,1,0,7,16,4,6,4,10,0,1,0,0,post,,,,,,,third-round,,,,H,Preston North End advance 16-15 on penalties,0,,,,4,394,370
+720271,EFL,17/09/2024,19:45,Queens Park Rangers,Crystal Palace,1,2,0,1,6,8,2,4,6,2,4,3,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,334,384
+720269,EFL,17/09/2024,20:00,Manchester United,Barnsley,7,0,3,0,26,3,13,0,3,1,0,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,360,397
+720278,EFL,18/09/2024,19:45,Brighton & Hove Albion,Wolverhampton Wanderers,3,2,2,1,13,9,9,5,2,1,5,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,331,380
+720276,EFL,18/09/2024,20:00,Coventry City,Tottenham Hotspur,1,2,0,0,15,9,5,4,7,7,4,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,388,367
+720277,EFL,24/09/2024,19:45,Chelsea,Barrow,5,0,3,0,20,5,10,1,8,4,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,363,642
+720268,EFL,24/09/2024,19:45,Manchester City,Watford,2,1,2,0,24,5,8,1,10,1,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,382,395
+720273,EFL,24/09/2024,19:45,Walsall,Leicester City,0,0,0,0,7,9,1,2,6,2,3,2,0,0,post,,,,,,,third-round,,,,A,Leicester City advance 3-0 on penalties,0,,,,4,401,375
+720279,EFL,24/09/2024,20:00,Wycombe Wanderers,Aston Villa,1,2,0,0,12,11,6,4,4,2,1,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,344,362
+720281,EFL,25/09/2024,19:45,Arsenal,Bolton Wanderers,5,1,2,0,21,4,8,1,10,4,1,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,359,358
+720274,EFL,25/09/2024,20:00,Liverpool,West Ham United,5,1,1,1,21,12,11,3,5,4,1,2,0,1,post,,,,,,,third-round,,,,H,,0,,,,4,364,371
+720282,EFL,01/10/2024,19:45,Newcastle United,AFC Wimbledon,1,0,1,0,18,2,5,0,10,1,1,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,361,3802
+721578,EFL,29/10/2024,19:45,Southampton,Stoke City,3,2,2,1,12,6,5,2,5,1,2,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,4,376,336
+721574,EFL,29/10/2024,20:00,Brentford,Sheffield Wednesday,1,1,1,0,12,9,5,5,5,2,0,1,0,0,post,,,,,,,fourth-round,,,,H,Brentford advance 5-4 on penalties,0,,,,4,337,399
+721575,EFL,30/10/2024,19:30,Brighton & Hove Albion,Liverpool,2,3,0,0,19,11,7,7,6,2,0,2,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,331,364
+721580,EFL,30/10/2024,19:45,Aston Villa,Crystal Palace,1,2,1,1,17,12,9,2,5,6,2,4,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,362,384
+721581,EFL,30/10/2024,19:45,Manchester United,Leicester City,5,2,4,2,23,16,9,7,5,3,0,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,4,360,375
+721579,EFL,30/10/2024,19:45,Newcastle United,Chelsea,2,0,2,0,8,17,2,4,1,9,4,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,4,361,363
+721577,EFL,30/10/2024,19:45,Preston North End,Arsenal,0,3,0,2,7,18,2,10,1,7,4,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,394,359
+721576,EFL,30/10/2024,20:15,Tottenham Hotspur,Manchester City,2,1,2,1,11,15,7,3,4,4,3,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,4,367,382
+722969,EFL,18/12/2024,19:30,Arsenal,Crystal Palace,3,2,0,1,12,8,9,4,4,2,1,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,359,384
+722971,EFL,18/12/2024,19:45,Newcastle United,Brentford,3,1,2,0,23,10,5,3,8,5,3,2,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,361,337
+722970,EFL,18/12/2024,20:00,Southampton,Liverpool,1,2,0,2,6,14,4,4,3,7,2,2,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,4,376,364
+722972,EFL,19/12/2024,20:00,Tottenham Hotspur,Manchester United,4,3,1,0,9,20,6,5,3,8,3,3,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,367,360
+727880,EFL,07/01/2025,20:00,Arsenal,Newcastle United,0,2,0,1,23,7,3,4,11,1,1,3,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,359,361
+727881,EFL,08/01/2025,20:00,Tottenham Hotspur,Liverpool,1,0,0,0,9,14,4,7,2,2,2,0,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,367,364
+727883,EFL,05/02/2025,20:00,Newcastle United,Arsenal,2,0,1,0,10,11,3,3,1,13,2,3,0,0,post,,,,,,,semifinals,2,4,0,H,2nd Leg - Newcastle United advance 4-0 on aggregate,0,,,,4,361,359
+727882,EFL,06/02/2025,20:00,Liverpool,Tottenham Hotspur,4,0,1,0,26,5,10,0,14,4,0,0,0,0,post,,,,,,,semifinals,2,4,1,H,2nd Leg - Liverpool advance 4-1 on aggregate,0,,,,4,364,367
+733028,EFL,16/03/2025,16:30,Liverpool,Newcastle United,1,2,0,1,7,17,2,6,4,9,1,2,0,0,post,,,,,,,final,,,,A,,1,,,,4,364,361

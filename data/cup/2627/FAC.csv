@@ -1,0 +1,61 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+401931085,FAC,06/11/2026,19:30,Bristol Rovers,Cambridge United,2,0,0,0,12,6,0,0,3,5,4,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,308,351
+401931109,FAC,06/11/2026,19:45,Oxford City,Leicester City,2,4,1,1,11,16,5,9,3,8,0,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,4489,375
+401931119,FAC,07/11/2026,15:00,Accrington Stanley,Wycombe Wanderers,0,2,0,1,4,5,0,0,4,7,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,2731,344
+401931116,FAC,07/11/2026,15:00,AFC Hornchurch,Blackpool,1,2,1,0,1,3,0,0,,,2,0,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,10167,346
+401931103,FAC,07/11/2026,15:00,Barnet,Tranmere Rovers,3,0,0,0,13,10,0,0,8,4,0,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,280,345
+401931089,FAC,07/11/2026,15:00,Barnsley,Aldershot Town,7,2,4,0,20,9,0,0,4,1,3,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,397,632
+401931083,FAC,07/11/2026,15:00,Boreham Wood,Wigan Athletic,0,3,0,2,6,13,0,0,3,7,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,2595,350
+401931118,FAC,07/11/2026,15:00,Bradford City,Marine,7,0,4,0,25,3,0,0,8,3,0,3,0,1,post,,,,,,,first-round,,,,H,,0,,,,4,387,20771
+401931091,FAC,07/11/2026,15:00,Bromley,Rotherham United,0,2,0,1,13,11,0,0,6,2,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,3129,402
+401931082,FAC,07/11/2026,15:00,Burton Albion,AFC Rushden & Diamonds,4,0,2,0,14,6,0,0,11,3,3,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,2567,132415
+401931090,FAC,07/11/2026,15:00,Carlisle United,Salford City,1,0,1,0,11,11,0,0,6,4,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,322,4703
+401931088,FAC,07/11/2026,15:00,Cheltenham Town,FC Halifax Town,2,0,1,0,5,8,0,0,2,2,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,320,312
+401931081,FAC,07/11/2026,15:00,Chesterfield,Yeovil Town,4,3,2,1,20,6,0,0,12,2,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,343,284
+401931102,FAC,07/11/2026,15:00,Colchester United,Worcester City,1,0,1,0,17,9,0,0,4,0,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,339,649
+401931120,FAC,07/11/2026,15:00,Crewe Alexandra,AFC Wimbledon,2,1,1,0,7,12,0,0,3,10,5,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,396,3802
+401931107,FAC,07/11/2026,15:00,Dover Athletic,Wealdstone,2,0,2,0,11,10,0,0,1,5,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,293,3887
+401931099,FAC,07/11/2026,15:00,Eastleigh,Shrewsbury Town,1,2,0,1,2,9,0,0,1,3,0,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,3897,302
+401931105,FAC,07/11/2026,15:00,Fleetwood Town,Rochdale,1,2,0,1,17,9,0,0,,,1,1,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,3891,303
+401931101,FAC,07/11/2026,15:00,Gillingham,Barrow,0,1,0,0,10,10,0,0,5,7,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,389,642
+401931092,FAC,07/11/2026,15:00,Guiseley,Sutton United,1,0,0,0,11,7,0,0,7,7,3,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,2588,3231
+401931096,FAC,07/11/2026,15:00,Harrogate Town,AFC Fylde,1,4,1,1,0,0,0,0,0,0,2,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,19262,13884
+401931094,FAC,07/11/2026,15:00,Huddersfield Town,Exeter City,1,2,0,1,17,7,0,0,11,4,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,335,324
+401931106,FAC,07/11/2026,15:00,Kidderminster Harriers,Doncaster Rovers,3,0,2,0,12,11,0,0,2,4,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,319,279
+401931110,FAC,07/11/2026,15:00,Leyton Orient,Harborough Town,5,1,2,0,20,7,0,0,4,8,3,5,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,309,22468
+401931100,FAC,07/11/2026,15:00,Luton Town,Forest Green Rovers,2,0,2,0,8,17,0,0,4,12,2,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,301,282
+401931095,FAC,07/11/2026,15:00,Mansfield Town,Macclesfield FC,3,0,1,0,22,10,0,0,8,5,2,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,304,131494
+401931122,FAC,07/11/2026,15:00,Milton Keynes Dons,Swindon Town,2,1,2,1,10,5,0,0,3,4,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,390,341
+401931117,FAC,07/11/2026,15:00,Newport County,Walsall,3,1,2,1,17,9,0,0,3,4,0,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,635,401
+401931121,FAC,07/11/2026,15:00,Oxford United,Stevenage,0,1,0,1,8,13,0,0,9,7,1,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,311,285
+401931275,FAC,07/11/2026,15:00,Plymouth Argyle,Alvechurch,4,0,0,0,23,0,0,0,6,4,1,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,307,21711
+401931086,FAC,07/11/2026,15:00,Port Vale,Scunthorpe United,4,2,1,0,13,8,0,0,4,3,0,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,348,313
+401931087,FAC,07/11/2026,15:00,Salisbury FC,Sholing,6,0,3,0,0,0,0,0,0,0,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,132144,133366
+401931084,FAC,07/11/2026,15:00,York City,Northampton Town,4,0,3,0,11,11,0,0,4,1,0,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,315,353
+401931097,FAC,07/11/2026,17:30,Altrincham,Notts County,2,2,1,1,14,26,8,10,,,1,2,0,0,post,,,,,,,first-round,,,,A,Notts County win 3-2 on penalties,0,1,2,2,4,633,340
+401931104,FAC,07/11/2026,20:00,Peterborough United,Reading,0,5,0,3,11,19,3,8,1,5,4,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,342,338
+401931079,FAC,08/11/2026,12:00,Stafford Rangers,Grimsby Town,3,3,2,0,12,29,6,10,,,3,2,0,0,post,,,,,,,first-round,,,,A,Grimsby Town win 3-2 on penalties,0,1,2,2,4,2589,386
+401931080,FAC,08/11/2026,14:15,Cray Wanderers,Stockport County,2,3,2,0,15,16,3,6,,,1,2,0,1,post,,,,,,,first-round,,,,A,,0,1,2,2,4,20770,400
+401931093,FAC,08/11/2026,15:00,Wimborne Town,Crawley Town,2,0,1,0,8,12,5,2,4,4,5,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,133370,2594
+401931108,FAC,08/11/2026,17:15,Oldham Athletic,Sheffield Wednesday,2,1,0,0,13,14,5,6,,,1,4,1,0,post,,,,,,,first-round,,,,H,,0,1,1,1,4,332,399
+401931098,FAC,09/11/2026,19:30,Plymouth Parkway,Berkhamsted,2,1,0,0,18,14,2,1,,,1,0,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,4,132948,132350
+401933793,FAC,04/12/2026,19:30,Wimborne Town,Bradford City,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,133370,387
+401933818,FAC,04/12/2026,19:45,Wycombe Wanderers,Milton Keynes Dons,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,344,390
+401933817,FAC,05/12/2026,15:00,Chesterfield,Cheltenham Town,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,343,320
+401933790,FAC,05/12/2026,15:00,Colchester United,Mansfield Town,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,339,304
+401933816,FAC,05/12/2026,15:00,Exeter City,Stevenage,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,324,285
+401933797,FAC,05/12/2026,15:00,Grimsby Town,Oldham Athletic,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,386,332
+401933788,FAC,05/12/2026,15:00,Port Vale,Leyton Orient,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,348,309
+401933819,FAC,05/12/2026,15:00,Reading,Stockport County,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,338,400
+401933798,FAC,05/12/2026,15:00,Rochdale,Newport County,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,303,635
+401933802,FAC,05/12/2026,15:00,Rotherham United,Bristol Rovers,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,402,308
+401933796,FAC,05/12/2026,15:00,Shrewsbury Town,Burton Albion,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,302,2567
+401933800,FAC,05/12/2026,15:00,Wigan Athletic,Barnsley,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,350,397
+401933799,FAC,05/12/2026,15:00,York City,Carlisle United,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,315,322
+401933789,FAC,05/12/2026,17:15,Dover Athletic,Leicester City,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,293,375
+401933791,FAC,05/12/2026,20:00,Barrow,Kidderminster Harriers,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,642,319
+401933795,FAC,06/12/2026,12:15,Salisbury FC,Blackpool,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,132144,346
+401933792,FAC,06/12/2026,14:30,AFC Fylde,Luton Town,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,13884,301
+401933794,FAC,06/12/2026,15:15,Crewe Alexandra,Plymouth Argyle,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,396,307
+401933815,FAC,06/12/2026,17:30,Plymouth Parkway,Barnet,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,132948,280
+401933801,FAC,07/12/2026,19:30,Guiseley,Notts County,,,,,,,,,,,,,,,pre,,,,,,,second-round,,,,,,0,,,,,2588,340
