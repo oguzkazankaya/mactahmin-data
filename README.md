@@ -41,6 +41,7 @@ Ardından `bulletin.sh` uygulamanın tahmin motoruyla bülteni (`data/bulletin/`
 | `data/standings/<sezon>/<LİG>.csv` | Resmi puan durumu (`Deductions`: puan silme cezası) |
 | `data/teams.csv` | Takım kütüphanesi: uygulamadaki ad, görünen ad, kısa ad, API takım kimliği, logo, yarışmalar |
 | `data/players/<sezon>/` | Takım kadroları, oyuncu bilgileri ve maç maç oyuncu istatistikleri (`team/<API takım kimliği>.json`, `index.csv`) |
+| `data/players/<sezon>/leaders.csv` | Yarışma başına gol ve asist krallığı (ilk 25; maç maç oyuncu istatistiklerinden) |
 | `data/bulletin/` | Günlük bülten (tahminler, öneriler) |
 | `data/events/<sezon>/<KOD>.json` | Maç olayları: goller (asistiyle), kartlar, oyuncu değişiklikleri (`[tarih, ev, deplasman, [[dakika, tür, ev mi, oyuncu, öbür oyuncu], ...]]`). Süren sezonunki her çalışmada yazılır |
 | `data/archive/teams.csv` | Arşiv dizini: takım -> arşiv sezonları ve oynadığı yarışmalar |

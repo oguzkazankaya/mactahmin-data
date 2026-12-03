@@ -283,7 +283,56 @@ def write_players(stores, names, cur, data, squads, prof, lib_names, now, log):
                       separators=(",", ":"))
     index.sort(key=lambda r: (r["Name"].lower(), r["Player"]))
     write_rows(os.path.join(root, "index.csv"), ["Player", "Name", "Team", "Pos"], index)
+    write_leaders(root, logs, {r["Player"]: r["Name"] for r in index}, prof, seen)
     log.append(f"oyuncular: {len(teams)} takım, {len(index)} oyuncu")
+
+
+LEADERS = 25
+
+
+def write_leaders(root, logs, index_names, prof, seen):
+    """Yarışma başına gol ve asist krallığı (maç maç oyuncu istatistiklerinden): data/players/<sezon>/leaders.csv
+    Comp,Player,Name,Team,Goals,Assists,Games,Minutes,TeamName — gol ve asistte ilk 25 (eşitlikte aynı sayıdakiler de)."""
+    agg = {}   # (yarışma, oyuncu) -> [gol, asist, maç, dakika, son maç günü, takım]
+    seen_ev = set()
+    for (tid, pid), games in logs.items():
+        for g in games:
+            if (pid, g[0]) in seen_ev:
+                continue
+            seen_ev.add((pid, g[0]))
+            x = agg.setdefault((g[2], pid), [0, 0, 0, 0, "", tid])
+            x[0] += g[10] or 0
+            x[1] += g[11] or 0
+            x[2] += 1
+            x[3] += g[9] or 0
+            if g[1] >= x[4]:
+                x[4], x[5] = g[1], tid
+    # site için takımın görünen adı (uygulama takımı kimlikten bulur)
+    shown = {}
+    for r in read_rows(os.path.join(root, "..", "..", "teams.csv")):
+        api = (r.get("ApiId") or "").strip()
+        if api.isdigit():
+            shown.setdefault(int(api), r.get("Espn") or r.get("Name") or "")
+    rows = []
+    for comp in sorted({c for c, _ in agg}):
+        mine = [(pid, v) for (c, pid), v in agg.items() if c == comp]
+        keep = set()
+        for i in (0, 1):
+            ranked = sorted((m for m in mine if m[1][i] > 0), key=lambda m: (-m[1][i], m[1][3]))
+            if len(ranked) > LEADERS:
+                cut = ranked[LEADERS - 1][1][i]
+                ranked = [m for m in ranked if m[1][i] >= cut]
+            keep |= {pid for pid, _ in ranked}
+        for pid, v in mine:
+            if pid not in keep:
+                continue
+            pr = prof.get(str(pid)) or {}
+            name = index_names.get(pid) or full_name(pr, (seen.get(pid) or {}).get("n")) or str(pid)
+            rows.append({"Comp": comp, "Player": pid, "Name": name, "Team": v[5], "Goals": v[0], "Assists": v[1],
+                         "Games": v[2], "Minutes": v[3], "TeamName": shown.get(v[5], "")})
+    rows.sort(key=lambda r: (r["Comp"], -r["Goals"], -r["Assists"], r["Minutes"]))
+    write_rows(os.path.join(root, "leaders.csv"),
+               ["Comp", "Player", "Name", "Team", "Goals", "Assists", "Games", "Minutes", "TeamName"], rows)
 
 
 # ---------------------------------------------------------------- logo önbelleği
