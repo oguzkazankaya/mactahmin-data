@@ -16,6 +16,9 @@ import csv
 import json
 import os
 import shutil
+import time
+import urllib.error
+import urllib.request
 from datetime import date, datetime, timedelta, timezone
 
 import fetch_apif as A
@@ -283,6 +286,55 @@ def write_players(stores, names, cur, data, squads, prof, lib_names, now, log):
     log.append(f"oyuncular: {len(teams)} takım, {len(index)} oyuncu")
 
 
+# ---------------------------------------------------------------- logo önbelleği
+
+LOGOS = os.path.join(A.ROOT, "logos")
+
+
+def mirror_logos(data, log, limit=400):
+    """Takım ve yarışma logoları bir kez indirilip depoda saklanır (logos/t/<kimlik>.png, logos/l/<kimlik>.png); uygulama ve
+    site logoları buradan gösterir, veri kaynağının görsel sunucusuna kullanıcı başına istek gitmez. Görsel istekleri API
+    hakkından düşmez; yine de çalışma başına en fazla [limit] yeni logo indirilir, bulunamayan bir daha denenmez."""
+    want = [("l", i) for i in sorted(set(A.ALL.values()))]
+    want += [("t", int(r["ApiId"])) for r in read_rows(os.path.join(data, "teams.csv")) if (r.get("ApiId") or "").isdigit()]
+    miss_path = os.path.join(LOGOS, "missing.txt")
+    missing = set(open(miss_path).read().split()) if os.path.exists(miss_path) else set()
+    got = 0
+    for kind, i in want:
+        path = os.path.join(LOGOS, kind, f"{i}.png")
+        tag = f"{kind}/{i}"
+        if os.path.exists(path) or tag in missing:
+            continue
+        if got >= limit:
+            break
+        url = f"{MEDIA}/{'teams' if kind == 't' else 'leagues'}/{i}.png"
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "santra-data"}), timeout=30) as r:
+                img = r.read()
+            if not img.startswith(b"\x89PNG"):
+                missing.add(tag)
+                continue
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, "wb") as f:
+                f.write(img)
+            got += 1
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                missing.add(tag)      # kaynakta logo yok: bir daha denenmez
+            else:
+                log.append(f"logolar: sunucu hatası {e.code}, sonraki çalışmada sürer")
+                break
+        except Exception as e:  # noqa: BLE001
+            # ağ hatası / bozuk yanıt: işaretlenmez, sonraki çalışmada yeniden denenir
+            log.append(f"logolar: {e}, sonraki çalışmada sürer")
+            break
+        time.sleep(0.1)
+    os.makedirs(LOGOS, exist_ok=True)
+    with open(miss_path, "w") as f:
+        f.write("\n".join(sorted(missing)) + ("\n" if missing else ""))
+    log.append(f"logolar: {got} yeni, {len(missing)} bulunamadı")
+
+
 # ---------------------------------------------------------------- hepsi
 
 def write_all(stores, names, cur, data, log):
@@ -298,6 +350,7 @@ def write_all(stores, names, cur, data, log):
     write_tables(names, cur, data, stand)
     lib = write_library(stores, names, cur, data)
     write_players(cur_stores, names, cur, data, squads, prof, lib, now, log)
+    mirror_logos(data, log)
     stamp = now.strftime("%Y-%m-%dT%H:%MZ")
     write_rows(os.path.join(data, "corrections.csv"),
                ["Div", "Date", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "NewDate", "NewTime", "Note", "Checked"], [])

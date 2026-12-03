@@ -44,6 +44,8 @@ Ardından `bulletin.sh` uygulamanın tahmin motoruyla bülteni (`data/bulletin/`
 | `data/bulletin/` | Günlük bülten (tahminler, öneriler) |
 
 Takım adları önceki veriyle aynı kalır (`apif/teams.csv`: API kimliği -> uygulamadaki ad); yeni takım API adıyla eklenir.
-Logolar ve oyuncu fotoğrafları veri kaynağının görsel sunucusundan (`media.api-sports.io`) gösterilir.
+Takım ve yarışma logoları bir kez indirilip `logos/t/<API takım kimliği>.png`, `logos/l/<API lig kimliği>.png`
+olarak saklanır; uygulama ve site logoları buradan gösterir. Oyuncu fotoğrafları veri kaynağının görsel sunucusundan
+(`media.api-sports.io`) gösterilir ve telefonda / tarayıcıda önbelleğe alınır.
 
 Geçmiş sezon dosyalarının bir kısmı (2025-26 ve öncesi) önceki kaynaklardan derlenmiştir ve olduğu gibi arşivde durur.
