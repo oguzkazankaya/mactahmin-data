@@ -40,6 +40,11 @@ jobs:
         continue-on-error: true
         timeout-minutes: 15
         run: python3 verify.py
+      - name: Oyuncular (ESPN; kadrolar gunde bir, yalnizca yeni biten maclarin ozetleri)
+        id: players
+        continue-on-error: true
+        timeout-minutes: 20
+        run: python3 fetch_players.py
       - name: Bulten (uygulamanin tahmin motoruyla; site bu dosyalari okur)
         id: bulletin
         continue-on-error: true
@@ -69,5 +74,6 @@ jobs:
           [ "${{ steps.schedule.outcome }}" = "failure" ] && bad="$bad fikstur"
           [ "${{ steps.teams.outcome }}" = "failure" ] && bad="$bad takimlar"
           [ "${{ steps.verify.outcome }}" = "failure" ] && bad="$bad dogrulama"
+          [ "${{ steps.players.outcome }}" = "failure" ] && bad="$bad oyuncular"
           [ "${{ steps.bulletin.outcome }}" = "failure" ] && bad="$bad bulten"
           if [ -n "$bad" ]; then echo "::error::Basarisiz adimlar:$bad"; exit 1; fi
