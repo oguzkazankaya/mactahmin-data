@@ -39,6 +39,8 @@ COMPS = {"UCL": "uefa.champions", "UEL": "uefa.europa", "UECL": "uefa.europa.con
 CUPS = {"FAC": "eng.fa", "EFL": "eng.league_cup", "CDR": "esp.copa_del_rey"}
 # yarı final de tarafsız sahada oynanan kupalar (FA Cup: Wembley)
 NEUTRAL_SEMIS = {"FAC"}
+# uzatma oynanmayan kupalar: berabere biten maç doğrudan penaltıya gider (yalnız finalde uzatma var)
+NO_EXTRA_TIME = {"EFL"}
 FOLDER = {**{c: "euro" for c in COMPS}, **{c: "cup" for c in CUPS}}
 UA = "Mozilla/5.0 (X11; Linux x86_64) mactahmin-data-mirror"
 LONDON = ZoneInfo("Europe/London")
@@ -50,7 +52,7 @@ FIELDS = ["Id", "Div", "Date", "Time", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "
           "HomeId", "AwayId"]
 # Biten maç satırını yazan ayrıştırıcının sürümü. Kural değişince (ör. ikinci sarı, 90 dakika skoru) artırılır:
 # daha eski sürümle yazılmış biten maçların günleri yeniden çekilir; çekilemeyen gün sonraki çalışmada tekrar denenir.
-PARSER_V = 3  # 3: takım kimlikleri (HomeId / AwayId: takım kütüphanesi ve logolar için)
+PARSER_V = 4  # 3: takım kimlikleri (HomeId / AwayId); 4: EFL penaltı = uzatma değil
 # bir çalışmada yeniden çekilecek en fazla eski gün (adım zaman aşımına düşmesin, kalan sonraki turlara)
 REDO_MAX = 40
 TABLE_FIELDS = ["Rank", "Team", "P", "W", "D", "L", "GF", "GA", "GD", "Pts", "Note"]
@@ -133,7 +135,8 @@ def parse_event(ev, div):
     if state == "post":
         row["FTHG"], row["FTAG"] = h.get("score", ""), a.get("score", "")
         name = st_type.get("name", "")
-        et = "AET" in name or "PEN" in name
+        # penaltıyla biten maç uzatmaya gitmiş sayılır; uzatması olmayan kupada (EFL, final hariç) gitmemiştir
+        et = "AET" in name or ("PEN" in name and not (div in NO_EXTRA_TIME and stage != "final"))
         hthg = htag = 0
         rhg = rag = 0
         hy = ay = hr = ar = 0
@@ -242,7 +245,14 @@ def update_comp(code, slug, start_year, today):
         if evs is not None:
             ok_days.add(d)
             for ev in evs:
-                r = parse_event(ev, code)
+                try:
+                    r = parse_event(ev, code)
+                except (KeyError, TypeError, ValueError, IndexError) as e:
+                    # tek bozuk kayıt (ör. kimliği olmayan "belirlenecek" takım) bütün betiği durdurmasın; eski satır korunur
+                    print(f"  {code} {d}: maç {ev.get('id')} ayrıştırılamadı ({e!r})")
+                    if ev.get("id"):
+                        seen.add(str(ev["id"]))
+                    continue
                 if r:
                     rows[r["Id"]] = r
                     seen.add(r["Id"])

@@ -187,8 +187,11 @@ def main():
             t["comps"].append(comp)
 
     learned = 0
+    fetched = 0
     for div, slug in LEAGUES.items():
         listed = None if fresh else league_teams(slug)
+        if listed is not None:
+            fetched += 1
         if listed is None:
             # ESPN yanıt vermedi ya da bugün zaten yenilendi: önceki kütüphanedeki bu ligin takımları aynen
             for name, t in old_teams.items():
@@ -200,13 +203,14 @@ def main():
         taken = set()
         for rec in listed:
             name = None
+            # elle verilen eşleşme (ALIAS) önce: yanlış öğrenilmiş bir ad ALIAS ile düzeltilebilsin
+            a = ALIAS.get(norm(rec["espn"]))
+            if a in all_fd:
+                name = a
             prev = old_by_id.get(rec["id"])
-            if prev and prev[0] in all_fd:
+            # önceki kütüphane adı: lig bu sezon başladıysa bu sezonun verisinde olmalı (veri kaynağı takımı yeniden adlandırdıysa eski ad bırakılır)
+            if name is None and prev and prev[0] in (cur_names or all_fd):
                 name = prev[0]
-            if name is None:
-                a = ALIAS.get(norm(rec["espn"]))
-                if a in all_fd:
-                    name = a
             if name is None:
                 name = fd_by_norm.get(norm(rec["espn"]))
             if name is None and cur:
@@ -215,8 +219,9 @@ def main():
                 if name:
                     learned += 1
                     print(f"  öğrenildi {div}: {rec['espn']} -> {name}")
-            if name in taken:
-                # aynı ligde iki ESPN takımı aynı ada eşlenemez: ikincisi eşlenmemiş sayılır
+            other = teams.get(name, {}).get("id") if name else None
+            if name in taken or (other and rec.get("id") and other != rec["id"]):
+                # iki farklı ESPN takımı aynı ada eşlenemez (aynı lig ya da başka lig): ikincisi eşlenmemiş sayılır
                 print(f"  çakışma {div}: {rec['espn']} -> {name} zaten kullanılıyor")
                 name = None
             if name is None:
@@ -271,11 +276,14 @@ def main():
         for name, t in sorted(teams.items()):
             w.writerow({"Name": name, "Espn": t.get("espn", ""), "Id": t.get("id", ""), "Short": t.get("short", ""),
                         "Abbr": t.get("abbr", ""), "Logo": t.get("logo", ""), "Comps": "|".join(t.get("comps", []))})
-    if not fresh:
+    # yenileme damgası yalnızca bütün lig listeleri alındıysa (ESPN hata verdiyse bir sonraki çalışmada yeniden denenir)
+    if not fresh and fetched == len(LEAGUES):
         with open(META, "w", encoding="utf-8") as f:
             f.write(datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") + "\n")
-    with open(f"{ROOT}/teams_unmatched.txt", "w", encoding="utf-8") as f:
-        f.write("\n".join(unmatched))
+    # eşlenemeyenler listesi yalnızca lig listeleri işlendiğinde yazılır (ara çalışmalar boş listeyle ezmesin)
+    if not fresh and fetched:
+        with open(f"{ROOT}/teams_unmatched.txt", "w", encoding="utf-8") as f:
+            f.write("\n".join(unmatched))
     print(f"Takım kütüphanesi: {len(teams)} takım, {learned} yeni eşleşme öğrenildi, {len(unmatched)} eşlenemeyen"
           + (" (lig listeleri bugün zaten yenilenmişti)" if fresh else ""))
     return 0
