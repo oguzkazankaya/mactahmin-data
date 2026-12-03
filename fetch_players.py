@@ -42,12 +42,12 @@ EURO = {"UCL": "uefa.champions", "UEL": "uefa.europa", "UECL": "uefa.europa.conf
 CUPS = {"FAC": "eng.fa", "EFL": "eng.league_cup", "CDR": "esp.copa_del_rey",
         "DFB": "ger.dfb_pokal", "CIT": "ita.coppa_italia", "CDF": "fra.coupe_de_france"}
 SLUG = {**LEAGUES, **EURO, **CUPS}
-PARSER_V = 1
+PARSER_V = 2  # 2: penaltı golü kırmızı kart sanılıyordu (dakikalar kısa)
 # oyuncunun adı / mevkii / forma numarası her satırda tekrarlanmasın diye ayrı dosyada (seen.csv: son göründüğü maçtaki)
-SEEN_FIELDS = ["Player", "Name", "Pos", "No", "Date"]
+SEEN_FIELDS = ["Player", "Name", "Pos", "No", "Date", "Photo"]
 APP_FIELDS = ["Event", "Date", "Team", "Opp", "Venue", "GF", "GA", "Player", "Start", "Min",
               "G", "A", "Sh", "SoT", "YC", "RC", "Sav", "GC", "FC", "FS", "Off", "V"]
-ROSTER_FIELDS = ["Team", "Player", "Name", "Short", "Pos", "No", "Age", "Dob", "Height", "Weight", "Nation", "NatCode"]
+ROSTER_FIELDS = ["Team", "Player", "Name", "Short", "Pos", "No", "Age", "Dob", "Height", "Weight", "Nation", "NatCode", "Photo"]
 STAT = {"G": "totalGoals", "A": "goalAssists", "Sh": "totalShots", "SoT": "shotsOnTarget", "YC": "yellowCards",
         "RC": "redCards", "Sav": "saves", "GC": "goalsConceded", "FC": "foulsCommitted", "FS": "foulsSuffered",
         "Off": "offsides"}
@@ -56,7 +56,12 @@ MAX_EVENTS = int(os.environ.get("OYUNCU_MAKS", "2500"))
 RECENT_DAYS = 3
 
 
-def get(url, tries=3):
+RED_KINDS = {"red-card", "yellow-red-card", "second-yellow-card"}
+RED_TEXTS = {"red card", "yellow red card", "second yellow card", "second yellow"}
+
+
+def get(url, tries=3, missing=None):
+    """404 için `missing` döner (kalıcı yok), ağ hatasında None."""
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
@@ -64,7 +69,7 @@ def get(url, tries=3):
                 return json.loads(r.read().decode("utf-8", "replace"))
         except urllib.error.HTTPError as e:
             if e.code == 404:
-                return None
+                return missing
             print(f"  hata ({i + 1}/{tries}) {url}: {e}")
         except Exception as e:  # noqa: BLE001
             print(f"  hata ({i + 1}/{tries}) {url}: {e}")
@@ -170,7 +175,7 @@ def parse_summary(js, eid):
             if len(parts) >= 2:
                 sub_in.setdefault(parts[0], mn)
                 sub_out.setdefault(parts[1], mn)
-        elif "red" in kind or "red card" in text:
+        elif kind in RED_KINDS or text in RED_TEXTS:
             if parts and parts[0]:
                 sent_off.setdefault(parts[0], mn)
     rows = []
@@ -198,7 +203,8 @@ def parse_summary(js, eid):
             row = {"Event": eid, "Date": d.isoformat(), "Team": team, "Opp": opp, "Venue": venue,
                    "GF": score.get(team, 0), "GA": score.get(opp, 0), "Player": pid,
                    "Name": a.get("displayName") or "", "Pos": ((p.get("position") or {}).get("abbreviation") or ""),
-                   "No": p.get("jersey") or "", "Start": 1 if starter else 0, "Min": mins, "V": PARSER_V}
+                   "No": p.get("jersey") or "", "Start": 1 if starter else 0, "Min": mins, "V": PARSER_V,
+                   "Photo": 1 if (a.get("headshot") or {}).get("href") else ""}
             for k, name in STAT.items():
                 row[k] = num(st.get(name))
             rows.append(row)
@@ -277,7 +283,9 @@ def roster(team_id, slug):
                      # ESPN boyu inç, kiloyu libre verir
                      "Height": round(num(a.get("height")) * 2.54) or "", "Weight": round(num(a.get("weight")) * 0.4536) or "",
                      "Nation": a.get("citizenship") or "",
-                     "NatCode": ((a.get("citizenshipCountry") or {}).get("abbreviation") or "")})
+                     "NatCode": ((a.get("citizenshipCountry") or {}).get("abbreviation") or ""),
+                     # ESPN'de fotoğrafı olan oyuncu (uygulama yalnızca bunlar için görsel ister)
+                     "Photo": 1 if (a.get("headshot") or {}).get("href") else ""})
     return rows
 
 
@@ -320,8 +328,19 @@ def main():
 
     def note(r):
         old_r = seen.get(r["Player"])
-        if r.get("Name") and (old_r is None or r["Date"] >= old_r.get("Date", "")):
-            seen[r["Player"]] = {k: r.get(k, "") for k in SEEN_FIELDS}
+        if not r.get("Name"):
+            return
+        # yedekten giren oyuncunun maç mevkii "SUB": gerçek mevkii bilinen bir maçtan alınır
+        real = lambda pos: pos not in ("SUB", "", None)
+        if old_r is None or r["Date"] >= old_r.get("Date", ""):
+            new = {k: r.get(k, "") for k in SEEN_FIELDS}
+            if not real(new["Pos"]) and old_r and real(old_r.get("Pos")):
+                new["Pos"] = old_r["Pos"]
+            if "Photo" not in r and old_r:  # fotoğraf bilgisi taşımayan eski satır
+                new["Photo"] = old_r.get("Photo", "")
+            seen[r["Player"]] = new
+        elif not real(old_r.get("Pos")) and real(r.get("Pos")):
+            old_r["Pos"] = r["Pos"]
 
     for rows in apps.values():
         for r in rows:
@@ -357,7 +376,7 @@ def main():
 
     def fetch(item):
         eid, code = item
-        js = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{SLUG[code]}/summary?event={eid}")
+        js = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{SLUG[code]}/summary?event={eid}", missing={})
         return eid, code, js is not None, parse_summary(js, eid)
 
     added = 0
@@ -440,14 +459,16 @@ def main():
                             "age": num(r["Age"]) or None, "dob": r["Dob"] or None,
                             "h": num(r["Height"]) or None, "w": num(r["Weight"]) or None,
                             "nat": r["Nation"] or None, "natc": r["NatCode"] or None,
+                            **({"ph": 1} if r.get("Photo") or seen.get(pid, {}).get("Photo") else {}),
                             "log": logs.get(pid, [])})
         # kadroda olmayan ama bu sezon bu takımda oynamış oyuncular (ayrılan, kiralık giden ya da kadrosu
         # yayımlanmayan takım): son maç bilgisiyle
         for pid in sorted(seen_for.get(tid, set()) - set(squad)):
             li = last_info.get(pid, {})
-            players.append({"id": pid, "name": li.get("Name", ""), "short": None, "pos": li.get("Pos") or None,
+            players.append({"id": pid, "name": li.get("Name", ""), "short": None, "pos": li.get("Pos") if li.get("Pos") not in ("SUB", "", None) else None,
                             "no": li.get("No") or None, "left": bool(old.get(tid)) and in_roster.get(pid) != tid,
                             "now": in_roster.get(pid) if in_roster.get(pid) not in (None, tid) else None,
+                            **({"ph": 1} if li.get("Photo") else {}),
                             "log": logs.get(pid, [])})
         if not players:
             continue
