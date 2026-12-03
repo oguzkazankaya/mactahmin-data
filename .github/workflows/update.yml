@@ -18,38 +18,16 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - name: Lig CSV verisini indir (football-data)
-        run: bash fetch.sh
-      - name: Avrupa ve yerel kupalar (ESPN)
-        id: euro
+      - name: Veriler (API-Football; ligler, kupalar, fikstur, oranlar, puan durumu, takimlar, oyuncular)
+        id: api
         continue-on-error: true
-        timeout-minutes: 20
-        run: python3 fetch_euro.py
-      - name: Sezon fiksturu (ESPN)
-        id: schedule
-        continue-on-error: true
-        timeout-minutes: 20
-        run: python3 fetch_schedule.py
-      - name: Turkiye 1. Lig ve Turkiye Kupasi (TFF)
-        id: tff
-        continue-on-error: true
-        timeout-minutes: 20
-        run: python3 fetch_tff.py
-      - name: Takim kutuphanesi (ad eslestirme, logo; lig listeleri gunde bir)
-        id: teams
-        continue-on-error: true
-        timeout-minutes: 10
-        run: python3 teams.py
-      - name: Dogrulama (ESPN ile karsilastirma, duzeltmeler, puan cezalari)
-        id: verify
-        continue-on-error: true
-        timeout-minutes: 15
-        run: python3 verify.py
-      - name: Oyuncular (ESPN; kadrolar gunde bir, yalnizca yeni biten maclarin ozetleri)
-        id: players
-        continue-on-error: true
-        timeout-minutes: 20
-        run: python3 fetch_players.py
+        timeout-minutes: 30
+        env:
+          APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
+        run: |
+          if [ -z "$APISPORTS_KEY" ]; then echo "::error::APISPORTS_KEY gizli anahtari tanimli degil (Settings > Secrets and variables > Actions)"; exit 1; fi
+          # gunluk hakkin 2500'u canli skor sunucusuna birakilir; dakika siniri (300) asilmaz
+          python3 fetch_apif.py --write --budget 1500 --reserve 2500 --gap 0.4
       - name: Bulten (uygulamanin tahmin motoruyla; site bu dosyalari okur)
         id: bulletin
         continue-on-error: true
@@ -59,13 +37,14 @@ jobs:
         # veri büyürse fark edilsin (indirmeler zaten gzip ile sıkıştırılmış gelir; 50 MB'ı geçerse sıkıştırma / ayıklama gerekir)
         run: |
           kb=$(du -sk data | cut -f1)
+          echo "API kaydi: $(( $(du -sk apif | cut -f1) / 1024 )) MB"
           echo "Veri klasoru: $((kb / 1024)) MB"
           if [ "$kb" -gt 51200 ]; then echo "::warning::Veri klasoru 50 MB'i gecti ($((kb / 1024)) MB): sikistirma ya da eski verileri ayiklama gerekebilir"; fi
       - name: Degisiklikleri kaydet
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add data apif
           if git diff --cached --quiet; then echo "Degisiklik yok"; exit 0; fi
           git commit -m "Veri guncellemesi $(date -u +%Y-%m-%d)"
           git pull --rebase --autostash origin main || true
@@ -75,11 +54,6 @@ jobs:
         if: always()
         run: |
           bad=""
-          [ "${{ steps.euro.outcome }}" = "failure" ] && bad="$bad avrupa"
-          [ "${{ steps.schedule.outcome }}" = "failure" ] && bad="$bad fikstur"
-          [ "${{ steps.tff.outcome }}" = "failure" ] && bad="$bad tff"
-          [ "${{ steps.teams.outcome }}" = "failure" ] && bad="$bad takimlar"
-          [ "${{ steps.verify.outcome }}" = "failure" ] && bad="$bad dogrulama"
-          [ "${{ steps.players.outcome }}" = "failure" ] && bad="$bad oyuncular"
+          [ "${{ steps.api.outcome }}" = "failure" ] && bad="$bad veri"
           [ "${{ steps.bulletin.outcome }}" = "failure" ] && bad="$bad bulten"
           if [ -n "$bad" ]; then echo "::error::Basarisiz adimlar:$bad"; exit 1; fi

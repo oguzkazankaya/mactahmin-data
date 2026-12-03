@@ -88,6 +88,7 @@ class Client:
         self.gap = gap                # iki istek arası en az saniye
         self.used = 0
         self.remaining = None         # sunucunun bildirdiği günlük kalan hak
+        self.paging = {}              # son yanıtın sayfa bilgisi ({"current": 1, "total": 4})
         self._last = 0.0
 
     def get(self, path, **params):
@@ -103,10 +104,14 @@ class Client:
                                                    "User-Agent": "santra-data"})
         self._last = time.monotonic()
         self.used += 1
-        with urllib.request.urlopen(req, timeout=60) as r:
-            rem = r.headers.get("x-ratelimit-requests-remaining")
-            minute = r.headers.get("X-RateLimit-Remaining")
-            body = json.loads(r.read().decode("utf-8"))
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                rem = r.headers.get("x-ratelimit-requests-remaining")
+                minute = r.headers.get("X-RateLimit-Remaining")
+                body = json.loads(r.read().decode("utf-8"))
+        except (OSError, ValueError) as e:
+            # ağ hatası / bozuk yanıt: bu çalıştırmada başka istek atılmaz, alınan veri yine de kaydedilir
+            raise Stop(f"istek hatası: {e}") from e
         if rem is not None and rem.lstrip("-").isdigit():
             self.remaining = int(rem)
         if minute is not None and minute.isdigit() and int(minute) <= 1:
@@ -117,8 +122,22 @@ class Client:
             if isinstance(errs, dict) and "plan" in errs and len(errs) == 1:
                 return None   # bu sezon planda yok: atlanır, istek boşa gitmesin diye sonra sorulmaz
             raise Stop(f"API hatası: {errs}")
+        self.paging = body.get("paging") or {}
         print(f"  istek {self.used}: {path} {params} -> {body.get('results')} sonuç, kalan {self.remaining}")
         return body.get("response", [])
+
+    def pages(self, path, **params):
+        """Sayfalı uç nokta (odds, players): bütün sayfalar."""
+        out = self.get(path, **params)
+        if out is None:
+            return None
+        total = int(self.paging.get("total") or 1)
+        for page in range(2, total + 1):
+            more = self.get(path, page=page, **params)
+            if not more:
+                break
+            out.extend(more)
+        return out
 
 
 # ---------------------------------------------------------------- kayıt
@@ -236,16 +255,46 @@ def compact_detail(f):
         lineups.append({"t": (l.get("team") or {}).get("id"), "f": l.get("formation"),
                         "c": [(l.get("coach") or {}).get("id"), (l.get("coach") or {}).get("name")],
                         "xi": [pl(x) for x in l.get("startXI") or []], "sub": [pl(x) for x in l.get("substitutes") or []]})
-    return {"s": stats, "ev": events, "lu": lineups}
+    det = {"s": stats, "ev": events, "lu": lineups}
+    if "players" in f:
+        det["pl"] = compact_players(f)
+    return det
+
+
+def compact_players(f):
+    """Maçtaki oyuncu istatistikleri: takım kimliği -> [[kimlik, ad, dakika, mevki, yedek mi, gol, asist, şut,
+    isabetli şut, kurtarış, yenilen gol, sarı, kırmızı], ...]. Yalnızca sahaya çıkanlar."""
+    out = {}
+    for t in f.get("players") or []:
+        tid = (t.get("team") or {}).get("id")
+        rows = []
+        for x in t.get("players") or []:
+            p = x.get("player") or {}
+            st = (x.get("statistics") or [{}])[0] or {}
+            g = st.get("games") or {}
+            mins = g.get("minutes")
+            if not mins:
+                continue
+            gl = st.get("goals") or {}
+            sh = st.get("shots") or {}
+            cd = st.get("cards") or {}
+            rows.append([p.get("id"), p.get("name"), mins, g.get("position"), 1 if g.get("substitute") else 0,
+                         gl.get("total") or 0, gl.get("assists") or 0, sh.get("total") or 0, sh.get("on") or 0,
+                         gl.get("saves") or 0, gl.get("conceded") or 0, cd.get("yellow") or 0, cd.get("red") or 0])
+        out[str(tid)] = rows
+    return out
 
 
 def kickoff(r):
     return datetime.fromisoformat(r["d"])
 
 
-def needs_detail(r, now, code):
-    """Ayrıntısı alınacak maç: bitmiş ama ayrıntısı kesinleşmemiş, kullandığımız bir turda."""
-    if r.get("fin") or r["st"] not in FINISHED:
+def needs_detail(r, now, code, cur_season=False):
+    """Ayrıntısı alınacak maç: bitmiş ama ayrıntısı kesinleşmemiş, kullandığımız bir turda. Süren sezonda oyuncu
+    istatistikleri (oyuncu sayfaları için) olmadan donmuş maç bir kez daha istenir."""
+    if r["st"] not in FINISHED:
+        return False
+    if r.get("fin") and not (cur_season and "pl" not in (r.get("det") or {"pl": 1})):
         return False
     stg = stage_of(code, r["r"])
     return stg is not None and not stg.startswith("?")
@@ -290,7 +339,7 @@ def _steps(client, seasons, comps, today, now, cur, stores, metas, dirty, merge,
             if m.get("noplan") or m.get("complete"):
                 continue
             last = m.get("listed")
-            if s == cur and last and now - datetime.fromisoformat(last) < timedelta(hours=20):
+            if last and now - datetime.fromisoformat(last) < timedelta(hours=20):
                 continue
             items = client.get("fixtures", league=ALL[code], season=s, timezone="Europe/London")
             if items is None:
@@ -327,7 +376,7 @@ def _steps(client, seasons, comps, today, now, cur, stores, metas, dirty, merge,
     todo = []
     for (s, code), st in stores.items():
         for r in st.values():
-            if needs_detail(r, now, code):
+            if needs_detail(r, now, code, s == cur):
                 todo.append((kickoff(r), s, code, r["id"]))
     todo.sort(reverse=True)
     where = {fid: (s, code) for _, s, code, fid in todo}
@@ -358,6 +407,187 @@ def _steps(client, seasons, comps, today, now, cur, stores, metas, dirty, merge,
         if (i // 20) % 10 == 9:
             for key in list(dirty):
                 save_store(*key, stores[key])
+
+    if cur in seasons and getattr(client, "extras", False):
+        extras(client, cur, [c for c in comps], stores, now, log)
+
+
+# ---------------------------------------------------------------- süren sezon: oranlar, puan durumu, kadrolar
+
+def side_path(season, name):
+    return os.path.join(STORE, season_code(season), f"_{name}.json")
+
+
+def load_side(season, name):
+    p = side_path(season, name)
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+def save_side(season, name, obj):
+    p = side_path(season, name)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    tmp = p + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+    os.replace(tmp, p)
+
+
+def _avg(xs):
+    xs = [x for x in xs if x and x > 1.0]
+    return round(sum(xs) / len(xs), 2) if xs else None
+
+
+def summarize_odds(item):
+    """Bir maçın bütün bahis şirketlerinin oranları -> football-data sütunları (ortalama ve Bet365).
+    Asya handikabı: iki tarafın oranı birbirine en yakın çizgi (football-data'daki AHh gibi, ev sahibine göre)."""
+    h, d, a, o, u = [], [], [], [], []
+    b365 = {}
+    ah = {}
+    for b in item.get("bookmakers") or []:
+        is365 = b.get("id") == 8
+        for bt in b.get("bets") or []:
+            vals = {}
+            for v in bt.get("values") or []:
+                try:
+                    vals[str(v.get("value"))] = float(v.get("odd"))
+                except (TypeError, ValueError):
+                    pass
+            if bt.get("id") == 1 and all(k in vals for k in ("Home", "Draw", "Away")):
+                h.append(vals["Home"]); d.append(vals["Draw"]); a.append(vals["Away"])
+                if is365:
+                    b365.update({"B365H": vals["Home"], "B365D": vals["Draw"], "B365A": vals["Away"]})
+            elif bt.get("id") == 5 and "Over 2.5" in vals and "Under 2.5" in vals:
+                o.append(vals["Over 2.5"]); u.append(vals["Under 2.5"])
+                if is365:
+                    b365.update({"B365>2.5": vals["Over 2.5"], "B365<2.5": vals["Under 2.5"]})
+            elif bt.get("id") == 4:
+                lines = {}
+                for k, x in vals.items():
+                    m = re.match(r"(Home|Away)\s*([+-]?\d+(?:\.\d+)?)$", k)
+                    if m:
+                        lines.setdefault(float(m.group(2)), {})[m.group(1)] = x
+                for ln, sd in lines.items():
+                    if "Home" in sd and "Away" in sd:
+                        e = ah.setdefault(ln, {"h": [], "a": [], "b365": None})
+                        e["h"].append(sd["Home"]); e["a"].append(sd["Away"])
+                        if is365:
+                            e["b365"] = (sd["Home"], sd["Away"])
+    out = {"AvgH": _avg(h), "AvgD": _avg(d), "AvgA": _avg(a), "Avg>2.5": _avg(o), "Avg<2.5": _avg(u)}
+    out.update(b365)
+    cands = [(abs(_avg(e["h"]) - _avg(e["a"])), -len(e["h"]), ln, e) for ln, e in ah.items()
+             if len(e["h"]) >= 2 and _avg(e["h"]) and _avg(e["a"])]
+    if cands:
+        _, _, ln, e = min(cands)
+        out.update({"AHh": ln, "AvgAHH": _avg(e["h"]), "AvgAHA": _avg(e["a"])})
+        if e["b365"]:
+            out.update({"B365AHH": e["b365"][0], "B365AHA": e["b365"][1]})
+    out = {k: v for k, v in out.items() if v is not None}
+    out["t"] = item.get("update")
+    return out
+
+
+def extras(client, cur, comps, stores, now, log):
+    """Oranlar (her çalışmada, maçı yaklaşan ligler), puan durumu (maç bittikçe), kadrolar ve oyuncu bilgileri
+    (takım başına iki günde / haftada bir). Her biri ayrı dosyada saklanır; hata ya da hak bitimi kaydı bozmaz."""
+    odds = load_side(cur, "odds")
+    stand = load_side(cur, "standings")
+    squads = load_side(cur, "squads")
+    prof = load_side(cur, "profiles")
+    try:
+        # 1) oranlar: önümüzdeki 10 günde maçı olan ligler; maç başlayınca oran donar
+        for code in comps:
+            if code not in DOMESTIC:
+                continue
+            rows = stores[(cur, code)].values()
+            soon = [r for r in rows if r["st"] not in FINISHED | DEAD and now < kickoff(r) < now + timedelta(days=10)]
+            missing = [r for r in rows if r["st"] in FINISHED and str(r["id"]) not in odds
+                       and now - kickoff(r) < timedelta(days=5)]
+            if not soon and not missing:
+                continue
+            items = client.pages("odds", league=ALL[code], season=cur)
+            for it in items or []:
+                fid = (it.get("fixture") or {}).get("id")
+                r = stores[(cur, code)].get(fid)
+                if r is None:
+                    continue
+                if str(fid) in odds and kickoff(r) <= now:
+                    continue
+                o = summarize_odds(it)
+                if "AvgH" in o:
+                    odds[str(fid)] = o
+        # 2) puan durumu (ligler: puan silme cezaları ve resmi sıra; Avrupa: lig aşaması tablosu)
+        for code in comps:
+            if code not in DOMESTIC and code not in EURO:
+                continue
+            m = stand.get(code) or {}
+            last = datetime.fromisoformat(m["t"]) if m.get("t") else None
+            rows = stores[(cur, code)].values()
+            fresh_result = last is None or any(r["st"] in FINISHED and kickoff(r) > last - timedelta(hours=3) for r in rows)
+            if last and (now - last < timedelta(hours=2) or (not fresh_result and now - last < timedelta(hours=24))):
+                continue
+            if code in EURO and not any(stage_of(code, r["r"]) == "league-phase" for r in rows):
+                continue
+            resp = client.get("standings", league=ALL[code], season=cur)
+            if resp is None:
+                continue
+            tables = []
+            for lg in resp:
+                for table in (lg.get("league") or {}).get("standings") or []:
+                    tables.append([[t.get("rank"), t["team"]["id"], t["team"]["name"], (t.get("all") or {}).get("played"),
+                                    (t.get("all") or {}).get("win"), (t.get("all") or {}).get("draw"),
+                                    (t.get("all") or {}).get("lose"), ((t.get("all") or {}).get("goals") or {}).get("for"),
+                                    ((t.get("all") or {}).get("goals") or {}).get("against"), t.get("points"),
+                                    t.get("description") or "", t.get("group") or ""] for t in table])
+            stand[code] = {"t": now.isoformat(timespec="seconds"), "tables": tables}
+        # 3) kadrolar (iki günde bir) ve oyuncu bilgileri (haftada bir): ligler ve Avrupa kupaları
+        teams = set()
+        for code in comps:
+            if code in DOMESTIC or code in EURO:
+                for r in stores[(cur, code)].values():
+                    if code in DOMESTIC and stage_of(code, r["r"]) != "":
+                        continue
+                    if code in EURO and stage_of(code, r["r"]) is None:
+                        continue
+                    teams.update((r["h"][0], r["a"][0]))
+
+        def age(x):
+            return now - datetime.fromisoformat(x["t"]) if x and x.get("t") else timedelta(days=999)
+        for tid in sorted(teams, key=lambda t: -age(squads.get(str(t))).total_seconds()):
+            if age(squads.get(str(tid))) < timedelta(hours=46):
+                break
+            resp = client.get("players/squads", team=tid)
+            if resp is None:
+                continue
+            pl = []
+            for sq in resp:
+                for p in sq.get("players") or []:
+                    pl.append([p.get("id"), p.get("name"), p.get("age"), p.get("number"), p.get("position")])
+            squads[str(tid)] = {"t": now.isoformat(timespec="seconds"), "p": pl}
+        for tid in sorted(teams, key=lambda t: -age(prof.get("_team", {}).get(str(t))).total_seconds()):
+            if age(prof.get("_team", {}).get(str(tid))) < timedelta(days=7):
+                break
+            resp = client.pages("players", team=tid, season=cur)
+            if resp is None:
+                continue
+            for x in resp:
+                p = x.get("player") or {}
+                if not p.get("id"):
+                    continue
+                prof[str(p["id"])] = {"n": p.get("name"), "fn": p.get("firstname"), "ln": p.get("lastname"),
+                                      "dob": (p.get("birth") or {}).get("date"), "nat": p.get("nationality"),
+                                      "h": num((p.get("height") or "").replace("cm", "").strip() or None),
+                                      "w": num((p.get("weight") or "").replace("kg", "").strip() or None)}
+            prof.setdefault("_team", {})[str(tid)] = {"t": now.isoformat(timespec="seconds")}
+    except Stop as e:
+        log.append(f"ek veriler durdu: {e}")
+    finally:
+        save_side(cur, "odds", odds)
+        save_side(cur, "standings", stand)
+        save_side(cur, "squads", squads)
+        save_side(cur, "profiles", prof)
 
 
 # ---------------------------------------------------------------- takım adları
@@ -818,6 +1048,9 @@ def main():
     ap.add_argument("--offline", action="store_true", help="istek atma, yalnızca kayıttan CSV üret")
     ap.add_argument("--lists-only", action="store_true", help="yalnızca sezon listeleri (ayrıntı isteme)")
     ap.add_argument("--export", action="store_true", help="CSV üret")
+    ap.add_argument("--write", action="store_true",
+                    help="süren sezonun dosyalarını doğrudan data/ altına yaz (veri güncellemesinin asıl adımı); "
+                         "oranlar, puan durumu ve kadrolar da istenir")
     ap.add_argument("--out", default=os.path.join(ROOT, "apif", "out"))
     ap.add_argument("--data", default=os.path.join(ROOT, "data"), help="ad eşleme için eski veri")
     a = ap.parse_args()
@@ -832,6 +1065,7 @@ def main():
     log = []
     client = Client(a.budget, a.reserve, a.gap)
     client.lists_only = a.lists_only
+    client.extras = a.write
     if a.offline:
         stores = {(s, c): load_store(s, c) for s in seasons for c in comps}
     else:
@@ -841,7 +1075,11 @@ def main():
         for s, m in metas.items():
             save_meta(s, m)
         print(f"istek: {client.used}, günlük kalan: {client.remaining}")
-    if a.export or a.offline:
+    if a.write:
+        import apif_write
+        names = learn_names(stores, a.data)
+        apif_write.write_all(stores, names, cur, a.data, log)
+    elif a.export or a.offline:
         names = learn_names(stores, a.data)
         export(stores, names, a.out, log)
     for line in log:

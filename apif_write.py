@@ -1,0 +1,306 @@
+"""API-Football kaydından uygulamanın ve sitenin okuduğu data/ dosyalarını yazar (yalnızca süren sezon).
+
+Geçmiş sezonların dosyalarına dokunulmaz (donmuş arşiv). Dosya biçimleri eski kaynaklarınkiyle aynıdır; uygulamanın
+eski sürümleri de aynen okur:
+  data/<sezon>/<LİG>.csv            oynanmış lig maçları (football-data sütunları + oranlar)
+  data/fixtures.csv                 önümüzdeki günlerin lig maçları ve oranları
+  data/schedule/<sezon>/<LİG>.csv   bütün sezon fikstürü
+  data/euro|cup/<sezon>/<KOD>.csv   Avrupa ve yerel kupalar
+  data/euro/<sezon>/<KOD>_table.csv lig aşaması puan tablosu
+  data/standings/<sezon>/<LİG>.csv  resmi puan durumu (puan silme cezaları)
+  data/teams.csv                    takım kütüphanesi (Id ve ApiId: API takım kimliği)
+  data/players/<sezon>/...          kadrolar, oyuncu bilgileri ve maç maç oyuncu istatistikleri
+  data/corrections.csv, verify.txt, updated.txt
+"""
+import csv
+import json
+import os
+import shutil
+from datetime import date, datetime, timedelta, timezone
+
+import fetch_apif as A
+
+ODDS_FIELDS = ["AvgH", "AvgD", "AvgA", "Avg>2.5", "Avg<2.5", "AHh", "AvgAHH", "AvgAHA",
+               "B365H", "B365D", "B365A", "B365>2.5", "B365<2.5", "B365AHH", "B365AHA"]
+LEAGUE_OUT = A.LEAGUE_FIELDS + ODDS_FIELDS
+POS = {"goalkeeper": "G", "defender": "D", "midfielder": "M", "attacker": "F", "g": "G", "d": "D", "m": "M", "f": "F"}
+MEDIA = "https://media.api-sports.io/football"
+
+
+def read_rows(path):
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8-sig") as f:
+        return list(csv.DictReader(f))
+
+
+def write_rows(path, fields, rows):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+    os.replace(tmp, path)
+
+
+def london(r):
+    return A.kickoff(r).astimezone(A.LONDON)
+
+
+def league_name(names, tid, api_name):
+    return A.team_name(names, tid, api_name, "League")
+
+
+def cup_name(names, tid, api_name):
+    return A.team_name(names, tid, api_name, "Cup")
+
+
+def regular(code, r):
+    return A.stage_of(code, r["r"]) == ""
+
+
+# ---------------------------------------------------------------- ligler
+
+def write_leagues(stores, names, cur, data, odds, now, log):
+    sc = A.season_code(cur)
+    fixtures, n_odds = [], 0
+    today = now.astimezone(A.LONDON).date()
+    for code in A.DOMESTIC:
+        rows = sorted((r for r in stores.get((cur, code), {}).values() if regular(code, r)), key=lambda r: (r["d"], r["id"]))
+        if not rows:
+            continue
+        path = os.path.join(data, sc, f"{code}.csv")
+        # eski dosyadaki oranlar korunur (geçiş öncesi maçlar; tahmin isabet ölçümü piyasa oranıyla karşılaştırır)
+        old = {(o.get("HomeTeam"), o.get("AwayTeam")): o for o in read_rows(path)}
+        played, sched = [], []
+        for r in rows:
+            loc = london(r)
+            home, away = league_name(names, *r["h"]), league_name(names, *r["a"])
+            row = {"Div": code, "Date": loc.strftime("%d/%m/%Y"), "Time": loc.strftime("%H:%M"), "HomeTeam": home, "AwayTeam": away}
+            o = odds.get(str(r["id"]))
+            if o:
+                row.update({k: o[k] for k in ODDS_FIELDS if k in o})
+                n_odds += 1
+            elif (home, away) in old:
+                row.update({k: old[(home, away)].get(k, "") for k in ODDS_FIELDS})
+            fin = r["st"] in A.FINISHED and r["g"][0] is not None
+            status = ("post" if fin else "postponed" if r["st"] in A.DEAD else "in" if r["st"] in A.LIVE else "pre")
+            if r["st"] in ("CANC", "AWD", "WO") and not fin:
+                continue
+            sched.append({"Date": row["Date"], "Time": row["Time"], "HomeTeam": home, "AwayTeam": away, "Status": status,
+                          "TimeValid": 0 if r["st"] == "TBD" else 1})
+            if fin:
+                hg, ag = r["g"]
+                row.update({"FTHG": hg, "FTAG": ag, "FTR": "H" if hg > ag else "A" if ag > hg else "D"})
+                if r["ht"][0] is not None:
+                    hh, ha = r["ht"]
+                    row.update({"HTHG": hh, "HTAG": ha, "HTR": "H" if hh > ha else "A" if ha > hh else "D"})
+                if "det" in r:
+                    row.update({"HS": A.st_of(r, 0, "sh"), "AS": A.st_of(r, 1, "sh"),
+                                "HST": A.st_of(r, 0, "sot"), "AST": A.st_of(r, 1, "sot"),
+                                "HF": A.st_of(r, 0, "fo"), "AF": A.st_of(r, 1, "fo"),
+                                "HC": A.st_of(r, 0, "co"), "AC": A.st_of(r, 1, "co"),
+                                "HxG": A.st_of(r, 0, "xg"), "AxG": A.st_of(r, 1, "xg")})
+                    if r["det"]["ev"] or r["det"]["s"]:
+                        hy, ay, hr, ar = A.cards(r, False)
+                        row.update({"HY": hy, "AY": ay, "HR": hr, "AR": ar})
+                played.append(row)
+            elif r["st"] not in A.DEAD and today - timedelta(days=1) <= loc.date() <= today + timedelta(days=8):
+                fixtures.append(row)
+        write_rows(path, LEAGUE_OUT, played)
+        write_rows(os.path.join(data, "schedule", sc, f"{code}.csv"),
+                   ["Date", "Time", "HomeTeam", "AwayTeam", "Status", "TimeValid"], sched)
+    fixtures.sort(key=lambda x: (datetime.strptime(x["Date"], "%d/%m/%Y"), x["Time"], x["Div"]))
+    write_rows(os.path.join(data, "fixtures.csv"), LEAGUE_OUT, fixtures)
+    log.append(f"ligler yazıldı: {len(fixtures)} yaklaşan maç, {n_odds} maçta API oranı")
+
+
+# ---------------------------------------------------------------- puan durumları
+
+def euro_note(rank):
+    if rank <= 8:
+        return "Qualifies for round of 16"
+    if rank <= 16:
+        return "Knockout phase playoffs - seeded"
+    if rank <= 24:
+        return "Knockout phase playoffs - unseeded"
+    return "Eliminated"
+
+
+def write_tables(names, cur, data, stand):
+    sc = A.season_code(cur)
+    for code, m in stand.items():
+        tables = m.get("tables") or []
+        if not tables:
+            continue
+        if code in A.DOMESTIC:
+            out = []
+            for rank, tid, nm, p, w, d, l, gf, ga, pts, desc, grp in sorted(tables[0], key=lambda x: x[0] or 99):
+                ded = max(0, 3 * (w or 0) + (d or 0) - (pts or 0))
+                out.append({"Team": league_name(names, tid, nm), "P": p, "W": w, "D": d, "L": l, "GF": gf, "GA": ga,
+                            "Pts": pts, "Deductions": ded})
+            write_rows(os.path.join(data, "standings", sc, f"{code}.csv"),
+                       ["Team", "P", "W", "D", "L", "GF", "GA", "Pts", "Deductions"], out)
+        elif code in A.EURO:
+            big = max(tables, key=len)
+            out = [{"Rank": rank, "Team": cup_name(names, tid, nm), "P": p, "W": w, "D": d, "L": l, "GF": gf, "GA": ga,
+                    "GD": (gf or 0) - (ga or 0), "Pts": pts, "Note": euro_note(rank or 99)}
+                   for rank, tid, nm, p, w, d, l, gf, ga, pts, desc, grp in sorted(big, key=lambda x: x[0] or 99)]
+            write_rows(os.path.join(data, "euro", sc, f"{code}_table.csv"),
+                       ["Rank", "Team", "P", "W", "D", "L", "GF", "GA", "GD", "Pts", "Note"], out)
+
+
+# ---------------------------------------------------------------- takım kütüphanesi
+
+LIB_FIELDS = ["Name", "Espn", "Id", "Short", "Abbr", "Logo", "Comps", "ApiId"]
+
+
+def write_library(stores, names, cur, data):
+    """Uygulamadaki ad -> görünen ad, kısa ad, API kimliği, logo, yarışmalar. Var olan takımların adları korunur
+    (uygulamadaki ad eşlemesi bozulmasın); yeni takım API adıyla eklenir. "Espn" sütunu tarihsel adıyla kalır:
+    eski sürümler bu başlığı okuyor, içinde artık görünen tam ad var."""
+    path = os.path.join(data, "teams.csv")
+    lib = {r["Name"]: r for r in read_rows(path)}
+    by_api = {}
+    for n, r in lib.items():
+        if (r.get("ApiId") or "").strip().isdigit():
+            by_api.setdefault(int(r["ApiId"]), n)
+    comps = {}
+    for (s, code), st in stores.items():
+        if s != cur:
+            continue
+        for r in st.values():
+            if A.stage_of(code, r["r"]) is None:
+                continue
+            for tid, nm in (r["h"], r["a"]):
+                key = (league_name if code in A.DOMESTIC else cup_name)(names, tid, nm)
+                comps.setdefault(tid, {"name": key, "api": nm, "c": set()})
+                if code in A.DOMESTIC:
+                    comps[tid]["name"] = key   # lig adı önceliklidir
+                comps[tid]["c"].add(code)
+    for tid, x in comps.items():
+        name = by_api.get(tid) or x["name"]
+        r = lib.get(name)
+        if r is None:
+            r = {"Name": name, "Espn": x["api"], "Short": x["api"], "Abbr": ""}
+            lib[name] = r
+        r["ApiId"] = tid
+        r["Comps"] = "|".join(sorted(x["c"]))
+    for r in lib.values():
+        api = str(r.get("ApiId") or "").strip()
+        r["Id"] = api
+        r["Logo"] = f"{MEDIA}/teams/{api}.png" if api else ""
+    write_rows(path, LIB_FIELDS, [lib[k] for k in sorted(lib, key=str.lower)])
+    return {int(r["ApiId"]): n for n, r in lib.items() if str(r.get("ApiId") or "").strip().isdigit()}
+
+
+# ---------------------------------------------------------------- oyuncular
+
+def full_name(pr, fallback):
+    fn, ln = (pr.get("fn") or "").strip(), (pr.get("ln") or "").strip()
+    if fn and ln and len(ln) <= 24:
+        return f"{fn.split()[0]} {ln}"
+    return pr.get("n") or fallback
+
+
+def years(dob, today):
+    try:
+        b = date.fromisoformat(dob)
+    except (TypeError, ValueError):
+        return None
+    return today.year - b.year - ((today.month, today.day) < (b.month, b.day))
+
+
+def write_players(stores, names, cur, data, squads, prof, lib_names, now, log):
+    sc = A.season_code(cur)
+    root = os.path.join(data, "players", sc)
+    today = now.astimezone(A.LONDON).date()
+    logs = {}      # (takım, oyuncu) -> maç satırları
+    seen = {}      # oyuncu -> {ad, mevki}
+    for (s, code), st in stores.items():
+        if s != cur:
+            continue
+        for r in st.values():
+            pl = (r.get("det") or {}).get("pl")
+            if not pl or r["st"] not in A.FINISHED or A.stage_of(code, r["r"]) is None:
+                continue
+            day = london(r).date().isoformat()
+            for side, (tid, opp) in enumerate(((r["h"][0], r["a"][0]), (r["a"][0], r["h"][0]))):
+                gf, ga = (r["g"][0], r["g"][1]) if side == 0 else (r["g"][1], r["g"][0])
+                for pid, nm, mins, pos, sub, g, a, sh, sot, sav, conc, yc, rc in pl.get(str(tid), []):
+                    if not pid:
+                        continue
+                    logs.setdefault((tid, pid), []).append(
+                        [str(r["id"]), day, code, str(tid), str(opp), "H" if side == 0 else "A", gf, ga,
+                         0 if sub else 1, mins, g, a, sh, sot, yc, rc, sav, conc if (pos or "").upper() == "G" else 0])
+                    x = seen.setdefault(pid, {"n": nm, "pos": {}})
+                    if pos:
+                        x["pos"][pos] = x["pos"].get(pos, 0) + 1
+    in_squad = {}
+    for tid, sq in squads.items():
+        for p in sq.get("p") or []:
+            if p[0]:
+                in_squad.setdefault(p[0], int(tid))
+    teams = {int(t) for t in squads} | {t for t, _ in logs}
+    if os.path.isdir(root):
+        shutil.rmtree(root)
+    os.makedirs(os.path.join(root, "team"))
+    index = []
+    for tid in sorted(teams):
+        roster = {p[0]: p for p in (squads.get(str(tid)) or {}).get("p") or [] if p[0]}
+        pids = set(roster) | {p for t, p in logs if t == tid}
+        players = []
+        for pid in pids:
+            sq = roster.get(pid)
+            pr = prof.get(str(pid)) or {}
+            x = seen.get(pid) or {}
+            short = (sq[1] if sq else None) or pr.get("n") or x.get("n")
+            pos = POS.get(str((sq[4] if sq else "") or "").lower())
+            if not pos and x.get("pos"):
+                pos = POS.get(max(x["pos"].items(), key=lambda kv: kv[1])[0].lower())
+            dob = pr.get("dob")
+            o = {"id": str(pid), "name": full_name(pr, short), "short": short, "pos": pos,
+                 "no": str(sq[3]) if sq and sq[3] is not None else None,
+                 "age": years(dob, today) or (sq[2] if sq else None), "dob": dob, "h": pr.get("h"), "w": pr.get("w"),
+                 "nat": pr.get("nat"), "ph": f"{MEDIA}/players/{pid}.png",
+                 "log": sorted(logs.get((tid, pid), []), key=lambda g: (g[1], g[0]))}
+            if roster and pid not in roster:
+                o["left"] = True
+                if pid in in_squad and in_squad[pid] != tid:
+                    o["now"] = str(in_squad[pid])
+            players.append({k: v for k, v in o.items() if v is not None})
+            if pid in roster or (not roster and o["log"]):
+                index.append({"Player": pid, "Name": o["name"], "Team": tid, "Pos": pos or ""})
+        players.sort(key=lambda o: ("GDMF".find(o.get("pos") or "M"), o["name"]))
+        nm = lib_names.get(tid) or str(tid)
+        with open(os.path.join(root, "team", f"{tid}.json"), "w", encoding="utf-8") as f:
+            json.dump({"team": str(tid), "name": nm, "season": sc, "players": players}, f, ensure_ascii=False,
+                      separators=(",", ":"))
+    index.sort(key=lambda r: (r["Name"].lower(), r["Player"]))
+    write_rows(os.path.join(root, "index.csv"), ["Player", "Name", "Team", "Pos"], index)
+    log.append(f"oyuncular: {len(teams)} takım, {len(index)} oyuncu")
+
+
+# ---------------------------------------------------------------- hepsi
+
+def write_all(stores, names, cur, data, log):
+    now = datetime.now(timezone.utc)
+    odds = A.load_side(cur, "odds")
+    stand = A.load_side(cur, "standings")
+    squads = A.load_side(cur, "squads")
+    prof = A.load_side(cur, "profiles")
+    cur_stores = {k: v for k, v in stores.items() if k[0] == cur}
+    write_leagues(cur_stores, names, cur, data, odds, now, log)
+    # kupalar: mevcut dışa aktarım, yalnızca bu sezon, doğrudan data/ altına
+    A.export({k: v for k, v in cur_stores.items() if k[1] not in A.DOMESTIC}, names, data, log)
+    write_tables(names, cur, data, stand)
+    lib = write_library(stores, names, cur, data)
+    write_players(cur_stores, names, cur, data, squads, prof, lib, now, log)
+    stamp = now.strftime("%Y-%m-%dT%H:%MZ")
+    write_rows(os.path.join(data, "corrections.csv"),
+               ["Div", "Date", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "NewDate", "NewTime", "Note", "Checked"], [])
+    with open(os.path.join(data, "verify.txt"), "w", encoding="utf-8") as f:
+        f.write(f"{stamp} | Veri kaynağı: API-Football (lisanslı)\n")
+    with open(os.path.join(data, "updated.txt"), "w", encoding="utf-8") as f:
+        f.write(now.strftime("%Y-%m-%dT%H:%M:%SZ") + "\n")
