@@ -1,0 +1,127 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+688402,CDR,11/10/2023,18:30,CD Pradejón,Atlético Lugones,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,,,,4,22276,21676
+688400,CDR,11/10/2023,19:00,Mijas Las Lagunas,Chiclana,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,,,,4,22043,22044
+688397,CDR,11/10/2023,20:00,CD 6 de Junio,Bunñol,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,,,,4,21190,20778
+688398,CDR,12/10/2023,11:00,Hernán Cortés,Sauzal,3,1,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,4,22040,22041
+688406,CDR,12/10/2023,15:30,Turégano,Santurtzi,3,1,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,4,21684,22049
+689044,CDR,12/10/2023,16:00,Rubi,Rotlet Molinar,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,Rubi advance 4-2 on penalties,0,1,0,0,4,22072,22046
+688405,CDR,12/10/2023,16:00,Tardienta,Zirauki,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,4,22047,22048
+688399,CDR,12/10/2023,16:30,Melilla,Deportivo Murcia,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,,,,4,10073,22042
+688401,CDR,12/10/2023,16:30,Monte Azul,CD Boiro,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,,,,4,10726,18336
+688403,CDR,12/10/2023,16:30,Quintanar del Rey,Unión Zona Norte,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,4,20827,22045
+689390,CDR,31/10/2023,19:00,CD Varea,Levante,0,3,0,0,0,3,0,3,0,0,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,17569,1538
+689402,CDR,31/10/2023,19:00,Mensajero,Espanyol,0,2,0,2,10,17,2,4,1,7,4,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,17889,88
+689416,CDR,31/10/2023,19:45,Cacereno,Castellón,2,3,1,0,2,3,2,3,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,8807,4438
+689406,CDR,31/10/2023,20:00,Lorca Deportiva,Eibar,0,4,0,0,0,4,0,4,0,0,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,18337,3752
+689405,CDR,31/10/2023,20:00,Manacor,Las Palmas,0,3,0,0,8,12,3,5,1,8,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21713,98
+689396,CDR,31/10/2023,20:00,Talavera,Almería,0,2,0,2,12,12,3,5,5,5,3,1,0,1,post,,,,,,,first-round,,,,A,,0,,,,4,5428,6832
+689383,CDR,01/11/2023,11:00,Atlético Lugones,Rayo Vallecano,0,6,0,3,7,27,0,13,4,5,3,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21676,101
+689423,CDR,01/11/2023,11:00,Azuaga,FC Cartagena,0,0,0,0,0,0,0,0,,,0,0,0,0,post,,,,,,,first-round,,,,A,FC Cartagena advance 3-2 on penalties,0,1,0,0,4,22082,5419
+689384,CDR,01/11/2023,11:00,Badalona,Cádiz,0,0,0,0,12,16,5,5,,,1,4,0,0,post,,,,,,,first-round,,,,A,Cádiz advance 4-2 on penalties,0,1,0,0,4,5412,3842
+689422,CDR,01/11/2023,11:00,Barbastro,Ponferradina,1,0,1,0,1,0,1,0,0,0,2,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,22083,5463
+689401,CDR,01/11/2023,11:00,CD Artistico Navalcarnero,AD Alcorcón,0,1,0,1,0,1,0,1,0,0,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,19288,11121
+689420,CDR,01/11/2023,11:00,Llerenense,Leganés,0,2,0,1,0,2,0,2,0,0,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22085,17534
+689377,CDR,01/11/2023,11:00,Naxara,Melilla,1,2,0,1,1,3,1,3,0,0,3,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21295,10073
+689407,CDR,01/11/2023,11:00,PD Santa Eulalia,Real Valladolid,1,5,0,1,1,5,1,5,0,0,1,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,20227,95
+689397,CDR,01/11/2023,11:00,San Roque de Lepe,Girona,1,2,0,0,13,15,4,2,6,11,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,12591,9812
+689412,CDR,01/11/2023,11:00,SD Compostela,Tenerife,0,1,0,1,0,1,0,1,0,0,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,17892,245
+689415,CDR,01/11/2023,11:00,UCAM Murcia,Linares Deportivo,0,0,0,0,0,0,0,0,,,1,1,0,0,post,,,,,,,first-round,,,,A,Linares Deportivo advance 7-6 on penalties,0,1,0,0,4,12594,20223
+689400,CDR,01/11/2023,14:30,Quintanar del Rey,Sevilla,0,3,0,2,10,20,3,5,6,14,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,20827,243
+689393,CDR,01/11/2023,14:30,Turégano,Celta Vigo,0,4,0,2,2,19,1,7,0,6,4,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21684,85
+689382,CDR,01/11/2023,15:00,Atletico Astorga,FC Andorra,1,0,1,0,1,1,1,1,0,0,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,17567,20179
+689380,CDR,01/11/2023,15:00,Club Atlético Antoniano,Lugo,0,1,0,0,0,1,0,1,0,0,3,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,20181,7266
+689417,CDR,01/11/2023,15:00,Egüés,Teruel,1,0,0,0,1,0,1,0,,,2,3,0,0,post,,,,,,,first-round,,,,H,,0,1,0,0,4,22088,9553
+689376,CDR,01/11/2023,15:30,Real Aviles Industrial,Arenteiro,0,1,0,1,0,2,0,2,0,0,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,9138,21288
+689399,CDR,01/11/2023,15:30,Real Jaen CF,Eldense,2,3,1,1,2,3,2,3,0,0,2,2,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,5401,7320
+689421,CDR,01/11/2023,16:00,Covadonga,Deportivo,1,3,1,0,1,3,1,3,,,4,0,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,22084,90
+689418,CDR,01/11/2023,16:00,Ursaria,Cayón,1,2,1,1,1,2,1,2,0,0,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22087,21292
+689413,CDR,01/11/2023,16:30,Arandina,Real Murcia,1,0,1,0,1,0,1,0,0,0,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,17883,2738
+689381,CDR,01/11/2023,16:30,Guijuelo,Sporting Gijón,0,3,0,0,0,2,0,2,0,0,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,6858,3788
+689419,CDR,01/11/2023,16:30,Manchego,Antequera CF,1,3,0,1,1,3,1,3,0,0,5,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22086,9449
+689389,CDR,01/11/2023,16:30,Zamora CF,Racing Santander,2,2,1,0,2,2,2,2,,,4,3,0,0,post,,,,,,,first-round,,,,H,Zamora CF advance 4-3 on penalties,0,1,1,1,4,17565,87
+689372,CDR,01/11/2023,17:00,Barakaldo,Málaga,0,0,0,0,0,0,0,0,,,3,3,0,0,post,,,,,,,first-round,,,,A,Málaga advance 4-2 on penalties,0,1,0,0,4,5421,99
+689373,CDR,01/11/2023,17:00,CD Tudelano,Recreativo Huelva,1,0,0,0,1,0,1,0,,,2,2,0,0,post,,,,,,,first-round,,,,H,,0,1,0,0,4,12585,2571
+689387,CDR,01/11/2023,17:00,CE Europa,Elche,0,2,0,1,0,2,0,2,0,0,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21290,3751
+689379,CDR,01/11/2023,17:00,Gernika Club,Unionistas de Salamanca,0,2,0,0,0,3,0,2,0,0,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,8977,19294
+689374,CDR,01/11/2023,17:00,Orihuela,Gimnàstic de Tarragona,0,0,0,0,0,1,0,0,,,2,3,0,0,post,,,,,,,first-round,,,,H,Orihuela advance 6-5 on penalties,0,1,0,0,4,7302,4492
+689394,CDR,01/11/2023,17:00,Terrassa,Albacete,1,0,0,0,1,0,1,0,0,0,4,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,20828,2737
+689391,CDR,01/11/2023,17:00,Utebo,Mirandés,1,2,1,0,0,2,0,2,,,2,2,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,21723,4515
+689414,CDR,01/11/2023,17:00,Yeclano Deportivo,Atlético Sanluqueño CF,2,0,0,0,2,0,2,0,,,2,3,0,0,post,,,,,,,first-round,,,,H,,0,1,0,0,4,19291,18339
+689386,CDR,01/11/2023,17:30,Bunñol,Real Sociedad,0,1,0,0,2,21,0,6,4,4,3,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,20778,89
+689385,CDR,01/11/2023,17:30,CD Boiro,Mallorca,0,4,0,2,7,23,2,12,3,3,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,18336,84
+689395,CDR,01/11/2023,17:30,Tardienta,Getafe,0,12,0,5,3,35,2,25,1,7,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22047,2922
+689410,CDR,01/11/2023,18:00,Aguilas,Huesca,0,1,0,1,0,1,0,1,0,0,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21299,5413
+689371,CDR,01/11/2023,18:30,Andratx,Tarazona,3,2,1,1,3,2,3,2,,,2,4,0,0,post,,,,,,,first-round,,,,H,,0,1,2,2,4,20180,9136
+689404,CDR,01/11/2023,19:00,Manresa,Real Oviedo,1,2,1,1,1,2,1,2,,,1,2,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,21722,92
+689403,CDR,01/11/2023,19:00,Marbella FC,Racing Ferrol,1,3,0,1,1,3,1,3,,,0,2,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,10627,8448
+689409,CDR,01/11/2023,19:30,Hernán Cortés,Real Betis,1,12,0,9,5,40,2,24,0,5,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22040,244
+689398,CDR,01/11/2023,20:30,Rubi,Athletic Club,1,2,0,0,12,28,4,8,3,8,4,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22072,93
+689425,CDR,02/11/2023,18:00,Arosa,Granada,0,3,0,1,8,22,4,6,2,6,0,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22080,3747
+689388,CDR,02/11/2023,18:00,Chiclana,Villarreal,0,5,0,3,3,19,1,13,2,8,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22044,102
+689392,CDR,02/11/2023,19:00,UD Logroñés,Valencia,0,2,0,1,12,14,2,4,6,5,1,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,7206,94
+689408,CDR,02/11/2023,19:30,Hercules,Burgos,1,2,1,1,0,2,0,2,0,0,3,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,6833,12597
+689375,CDR,02/11/2023,19:30,Villanovense,UD Ibiza,2,1,0,1,2,1,2,1,0,0,4,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,7203,20229
+689411,CDR,02/11/2023,20:00,Deportivo Murcia,Alavés,0,10,0,3,9,29,3,16,2,7,0,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,22042,96
+689378,CDR,08/11/2023,17:00,Gimnastica Segoviana,Sestao,3,4,1,1,3,4,3,4,,,1,3,1,0,post,,,,,,,first-round,,,,A,,0,1,3,3,4,6825,6856
+689424,CDR,14/11/2023,19:00,Atzeneta,Real Zaragoza,2,1,1,1,2,1,2,1,0,0,2,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,22081,91
+690240,CDR,22/11/2023,20:00,Zamora CF,Villarreal,1,2,0,0,9,32,3,8,,,0,1,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,4,17565,102
+690227,CDR,05/12/2023,18:00,Atzeneta,Getafe,1,2,0,0,11,9,3,4,6,3,2,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,22081,2922
+690226,CDR,05/12/2023,20:00,Arosa,Valencia,0,1,0,1,10,9,4,4,5,3,5,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,22080,94
+690237,CDR,05/12/2023,20:00,Castellón,Real Oviedo,2,1,1,0,2,1,2,1,0,0,3,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,4438,92
+690213,CDR,05/12/2023,20:00,Espanyol,Real Valladolid,3,1,2,0,9,11,3,3,5,3,2,3,0,1,post,,,,,,,second-round,,,,H,,0,,,,4,88,95
+690216,CDR,06/12/2023,11:00,AD Alcorcón,FC Cartagena,0,0,0,0,0,0,0,0,,,4,2,0,0,post,,,,,,,second-round,,,,A,FC Cartagena advance 5-4 on penalties,0,1,0,0,4,11121,5419
+690223,CDR,06/12/2023,11:00,Antequera CF,Huesca,0,2,0,1,0,2,0,2,0,0,3,8,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,9449,5413
+690233,CDR,06/12/2023,11:00,Barbastro,Almería,1,0,1,0,4,11,2,4,4,4,7,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,22083,6832
+690217,CDR,06/12/2023,11:00,Deportivo,Tenerife,2,3,1,0,2,3,2,3,,,2,2,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,4,90,245
+690230,CDR,06/12/2023,11:00,Yeclano Deportivo,Rayo Vallecano,0,2,0,0,9,13,2,5,4,4,3,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,19291,101
+690222,CDR,06/12/2023,15:00,Andratx,Real Sociedad,0,1,0,0,13,10,2,4,5,2,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,20180,89
+690236,CDR,06/12/2023,15:00,Arenteiro,Burgos,1,3,1,2,1,3,1,3,0,0,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,21288,12597
+690231,CDR,06/12/2023,15:00,Terrassa,Alavés,0,1,0,1,11,20,4,6,5,10,0,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,20828,96
+690224,CDR,06/12/2023,15:00,Unionistas de Salamanca,Sporting Gijón,2,0,1,0,2,0,2,0,0,0,2,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,19294,3788
+690219,CDR,06/12/2023,16:00,Málaga,Eldense,1,0,1,0,1,0,1,0,0,0,2,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,99,7320
+690229,CDR,06/12/2023,18:00,Egüés,Mallorca,0,3,0,1,7,20,3,9,1,10,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,22088,84
+690214,CDR,06/12/2023,18:00,Levante,Amorebieta,0,1,0,0,0,1,0,1,0,0,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,1538,12587
+690218,CDR,06/12/2023,18:00,Lugo,Mirandés,2,0,0,0,2,0,2,0,0,0,0,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,7266,4515
+690234,CDR,06/12/2023,18:00,Villanovense,Real Betis,1,2,0,0,7,16,2,5,4,9,3,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,7203,244
+690228,CDR,06/12/2023,20:00,Atletico Astorga,Sevilla,0,2,0,1,7,16,2,11,2,4,3,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,17567,243
+690220,CDR,06/12/2023,20:00,CD Tudelano,Las Palmas,1,2,1,1,13,28,5,7,,,4,2,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,4,12585,98
+690235,CDR,07/12/2023,18:00,Arandina,Cádiz,2,1,1,1,14,11,5,5,2,6,3,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,17883,3842
+690225,CDR,07/12/2023,19:00,Linares Deportivo,Elche,1,3,0,0,1,3,1,3,0,0,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,20223,3751
+690238,CDR,07/12/2023,19:00,Melilla,Eibar,1,1,1,0,1,1,1,1,,,4,2,0,0,post,,,,,,,second-round,,,,A,Eibar advance 4-1 on penalties,0,1,1,1,4,10073,3752
+690215,CDR,07/12/2023,19:00,Racing Ferrol,Leganés,1,0,0,0,1,0,1,0,0,0,4,4,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,8448,17534
+690221,CDR,07/12/2023,20:00,Cayón,Athletic Club,0,3,0,2,4,28,1,15,5,9,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,21292,93
+690232,CDR,07/12/2023,20:00,Orihuela,Girona,2,5,2,1,7,20,5,9,3,8,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,7302,9812
+690239,CDR,07/12/2023,20:00,Sestao,Celta Vigo,1,2,0,1,8,6,2,3,4,5,3,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,6856,85
+690915,CDR,06/01/2024,15:00,Lugo,Atlético Madrid,1,3,1,1,11,12,2,3,9,4,1,1,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,4,7266,1068
+690918,CDR,06/01/2024,16:00,Espanyol,Getafe,0,1,0,0,9,13,4,2,4,3,1,3,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,4,88,2922
+690919,CDR,06/01/2024,17:00,Elche,Girona,0,2,0,1,22,10,5,6,9,5,2,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,4,3751,9812
+690916,CDR,06/01/2024,18:00,Huesca,Rayo Vallecano,0,2,0,0,13,23,5,8,,,0,2,0,0,post,,,,,,,round-of-32,,,,A,,0,1,0,0,4,5413,101
+690926,CDR,06/01/2024,19:00,Alavés,Real Betis,1,0,0,0,17,12,2,2,10,5,1,2,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,4,96,244
+690924,CDR,06/01/2024,20:30,Arandina,Real Madrid,1,3,0,0,2,15,1,5,1,9,3,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,4,17883,86
+690911,CDR,07/01/2024,11:00,Amorebieta,Celta Vigo,2,4,2,1,10,15,6,4,8,5,0,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,4,12587,85
+690922,CDR,07/01/2024,11:00,Burgos,Mallorca,0,3,0,0,12,10,5,5,8,5,1,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,4,12597,84
+690921,CDR,07/01/2024,15:00,Castellón,Osasuna,0,1,0,0,10,33,2,11,,,2,1,0,0,post,,,,,,,round-of-32,,,,A,,0,1,0,0,4,4438,97
+690913,CDR,07/01/2024,15:00,Racing Ferrol,Sevilla,1,2,0,1,3,16,2,5,5,10,3,1,1,0,post,,,,,,,round-of-32,,,,A,,0,,,,4,8448,243
+690920,CDR,07/01/2024,18:00,Eibar,Athletic Club,0,3,0,3,9,11,2,4,4,4,1,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,4,3752,93
+690917,CDR,07/01/2024,18:00,FC Cartagena,Valencia,1,2,1,0,8,17,3,4,,,4,2,1,0,post,,,,,,,round-of-32,,,,A,,0,1,1,1,4,5419,94
+690923,CDR,07/01/2024,20:00,Barbastro,Barcelona,2,3,0,1,14,24,3,11,2,4,2,1,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,4,22083,83
+690914,CDR,07/01/2024,20:00,Málaga,Real Sociedad,0,1,0,0,9,16,1,5,2,5,2,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,4,99,89
+690912,CDR,07/01/2024,21:00,Tenerife,Las Palmas,2,0,2,0,12,10,5,1,8,6,3,1,1,1,post,,,,,,,round-of-32,,,,H,,0,,,,4,245,98
+690925,CDR,08/01/2024,15:30,Unionistas de Salamanca,Villarreal,1,1,0,0,17,13,3,4,,,2,4,0,0,post,,,,,,,round-of-32,,,,H,Unionistas de Salamanca advance 7-6 on penalties,0,1,1,1,4,19294,102
+694660,CDR,16/01/2024,19:00,Getafe,Sevilla,1,3,1,1,16,7,3,5,7,2,2,2,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,2922,243
+694658,CDR,16/01/2024,20:00,Athletic Club,Alavés,2,0,1,0,13,8,6,3,0,2,0,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,93,96
+694663,CDR,16/01/2024,21:00,Tenerife,Mallorca,0,1,0,0,13,11,2,5,,,0,4,0,0,post,,,,,,,round-of-16,,,,A,,0,1,0,0,4,245,84
+694659,CDR,17/01/2024,19:00,Valencia,Celta Vigo,1,3,1,2,20,15,5,6,13,4,1,2,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,94,85
+694664,CDR,17/01/2024,20:00,Osasuna,Real Sociedad,0,2,0,0,6,15,1,6,9,5,3,2,1,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,97,89
+694661,CDR,17/01/2024,20:30,Girona,Rayo Vallecano,3,1,3,1,18,21,8,3,3,7,1,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,9812,101
+694662,CDR,18/01/2024,18:30,Unionistas de Salamanca,Barcelona,1,3,1,1,10,14,4,7,3,5,2,2,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,19294,83
+694657,CDR,18/01/2024,20:30,Atlético Madrid,Real Madrid,4,2,1,1,18,19,12,7,,,5,6,0,0,post,,,,,,,round-of-16,,,,H,,0,1,2,2,4,1068,86
+697128,CDR,23/01/2024,20:30,Celta Vigo,Real Sociedad,1,2,0,1,9,10,2,3,4,6,4,2,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,4,85,89
+697129,CDR,24/01/2024,18:30,Mallorca,Girona,3,2,3,0,14,19,6,5,3,7,5,2,1,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,84,9812
+697130,CDR,24/01/2024,20:30,Athletic Club,Barcelona,4,2,1,2,29,7,7,4,,,2,4,0,0,post,,,,,,,quarterfinals,,,,H,,0,1,2,2,4,93,83
+697131,CDR,25/01/2024,20:00,Atlético Madrid,Sevilla,1,0,0,0,10,6,4,1,1,3,4,6,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,1068,243
+698114,CDR,06/02/2024,20:00,Mallorca,Real Sociedad,0,0,0,0,5,12,0,3,2,4,3,3,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,84,89
+698115,CDR,07/02/2024,20:30,Atlético Madrid,Athletic Club,0,1,0,1,20,9,5,3,10,6,3,5,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,1068,93
+698116,CDR,27/02/2024,20:30,Real Sociedad,Mallorca,1,1,0,0,26,6,9,1,,,0,2,0,0,post,,,,,,,semifinals,2,1,1,A,2nd Leg - Tied on aggregate - Mallorca advance 5-4 on penalties,0,1,1,1,4,89,84
+698117,CDR,29/02/2024,20:30,Athletic Club,Atlético Madrid,3,0,2,0,10,17,7,6,3,5,4,1,0,0,post,,,,,,,semifinals,2,4,0,H,2nd Leg - Athletic Club advance 4-0 on aggregate,0,,,,4,93,1068
+699336,CDR,06/04/2024,21:00,Athletic Club,Mallorca,1,1,0,1,30,13,7,5,,,1,1,0,0,post,,,,,,,final,,,,H,Athletic Club win 4-2 on penalties,1,1,1,1,4,93,84

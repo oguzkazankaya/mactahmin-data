@@ -1,0 +1,94 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+674646,EFL,08/08/2023,19:00,Huddersfield Town,Middlesbrough,2,3,1,1,9,15,5,6,3,13,1,2,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,335,369
+674651,EFL,08/08/2023,19:30,Mansfield Town,Grimsby Town,2,0,1,0,17,9,6,4,12,4,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,304,386
+674653,EFL,08/08/2023,19:30,Newport County,Charlton Athletic,3,1,0,1,13,18,5,5,7,5,4,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,635,372
+674655,EFL,08/08/2023,19:30,Peterborough United,Swindon Town,1,1,1,0,0,0,0,0,0,0,1,1,0,0,post,,,,,,,first-round,,,,H,Peterborough United advance 4-1 on penalties,0,,,,4,342,341
+674666,EFL,08/08/2023,19:30,Swansea City,Northampton Town,3,0,1,0,22,4,7,1,12,0,0,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,318,353
+674633,EFL,08/08/2023,19:45,Accrington Stanley,Bradford City,1,1,0,1,11,11,5,3,7,6,3,2,0,0,post,,,,,,,first-round,,,,A,Bradford City advance 4-1 on penalties,0,,,,4,2731,387
+674634,EFL,08/08/2023,19:45,Barnsley,Tranmere Rovers,2,2,1,1,15,14,6,3,9,7,3,2,0,0,post,,,,,,,first-round,,,,A,Tranmere Rovers advance 7-6 on penalties,0,,,,4,397,345
+674635,EFL,08/08/2023,19:45,Blackburn Rovers,Walsall,4,3,2,2,13,13,7,6,5,2,0,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,365,401
+674636,EFL,08/08/2023,19:45,Bolton Wanderers,Barrow,1,0,1,0,16,7,3,0,6,2,4,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,358,642
+674640,EFL,08/08/2023,19:45,Cheltenham Town,Birmingham City,0,2,0,2,2,22,0,12,2,6,4,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,320,392
+674641,EFL,08/08/2023,19:45,Derby County,Blackpool,0,2,0,2,9,10,4,5,4,6,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,374,346
+674642,EFL,08/08/2023,19:45,Exeter City,Crawley Town,2,1,0,1,20,7,8,1,12,2,5,7,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,324,2594
+674643,EFL,08/08/2023,19:45,Forest Green Rovers,Portsmouth,1,3,1,1,0,0,0,0,0,0,3,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,282,385
+674644,EFL,08/08/2023,19:45,Gillingham,Southampton,3,1,1,0,9,20,4,4,6,2,5,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,389,376
+674645,EFL,08/08/2023,19:45,Harrogate Town,Carlisle United,1,0,1,0,13,15,5,7,5,4,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,19262,322
+674647,EFL,08/08/2023,19:45,Hull City,Doncaster Rovers,1,2,1,1,11,17,5,3,4,8,2,5,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,306,279
+674652,EFL,08/08/2023,19:45,Millwall,Reading,0,4,0,1,20,11,4,6,12,0,4,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,391,338
+674650,EFL,08/08/2023,19:45,Milton Keynes Dons,Wycombe Wanderers,0,2,0,0,19,14,6,5,8,5,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,390,344
+674654,EFL,08/08/2023,19:45,Notts County,Lincoln City,0,2,0,1,7,20,2,9,3,3,1,2,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,340,314
+674656,EFL,08/08/2023,19:45,Plymouth Argyle,Leyton Orient,2,0,2,0,13,14,6,1,5,5,1,5,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,307,309
+674657,EFL,08/08/2023,19:45,Port Vale,Fleetwood Town,3,2,1,1,12,14,7,5,8,12,4,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,348,3891
+674658,EFL,08/08/2023,19:45,Preston North End,Salford City,2,2,1,2,25,9,9,2,10,1,2,2,0,0,post,,,,,,,first-round,,,,A,Salford City advance 4-2 on penalties,0,,,,4,394,4703
+674660,EFL,08/08/2023,19:45,Rotherham United,Morecambe,1,1,1,1,8,7,3,2,6,2,1,1,0,0,post,,,,,,,first-round,,,,H,Rotherham United advance 4-2 on penalties,0,,,,4,402,278
+674661,EFL,08/08/2023,19:45,Sheffield Wednesday,Stockport County,1,1,0,1,17,8,4,1,5,4,3,3,0,0,post,,,,,,,first-round,,,,H,Sheffield Wednesday advance 4-1 on penalties,0,,,,4,399,400
+674662,EFL,08/08/2023,19:45,Stevenage,Watford,1,1,1,1,15,9,5,6,4,3,3,5,0,0,post,,,,,,,first-round,,,,H,Stevenage advance 4-3 on penalties,0,,,,4,285,395
+674663,EFL,08/08/2023,19:45,Stoke City,West Bromwich Albion,2,1,1,0,19,12,6,4,5,5,3,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,336,383
+674664,EFL,08/08/2023,19:45,Sunderland,Crewe Alexandra,1,1,0,1,18,5,6,1,9,6,4,4,0,0,post,,,,,,,first-round,,,,A,Crewe Alexandra advance 5-3 on penalties,0,,,,4,366,396
+674665,EFL,08/08/2023,19:45,Sutton United,Cambridge United,2,2,1,1,0,0,0,0,0,0,0,0,0,0,post,,,,,,,first-round,,,,H,Sutton United advance 6-5 on penalties,0,,,,4,3231,351
+674667,EFL,08/08/2023,20:00,Wrexham,Wigan Athletic,0,0,0,0,20,7,7,3,6,2,3,2,0,0,post,,,,,,,first-round,,,,H,Wrexham advance 4-2 on penalties,0,,,,4,352,350
+674632,EFL,09/08/2023,19:45,AFC Wimbledon,Coventry City,2,1,0,1,9,28,3,11,3,9,3,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,3802,388
+674637,EFL,09/08/2023,19:45,Bristol City,Oxford United,5,1,2,1,15,13,9,3,5,1,2,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,333,311
+674639,EFL,09/08/2023,19:45,Cardiff City,Colchester United,2,2,2,2,22,6,9,3,9,3,1,2,0,1,post,,,,,,,first-round,,,,H,Cardiff City advance 3-0 on penalties,0,,,,4,347,339
+674648,EFL,09/08/2023,19:45,Ipswich Town,Bristol Rovers,2,0,1,0,15,7,5,4,6,1,1,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,373,308
+674649,EFL,09/08/2023,19:45,Leeds United,Shrewsbury Town,2,1,0,1,21,4,5,3,5,3,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,357,302
+674638,EFL,09/08/2023,20:00,Burton Albion,Leicester City,0,2,0,2,7,13,0,3,7,5,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,2567,375
+674659,EFL,16/08/2023,19:45,Queens Park Rangers,Norwich City,0,1,0,0,6,15,1,2,4,13,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,334,381
+685717,EFL,29/08/2023,19:30,Swansea City,AFC Bournemouth,2,3,1,0,5,21,2,8,3,9,3,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,318,349
+685716,EFL,29/08/2023,19:45,Birmingham City,Cardiff City,1,3,0,1,9,13,3,6,3,9,2,3,1,0,post,,,,,,,second-round,,,,A,,0,,,,4,392,347
+685737,EFL,29/08/2023,19:45,Bolton Wanderers,Middlesbrough,1,3,1,1,7,16,2,8,2,10,4,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,358,369
+685736,EFL,29/08/2023,19:45,Bristol City,Norwich City,0,1,0,0,6,14,1,4,5,6,0,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,333,381
+685733,EFL,29/08/2023,19:45,Exeter City,Stevenage,1,1,1,0,12,13,5,3,2,2,2,3,0,0,post,,,,,,,second-round,,,,H,Exeter City advance 5-3 on penalties,0,,,,4,324,285
+685732,EFL,29/08/2023,19:45,Fulham,Tottenham Hotspur,1,1,1,0,14,10,3,3,3,6,0,2,0,0,post,,,,,,,second-round,,,,H,Fulham advance 5-3 on penalties,0,,,,4,370,367
+685730,EFL,29/08/2023,19:45,Luton Town,Gillingham,3,2,2,0,13,12,6,6,3,8,1,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,301,389
+685729,EFL,29/08/2023,19:45,Newport County,Brentford,1,1,0,0,7,11,2,5,2,11,3,0,0,0,post,,,,,,,second-round,,,,A,Brentford advance 3-0 on penalties,0,,,,4,635,337
+685727,EFL,29/08/2023,19:45,Plymouth Argyle,Crystal Palace,2,4,1,0,17,16,3,5,6,9,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,307,384
+685726,EFL,29/08/2023,19:45,Port Vale,Crewe Alexandra,0,0,0,0,15,6,3,2,6,2,4,4,0,0,post,,,,,,,second-round,,,,H,Port Vale advance 2-0 on penalties,0,,,,4,348,396
+685725,EFL,29/08/2023,19:45,Portsmouth,Peterborough United,1,1,0,1,0,0,0,0,0,0,2,1,0,1,post,,,,,,,second-round,,,,A,Peterborough United advance 5-4 on penalties,0,,,,4,385,342
+685721,EFL,29/08/2023,19:45,Sheffield Wednesday,Mansfield Town,1,1,1,0,22,8,8,3,8,5,2,0,0,0,post,,,,,,,second-round,,,,A,Mansfield Town advance 5-4 on penalties,0,,,,4,399,304
+685720,EFL,29/08/2023,19:45,Stoke City,Rotherham United,6,1,4,1,11,13,6,2,4,6,1,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,336,402
+685718,EFL,29/08/2023,19:45,Tranmere Rovers,Leicester City,0,2,0,0,9,10,3,3,2,8,3,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,345,375
+685719,EFL,29/08/2023,19:45,Wolverhampton Wanderers,Blackpool,5,0,2,0,13,12,9,0,3,4,1,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,380,346
+685715,EFL,29/08/2023,19:45,Wrexham,Bradford City,1,1,0,1,20,9,3,5,5,3,1,2,0,0,post,,,,,,,second-round,,,,A,Bradford City advance 4-3 on penalties,0,,,,4,352,387
+685728,EFL,29/08/2023,19:45,Wycombe Wanderers,Sutton United,0,1,0,1,17,8,4,3,7,3,2,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,344,3231
+685724,EFL,29/08/2023,20:00,Reading,Ipswich Town,2,2,1,1,4,16,1,6,3,6,2,3,0,0,post,,,,,,,second-round,,,,A,Ipswich Town advance 3-1 on penalties,0,,,,4,338,373
+685723,EFL,29/08/2023,20:00,Salford City,Leeds United,1,1,1,0,5,33,2,9,2,16,1,2,0,0,post,,,,,,,second-round,,,,H,Salford City advance 9-8 on penalties,0,,,,4,4703,357
+685735,EFL,30/08/2023,19:45,Chelsea,AFC Wimbledon,2,1,1,1,23,10,9,2,10,6,1,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,363,3802
+685731,EFL,30/08/2023,19:45,Harrogate Town,Blackburn Rovers,0,8,0,4,2,28,1,10,2,10,0,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,19262,365
+685714,EFL,30/08/2023,19:45,Nottingham Forest,Burnley,0,1,0,0,7,10,0,2,3,9,3,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,393,379
+685722,EFL,30/08/2023,19:45,Sheffield United,Lincoln City,0,0,0,0,10,5,2,1,7,1,1,3,0,0,post,,,,,,,second-round,,,,A,Lincoln City advance 3-2 on penalties,0,,,,4,398,314
+685734,EFL,30/08/2023,20:00,Doncaster Rovers,Everton,1,2,1,0,15,14,5,5,5,2,1,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,279,368
+687500,EFL,26/09/2023,19:45,Bradford City,Middlesbrough,0,2,0,1,7,12,1,5,2,11,2,2,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,387,369
+687497,EFL,26/09/2023,19:45,Exeter City,Luton Town,1,0,0,0,10,12,4,3,3,8,4,2,1,0,post,,,,,,,third-round,,,,H,,0,,,,4,324,301
+687490,EFL,26/09/2023,19:45,Ipswich Town,Wolverhampton Wanderers,3,2,2,2,15,13,6,3,7,8,3,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,373,380
+687494,EFL,26/09/2023,19:45,Mansfield Town,Peterborough United,2,2,1,1,18,22,5,7,5,9,2,3,0,0,post,,,,,,,third-round,,,,H,Mansfield Town advance 3-1 on penalties,0,,,,4,304,342
+687496,EFL,26/09/2023,19:45,Port Vale,Sutton United,2,1,0,0,12,9,5,2,4,3,1,4,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,348,3231
+687499,EFL,26/09/2023,19:45,Salford City,Burnley,0,4,0,3,2,15,0,8,1,7,1,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,4703,379
+687493,EFL,26/09/2023,20:00,Manchester United,Crystal Palace,3,0,2,0,14,4,7,2,7,0,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,360,384
+687501,EFL,27/09/2023,19:45,AFC Bournemouth,Stoke City,2,0,0,0,14,12,6,0,5,5,0,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,349,336
+687503,EFL,27/09/2023,19:45,Aston Villa,Everton,1,2,0,1,11,13,3,4,4,4,4,3,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,362,368
+687502,EFL,27/09/2023,19:45,Blackburn Rovers,Cardiff City,5,2,2,2,20,7,7,3,7,2,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,365,347
+687504,EFL,27/09/2023,19:45,Brentford,Arsenal,0,1,0,1,18,10,4,3,1,3,2,2,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,337,359
+687498,EFL,27/09/2023,19:45,Chelsea,Brighton & Hove Albion,1,0,0,0,9,13,4,2,5,8,2,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,363,331
+687489,EFL,27/09/2023,19:45,Fulham,Norwich City,2,1,1,0,19,12,3,3,15,2,1,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,370,381
+687491,EFL,27/09/2023,19:45,Lincoln City,West Ham United,0,1,0,0,15,14,6,3,3,10,1,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,4,314,371
+687492,EFL,27/09/2023,19:45,Liverpool,Leicester City,3,1,0,1,29,4,10,1,10,2,1,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,364,375
+687495,EFL,27/09/2023,20:00,Newcastle United,Manchester City,1,0,0,0,7,10,4,2,4,7,2,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,4,361,382
+688411,EFL,31/10/2023,19:45,Exeter City,Middlesbrough,2,3,1,0,8,19,2,8,0,9,4,3,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,324,369
+688414,EFL,31/10/2023,19:45,Mansfield Town,Port Vale,0,1,0,0,8,17,1,7,5,13,2,2,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,304,348
+688412,EFL,01/11/2023,19:30,West Ham United,Arsenal,3,1,1,0,5,14,3,3,4,6,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,4,371,359
+688408,EFL,01/11/2023,19:45,AFC Bournemouth,Liverpool,1,2,0,1,16,18,7,7,5,7,3,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,349,364
+688409,EFL,01/11/2023,19:45,Chelsea,Blackburn Rovers,2,0,1,0,22,7,7,1,11,4,0,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,4,363,365
+688410,EFL,01/11/2023,19:45,Everton,Burnley,3,0,1,0,14,3,5,1,3,5,0,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,4,368,379
+688407,EFL,01/11/2023,19:45,Ipswich Town,Fulham,1,3,0,1,10,12,2,6,2,8,2,3,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,373,370
+688413,EFL,01/11/2023,20:15,Manchester United,Newcastle United,0,3,0,2,13,10,2,5,5,2,4,2,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,4,360,361
+689855,EFL,19/12/2023,19:45,Everton,Fulham,1,1,0,1,12,6,2,1,2,2,2,2,0,0,post,,,,,,,quarterfinals,,,,A,Fulham advance 7-6 on penalties,0,,,,4,368,370
+689853,EFL,19/12/2023,19:45,Port Vale,Middlesbrough,0,3,0,2,4,10,0,5,3,3,3,2,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,4,348,369
+689854,EFL,19/12/2023,20:00,Chelsea,Newcastle United,1,1,0,1,15,4,4,2,7,1,4,2,0,0,post,,,,,,,quarterfinals,,,,H,Chelsea advance 4-2 on penalties,0,,,,4,363,361
+689856,EFL,20/12/2023,20:00,Liverpool,West Ham United,5,1,1,0,29,2,11,1,12,2,1,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,364,371
+693337,EFL,09/01/2024,20:00,Middlesbrough,Chelsea,1,0,1,0,6,18,2,5,1,6,1,1,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,369,363
+693338,EFL,10/01/2024,20:00,Liverpool,Fulham,2,1,0,1,21,6,7,4,8,2,1,2,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,364,370
+693340,EFL,23/01/2024,20:00,Chelsea,Middlesbrough,6,1,4,0,13,4,6,2,7,1,2,2,0,0,post,,,,,,,semifinals,2,6,2,H,2nd Leg - Chelsea advance 6-2 on aggregate,0,,,,4,363,369
+693339,EFL,24/01/2024,20:00,Fulham,Liverpool,1,1,0,1,11,14,5,5,4,2,3,1,0,0,post,,,,,,,semifinals,2,2,3,A,2nd Leg - Liverpool advance 3-2 on aggregate,0,,,,4,370,364
+697787,EFL,25/02/2024,15:00,Chelsea,Liverpool,0,1,0,0,19,23,9,11,,,1,3,0,0,post,,,,,,,final,,,,A,,1,1,0,0,4,363,364

@@ -1,0 +1,126 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+687537,UCL,19/09/2023,17:45,AC Milan,Newcastle United,0,0,0,0,25,6,9,1,6,2,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,103,361
+687536,UCL,19/09/2023,17:45,Young Boys,RB Leipzig,1,3,1,1,8,21,3,9,3,7,3,4,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,2722,11420
+687543,UCL,19/09/2023,20:00,Barcelona,Antwerp,5,0,3,0,22,3,10,1,10,2,1,0,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,83,17544
+687542,UCL,19/09/2023,20:00,Feyenoord Rotterdam,Celtic,2,0,1,0,16,8,5,3,4,1,1,1,0,2,post,,,,,,,group-stage,,,,H,,0,,,,4,142,256
+687541,UCL,19/09/2023,20:00,Lazio,Atlético Madrid,1,1,0,1,19,9,7,4,11,5,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,112,1068
+687540,UCL,19/09/2023,20:00,Manchester City,Red Star Belgrade,3,1,0,1,37,3,16,2,12,0,2,2,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,382,2290
+687539,UCL,19/09/2023,20:00,Paris Saint-Germain,Borussia Dortmund,2,0,0,0,17,14,3,1,10,7,0,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,160,124
+687538,UCL,19/09/2023,20:00,Shakhtar Donetsk,FC Porto,1,3,1,3,9,13,4,9,4,3,3,2,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,493,437
+687545,UCL,20/09/2023,17:45,Galatasaray,F.C. København,2,2,0,1,14,7,5,3,9,1,2,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,4,432,909
+687544,UCL,20/09/2023,17:45,Real Madrid,1. FC Union Berlin,1,0,0,0,32,4,7,0,16,1,1,1,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,86,598
+687549,UCL,20/09/2023,20:00,Arsenal,PSV Eindhoven,4,0,3,0,18,12,8,4,4,4,1,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,359,148
+687551,UCL,20/09/2023,20:00,Bayern Munich,Manchester United,4,3,2,0,19,9,9,4,7,3,1,1,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,132,360
+687550,UCL,20/09/2023,20:00,Benfica,RB Salzburg,0,2,0,1,15,14,7,5,4,5,3,4,1,0,post,,,,,,,group-stage,,,,A,,0,,,,4,1929,2790
+687546,UCL,20/09/2023,20:00,Braga,Napoli,1,2,0,1,16,18,2,6,11,10,3,6,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,2994,114
+687548,UCL,20/09/2023,20:00,Real Sociedad,Internazionale,1,1,1,0,14,6,5,1,7,4,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,89,110
+687547,UCL,20/09/2023,20:00,Sevilla,Lens,1,1,1,1,10,12,5,3,9,6,3,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,243,175
+687553,UCL,03/10/2023,17:45,1. FC Union Berlin,Braga,2,3,2,1,13,12,6,6,5,5,3,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,598,2994
+687552,UCL,03/10/2023,17:45,RB Salzburg,Real Sociedad,0,2,0,2,11,15,1,5,2,5,4,2,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,2790,89
+687555,UCL,03/10/2023,20:00,F.C. København,Bayern Munich,1,2,0,0,11,15,4,5,3,9,3,1,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,909,132
+687558,UCL,03/10/2023,20:00,Internazionale,Benfica,1,0,0,0,21,6,8,3,6,5,4,0,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,110,1929
+687557,UCL,03/10/2023,20:00,Lens,Arsenal,2,1,1,1,10,11,3,6,3,5,1,1,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,175,359
+687556,UCL,03/10/2023,20:00,Manchester United,Galatasaray,2,3,1,1,16,14,5,4,9,3,1,4,1,0,post,,,,,,,group-stage,,,,A,,0,,,,4,360,432
+687554,UCL,03/10/2023,20:00,Napoli,Real Madrid,2,3,1,2,18,18,7,5,9,9,1,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,114,86
+687559,UCL,03/10/2023,20:00,PSV Eindhoven,Sevilla,2,2,0,0,26,10,8,2,8,4,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,148,243
+687560,UCL,04/10/2023,17:45,Antwerp,Shakhtar Donetsk,2,3,2,0,13,16,7,7,2,4,3,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,17544,493
+687561,UCL,04/10/2023,17:45,Atlético Madrid,Feyenoord Rotterdam,3,2,2,2,7,17,3,7,4,15,4,1,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,1068,142
+687565,UCL,04/10/2023,20:00,Borussia Dortmund,AC Milan,0,0,0,0,18,14,3,2,6,7,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,124,103
+687567,UCL,04/10/2023,20:00,Celtic,Lazio,1,2,1,1,11,9,4,3,4,3,2,4,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,256,112
+687562,UCL,04/10/2023,20:00,FC Porto,Barcelona,0,1,0,1,13,14,5,4,6,6,1,6,0,1,post,,,,,,,group-stage,,,,A,,0,,,,4,437,83
+687563,UCL,04/10/2023,20:00,Newcastle United,Paris Saint-Germain,4,1,2,0,12,11,8,2,1,8,3,4,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,361,160
+687564,UCL,04/10/2023,20:00,RB Leipzig,Manchester City,1,3,0,1,3,18,1,5,2,3,2,1,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,11420,382
+687566,UCL,04/10/2023,20:00,Red Star Belgrade,Young Boys,2,2,1,0,20,18,9,6,11,5,6,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,2290,2722
+687569,UCL,24/10/2023,17:45,Galatasaray,Bayern Munich,1,3,1,1,20,14,4,7,5,6,2,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,432,132
+687568,UCL,24/10/2023,17:45,Internazionale,RB Salzburg,2,1,1,0,17,11,3,6,4,4,1,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,110,2790
+687571,UCL,24/10/2023,20:00,1. FC Union Berlin,Napoli,0,1,0,0,11,6,2,1,3,2,3,1,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,598,114
+687570,UCL,24/10/2023,20:00,Benfica,Real Sociedad,0,1,0,0,10,12,3,2,5,5,1,2,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,1929,89
+687572,UCL,24/10/2023,20:00,Braga,Real Madrid,1,2,0,1,16,13,3,6,5,5,0,2,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,2994,86
+687575,UCL,24/10/2023,20:00,Lens,PSV Eindhoven,1,1,0,0,14,10,2,2,4,4,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,175,148
+687574,UCL,24/10/2023,20:00,Manchester United,F.C. København,1,0,0,0,15,16,5,4,5,10,2,0,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,360,909
+687573,UCL,24/10/2023,20:00,Sevilla,Arsenal,1,2,0,1,11,14,2,4,4,5,2,1,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,243,359
+687577,UCL,25/10/2023,17:45,Barcelona,Shakhtar Donetsk,2,1,2,0,19,11,6,1,6,2,2,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,83,493
+687576,UCL,25/10/2023,17:45,Feyenoord Rotterdam,Lazio,3,1,2,0,15,8,5,4,2,0,5,7,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,142,112
+687579,UCL,25/10/2023,20:00,Antwerp,FC Porto,1,4,1,0,11,11,2,7,6,4,2,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,17544,437
+687578,UCL,25/10/2023,20:00,Celtic,Atlético Madrid,2,2,2,1,6,15,3,6,4,4,3,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,4,256,1068
+687582,UCL,25/10/2023,20:00,Newcastle United,Borussia Dortmund,0,1,0,1,12,13,3,5,11,9,1,1,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,361,124
+687581,UCL,25/10/2023,20:00,Paris Saint-Germain,AC Milan,3,0,1,0,13,11,7,4,7,7,2,4,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,160,103
+687583,UCL,25/10/2023,20:00,RB Leipzig,Red Star Belgrade,3,1,1,0,27,16,10,4,10,4,1,4,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,11420,2290
+687580,UCL,25/10/2023,20:00,Young Boys,Manchester City,1,3,0,0,10,26,4,14,4,5,2,0,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,2722,382
+687585,UCL,07/11/2023,17:45,Borussia Dortmund,Newcastle United,2,0,1,0,17,10,8,5,7,4,0,1,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,124,361
+687584,UCL,07/11/2023,17:45,Shakhtar Donetsk,Barcelona,1,0,1,0,9,13,4,1,1,3,1,1,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,493,83
+687586,UCL,07/11/2023,20:00,AC Milan,Paris Saint-Germain,2,1,1,1,16,17,8,6,3,8,1,5,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,103,160
+687591,UCL,07/11/2023,20:00,Atlético Madrid,Celtic,6,0,2,0,27,1,12,1,11,3,1,1,0,1,post,,,,,,,group-stage,,,,H,,0,,,,4,1068,256
+687589,UCL,07/11/2023,20:00,FC Porto,Antwerp,2,0,1,0,16,4,6,1,1,2,2,3,0,1,post,,,,,,,group-stage,,,,H,,0,,,,4,437,17544
+687588,UCL,07/11/2023,20:00,Lazio,Feyenoord Rotterdam,1,0,1,0,9,12,1,3,9,6,2,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,112,142
+687587,UCL,07/11/2023,20:00,Manchester City,Young Boys,3,0,2,0,27,0,10,0,6,0,0,2,0,1,post,,,,,,,group-stage,,,,H,,0,,,,4,382,2722
+687590,UCL,07/11/2023,20:00,Red Star Belgrade,RB Leipzig,1,2,0,1,15,24,3,4,4,7,5,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,2290,11420
+687593,UCL,08/11/2023,17:45,Napoli,1. FC Union Berlin,1,1,1,0,27,15,5,6,19,5,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,114,598
+687592,UCL,08/11/2023,17:45,Real Sociedad,Benfica,3,1,3,0,17,11,7,4,10,4,2,1,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,89,1929
+687595,UCL,08/11/2023,20:00,Arsenal,Sevilla,2,0,1,0,11,1,3,1,4,1,2,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,359,243
+687594,UCL,08/11/2023,20:00,Bayern Munich,Galatasaray,2,1,0,0,16,6,4,2,7,1,1,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,132,432
+687596,UCL,08/11/2023,20:00,F.C. København,Manchester United,4,3,2,2,16,9,8,8,3,3,1,1,0,1,post,,,,,,,group-stage,,,,H,,0,,,,4,909,360
+687598,UCL,08/11/2023,20:00,PSV Eindhoven,Lens,1,0,1,0,14,15,7,4,3,7,2,6,0,1,post,,,,,,,group-stage,,,,H,,0,,,,4,148,175
+687599,UCL,08/11/2023,20:00,RB Salzburg,Internazionale,0,1,0,0,14,17,4,6,5,5,2,2,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,2790,110
+687597,UCL,08/11/2023,20:00,Real Madrid,Braga,3,0,1,0,18,9,7,4,7,2,1,0,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,86,2994
+687601,UCL,28/11/2023,17:45,Lazio,Celtic,2,0,0,0,22,7,5,4,6,4,3,4,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,112,256
+687600,UCL,28/11/2023,17:45,Shakhtar Donetsk,Antwerp,1,0,1,0,15,14,6,6,4,9,2,2,0,1,post,,,,,,,group-stage,,,,H,,0,,,,4,493,17544
+687604,UCL,28/11/2023,20:00,AC Milan,Borussia Dortmund,1,3,1,1,17,12,4,4,10,1,1,1,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,103,124
+687607,UCL,28/11/2023,20:00,Barcelona,FC Porto,2,1,1,1,21,13,7,5,5,3,2,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,83,437
+687606,UCL,28/11/2023,20:00,Feyenoord Rotterdam,Atlético Madrid,1,3,0,1,12,9,4,3,10,4,0,0,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,142,1068
+687605,UCL,28/11/2023,20:00,Manchester City,RB Leipzig,3,2,0,2,14,5,6,3,6,7,1,0,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,382,11420
+687603,UCL,28/11/2023,20:00,Paris Saint-Germain,Newcastle United,1,1,0,1,31,5,7,2,6,2,6,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,160,361
+687602,UCL,28/11/2023,20:00,Young Boys,Red Star Belgrade,2,0,2,0,22,18,6,3,8,6,0,0,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,2722,2290
+687609,UCL,29/11/2023,17:45,Galatasaray,Manchester United,3,3,1,2,16,17,8,4,5,3,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,432,360
+687608,UCL,29/11/2023,17:45,Sevilla,PSV Eindhoven,2,3,1,0,11,16,4,8,4,5,0,1,2,0,post,,,,,,,group-stage,,,,A,,0,,,,4,243,148
+687611,UCL,29/11/2023,20:00,Arsenal,Lens,6,0,5,0,14,6,8,3,4,0,0,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,359,175
+687615,UCL,29/11/2023,20:00,Bayern Munich,F.C. København,0,0,0,0,9,8,2,4,4,2,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,132,909
+687614,UCL,29/11/2023,20:00,Benfica,Internazionale,3,3,3,0,11,14,5,8,2,6,3,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,4,1929,110
+687610,UCL,29/11/2023,20:00,Braga,1. FC Union Berlin,1,1,0,1,18,6,2,2,6,0,3,4,1,0,post,,,,,,,group-stage,,,,,,0,,,,4,2994,598
+687613,UCL,29/11/2023,20:00,Real Madrid,Napoli,4,2,2,1,20,11,9,3,5,4,0,2,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,86,114
+687612,UCL,29/11/2023,20:00,Real Sociedad,RB Salzburg,0,0,0,0,21,4,7,1,9,2,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,89,2790
+687617,UCL,12/12/2023,17:45,Lens,Sevilla,2,1,0,0,3,10,2,4,0,7,4,4,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,175,243
+687616,UCL,12/12/2023,17:45,PSV Eindhoven,Arsenal,1,1,0,1,17,12,6,3,4,2,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,148,359
+687619,UCL,12/12/2023,20:00,1. FC Union Berlin,Real Madrid,2,3,1,0,8,23,5,9,3,9,2,2,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,598,86
+687623,UCL,12/12/2023,20:00,F.C. København,Galatasaray,1,0,0,0,11,22,3,7,3,9,1,1,1,0,post,,,,,,,group-stage,,,,H,,0,,,,4,909,432
+687618,UCL,12/12/2023,20:00,Internazionale,Real Sociedad,0,0,0,0,10,5,2,2,1,5,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,110,89
+687621,UCL,12/12/2023,20:00,Manchester United,Bayern Munich,0,1,0,0,5,10,1,3,4,2,2,1,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,360,132
+687622,UCL,12/12/2023,20:00,Napoli,Braga,2,0,2,0,9,19,6,5,5,6,0,2,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,114,2994
+687620,UCL,12/12/2023,20:00,RB Salzburg,Benfica,1,3,0,2,19,18,6,6,2,6,4,2,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,2790,1929
+687624,UCL,13/12/2023,17:45,RB Leipzig,Young Boys,2,1,0,0,10,16,2,3,1,3,2,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,11420,2722
+687625,UCL,13/12/2023,17:45,Red Star Belgrade,Manchester City,2,3,0,1,11,10,6,3,2,2,3,1,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,2290,382
+687627,UCL,13/12/2023,20:00,Antwerp,Barcelona,3,2,1,1,0,0,0,0,0,0,3,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,17544,83
+687626,UCL,13/12/2023,20:00,Atlético Madrid,Lazio,2,0,1,0,16,10,4,4,5,3,1,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,1068,112
+687628,UCL,13/12/2023,20:00,Borussia Dortmund,Paris Saint-Germain,1,1,0,0,10,18,6,6,4,5,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,124,160
+687629,UCL,13/12/2023,20:00,Celtic,Feyenoord Rotterdam,2,1,1,0,13,19,7,8,6,8,2,4,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,256,142
+687630,UCL,13/12/2023,20:00,FC Porto,Shakhtar Donetsk,5,3,2,1,20,9,9,6,5,1,2,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,437,493
+687631,UCL,13/12/2023,20:00,Newcastle United,AC Milan,1,2,1,0,17,12,8,2,5,3,2,5,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,361,103
+691512,UCL,13/02/2024,20:00,F.C. København,Manchester City,1,3,1,2,4,27,1,13,2,6,3,0,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,909,382
+691514,UCL,13/02/2024,20:00,RB Leipzig,Real Madrid,0,1,0,0,14,15,9,3,7,3,4,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,11420,86
+691513,UCL,14/02/2024,20:00,Lazio,Bayern Munich,1,0,0,0,11,17,4,0,3,5,0,1,0,1,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,112,132
+691515,UCL,14/02/2024,20:00,Paris Saint-Germain,Real Sociedad,2,0,0,0,14,9,6,0,9,7,0,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,160,89
+691510,UCL,20/02/2024,20:00,Internazionale,Atlético Madrid,1,0,0,0,19,7,5,0,3,2,2,4,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,110,1068
+691516,UCL,20/02/2024,20:00,PSV Eindhoven,Borussia Dortmund,1,1,0,1,14,8,4,5,4,4,1,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,148,124
+691511,UCL,21/02/2024,20:00,FC Porto,Arsenal,1,0,0,0,8,7,2,0,1,10,2,3,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,437,359
+691517,UCL,21/02/2024,20:00,Napoli,Barcelona,1,1,0,0,6,12,1,6,7,4,0,3,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,114,83
+691521,UCL,05/03/2024,20:00,Bayern Munich,Lazio,3,0,2,0,24,5,7,0,6,3,0,3,0,0,post,,,,,,,round-of-16,2,3,1,H,2nd Leg - Bayern Munich advance 3-1 on aggregate,0,,,,4,132,112
+691523,UCL,05/03/2024,20:00,Real Sociedad,Paris Saint-Germain,1,2,0,1,14,10,7,7,6,4,2,3,0,0,post,,,,,,,round-of-16,2,1,4,A,2nd Leg - Paris Saint-Germain advance 4-1 on aggregate,0,,,,4,89,160
+691522,UCL,06/03/2024,20:00,Manchester City,F.C. København,3,1,3,1,12,11,3,2,4,4,0,2,0,0,post,,,,,,,round-of-16,2,6,2,H,2nd Leg - Manchester City advance 6-2 on aggregate,0,,,,4,382,909
+691525,UCL,06/03/2024,20:00,Real Madrid,RB Leipzig,1,1,0,0,11,20,3,4,3,8,3,3,0,0,post,,,,,,,round-of-16,2,2,1,H,2nd Leg - Real Madrid advance 2-1 on aggregate,0,,,,4,86,11420
+691518,UCL,12/03/2024,20:00,Arsenal,FC Porto,1,0,1,0,13,10,4,3,,,2,2,0,0,post,,,,,,,round-of-16,2,1,1,H,2nd Leg - Tied on aggregate - Arsenal advance 4-2 on penalties,0,1,1,0,4,359,437
+691520,UCL,12/03/2024,20:00,Barcelona,Napoli,3,1,2,1,24,14,10,4,7,2,2,3,0,0,post,,,,,,,round-of-16,2,4,2,H,2nd Leg - Barcelona advance 4-2 on aggregate,0,,,,4,83,114
+691519,UCL,13/03/2024,20:00,Atlético Madrid,Internazionale,2,1,1,1,23,15,9,5,,,2,0,0,0,post,,,,,,,round-of-16,2,2,2,H,2nd Leg - Tied on aggregate - Atlético Madrid advance 3-2 on penalties,0,1,2,1,4,1068,110
+691524,UCL,13/03/2024,20:00,Borussia Dortmund,PSV Eindhoven,2,0,1,0,15,17,7,7,5,4,2,0,0,0,post,,,,,,,round-of-16,2,3,1,H,2nd Leg - Borussia Dortmund advance 3-1 on aggregate,0,,,,4,124,148
+700719,UCL,09/04/2024,20:00,Arsenal,Bayern Munich,2,2,1,2,13,8,4,2,2,1,1,2,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,4,359,132
+700716,UCL,09/04/2024,20:00,Real Madrid,Manchester City,3,3,2,1,14,12,5,6,4,2,2,2,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,4,86,382
+700718,UCL,10/04/2024,20:00,Atlético Madrid,Borussia Dortmund,2,1,2,0,14,12,9,4,8,8,3,2,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,4,1068,124
+700717,UCL,10/04/2024,20:00,Paris Saint-Germain,Barcelona,2,3,0,1,18,15,6,7,7,5,2,4,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,4,160,83
+700723,UCL,16/04/2024,20:00,Barcelona,Paris Saint-Germain,1,4,1,1,7,21,3,9,3,10,5,4,2,0,post,,,,,,,quarterfinals,2,4,6,A,2nd Leg - Paris Saint-Germain advance 6-4 on aggregate,0,,,,4,83,160
+700720,UCL,16/04/2024,20:00,Borussia Dortmund,Atlético Madrid,4,2,2,0,19,10,9,3,6,2,1,2,0,0,post,,,,,,,quarterfinals,2,5,4,H,2nd Leg - Borussia Dortmund advance 5-4 on aggregate,0,,,,4,124,1068
+700721,UCL,17/04/2024,20:00,Bayern Munich,Arsenal,1,0,0,0,15,8,3,3,8,3,2,2,0,0,post,,,,,,,quarterfinals,2,3,2,H,2nd Leg - Bayern Munich advance 3-2 on aggregate,0,,,,4,132,359
+700722,UCL,17/04/2024,20:00,Manchester City,Real Madrid,1,1,0,1,33,8,9,3,,,3,2,0,0,post,,,,,,,quarterfinals,2,4,4,A,2nd Leg - Tied on aggregate - Real Madrid advance 4-3 on penalties,0,1,1,1,4,382,86
+702056,UCL,30/04/2024,20:00,Bayern Munich,Real Madrid,2,2,0,1,14,10,5,4,6,5,2,2,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,132,86
+701984,UCL,01/05/2024,20:00,Borussia Dortmund,Paris Saint-Germain,1,0,1,0,13,14,4,3,4,3,2,1,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,124,160
+701985,UCL,07/05/2024,20:00,Paris Saint-Germain,Borussia Dortmund,0,1,0,0,30,7,5,3,12,4,2,2,0,0,post,,,,,,,semifinals,2,0,2,A,2nd Leg - Borussia Dortmund advance 2-0 on aggregate,0,,,,4,160,124
+702057,UCL,08/05/2024,20:00,Real Madrid,Bayern Munich,2,1,0,0,19,8,7,5,8,4,1,1,0,0,post,,,,,,,semifinals,2,4,3,H,2nd Leg - Real Madrid advance 4-3 on aggregate,0,,,,4,86,132
+702410,UCL,01/06/2024,20:00,Borussia Dortmund,Real Madrid,0,2,0,0,13,13,4,6,9,8,3,1,0,0,post,,,,,,,final,,,,A,,1,,,,4,124,86

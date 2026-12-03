@@ -38,7 +38,7 @@ BASE = "https://www.tff.org/Default.aspx?pageID="
 IST = ZoneInfo("Europe/Istanbul")
 LONDON = ZoneInfo("Europe/London")
 LEAGUE_SEASONS = 4
-CUP_SEASONS = 3
+CUP_SEASONS = 4  # ligler gibi: bu sezon + 3 geçmiş sezon arşivi
 
 # içinde bulunulan sezonun sayfaları; geçmiş sezonlar arşiv sayfalarından bulunur
 CURRENT_PAGE = {"T2": 142, "T1": 198, "TKF": 598}

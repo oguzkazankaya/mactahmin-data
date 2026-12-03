@@ -1,0 +1,142 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+687728,UECL,20/09/2023,15:30,Lille,Olimpija Ljubljana,2,0,1,0,17,8,9,1,4,0,1,2,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,166,500
+687729,UECL,21/09/2023,17:45,Eintracht Frankfurt,Aberdeen,2,1,1,1,10,7,5,1,8,2,1,1,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,125,263
+687730,UECL,21/09/2023,17:45,Fenerbahce,FC Nordsjælland,3,1,2,0,14,6,5,3,6,3,1,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,436,3101
+687731,UECL,21/09/2023,17:45,Ferencvaros,Cukaricki Belgrade,3,1,2,1,0,0,0,0,0,0,1,5,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,622,8287
+687732,UECL,21/09/2023,17:45,HJK Helsinki,PAOK,2,3,1,0,8,20,4,10,7,8,1,1,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,502,605
+687736,UECL,21/09/2023,17:45,Legia Warsaw,Aston Villa,3,2,2,2,8,19,6,6,3,3,3,2,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,555,362
+687734,UECL,21/09/2023,17:45,Ludogorets Razgrad,FC Spartak Trnava,4,0,0,0,16,5,8,2,9,5,2,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,13018,3929
+687733,UECL,21/09/2023,17:45,Racing Genk,Fiorentina,2,2,1,2,14,11,3,4,4,4,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,938,109
+687735,UECL,21/09/2023,17:45,Zrinjski Mostar,AZ Alkmaar,4,3,0,3,8,13,5,8,1,9,5,1,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,5239,140
+687737,UECL,21/09/2023,20:00,Club Brugge,Besiktas,1,1,0,0,23,6,10,3,12,0,6,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,570,1895
+687738,UECL,21/09/2023,20:00,Dinamo Zagreb,FC Astana,5,1,1,0,15,8,8,3,2,3,1,4,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,597,12124
+687740,UECL,21/09/2023,20:00,FC Lugano,Bodo/Glimt,0,0,0,0,9,12,3,5,3,6,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,7672,2980
+687739,UECL,21/09/2023,20:00,FC Zorya Luhansk,KAA Gent,1,1,0,0,6,14,3,4,3,8,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,17520,3611
+687741,UECL,21/09/2023,20:00,Maccabi Tel-Aviv,Breidablik,3,2,3,1,15,9,6,4,8,3,0,2,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,524,8250
+687742,UECL,21/09/2023,20:00,Slovan Bratislava,KI Klaksvik,2,1,0,0,16,7,8,2,5,4,2,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,521,2547
+687743,UECL,21/09/2023,20:00,Viktoria Plzen,Ballkani,1,0,0,0,12,2,2,0,4,0,4,2,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,11706,21526
+687744,UECL,05/10/2023,15:30,FC Astana,Viktoria Plzen,1,2,0,0,6,12,3,2,3,3,4,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,12124,11706
+687745,UECL,05/10/2023,17:45,Ballkani,Dinamo Zagreb,2,0,1,0,9,11,4,2,2,9,4,1,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,21526,597
+687746,UECL,05/10/2023,17:45,Besiktas,FC Lugano,2,3,1,0,6,23,4,5,1,1,0,1,1,0,post,,,,,,,group-stage,,,,A,,0,,,,4,1895,7672
+687747,UECL,05/10/2023,17:45,Bodo/Glimt,Club Brugge,0,1,0,1,10,10,3,2,3,5,3,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,2980,570
+687748,UECL,05/10/2023,17:45,Breidablik,FC Zorya Luhansk,0,1,0,1,15,18,3,4,5,4,0,4,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,8250,17520
+687749,UECL,05/10/2023,17:45,KAA Gent,Maccabi Tel-Aviv,2,0,1,0,19,11,6,4,7,7,2,4,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,3611,524
+687751,UECL,05/10/2023,17:45,KI Klaksvik,Lille,0,0,0,0,2,13,1,0,1,4,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,2547,166
+687750,UECL,05/10/2023,17:45,Olimpija Ljubljana,Slovan Bratislava,0,1,0,0,6,11,2,4,4,5,3,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,500,521
+687758,UECL,05/10/2023,20:00,Aberdeen,HJK Helsinki,1,1,0,0,18,6,5,2,8,3,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,263,502
+687755,UECL,05/10/2023,20:00,Aston Villa,Zrinjski Mostar,1,0,0,0,27,3,9,1,15,0,2,2,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,362,5239
+687754,UECL,05/10/2023,20:00,AZ Alkmaar,Legia Warsaw,1,0,0,0,5,12,2,2,2,6,1,1,1,0,post,,,,,,,group-stage,,,,H,,0,,,,4,140,555
+687756,UECL,05/10/2023,20:00,Cukaricki Belgrade,Racing Genk,0,2,0,2,0,0,0,0,0,0,2,0,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,8287,938
+687759,UECL,05/10/2023,20:00,FC Nordsjælland,Ludogorets Razgrad,7,1,4,1,13,15,8,4,7,4,0,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,3101,13018
+687753,UECL,05/10/2023,20:00,FC Spartak Trnava,Fenerbahce,1,2,0,0,10,17,3,5,2,10,2,1,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,3929,436
+687757,UECL,05/10/2023,20:00,Fiorentina,Ferencvaros,2,2,0,1,27,12,6,6,5,3,2,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,109,622
+687752,UECL,05/10/2023,20:00,PAOK,Eintracht Frankfurt,2,1,1,0,4,18,2,7,5,6,0,1,1,1,post,,,,,,,group-stage,,,,H,,0,,,,4,605,125
+687760,UECL,26/10/2023,17:45,AZ Alkmaar,Aston Villa,1,4,0,2,11,5,3,5,4,1,3,2,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,140,362
+687762,UECL,26/10/2023,17:45,Ballkani,FC Astana,1,2,1,2,18,6,5,2,7,5,2,5,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,21526,12124
+687767,UECL,26/10/2023,17:45,FC Lugano,Club Brugge,1,3,0,1,12,17,3,5,7,7,4,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,7672,570
+687761,UECL,26/10/2023,17:45,Fenerbahce,Ludogorets Razgrad,3,1,1,0,14,16,6,8,1,5,3,5,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,436,13018
+687763,UECL,26/10/2023,17:45,KAA Gent,Breidablik,5,0,4,0,17,12,11,5,3,3,0,2,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,3611,8250
+687764,UECL,26/10/2023,17:45,KI Klaksvik,Olimpija Ljubljana,3,0,2,0,8,13,4,4,2,8,0,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,2547,500
+687766,UECL,26/10/2023,17:45,Lille,Slovan Bratislava,2,1,0,1,14,10,5,2,7,3,2,2,0,1,post,,,,,,,group-stage,,,,H,,0,,,,4,166,521
+687770,UECL,26/10/2023,20:00,Aberdeen,PAOK,2,3,0,0,8,13,3,6,2,5,1,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,263,605
+687771,UECL,26/10/2023,20:00,Bodo/Glimt,Besiktas,3,1,1,0,17,15,7,5,2,3,1,2,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,2980,1895
+687772,UECL,26/10/2023,20:00,Dinamo Zagreb,Viktoria Plzen,0,1,0,0,12,7,2,2,8,3,3,2,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,597,11706
+687773,UECL,26/10/2023,20:00,Eintracht Frankfurt,HJK Helsinki,6,0,4,0,24,9,11,6,9,5,1,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,125,502
+687768,UECL,26/10/2023,20:00,FC Spartak Trnava,FC Nordsjælland,0,2,0,1,13,9,4,5,5,5,2,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,3929,3101
+687774,UECL,26/10/2023,20:00,Fiorentina,Cukaricki Belgrade,6,0,3,0,0,0,0,0,0,0,0,2,0,1,post,,,,,,,group-stage,,,,H,,0,,,,4,109,8287
+687775,UECL,26/10/2023,20:00,Racing Genk,Ferencvaros,0,0,0,0,17,9,4,3,7,5,2,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,4,938,622
+687769,UECL,26/10/2023,20:00,Zrinjski Mostar,Legia Warsaw,1,2,1,1,9,9,3,2,2,4,2,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,5239,555
+687776,UECL,09/11/2023,15:30,FC Astana,Ballkani,0,0,0,0,11,12,1,4,5,4,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,12124,21526
+687778,UECL,09/11/2023,17:45,Besiktas,Bodo/Glimt,1,2,0,1,18,15,5,7,4,2,2,1,1,0,post,,,,,,,group-stage,,,,A,,0,,,,4,1895,2980
+687777,UECL,09/11/2023,17:45,Cukaricki Belgrade,Fiorentina,0,1,0,1,0,0,0,0,0,0,4,2,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,8287,109
+687784,UECL,09/11/2023,17:45,FC Nordsjælland,FC Spartak Trnava,1,1,1,0,15,13,4,5,5,2,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,3101,3929
+687781,UECL,09/11/2023,17:45,Ferencvaros,Racing Genk,1,1,0,0,20,14,7,4,8,4,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,622,938
+687783,UECL,09/11/2023,17:45,HJK Helsinki,Eintracht Frankfurt,0,1,0,1,9,16,3,7,9,6,0,1,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,502,125
+687782,UECL,09/11/2023,17:45,Legia Warsaw,Zrinjski Mostar,2,0,2,0,12,7,2,3,6,4,3,0,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,555,5239
+687779,UECL,09/11/2023,17:45,PAOK,Aberdeen,2,2,1,1,20,2,5,2,13,0,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,605,263
+687780,UECL,09/11/2023,17:45,Viktoria Plzen,Dinamo Zagreb,1,0,1,0,11,12,4,3,7,5,5,4,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,11706,597
+687791,UECL,09/11/2023,20:00,Aston Villa,AZ Alkmaar,2,1,0,0,12,7,6,3,8,1,0,0,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,362,140
+687790,UECL,09/11/2023,20:00,Breidablik,KAA Gent,2,3,2,1,11,17,6,4,4,6,2,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,8250,3611
+687789,UECL,09/11/2023,20:00,Club Brugge,FC Lugano,2,0,0,0,15,6,6,2,6,8,2,5,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,570,7672
+687785,UECL,09/11/2023,20:00,FC Zorya Luhansk,Maccabi Tel-Aviv,1,3,0,3,25,14,14,7,7,5,1,2,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,17520,524
+687788,UECL,09/11/2023,20:00,Ludogorets Razgrad,Fenerbahce,2,0,1,0,9,5,3,2,4,4,4,4,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,13018,436
+687787,UECL,09/11/2023,20:00,Olimpija Ljubljana,KI Klaksvik,2,0,0,0,26,2,9,0,5,2,2,2,0,1,post,,,,,,,group-stage,,,,H,,0,,,,4,500,2547
+687786,UECL,09/11/2023,20:00,Slovan Bratislava,Lille,1,1,0,0,10,11,3,3,4,4,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,521,166
+687765,UECL,25/11/2023,15:30,Maccabi Tel-Aviv,FC Zorya Luhansk,3,2,1,0,8,13,4,6,6,2,2,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,524,17520
+687803,UECL,30/11/2023,13:00,Breidablik,Maccabi Tel-Aviv,1,2,0,1,11,11,2,4,7,9,0,3,1,0,post,,,,,,,group-stage,,,,A,,0,,,,4,8250,524
+687792,UECL,30/11/2023,15:30,FC Astana,Dinamo Zagreb,0,2,0,0,10,22,1,9,3,5,2,1,1,0,post,,,,,,,group-stage,,,,A,,0,,,,4,12124,597
+687796,UECL,30/11/2023,17:45,AZ Alkmaar,Zrinjski Mostar,1,0,0,0,21,2,6,0,21,2,1,1,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,140,5239
+687797,UECL,30/11/2023,17:45,Ballkani,Viktoria Plzen,0,1,0,0,13,21,3,6,3,3,2,1,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,21526,11706
+687793,UECL,30/11/2023,17:45,Besiktas,Club Brugge,0,5,0,2,7,14,1,10,4,4,1,1,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,1895,570
+687798,UECL,30/11/2023,17:45,Bodo/Glimt,FC Lugano,5,2,1,0,11,20,8,5,2,5,3,5,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,2980,7672
+687799,UECL,30/11/2023,17:45,HJK Helsinki,Aberdeen,2,2,2,1,13,13,6,6,5,6,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,502,263
+687800,UECL,30/11/2023,17:45,KAA Gent,FC Zorya Luhansk,4,1,1,0,20,10,7,4,5,5,3,2,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,3611,17520
+687794,UECL,30/11/2023,17:45,KI Klaksvik,Slovan Bratislava,1,2,1,1,15,10,4,3,7,2,2,5,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,2547,521
+687795,UECL,30/11/2023,17:45,Olimpija Ljubljana,Lille,0,2,0,1,10,19,5,7,5,5,3,3,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,500,166
+687802,UECL,30/11/2023,20:00,Aston Villa,Legia Warsaw,2,1,1,1,12,6,5,3,5,3,4,4,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,362,555
+687806,UECL,30/11/2023,20:00,Cukaricki Belgrade,Ferencvaros,1,2,1,0,0,0,0,0,0,0,3,4,2,0,post,,,,,,,group-stage,,,,A,,0,,,,4,8287,622
+687804,UECL,30/11/2023,20:00,Eintracht Frankfurt,PAOK,1,2,0,0,21,9,7,5,8,3,2,1,1,0,post,,,,,,,group-stage,,,,A,,0,,,,4,125,605
+687805,UECL,30/11/2023,20:00,FC Nordsjælland,Fenerbahce,6,1,2,1,22,11,12,4,7,5,1,0,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,3101,436
+687801,UECL,30/11/2023,20:00,FC Spartak Trnava,Ludogorets Razgrad,1,2,0,0,6,20,2,10,1,11,2,2,0,0,post,,,,,,,group-stage,,,,A,,0,,,,4,3929,13018
+687807,UECL,30/11/2023,20:00,Fiorentina,Racing Genk,2,1,1,1,24,4,8,2,11,5,5,8,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,109,938
+687810,UECL,14/12/2023,17:45,Aberdeen,Eintracht Frankfurt,2,0,1,0,4,16,2,6,2,8,0,1,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,263,125
+687811,UECL,14/12/2023,17:45,Fenerbahce,FC Spartak Trnava,4,0,1,0,21,7,10,2,9,3,3,1,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,436,3929
+687813,UECL,14/12/2023,17:45,Ferencvaros,Fiorentina,1,1,0,0,6,12,5,2,2,5,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,622,109
+687815,UECL,14/12/2023,17:45,Legia Warsaw,AZ Alkmaar,2,0,1,0,8,4,5,1,1,3,0,0,0,1,post,,,,,,,group-stage,,,,H,,0,,,,4,555,140
+687809,UECL,14/12/2023,17:45,Ludogorets Razgrad,FC Nordsjælland,1,0,0,0,15,15,6,5,4,3,5,2,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,13018,3101
+687812,UECL,14/12/2023,17:45,PAOK,HJK Helsinki,4,2,1,1,22,8,10,2,7,4,1,1,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,605,502
+687814,UECL,14/12/2023,17:45,Racing Genk,Cukaricki Belgrade,2,0,1,0,0,0,0,0,0,0,1,3,1,0,post,,,,,,,group-stage,,,,H,,0,,,,4,938,8287
+687808,UECL,14/12/2023,17:45,Zrinjski Mostar,Aston Villa,1,1,0,0,5,10,1,6,3,8,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,4,5239,362
+687816,UECL,14/12/2023,20:00,Club Brugge,Bodo/Glimt,3,1,1,0,11,10,4,4,7,3,3,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,570,2980
+687817,UECL,14/12/2023,20:00,Dinamo Zagreb,Ballkani,3,0,0,0,15,4,8,1,3,1,2,4,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,597,21526
+687819,UECL,14/12/2023,20:00,FC Lugano,Besiktas,0,2,0,1,24,14,5,6,5,5,2,5,1,1,post,,,,,,,group-stage,,,,A,,0,,,,4,7672,1895
+687823,UECL,14/12/2023,20:00,FC Zorya Luhansk,Breidablik,4,0,3,0,14,14,7,1,4,5,5,3,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,17520,8250
+687818,UECL,14/12/2023,20:00,Lille,KI Klaksvik,3,0,1,0,14,10,6,4,5,4,1,3,0,2,post,,,,,,,group-stage,,,,H,,0,,,,4,166,2547
+687820,UECL,14/12/2023,20:00,Maccabi Tel-Aviv,KAA Gent,3,1,2,0,19,9,8,3,3,3,1,2,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,524,3611
+687821,UECL,14/12/2023,20:00,Slovan Bratislava,Olimpija Ljubljana,1,2,1,1,19,12,5,3,6,4,1,1,1,0,post,,,,,,,group-stage,,,,A,,0,,,,4,521,500
+687822,UECL,14/12/2023,20:00,Viktoria Plzen,FC Astana,3,0,0,0,28,8,9,1,5,4,2,2,0,0,post,,,,,,,group-stage,,,,H,,0,,,,4,11706,12124
+691783,UECL,15/02/2024,17:45,Molde,Legia Warsaw,3,2,3,0,11,14,6,4,5,10,5,2,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,4,2715,555
+691784,UECL,15/02/2024,17:45,Olympiacos,Ferencvaros,1,0,0,0,17,6,5,3,8,4,2,4,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,4,435,622
+691786,UECL,15/02/2024,17:45,SK Sturm Graz,Slovan Bratislava,4,1,2,1,25,7,8,2,9,2,1,2,0,1,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,4,3746,521
+691788,UECL,15/02/2024,17:45,Union St.-Gilloise,Eintracht Frankfurt,2,2,1,2,14,12,6,7,5,5,2,3,1,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,4,5807,125
+691790,UECL,15/02/2024,20:00,Ajax Amsterdam,Bodo/Glimt,2,2,0,1,14,4,5,3,6,0,2,1,0,1,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,4,139,2980
+691789,UECL,15/02/2024,20:00,Maccabi Haifa,KAA Gent,1,0,0,0,6,20,3,3,2,8,2,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,4,611,3611
+691785,UECL,15/02/2024,20:00,Real Betis,Dinamo Zagreb,0,1,0,0,16,6,3,1,8,1,3,2,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,4,244,597
+691787,UECL,15/02/2024,20:00,Servette,Ludogorets Razgrad,0,0,0,0,23,7,4,2,9,1,3,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,4,20032,13018
+691791,UECL,21/02/2024,17:00,KAA Gent,Maccabi Haifa,1,1,0,1,18,6,7,3,12,1,0,2,0,1,post,,,,,,,knockout-round-playoffs,2,1,2,A,2nd Leg - Maccabi Haifa advance 2-1 on aggregate,0,,,,4,3611,611
+691797,UECL,22/02/2024,17:45,Bodo/Glimt,Ajax Amsterdam,1,2,0,1,25,9,8,3,,,2,2,1,1,post,,,,,,,knockout-round-playoffs,2,3,4,A,2nd Leg - Ajax Amsterdam advance 4-3 on aggregate,0,1,1,1,4,2980,139
+691792,UECL,22/02/2024,17:45,Dinamo Zagreb,Real Betis,1,1,0,1,10,9,2,2,6,3,2,2,0,0,post,,,,,,,knockout-round-playoffs,2,2,1,H,2nd Leg - Dinamo Zagreb advance 2-1 on aggregate,0,,,,4,597,244
+691798,UECL,22/02/2024,17:45,Ludogorets Razgrad,Servette,0,1,0,1,16,11,7,3,7,0,3,3,0,0,post,,,,,,,knockout-round-playoffs,2,0,1,A,2nd Leg - Servette advance 1-0 on aggregate,0,,,,4,13018,20032
+691793,UECL,22/02/2024,20:00,Eintracht Frankfurt,Union St.-Gilloise,1,2,0,0,10,10,3,4,7,4,5,2,0,0,post,,,,,,,knockout-round-playoffs,2,3,4,A,2nd Leg - Union St.-Gilloise advance 4-3 on aggregate,0,,,,4,125,5807
+691794,UECL,22/02/2024,20:00,Ferencvaros,Olympiacos,0,1,0,1,11,20,1,5,3,9,2,0,0,0,post,,,,,,,knockout-round-playoffs,2,0,2,A,2nd Leg - Olympiacos advance 2-0 on aggregate,0,,,,4,622,435
+691795,UECL,22/02/2024,20:00,Legia Warsaw,Molde,0,3,0,2,15,8,2,4,7,4,2,4,0,0,post,,,,,,,knockout-round-playoffs,2,2,6,A,2nd Leg - Molde advance 6-2 on aggregate,0,,,,4,555,2715
+691796,UECL,22/02/2024,20:00,Slovan Bratislava,SK Sturm Graz,0,1,0,0,22,13,5,5,9,3,2,1,1,0,post,,,,,,,knockout-round-playoffs,2,1,5,A,2nd Leg - SK Sturm Graz advance 5-1 on aggregate,0,,,,4,521,3746
+699164,UECL,07/03/2024,17:45,Ajax Amsterdam,Aston Villa,0,0,0,0,4,4,1,1,2,5,1,2,1,1,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,139,362
+699158,UECL,07/03/2024,17:45,Molde,Club Brugge,2,1,1,0,9,13,4,2,1,7,1,0,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,2715,570
+699159,UECL,07/03/2024,17:45,Olympiacos,Maccabi Tel-Aviv,1,4,1,3,18,11,5,6,2,2,1,4,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,435,524
+699160,UECL,07/03/2024,17:45,SK Sturm Graz,Lille,0,3,0,1,15,16,2,8,6,6,1,1,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,3746,166
+699163,UECL,07/03/2024,20:00,Dinamo Zagreb,PAOK,2,0,1,0,13,8,7,0,3,5,3,3,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,597,605
+699157,UECL,07/03/2024,20:00,Maccabi Haifa,Fiorentina,3,4,2,1,7,23,4,8,2,3,2,3,1,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,611,109
+699161,UECL,07/03/2024,20:00,Servette,Viktoria Plzen,0,0,0,0,12,3,3,1,6,3,3,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,20032,11706
+699162,UECL,07/03/2024,20:00,Union St.-Gilloise,Fenerbahce,0,3,0,1,10,8,2,3,12,0,4,1,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,4,5807,436
+699167,UECL,14/03/2024,17:45,Fenerbahce,Union St.-Gilloise,0,1,0,0,8,12,1,4,4,12,2,1,0,0,post,,,,,,,round-of-16,2,3,1,H,2nd Leg - Fenerbahce advance 3-1 on aggregate,0,,,,4,436,5807
+699168,UECL,14/03/2024,17:45,Fiorentina,Maccabi Haifa,1,1,0,0,17,3,4,2,7,0,1,2,0,0,post,,,,,,,round-of-16,2,5,4,H,2nd Leg - Fiorentina advance 5-4 on aggregate,0,,,,4,109,611
+699171,UECL,14/03/2024,17:45,PAOK,Dinamo Zagreb,5,1,3,0,18,10,6,4,8,6,2,3,0,0,post,,,,,,,round-of-16,2,5,3,H,2nd Leg - PAOK advance 5-3 on aggregate,0,,,,4,605,597
+699165,UECL,14/03/2024,17:45,Viktoria Plzen,Servette,0,0,0,0,16,19,4,9,,,2,2,0,0,post,,,,,,,round-of-16,2,0,0,H,2nd Leg - Tied on aggregate - Viktoria Plzen advance 3-1 on penalties,0,1,0,0,4,11706,20032
+699172,UECL,14/03/2024,20:00,Aston Villa,Ajax Amsterdam,4,0,1,0,13,2,8,1,3,1,2,0,0,1,post,,,,,,,round-of-16,2,4,0,H,2nd Leg - Aston Villa advance 4-0 on aggregate,0,,,,4,362,139
+699166,UECL,14/03/2024,20:00,Club Brugge,Molde,3,0,1,0,16,8,7,1,3,2,1,1,0,0,post,,,,,,,round-of-16,2,4,2,H,2nd Leg - Club Brugge advance 4-2 on aggregate,0,,,,4,570,2715
+699169,UECL,14/03/2024,20:00,Lille,SK Sturm Graz,1,1,1,1,13,12,6,5,8,3,0,0,0,0,post,,,,,,,round-of-16,2,4,1,H,2nd Leg - Lille advance 4-1 on aggregate,0,,,,4,166,3746
+699170,UECL,14/03/2024,20:00,Maccabi Tel-Aviv,Olympiacos,1,6,0,3,7,19,5,8,,,1,1,0,0,post,,,,,,,round-of-16,2,5,7,A,2nd Leg - Olympiacos advance 7-5 on aggregate,0,1,1,4,4,524,435
+700733,UECL,11/04/2024,17:45,Olympiacos,Fenerbahce,3,2,2,0,13,15,7,8,6,6,2,2,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,4,435,436
+700734,UECL,11/04/2024,17:45,Viktoria Plzen,Fiorentina,0,0,0,0,3,10,1,2,2,5,3,1,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,4,11706,109
+700736,UECL,11/04/2024,20:00,Aston Villa,Lille,2,1,1,0,12,11,4,7,7,3,3,1,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,4,362,166
+700735,UECL,11/04/2024,20:00,Club Brugge,PAOK,1,0,1,0,12,6,4,1,3,2,4,2,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,4,570,605
+700739,UECL,18/04/2024,17:45,Fiorentina,Viktoria Plzen,2,0,0,0,42,2,10,0,,,1,2,0,1,post,,,,,,,quarterfinals,2,2,0,H,2nd Leg - Fiorentina advance 2-0 on aggregate,0,1,0,0,4,109,11706
+700738,UECL,18/04/2024,17:45,Lille,Aston Villa,2,1,1,0,0,0,0,0,,,4,6,0,0,post,,,,,,,quarterfinals,2,3,3,A,2nd Leg - Tied on aggregate - Aston Villa advance 4-3 on penalties,0,1,2,1,4,166,362
+700740,UECL,18/04/2024,20:00,Fenerbahce,Olympiacos,1,0,1,0,13,12,2,3,,,0,5,0,0,post,,,,,,,quarterfinals,2,3,3,A,2nd Leg - Tied on aggregate - Olympiacos advance 3-2 on penalties,0,1,1,0,4,436,435
+700737,UECL,18/04/2024,20:00,PAOK,Club Brugge,0,2,0,2,6,14,1,4,3,3,0,0,0,0,post,,,,,,,quarterfinals,2,0,3,A,2nd Leg - Club Brugge advance 3-0 on aggregate,0,,,,4,605,570
+702132,UECL,02/05/2024,20:00,Aston Villa,Olympiacos,2,4,1,2,17,8,7,5,6,4,1,1,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,362,435
+702131,UECL,02/05/2024,20:00,Fiorentina,Club Brugge,3,2,2,1,31,5,10,3,8,1,2,1,0,1,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,109,570
+702134,UECL,08/05/2024,17:45,Club Brugge,Fiorentina,1,1,1,0,4,21,2,2,3,7,5,4,1,0,post,,,,,,,semifinals,2,3,4,A,2nd Leg - Fiorentina advance 4-3 on aggregate,0,,,,4,570,109
+702133,UECL,09/05/2024,20:00,Olympiacos,Aston Villa,2,0,1,0,9,15,5,4,0,9,3,3,0,0,post,,,,,,,semifinals,2,6,2,H,2nd Leg - Olympiacos advance 6-2 on aggregate,0,,,,4,435,362
+702408,UECL,29/05/2024,20:00,Olympiacos,Fiorentina,1,0,0,0,6,17,4,4,,,1,2,0,0,post,,,,,,,final,,,,H,,1,1,0,0,4,435,109

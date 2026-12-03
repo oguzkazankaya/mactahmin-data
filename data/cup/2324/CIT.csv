@@ -1,0 +1,46 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+684533,CIT,05/08/2023,17:00,Catanzaro,Foggia,1,0,0,0,1,0,1,0,0,0,1,1,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,4,3257,4054
+684534,CIT,06/08/2023,17:00,Reggiana,Pescara,6,2,3,2,6,2,6,2,0,0,1,2,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,4,3942,3290
+684535,CIT,06/08/2023,19:00,FeralpiSalo,Vicenza,2,1,2,0,2,1,2,1,0,0,3,3,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,4,11140,120
+684536,CIT,06/08/2023,19:30,Cesena,Virtus Entella,2,2,2,0,2,2,2,2,0,0,1,2,0,0,post,,,,,,,preliminary-round,,,,H,Cesena advance 6-5 on penalties,0,,,,4,3337,11137
+684537,CIT,11/08/2023,16:45,Frosinone,Pisa,1,0,1,0,8,12,5,0,3,6,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,4057,3956
+684538,CIT,11/08/2023,17:00,Udinese,Catanzaro,4,1,1,1,17,6,8,3,3,1,1,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,118,3257
+684539,CIT,11/08/2023,20:00,Genoa,Modena,4,3,2,2,18,5,9,4,8,1,2,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,3263,2573
+684540,CIT,11/08/2023,20:15,Bologna,Cesena,2,0,1,0,14,7,5,0,1,4,0,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,107,3337
+684541,CIT,12/08/2023,16:45,Empoli,Cittadella,1,2,1,0,9,21,4,4,2,5,3,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,2574,3943
+684542,CIT,12/08/2023,17:00,Bari,Parma,0,3,0,2,9,14,2,4,8,4,3,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,106,115
+684543,CIT,12/08/2023,20:00,Hellas Verona,Ascoli,3,1,2,1,16,17,8,4,2,3,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,119,3346
+684544,CIT,12/08/2023,20:15,Cagliari,Palermo,2,1,0,0,18,19,6,6,,,2,2,0,0,post,,,,,,,first-round,,,,H,,0,1,0,0,4,2925,2923
+684545,CIT,13/08/2023,16:45,Salernitana,Ternana,1,0,1,0,8,7,3,0,3,0,2,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,3240,3175
+684546,CIT,13/08/2023,17:00,Cosenza,Sassuolo,2,5,1,1,9,21,2,11,,,2,4,0,0,post,,,,,,,first-round,,,,A,,0,1,2,2,4,8683,3997
+684547,CIT,13/08/2023,20:00,Lecce,Como,1,0,1,0,25,8,10,3,7,5,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,113,2572
+684548,CIT,13/08/2023,20:15,Monza,Reggiana,1,2,1,0,21,13,4,7,9,5,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,4007,3942
+684549,CIT,14/08/2023,16:45,Cremonese,Crotone,3,1,1,1,25,7,7,2,,,2,2,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,4,4050,3173
+684550,CIT,14/08/2023,17:00,Sampdoria,Sudtirol,1,1,1,1,26,12,5,4,6,4,1,2,0,0,post,,,,,,,first-round,,,,H,Sampdoria advance 7-6 on penalties,0,,,,4,2734,11139
+684551,CIT,14/08/2023,20:00,Spezia,Venezia,2,2,1,0,20,20,9,5,8,9,1,2,0,0,post,,,,,,,first-round,,,,H,Spezia advance 4-3 on penalties,0,,,,4,4056,17530
+684552,CIT,14/08/2023,20:15,Torino,FeralpiSalo,2,1,1,1,28,5,14,1,10,0,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,239,11140
+685779,CIT,31/10/2023,14:00,Cremonese,Cittadella,2,1,0,0,31,17,11,6,,,2,2,0,1,post,,,,,,,second-round,,,,H,,0,1,1,1,4,4050,3943
+685773,CIT,31/10/2023,17:00,Salernitana,Sampdoria,4,0,2,0,18,6,7,1,4,7,0,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,3240,2734
+685777,CIT,31/10/2023,20:00,Bologna,Hellas Verona,2,0,1,0,10,12,4,4,4,6,0,1,0,1,post,,,,,,,second-round,,,,H,,0,,,,4,107,119
+685778,CIT,01/11/2023,14:00,Genoa,Reggiana,2,1,0,1,18,11,8,3,,,2,1,0,0,post,,,,,,,second-round,,,,H,,0,1,1,1,4,3263,3942
+685780,CIT,01/11/2023,17:00,Lecce,Parma,2,4,0,2,18,8,6,5,6,4,2,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,113,115
+685776,CIT,01/11/2023,20:00,Udinese,Cagliari,1,2,0,0,8,26,1,10,,,2,2,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,4,118,2925
+685774,CIT,02/11/2023,17:00,Sassuolo,Spezia,0,0,0,0,37,14,8,4,17,4,3,4,0,0,post,,,,,,,second-round,,,,H,Sassuolo advance 5-4 on penalties,0,,,,4,3997,4056
+685775,CIT,02/11/2023,20:00,Torino,Frosinone,1,2,1,1,24,18,12,4,,,0,1,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,4,239,4057
+689836,CIT,05/12/2023,20:00,Lazio,Genoa,1,0,1,0,11,11,5,2,5,1,1,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,112,3263
+689837,CIT,06/12/2023,20:00,Fiorentina,Parma,2,2,0,2,29,18,7,8,8,3,3,2,0,0,post,,,,,,,round-of-16,,,,H,Fiorentina advance 4-1 on penalties,0,,,,4,109,115
+689838,CIT,19/12/2023,20:00,Napoli,Frosinone,0,4,0,0,9,13,2,8,4,6,3,5,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,114,4057
+689839,CIT,20/12/2023,20:00,Internazionale,Bologna,1,2,0,0,21,7,6,2,,,1,3,0,0,post,,,,,,,round-of-16,,,,A,,0,1,0,0,4,110,107
+689841,CIT,02/01/2024,20:00,AC Milan,Cagliari,4,1,2,0,14,8,7,3,5,4,0,3,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,103,2925
+689843,CIT,03/01/2024,17:00,Atalanta,Sassuolo,3,1,1,0,25,10,8,4,7,7,0,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,105,3997
+689840,CIT,03/01/2024,20:00,AS Roma,Cremonese,2,1,0,1,19,8,4,1,7,5,3,5,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,104,4050
+689842,CIT,04/01/2024,20:00,Juventus,Salernitana,6,1,2,1,22,2,12,2,8,1,0,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,111,3240
+694583,CIT,09/01/2024,20:00,Fiorentina,Bologna,0,0,0,0,14,12,5,5,10,4,1,2,0,0,post,,,,,,,quarterfinals,,,,H,Fiorentina advance 5-4 on penalties,0,,,,4,109,107
+694581,CIT,10/01/2024,17:00,Lazio,AS Roma,1,0,0,0,9,9,5,2,3,1,3,1,1,2,post,,,,,,,quarterfinals,,,,H,,0,,,,4,112,104
+694582,CIT,10/01/2024,20:00,AC Milan,Atalanta,1,2,1,1,10,11,5,5,7,3,2,2,1,1,post,,,,,,,quarterfinals,,,,A,,0,,,,4,103,105
+694584,CIT,11/01/2024,20:00,Juventus,Frosinone,4,0,2,0,23,10,10,3,5,3,3,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,111,4057
+695629,CIT,02/04/2024,20:00,Juventus,Lazio,2,0,0,0,9,11,3,0,6,7,2,0,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,111,112
+695630,CIT,03/04/2024,20:00,Fiorentina,Atalanta,1,0,1,0,20,10,4,3,9,3,2,3,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,4,109,105
+695631,CIT,23/04/2024,20:00,Lazio,Juventus,2,1,1,0,9,8,5,2,2,5,0,1,0,0,post,,,,,,,semifinals,2,2,3,A,2nd Leg - Juventus advance 3-2 on aggregate,0,,,,4,112,111
+695632,CIT,24/04/2024,20:00,Atalanta,Fiorentina,4,1,1,0,17,9,6,4,2,3,2,2,0,1,post,,,,,,,semifinals,2,4,2,H,2nd Leg - Atalanta advance 4-2 on aggregate,0,,,,4,105,109
+702196,CIT,15/05/2024,20:00,Atalanta,Juventus,0,1,0,1,13,9,0,2,2,2,3,2,0,1,post,,,,,,,final,,,,A,,1,,,,4,105,111

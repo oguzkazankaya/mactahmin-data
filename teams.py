@@ -365,7 +365,7 @@ def main():
     # kupa / Avrupa maç dosyalarındaki takımlar (ESPN kimliğiyle; logolar kimlikten)
     espn_to_name = {t["espn"]: n for n, t in teams.items() if t.get("espn")}
     for folder, codes in EVENT_FILES.items():
-        for s in seasons[:3]:
+        for s in seasons:  # 3 yıllık kupa arşivi: ligler gibi 4 sezon
             for code in codes:
                 for r in read_csv(f"{ROOT}/{folder}/{s}/{code}.csv"):
                     for side in ("Home", "Away"):
@@ -387,7 +387,7 @@ def main():
                 if r.get("Name") and r.get("Logo"):
                     tff_logo.setdefault(r["Name"], r["Logo"])
     for code, paths in (("T2", [f"{ROOT}/{s}/T2.csv" for s in seasons] + [f"{ROOT}/schedule/{seasons[0]}/T2.csv"]),
-                        ("TKF", [f"{ROOT}/cup/{s}/TKF.csv" for s in seasons[:3]])):
+                        ("TKF", [f"{ROOT}/cup/{s}/TKF.csv" for s in seasons])):
         for path in paths:
             current = f"/{seasons[0]}/" in path
             for r in read_csv(path):

@@ -1,0 +1,64 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+671670,DFB,11/08/2023,17:00,Saarbrücken,Karlsruher SC,2,1,0,0,12,13,6,5,4,4,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,18741,4471
+671669,DFB,11/08/2023,17:00,SV Sandhausen,Hannover 96,3,3,1,2,25,14,5,6,,,2,2,0,0,post,,,,,,,first-round,,,,H,SV Sandhausen advance 4-2 on penalties,0,1,3,3,4,6392,2428
+671650,DFB,11/08/2023,17:00,TuS Bersenbrück,Borussia Mönchengladbach,0,7,0,4,7,23,2,10,4,6,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21939,268
+671652,DFB,11/08/2023,19:45,TSV Eintracht Braunschweig,Schalke 04,1,3,1,2,12,5,5,4,7,3,1,1,1,1,post,,,,,,,first-round,,,,A,,0,,,,4,3067,133
+671654,DFB,12/08/2023,12:00,FC Carl Zeiss Jena,Hertha Berlin,0,5,0,1,11,21,2,13,4,7,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,9865,129
+671677,DFB,12/08/2023,12:00,TSG Balingen,VfB Stuttgart,0,4,0,3,3,24,1,10,3,5,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21936,134
+671676,DFB,12/08/2023,14:30,FC Gütersloh 2000,Holstein Kiel,0,2,0,0,18,18,6,8,10,8,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21935,7884
+671673,DFB,12/08/2023,14:30,Schott,Borussia Dortmund,1,6,1,3,6,24,1,10,1,6,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21508,124
+671667,DFB,12/08/2023,14:30,SV Atlas Delmenhorst,St. Pauli,0,5,0,1,6,29,4,8,1,12,1,0,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,20023,270
+671658,DFB,12/08/2023,14:30,Teutonia Ottensen,Bayer Leverkusen,0,8,0,3,5,22,1,11,3,10,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21510,131
+671659,DFB,12/08/2023,14:30,Viktoria Köln,Werder Bremen,3,2,0,1,18,9,10,5,7,2,1,2,0,1,post,,,,,,,first-round,,,,H,,0,,,,4,17492,137
+671656,DFB,12/08/2023,14:45,FC Oberneuland,1. FC Nürnberg,1,9,0,6,5,38,1,16,1,14,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,7319,269
+671651,DFB,12/08/2023,17:00,Arminia Bielefeld,VfL Bochum,2,2,2,1,6,22,2,7,,,3,1,0,0,post,,,,,,,first-round,,,,H,Arminia Bielefeld advance 4-1 on penalties,0,1,2,2,4,2506,121
+671663,DFB,12/08/2023,17:00,Hallescher FC,SpVgg Greuther Fürth,0,1,0,1,5,17,0,4,1,8,2,3,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,6318,3070
+671666,DFB,12/08/2023,17:00,SV Elversberg,Mainz,0,1,0,0,5,27,2,8,1,4,1,2,1,0,post,,,,,,,first-round,,,,A,,0,,,,4,10388,2950
+671678,DFB,13/08/2023,12:00,Rostock FC,1. FC Heidenheim 1846,0,8,0,5,1,39,0,21,0,5,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21937,6418
+671664,DFB,13/08/2023,12:00,Rot-Weiss Essen,Hamburg SV,3,4,1,1,18,25,6,7,,,0,2,0,0,post,,,,,,,first-round,,,,A,,0,1,3,3,4,9705,127
+671649,DFB,13/08/2023,14:30,1. FC Lokomotive Leipzig,Eintracht Frankfurt,0,7,0,1,4,16,2,11,3,5,3,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,20987,125
+671662,DFB,13/08/2023,14:30,FV Illertissen,Fortuna Düsseldorf,1,3,1,2,13,12,2,6,5,4,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,15601,9707
+671668,DFB,13/08/2023,14:30,Oberachern,SC Freiburg,0,2,0,0,7,30,2,11,2,10,3,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21512,126
+671672,DFB,13/08/2023,14:30,SpVgg Unterhaching,FC Augsburg,2,0,1,0,6,16,3,3,2,4,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,136,3841
+671671,DFB,13/08/2023,14:30,TuS Makkabi,VfL Wolfsburg,0,6,0,2,3,18,0,13,1,8,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,21938,138
+671657,DFB,13/08/2023,14:30,TuS Rot-Weiß Koblenz,Kaiserslautern,0,5,0,3,5,23,2,9,2,11,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,19239,130
+671655,DFB,13/08/2023,17:00,Energie Cottbus,SC Paderborn 07,0,7,0,3,7,11,4,7,6,2,3,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,123,3307
+671660,DFB,13/08/2023,17:00,FC Astoria Walldorf,1. FC Union Berlin,0,4,0,3,9,18,5,8,5,5,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,9543,598
+671661,DFB,13/08/2023,17:00,FSV Frankfurt,Hansa Rostock,1,1,1,0,13,33,5,6,,,3,3,0,0,post,,,,,,,first-round,,,,A,Hansa Rostock advance 3-0 on penalties,0,1,1,1,4,6608,128
+671653,DFB,14/08/2023,17:00,FC 08 Homburg,SV Darmstadt 98,3,0,1,0,8,27,5,9,1,18,3,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,4,7026,3812
+671665,DFB,14/08/2023,17:00,SSV Jahn Regensburg,1. FC Magdeburg,1,2,0,1,13,7,5,4,3,1,4,5,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,11017,10382
+671674,DFB,14/08/2023,17:00,VfB Lübeck,TSG Hoffenheim,1,4,1,1,14,27,3,15,4,10,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,10387,7911
+671675,DFB,14/08/2023,19:45,VfL Osnabruck,FC Cologne,1,3,0,1,17,14,7,6,,,3,2,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,4,7013,122
+671679,DFB,26/09/2023,19:45,Preußen Münster,Bayern Munich,0,4,0,3,11,26,3,9,3,11,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,9867,132
+671680,DFB,27/09/2023,19:45,SV Wehen Wiesbaden,RB Leipzig,2,3,1,2,16,14,7,8,4,5,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,4,3769,11420
+688520,DFB,31/10/2023,17:00,FC 08 Homburg,SpVgg Greuther Fürth,2,1,1,0,5,18,2,6,4,6,2,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,7026,3070
+688526,DFB,31/10/2023,17:00,St. Pauli,Schalke 04,2,1,0,1,27,7,9,3,,,1,1,0,0,post,,,,,,,second-round,,,,H,,0,1,1,1,4,270,133
+688513,DFB,31/10/2023,17:00,VfB Stuttgart,1. FC Union Berlin,1,0,1,0,16,7,3,0,4,5,2,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,134,598
+688512,DFB,31/10/2023,17:00,VfL Wolfsburg,RB Leipzig,1,0,1,0,12,11,5,1,6,6,6,3,0,1,post,,,,,,,second-round,,,,H,,0,,,,4,138,11420
+688517,DFB,31/10/2023,19:45,Arminia Bielefeld,Hamburg SV,1,1,1,0,19,44,7,10,,,4,3,0,0,post,,,,,,,second-round,,,,A,Hamburg SV advance 4-3 on penalties,0,1,1,1,4,2506,127
+688519,DFB,31/10/2023,19:45,Borussia Mönchengladbach,1. FC Heidenheim 1846,3,1,3,0,14,5,4,1,6,4,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,268,6418
+688514,DFB,31/10/2023,19:45,Kaiserslautern,FC Cologne,3,2,1,0,9,13,4,3,1,5,2,2,0,2,post,,,,,,,second-round,,,,H,,0,,,,4,130,122
+688511,DFB,31/10/2023,19:45,SpVgg Unterhaching,Fortuna Düsseldorf,3,6,1,0,25,26,10,9,,,3,4,0,0,post,,,,,,,second-round,,,,A,,0,1,3,3,4,136,9707
+688518,DFB,01/11/2023,17:00,Borussia Dortmund,TSG Hoffenheim,1,0,1,0,22,6,7,3,8,3,1,1,0,1,post,,,,,,,second-round,,,,H,,0,,,,4,124,7911
+688523,DFB,01/11/2023,17:00,Holstein Kiel,1. FC Magdeburg,3,3,0,2,27,21,11,9,,,1,2,0,0,post,,,,,,,second-round,,,,A,1. FC Magdeburg advance 4-3 on penalties,0,1,2,2,4,7884,10382
+688522,DFB,01/11/2023,17:00,SC Freiburg,SC Paderborn 07,1,3,0,2,20,5,9,3,7,3,1,7,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,126,3307
+688521,DFB,01/11/2023,17:00,SV Sandhausen,Bayer Leverkusen,2,5,0,1,11,30,3,11,4,8,3,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,6392,131
+688515,DFB,01/11/2023,19:45,1. FC Nürnberg,Hansa Rostock,3,2,0,0,25,23,5,8,,,1,4,0,0,post,,,,,,,second-round,,,,H,,0,1,2,2,4,269,128
+688524,DFB,01/11/2023,19:45,Hertha Berlin,Mainz,3,0,1,0,11,9,5,1,6,1,1,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,129,2950
+688516,DFB,01/11/2023,19:45,Saarbrücken,Bayern Munich,2,1,1,1,4,18,2,7,0,9,3,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,4,18741,132
+688525,DFB,01/11/2023,19:45,Viktoria Köln,Eintracht Frankfurt,0,2,0,1,13,12,3,7,4,7,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,4,17492,125
+689895,DFB,05/12/2023,17:00,1. FC Magdeburg,Fortuna Düsseldorf,1,2,1,0,12,21,2,6,3,6,2,1,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,10382,9707
+689899,DFB,05/12/2023,17:00,Kaiserslautern,1. FC Nürnberg,2,0,0,0,20,8,8,2,8,4,3,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,130,269
+689896,DFB,05/12/2023,19:45,Borussia Mönchengladbach,VfL Wolfsburg,1,0,0,0,11,14,3,3,,,0,2,0,0,post,,,,,,,round-of-16,,,,H,,0,1,0,0,4,268,138
+689897,DFB,05/12/2023,19:45,FC 08 Homburg,St. Pauli,1,4,1,1,1,15,1,5,1,7,1,3,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,4,7026,270
+689901,DFB,06/12/2023,17:00,Bayer Leverkusen,SC Paderborn 07,3,1,2,0,15,9,8,4,5,3,1,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,131,3307
+689902,DFB,06/12/2023,17:00,Saarbrücken,Eintracht Frankfurt,2,0,0,0,8,8,3,2,3,2,1,2,0,1,post,,,,,,,round-of-16,,,,H,,0,,,,4,18741,125
+689898,DFB,06/12/2023,19:45,Hertha Berlin,Hamburg SV,3,3,1,2,24,17,5,8,,,3,4,0,0,post,,,,,,,round-of-16,,,,H,Hertha Berlin advance 5-3 on penalties,0,1,2,2,4,129,127
+689900,DFB,06/12/2023,19:45,VfB Stuttgart,Borussia Dortmund,2,0,0,0,17,11,7,4,4,2,2,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,4,134,124
+690843,DFB,30/01/2024,19:45,St. Pauli,Fortuna Düsseldorf,2,2,0,1,12,9,3,4,,,3,1,0,0,post,,,,,,,quarterfinals,,,,A,Fortuna Düsseldorf advance 4-3 on penalties,0,1,1,1,4,270,9707
+690842,DFB,31/01/2024,19:45,Hertha Berlin,Kaiserslautern,1,3,0,2,21,13,7,5,4,2,2,1,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,4,129,130
+690844,DFB,06/02/2024,19:45,Bayer Leverkusen,VfB Stuttgart,3,2,0,1,16,12,6,5,8,4,2,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,131,134
+690845,DFB,12/03/2024,19:30,Saarbrücken,Borussia Mönchengladbach,2,1,1,1,10,21,2,5,2,9,3,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,4,18741,268
+699056,DFB,02/04/2024,19:45,Saarbrücken,Kaiserslautern,0,2,0,0,15,8,2,4,4,2,6,3,0,0,post,,,,,,,semifinals,,,,A,,0,,,,4,18741,130
+699057,DFB,03/04/2024,19:45,Bayer Leverkusen,Fortuna Düsseldorf,4,0,3,0,22,8,8,5,8,1,0,1,0,0,post,,,,,,,semifinals,,,,H,,0,,,,4,131,9707
+701602,DFB,25/05/2024,19:00,Kaiserslautern,Bayer Leverkusen,0,1,0,1,7,14,2,4,1,5,2,1,0,1,post,,,,,,,final,,,,A,,1,,,,4,130,131

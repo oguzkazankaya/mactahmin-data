@@ -43,6 +43,7 @@ NEUTRAL_SEMIS = {"FAC"}
 # uzatma oynanmayan kupalar: berabere biten maç doğrudan penaltıya gider (yalnız finalde uzatma var).
 # İtalya ve Fransa kupaları 2024-25 / 2025-26 maç özetlerinden doğrulandı (penaltı maçlarında uzatma olayı yok)
 NO_EXTRA_TIME = {"EFL", "CIT", "CDF"}
+SEASONS = 4  # tutulan sezon sayısı (bu sezon dahil)
 FOLDER = {**{c: "euro" for c in COMPS}, **{c: "cup" for c in CUPS}}
 UA = "Mozilla/5.0 (X11; Linux x86_64) mactahmin-data-mirror"
 LONDON = ZoneInfo("Europe/London")
@@ -462,7 +463,11 @@ def main():
     idx = EloIndex(ratings, fixtures)
     print(f"ClubElo: {len(idx.elo)} takım, {len(idx.fixtures)} fikstür satırı")
 
-    for sy in (start - 2, start - 1, start):
+    # bu sezon + 3 geçmiş sezon (ligler gibi 3 yıllık arşiv). Biten sezonun dosyası bir kez doldurulur, sonra yalnızca okunur.
+    # ONLY_SEASON=2023 gibi verilirse yalnız o sezon işlenir (elle arşiv doldurma)
+    only = os.environ.get("ONLY_SEASON")
+    years = [int(only)] if only else list(range(start - (SEASONS - 1), start + 1))
+    for sy in years:
         for code, slug in {**COMPS, **CUPS}.items():
             if code in COMPS:
                 update_table(code, slug, sy, finished=sy < start)
