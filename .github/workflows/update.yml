@@ -21,18 +21,22 @@ jobs:
       - name: Lig CSV verisini indir (football-data)
         run: bash fetch.sh
       - name: Avrupa kupalari ve ClubElo (ESPN)
+        id: euro
         continue-on-error: true
         timeout-minutes: 20
         run: python3 fetch_euro.py
       - name: Sezon fiksturu (ESPN)
+        id: schedule
         continue-on-error: true
         timeout-minutes: 20
         run: python3 fetch_schedule.py
       - name: Dogrulama (ESPN ile karsilastirma, duzeltmeler, puan cezalari)
+        id: verify
         continue-on-error: true
         timeout-minutes: 15
         run: python3 verify.py
       - name: Bulten (uygulamanin tahmin motoruyla; site bu dosyalari okur)
+        id: bulletin
         continue-on-error: true
         timeout-minutes: 15
         run: bash bulletin.sh
@@ -45,3 +49,13 @@ jobs:
           git commit -m "Veri guncellemesi $(date -u +%Y-%m-%d)"
           git pull --rebase --autostash origin main || true
           git push
+      # adımlar birbirini durdurmasın diye hata yutuluyor; ama bir adım düştüyse çalışma kırmızı görünsün
+      - name: Basarisiz adim var mi
+        if: always()
+        run: |
+          bad=""
+          [ "${{ steps.euro.outcome }}" = "failure" ] && bad="$bad avrupa"
+          [ "${{ steps.schedule.outcome }}" = "failure" ] && bad="$bad fikstur"
+          [ "${{ steps.verify.outcome }}" = "failure" ] && bad="$bad dogrulama"
+          [ "${{ steps.bulletin.outcome }}" = "failure" ] && bad="$bad bulten"
+          if [ -n "$bad" ]; then echo "::error::Basarisiz adimlar:$bad"; exit 1; fi

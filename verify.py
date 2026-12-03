@@ -133,6 +133,8 @@ def espn_events(slug, d):
             "hs": t["home"].get("score"), "as": t["away"].get("score"),
             "state": st.get("state"), "completed": st.get("completed"), "name": st.get("name", ""),
             "local": utc.astimezone(LONDON),
+            # saat henüz belli değilse ESPN yer tutucu saat gösterir (ör. 00:00): saat düzeltmesine kullanılmaz
+            "timeValid": ev.get("timeValid", True) is not False,
         })
     return out if js is not None else None
 
@@ -193,7 +195,7 @@ def main():
                     elif (str(int(float(r["FTHG"]))), str(int(float(r["FTAG"])))) != (str(best["hs"]), str(best["as"])):
                         new = {"FTHG": best["hs"], "FTAG": best["as"],
                                "Note": f"Skor düzeltildi: {r['FTHG']}-{r['FTAG']} yerine ESPN {best['hs']}-{best['as']}"}
-                elif not played and best["state"] == "pre":
+                elif not played and best["state"] == "pre" and best["timeValid"]:
                     nd, nt = best["local"].strftime("%d/%m/%Y"), best["local"].strftime("%H:%M")
                     if nd != r["Date"] or (r.get("Time") and nt != r.get("Time")):
                         new = {"NewDate": nd, "NewTime": nt, "Note": f"Tarih / saat değişti: {r['Date']} {r.get('Time', '')} -> {nd} {nt}"}
@@ -207,6 +209,10 @@ def main():
                         found += 1
                     corrections[key] = row
                 elif key in corrections and played and corrections[key].get("FTHG", "") == "" and corrections[key].get("NewDate", "") == "":
+                    corrections.pop(key, None)
+                elif (key in corrections and corrections[key].get("FTHG", "") == "" and corrections[key].get("NewDate", "") != ""
+                      and (played or (best["state"] == "pre" and best["timeValid"]))):
+                    # ESPN eski saate döndü ya da maç oynandı: kalmış tarih / saat düzeltmesi artık yanlış saat uygular
                     corrections.pop(key, None)
                 elif key in corrections and played and (str(int(float(r["FTHG"]))), str(int(float(r["FTAG"])))) == (corrections[key].get("FTHG"), corrections[key].get("FTAG")):
                     # veri kaynağı da artık aynı sonucu veriyor: düzeltmeye gerek kalmadı

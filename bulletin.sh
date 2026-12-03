@@ -14,8 +14,12 @@ git clone -q --depth 1 -b "$APP_REF" https://github.com/oguzkazankaya/mactahmin-
   || { rm -rf "$WORK/app"; git clone -q --depth 1 https://github.com/oguzkazankaya/mactahmin-app "$WORK/app"; }
 curl -sSfL -o "$WORK/kc.zip" "https://github.com/JetBrains/kotlin/releases/download/v$KV/kotlin-compiler-$KV.zip"
 unzip -q "$WORK/kc.zip" -d "$WORK"
-"$WORK/kotlinc/bin/kotlinc" "$WORK"/app/app/src/main/java/com/mactahmin/app/core/*.kt "$WORK/app/tools/bulletin/Export.kt" \
-  -include-runtime -d "$WORK/bulletin.jar" 2>&1 | grep -v '^warning' || true
+# derleme hatası gizlenmesin: uyarılar süzülür, hata olursa çıktı gösterilip adım başarısız olur
+if ! "$WORK/kotlinc/bin/kotlinc" "$WORK"/app/app/src/main/java/com/mactahmin/app/core/*.kt "$WORK/app/tools/bulletin/Export.kt" \
+  -include-runtime -d "$WORK/bulletin.jar" > "$WORK/kc.log" 2>&1 || [ ! -s "$WORK/bulletin.jar" ]; then
+  grep -v '^warning' "$WORK/kc.log" || true
+  echo "Bulten motoru derlenemedi"; exit 1
+fi
 rm -rf data/bulletin.new
 java -cp "$WORK/bulletin.jar" com.mactahmin.tools.ExportKt data data/bulletin.new
 [ -s data/bulletin.new/index.json ] || { echo "Bulten eksik uretildi (index.json yok)"; exit 1; }

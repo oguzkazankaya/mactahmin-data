@@ -38,7 +38,12 @@ ROOT = "data"
 FIELDS = ["Id", "Div", "Date", "Time", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "HTHG", "HTAG",
           "HS", "AS", "HST", "AST", "HC", "AC", "HY", "AY", "HR", "AR", "Status",
           "HomeElo", "AwayElo", "PH", "PD", "PA", "POver25",
-          "Stage", "Leg", "AggHome", "AggAway", "Advance", "Note", "Neutral", "ET", "RegHG", "RegAG"]
+          "Stage", "Leg", "AggHome", "AggAway", "Advance", "Note", "Neutral", "ET", "RegHG", "RegAG", "Pv"]
+# Biten maç satırını yazan ayrıştırıcının sürümü. Kural değişince (ör. ikinci sarı, 90 dakika skoru) artırılır:
+# daha eski sürümle yazılmış biten maçların günleri yeniden çekilir; çekilemeyen gün sonraki çalışmada tekrar denenir.
+PARSER_V = 2
+# bir çalışmada yeniden çekilecek en fazla eski gün (adım zaman aşımına düşmesin, kalan sonraki turlara)
+REDO_MAX = 40
 TABLE_FIELDS = ["Rank", "Team", "P", "W", "D", "L", "GF", "GA", "GD", "Pts", "Note"]
 # Gelecekteki maçlar için kaç gün ileri bakılır (lig aşamasının kalan haftaları dahil)
 AHEAD_DAYS = 120
@@ -142,7 +147,7 @@ def parse_event(ev, div):
                     hy -= tid == hid; ay -= tid == aid
                     booked.discard((tid, ath))
         row.update({"HTHG": hthg, "HTAG": htag, "HY": hy, "AY": ay, "HR": hr, "AR": ar,
-                    "ET": 1 if et else "", "RegHG": rhg if et else "", "RegAG": rag if et else ""})
+                    "ET": 1 if et else "", "RegHG": rhg if et else "", "RegAG": rag if et else "", "Pv": PARSER_V})
 
         def stat(c, name):
             for s in c.get("statistics", []):
@@ -192,10 +197,16 @@ def update_comp(code, slug, start_year, today):
         last = min(s_end, today + timedelta(days=AHEAD_DAYS))
     else:
         first, last = s_start, s_end
-    # 90 dakika skoru (RegHG) eklenmeden önce yazılmış eleme maçları: o günler bir kez yeniden çekilir
+    # eski ayrıştırıcıyla yazılmış biten maçların günleri yeniden çekilir (en yenisinden başlayarak, sınırlı sayıda)
+    def old_parse(r):
+        try:
+            return int(r.get("Pv") or 0) < PARSER_V
+        except ValueError:
+            return True
     redo = {datetime.strptime(r["Date"], "%d/%m/%Y").date() for r in rows.values()
-            if "RegHG" not in r and r.get("Status") == "post" and r.get("Stage") not in ("", "league-phase")
+            if old_parse(r) and r.get("Status") == "post"
             and re.match(r"\d{2}/\d{2}/\d{4}$", r.get("Date", ""))}
+    redo = set(sorted(redo, reverse=True)[:REDO_MAX])
     if first > last and not redo:
         return rows
     span = {first + timedelta(days=i) for i in range((last - first).days + 1)} if first <= last else set()
@@ -214,6 +225,14 @@ def update_comp(code, slug, start_year, today):
                     seen.add(r["Id"])
                     n += 1
         time.sleep(0.15)
+    # yeniden çekilen günde ESPN'in artık göstermediği biten maç: sonsuza dek yeniden denenmesin
+    for r in rows.values():
+        if r.get("Status") == "post" and r["Id"] not in seen and old_parse(r):
+            try:
+                if datetime.strptime(r["Date"], "%d/%m/%Y").date() in ok_days:
+                    r["Pv"] = PARSER_V
+            except (KeyError, ValueError):
+                pass
     # taranan aralıkta artık görünmeyen (ertelenen / silinen) oynanmamış maçları kaldır
     for rid in list(rows):
         r = rows[rid]
