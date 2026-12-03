@@ -1,154 +1,154 @@
-Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral
-757971,UECL,02/10/2025,17:45,Dynamo Kyiv,Crystal Palace,0,2,0,1,10,13,1,7,3,5,1,2,0,1,post,,,,,,,league-phase,,,,,,0
-757966,UECL,02/10/2025,17:45,FC Noah,Rijeka,1,0,1,0,15,2,3,1,2,1,1,3,0,1,post,,,,,,,league-phase,,,,,,0
-757967,UECL,02/10/2025,17:45,Jagiellonia Bialystok,Hamrun Spartans,1,0,0,0,19,8,7,4,7,5,2,2,0,1,post,,,,,,,league-phase,,,,,,0
-757970,UECL,02/10/2025,17:45,KuPS Kuopio,Drita Gjilan,1,1,0,0,6,12,3,4,1,2,4,0,0,0,post,,,,,,,league-phase,,,,,,0
-757968,UECL,02/10/2025,17:45,Lausanne Sports,Breidablik,3,0,3,0,16,13,8,2,2,7,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757965,UECL,02/10/2025,17:45,Lech Poznan,Rapid Vienna,4,1,3,0,18,9,9,2,2,4,3,1,0,0,post,,,,,,,league-phase,,,,,,0
-757973,UECL,02/10/2025,17:45,Omonia Nicosia,Mainz,0,1,0,0,8,17,3,2,4,8,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757972,UECL,02/10/2025,17:45,Rayo Vallecano,KF Shkëndija,2,0,2,0,20,1,10,1,12,0,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757969,UECL,02/10/2025,17:45,Zrinjski Mostar,Lincoln Red Imps,5,0,3,0,24,8,10,0,4,4,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757976,UECL,02/10/2025,20:00,Aberdeen,Shakhtar Donetsk,2,3,1,1,12,11,5,4,4,6,4,4,0,0,post,,,,,,,league-phase,,,,,,0
-757978,UECL,02/10/2025,20:00,AEK Larnaca,AZ Alkmaar,4,0,1,0,23,6,10,2,6,2,2,3,0,1,post,,,,,,,league-phase,,,,,,0
-757977,UECL,02/10/2025,20:00,Fiorentina,Sigma Olomouc,2,0,1,0,14,7,4,4,8,0,3,1,0,0,post,,,,,,,league-phase,,,,,,0
-757974,UECL,02/10/2025,20:00,Legia Warsaw,Samsunspor,0,1,0,1,19,6,2,2,8,2,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-757982,UECL,02/10/2025,20:00,NK Celje,AEK Athens,3,1,1,1,21,9,9,5,9,4,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-757975,UECL,02/10/2025,20:00,Raków Czestochowa,Universitatea Craiova,2,0,0,0,22,4,10,0,10,1,0,2,0,1,post,,,,,,,league-phase,,,,,,0
-757980,UECL,02/10/2025,20:00,Shelbourne,BK Häcken,0,0,0,0,7,11,1,3,3,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757981,UECL,02/10/2025,20:00,Slovan Bratislava,Strasbourg,1,2,0,2,22,5,6,4,6,1,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-757979,UECL,02/10/2025,20:00,Sparta Prague,Shamrock Rovers,4,1,2,0,19,2,8,1,7,2,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-757987,UECL,23/10/2025,17:45,AEK Athens,Aberdeen,6,0,3,0,27,8,10,2,5,2,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757997,UECL,23/10/2025,17:45,AZ Alkmaar,Slovan Bratislava,1,0,1,0,30,3,11,1,12,0,1,4,0,1,post,,,,,,,league-phase,,,,,,0
-757990,UECL,23/10/2025,17:45,BK Häcken,Rayo Vallecano,2,2,1,1,10,11,4,4,10,5,5,5,0,1,post,,,,,,,league-phase,,,,,,0
-757988,UECL,23/10/2025,17:45,Breidablik,KuPS Kuopio,0,0,0,0,16,8,3,2,10,6,1,0,0,1,post,,,,,,,league-phase,,,,,,0
-757989,UECL,23/10/2025,17:45,Drita Gjilan,Omonia Nicosia,1,1,1,1,4,13,2,5,2,8,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-757991,UECL,23/10/2025,17:45,KF Shkëndija,Shelbourne,1,0,0,0,13,9,1,1,4,1,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757985,UECL,23/10/2025,17:45,Rapid Vienna,Fiorentina,0,3,0,1,13,17,3,7,2,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757984,UECL,23/10/2025,17:45,Shakhtar Donetsk,Legia Warsaw,1,2,0,1,11,11,3,3,3,3,3,1,0,0,post,,,,,,,league-phase,,,,,,0
-757983,UECL,23/10/2025,17:45,Strasbourg,Jagiellonia Bialystok,1,1,0,0,25,3,7,2,9,0,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-758000,UECL,23/10/2025,20:00,Crystal Palace,AEK Larnaca,0,1,0,0,15,4,1,2,8,2,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757992,UECL,23/10/2025,20:00,Hamrun Spartans,Lausanne Sports,0,1,0,1,15,10,1,5,6,4,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-757999,UECL,23/10/2025,20:00,Lincoln Red Imps,Lech Poznan,2,1,1,0,12,21,3,5,4,6,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757998,UECL,23/10/2025,20:00,Mainz,Zrinjski Mostar,1,0,1,0,15,2,4,0,7,2,1,4,0,1,post,,,,,,,league-phase,,,,,,0
-757993,UECL,23/10/2025,20:00,Samsunspor,Dynamo Kyiv,3,0,2,0,14,5,5,0,4,6,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-757994,UECL,23/10/2025,20:00,Shamrock Rovers,NK Celje,0,2,0,2,12,14,4,4,4,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757995,UECL,23/10/2025,20:00,Sigma Olomouc,Raków Czestochowa,1,1,0,0,8,14,1,6,3,2,4,3,0,0,post,,,,,,,league-phase,,,,,,0
-757996,UECL,23/10/2025,20:00,Universitatea Craiova,FC Noah,1,1,1,0,6,16,2,4,2,4,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757986,UECL,24/10/2025,15:00,Rijeka,Sparta Prague,1,0,0,0,9,10,2,3,4,3,3,5,0,0,post,,,,,,,league-phase,,,,,,0
-758006,UECL,06/11/2025,17:45,AEK Athens,Shamrock Rovers,1,1,0,1,30,1,8,1,10,0,2,4,0,0,post,,,,,,,league-phase,,,,,,0
-758003,UECL,06/11/2025,17:45,AEK Larnaca,Aberdeen,0,0,0,0,11,5,2,0,5,5,1,0,0,0,post,,,,,,,league-phase,,,,,,0
-758008,UECL,06/11/2025,17:45,FC Noah,Sigma Olomouc,1,2,1,2,5,17,2,4,0,4,4,2,0,0,post,,,,,,,league-phase,,,,,,0
-758004,UECL,06/11/2025,17:45,KuPS Kuopio,Slovan Bratislava,3,1,1,1,18,7,7,2,6,0,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-758009,UECL,06/11/2025,17:45,Mainz,Fiorentina,2,1,0,1,13,12,4,4,3,2,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-758007,UECL,06/11/2025,17:45,NK Celje,Legia Warsaw,2,1,0,1,11,17,5,9,3,6,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-758001,UECL,06/11/2025,17:45,Samsunspor,Hamrun Spartans,3,0,1,0,16,4,8,1,4,1,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-758002,UECL,06/11/2025,17:45,Shakhtar Donetsk,Breidablik,2,0,1,0,16,5,4,0,8,2,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-758005,UECL,06/11/2025,17:45,Sparta Prague,Raków Czestochowa,0,0,0,0,11,6,5,1,7,2,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-758016,UECL,06/11/2025,20:00,BK Häcken,Strasbourg,1,2,0,1,17,9,5,6,6,3,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-758018,UECL,06/11/2025,20:00,Crystal Palace,AZ Alkmaar,3,1,2,0,21,9,7,4,2,1,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-758015,UECL,06/11/2025,20:00,Dynamo Kyiv,Zrinjski Mostar,6,0,1,0,10,10,7,3,4,6,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-758010,UECL,06/11/2025,20:00,KF Shkëndija,Jagiellonia Bialystok,1,1,0,0,7,8,3,3,2,4,3,2,0,1,post,,,,,,,league-phase,,,,,,0
-758014,UECL,06/11/2025,20:00,Lausanne Sports,Omonia Nicosia,1,1,1,1,21,7,6,3,6,4,2,4,0,0,post,,,,,,,league-phase,,,,,,0
-758017,UECL,06/11/2025,20:00,Lincoln Red Imps,Rijeka,1,1,0,1,12,10,5,5,4,2,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-758012,UECL,06/11/2025,20:00,Rapid Vienna,Universitatea Craiova,0,1,0,1,10,17,1,8,3,3,5,4,0,1,post,,,,,,,league-phase,,,,,,0
-758013,UECL,06/11/2025,20:00,Rayo Vallecano,Lech Poznan,3,2,0,2,29,9,6,3,7,6,4,2,0,0,post,,,,,,,league-phase,,,,,,0
-758011,UECL,06/11/2025,20:00,Shelbourne,Drita Gjilan,0,1,0,0,11,20,2,5,6,3,1,0,1,0,post,,,,,,,league-phase,,,,,,0
-758019,UECL,27/11/2025,17:45,AZ Alkmaar,Shelbourne,2,0,0,0,22,5,9,2,8,6,2,4,0,0,post,,,,,,,league-phase,,,,,,0
-758020,UECL,27/11/2025,17:45,Hamrun Spartans,Lincoln Red Imps,3,1,0,0,22,10,11,4,8,1,5,3,1,1,post,,,,,,,league-phase,,,,,,0
-758021,UECL,27/11/2025,17:45,Lech Poznan,Lausanne Sports,2,0,0,0,6,16,3,5,3,8,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-758022,UECL,27/11/2025,17:45,Omonia Nicosia,Dynamo Kyiv,2,0,1,0,11,13,5,4,4,8,2,5,0,0,post,,,,,,,league-phase,,,,,,0
-758023,UECL,27/11/2025,17:45,Raków Czestochowa,Rapid Vienna,4,1,2,0,15,10,5,3,8,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-758025,UECL,27/11/2025,17:45,Sigma Olomouc,NK Celje,2,1,2,1,21,11,7,4,3,5,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-758024,UECL,27/11/2025,17:45,Slovan Bratislava,Rayo Vallecano,2,1,0,1,9,23,3,7,10,5,5,5,0,0,post,,,,,,,league-phase,,,,,,0
-758026,UECL,27/11/2025,17:45,Universitatea Craiova,Mainz,1,0,0,0,8,9,2,1,1,6,4,3,0,0,post,,,,,,,league-phase,,,,,,0
-758027,UECL,27/11/2025,17:45,Zrinjski Mostar,BK Häcken,2,1,0,1,12,14,6,3,3,7,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-758028,UECL,27/11/2025,20:00,Aberdeen,FC Noah,1,1,1,0,9,10,3,3,1,7,4,1,0,0,post,,,,,,,league-phase,,,,,,0
-758029,UECL,27/11/2025,20:00,Breidablik,Samsunspor,2,2,1,1,12,18,4,6,5,7,1,0,0,0,post,,,,,,,league-phase,,,,,,0
-758036,UECL,27/11/2025,20:00,Drita Gjilan,KF Shkëndija,1,0,1,0,5,19,2,3,2,10,2,4,0,0,post,,,,,,,league-phase,,,,,,0
-758030,UECL,27/11/2025,20:00,Fiorentina,AEK Athens,0,1,0,1,9,12,3,4,7,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-758033,UECL,27/11/2025,20:00,Jagiellonia Bialystok,KuPS Kuopio,1,0,0,0,17,6,9,0,7,5,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-758032,UECL,27/11/2025,20:00,Legia Warsaw,Sparta Prague,0,1,0,1,12,12,5,2,3,10,4,1,0,0,post,,,,,,,league-phase,,,,,,0
-758031,UECL,27/11/2025,20:00,Rijeka,AEK Larnaca,0,0,0,0,23,6,5,1,7,1,1,7,0,0,post,,,,,,,league-phase,,,,,,0
-758035,UECL,27/11/2025,20:00,Shamrock Rovers,Shakhtar Donetsk,1,2,0,1,6,19,3,8,4,8,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-758034,UECL,27/11/2025,20:00,Strasbourg,Crystal Palace,2,1,0,1,13,16,6,4,4,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-758038,UECL,11/12/2025,17:45,BK Häcken,AEK Larnaca,1,1,0,0,18,8,4,4,3,4,1,4,0,0,post,,,,,,,league-phase,,,,,,0
-758041,UECL,11/12/2025,17:45,Breidablik,Shamrock Rovers,3,1,1,1,10,7,4,2,5,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-758042,UECL,11/12/2025,17:45,Drita Gjilan,AZ Alkmaar,0,3,0,1,6,25,1,9,4,6,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-758043,UECL,11/12/2025,17:45,FC Noah,Legia Warsaw,2,1,0,1,21,11,5,3,6,5,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-758044,UECL,11/12/2025,17:45,Fiorentina,Dynamo Kyiv,2,1,1,0,20,9,8,2,5,5,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-758037,UECL,11/12/2025,17:45,Jagiellonia Bialystok,Rayo Vallecano,1,2,1,1,12,11,2,3,2,8,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-758045,UECL,11/12/2025,17:45,KF Shkëndija,Slovan Bratislava,2,0,2,0,11,8,4,0,2,4,4,2,0,0,post,,,,,,,league-phase,,,,,,0
-758039,UECL,11/12/2025,17:45,Samsunspor,AEK Athens,1,2,1,0,17,13,4,3,7,4,1,4,0,0,post,,,,,,,league-phase,,,,,,0
-758040,UECL,11/12/2025,17:45,Universitatea Craiova,Sparta Prague,1,2,0,0,7,15,4,3,0,9,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-758052,UECL,11/12/2025,20:00,Aberdeen,Strasbourg,0,1,0,1,11,9,2,6,9,7,2,5,0,0,post,,,,,,,league-phase,,,,,,0
-758053,UECL,11/12/2025,20:00,Hamrun Spartans,Shakhtar Donetsk,0,2,0,0,5,18,2,8,3,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-758054,UECL,11/12/2025,20:00,KuPS Kuopio,Lausanne Sports,0,0,0,0,14,21,1,2,4,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-758050,UECL,11/12/2025,20:00,Lech Poznan,Mainz,1,1,1,1,20,13,8,5,2,5,2,3,0,1,post,,,,,,,league-phase,,,,,,0
-758046,UECL,11/12/2025,20:00,Lincoln Red Imps,Sigma Olomouc,2,1,1,1,9,18,3,3,1,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-758047,UECL,11/12/2025,20:00,Raków Czestochowa,Zrinjski Mostar,1,0,1,0,13,14,3,7,7,3,0,3,0,0,post,,,,,,,league-phase,,,,,,0
-758051,UECL,11/12/2025,20:00,Rapid Vienna,Omonia Nicosia,0,1,0,1,16,4,7,2,3,1,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-758048,UECL,11/12/2025,20:00,Rijeka,NK Celje,3,0,0,0,21,8,10,3,5,2,2,1,0,1,post,,,,,,,league-phase,,,,,,0
-758049,UECL,11/12/2025,20:00,Shelbourne,Crystal Palace,0,3,0,3,5,28,1,10,2,9,2,0,0,0,post,,,,,,,league-phase,,,,,,0
-758056,UECL,18/12/2025,20:00,AEK Athens,Universitatea Craiova,3,2,0,1,19,15,5,5,7,4,4,5,0,1,post,,,,,,,league-phase,,,,,,0
-758057,UECL,18/12/2025,20:00,AEK Larnaca,KF Shkëndija,1,0,0,0,17,3,3,1,5,4,1,2,0,1,post,,,,,,,league-phase,,,,,,0
-758058,UECL,18/12/2025,20:00,AZ Alkmaar,Jagiellonia Bialystok,0,0,0,0,14,4,2,1,8,5,4,1,0,1,post,,,,,,,league-phase,,,,,,0
-758060,UECL,18/12/2025,20:00,Crystal Palace,KuPS Kuopio,2,2,1,0,13,3,6,2,10,1,3,0,0,1,post,,,,,,,league-phase,,,,,,0
-758061,UECL,18/12/2025,20:00,Dynamo Kyiv,FC Noah,2,0,1,0,7,8,4,2,5,4,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-758062,UECL,18/12/2025,20:00,Lausanne Sports,Fiorentina,1,0,0,0,17,11,5,4,6,7,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-758063,UECL,18/12/2025,20:00,Legia Warsaw,Lincoln Red Imps,4,1,1,0,31,4,9,2,10,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-758055,UECL,18/12/2025,20:00,Mainz,Samsunspor,2,0,1,0,13,7,5,2,5,3,0,3,0,0,post,,,,,,,league-phase,,,,,,0
-758059,UECL,18/12/2025,20:00,NK Celje,Shelbourne,0,0,0,0,23,13,7,4,8,5,2,6,0,0,post,,,,,,,league-phase,,,,,,0
-758064,UECL,18/12/2025,20:00,Omonia Nicosia,Raków Czestochowa,0,1,0,0,13,11,2,6,1,1,4,2,0,0,post,,,,,,,league-phase,,,,,,0
-758065,UECL,18/12/2025,20:00,Rayo Vallecano,Drita Gjilan,3,0,1,0,17,8,5,2,3,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-758067,UECL,18/12/2025,20:00,Shakhtar Donetsk,Rijeka,0,0,0,0,9,4,5,1,2,2,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-758071,UECL,18/12/2025,20:00,Shamrock Rovers,Hamrun Spartans,3,1,2,1,26,10,14,3,7,4,4,1,0,1,post,,,,,,,league-phase,,,,,,0
-758070,UECL,18/12/2025,20:00,Sigma Olomouc,Lech Poznan,1,2,0,2,18,7,2,4,4,0,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-758066,UECL,18/12/2025,20:00,Slovan Bratislava,BK Häcken,1,0,0,0,17,18,10,1,8,7,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-758069,UECL,18/12/2025,20:00,Sparta Prague,Aberdeen,3,0,2,0,13,3,6,0,6,1,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-758068,UECL,18/12/2025,20:00,Strasbourg,Breidablik,3,1,1,1,22,9,11,2,8,3,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-758072,UECL,18/12/2025,20:00,Zrinjski Mostar,Rapid Vienna,1,1,0,1,19,9,5,4,6,2,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-401854526,UECL,19/02/2026,17:45,FC Noah,AZ Alkmaar,1,0,0,0,13,9,4,3,1,6,2,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401854525,UECL,19/02/2026,17:45,KuPS Kuopio,Lech Poznan,0,2,0,2,2,28,0,12,1,8,1,1,1,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401854529,UECL,19/02/2026,17:45,Sigma Olomouc,Lausanne Sports,1,1,0,1,21,9,6,2,8,3,2,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401854522,UECL,19/02/2026,17:45,Zrinjski Mostar,Crystal Palace,1,1,0,1,5,11,3,5,0,3,2,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401854523,UECL,19/02/2026,20:00,Drita Gjilan,NK Celje,2,3,0,2,18,13,5,6,7,3,2,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401854524,UECL,19/02/2026,20:00,Jagiellonia Bialystok,Fiorentina,0,3,0,0,11,13,0,6,3,4,1,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401854528,UECL,19/02/2026,20:00,KF Shkëndija,Samsunspor,0,1,0,0,3,17,1,7,0,2,0,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401854527,UECL,19/02/2026,20:00,Omonia Nicosia,Rijeka,0,1,0,0,14,8,5,4,7,2,5,3,0,1,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401854534,UECL,26/02/2026,17:45,Fiorentina,Jagiellonia Bialystok,2,4,0,2,22,15,8,10,6,3,4,5,0,1,post,,,,,,,knockout-round-playoffs,2,5,4,H,2nd Leg - Fiorentina advance 5-4 on aggregate,0
-401854532,UECL,26/02/2026,17:45,NK Celje,Drita Gjilan,3,2,3,1,13,17,9,7,4,5,3,4,0,0,post,,,,,,,knockout-round-playoffs,2,6,4,H,2nd Leg - NK Celje advance 6-4 on aggregate,0
-401854530,UECL,26/02/2026,17:45,Rijeka,Omonia Nicosia,3,1,0,1,13,15,5,6,1,7,1,4,0,0,post,,,,,,,knockout-round-playoffs,2,4,1,H,2nd Leg - Rijeka advance 4-1 on aggregate,0
-401854535,UECL,26/02/2026,17:45,Samsunspor,KF Shkëndija,4,0,0,0,17,7,9,0,6,1,1,3,0,0,post,,,,,,,knockout-round-playoffs,2,5,0,H,2nd Leg - Samsunspor advance 5-0 on aggregate,0
-401854531,UECL,26/02/2026,20:00,AZ Alkmaar,FC Noah,4,0,2,0,16,4,7,1,7,1,3,1,0,0,post,,,,,,,knockout-round-playoffs,2,4,1,H,2nd Leg - AZ Alkmaar advance 4-1 on aggregate,0
-401854533,UECL,26/02/2026,20:00,Crystal Palace,Zrinjski Mostar,2,0,1,0,14,4,5,0,5,3,3,3,0,0,post,,,,,,,knockout-round-playoffs,2,3,1,H,2nd Leg - Crystal Palace advance 3-1 on aggregate,0
-401854537,UECL,26/02/2026,20:00,Lausanne Sports,Sigma Olomouc,1,2,1,2,14,7,3,3,7,5,1,3,0,0,post,,,,,,,knockout-round-playoffs,2,2,3,A,2nd Leg - Sigma Olomouc advance 3-2 on aggregate,0
-401854536,UECL,26/02/2026,20:00,Lech Poznan,KuPS Kuopio,1,0,0,0,17,9,5,1,6,1,2,0,0,0,post,,,,,,,knockout-round-playoffs,2,3,0,H,2nd Leg - Lech Poznan advance 3-0 on aggregate,0
-401862855,UECL,12/03/2026,17:45,AZ Alkmaar,Sparta Prague,2,1,1,0,27,6,7,3,8,2,1,3,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862853,UECL,12/03/2026,17:45,Lech Poznan,Shakhtar Donetsk,1,3,0,1,8,16,3,7,0,1,2,4,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862848,UECL,12/03/2026,17:45,Rijeka,Strasbourg,1,2,0,1,19,13,8,6,9,3,2,3,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862847,UECL,12/03/2026,17:45,Samsunspor,Rayo Vallecano,1,3,1,2,11,8,5,5,2,2,4,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862854,UECL,12/03/2026,20:00,Crystal Palace,AEK Larnaca,0,0,0,0,13,2,4,0,6,3,1,0,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862846,UECL,12/03/2026,20:00,Fiorentina,Raków Czestochowa,2,1,0,0,18,7,6,3,8,3,3,4,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862845,UECL,12/03/2026,20:00,NK Celje,AEK Athens,0,4,0,3,8,20,1,11,8,5,2,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862856,UECL,12/03/2026,20:00,Sigma Olomouc,Mainz,0,0,0,0,8,5,1,2,1,2,1,1,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862851,UECL,19/03/2026,17:45,AEK Athens,NK Celje,0,2,0,2,14,6,5,3,11,1,1,1,0,0,post,,,,,,,round-of-16,2,4,2,H,2nd Leg - AEK Athens advance 4-2 on aggregate,0
-401862858,UECL,19/03/2026,17:45,AEK Larnaca,Crystal Palace,1,2,0,1,6,28,3,7,1,10,4,4,2,0,post,,,,,,,round-of-16,2,1,2,A,2nd Leg - Crystal Palace advance 2-1 on aggregate,0
-401862859,UECL,19/03/2026,17:45,Mainz,Sigma Olomouc,2,0,0,0,18,6,6,1,5,1,3,4,0,1,post,,,,,,,round-of-16,2,2,0,H,2nd Leg - Mainz advance 2-0 on aggregate,0
-401862849,UECL,19/03/2026,17:45,Raków Czestochowa,Fiorentina,1,2,0,0,14,21,2,7,2,5,3,3,0,0,post,,,,,,,round-of-16,2,2,4,A,2nd Leg - Fiorentina advance 4-2 on aggregate,0
-401862852,UECL,19/03/2026,20:00,Rayo Vallecano,Samsunspor,0,1,0,0,19,9,6,2,13,1,2,5,0,1,post,,,,,,,round-of-16,2,3,2,H,2nd Leg - Rayo Vallecano advance 3-2 on aggregate,0
-401862860,UECL,19/03/2026,20:00,Shakhtar Donetsk,Lech Poznan,1,2,0,2,10,15,1,7,4,5,3,2,1,0,post,,,,,,,round-of-16,2,4,3,H,2nd Leg - Shakhtar Donetsk advance 4-3 on aggregate,0
-401862857,UECL,19/03/2026,20:00,Sparta Prague,AZ Alkmaar,0,4,0,1,6,16,1,5,5,7,2,2,0,0,post,,,,,,,round-of-16,2,1,6,A,2nd Leg - AZ Alkmaar advance 6-1 on aggregate,0
-401862850,UECL,19/03/2026,20:00,Strasbourg,Rijeka,1,1,0,1,15,18,4,2,4,8,0,3,0,0,post,,,,,,,round-of-16,2,3,2,H,2nd Leg - Strasbourg advance 3-2 on aggregate,0
-401862919,UECL,09/04/2026,17:45,Rayo Vallecano,AEK Athens,3,0,2,0,10,11,4,2,1,8,1,4,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-401862917,UECL,09/04/2026,20:00,Crystal Palace,Fiorentina,3,0,2,0,17,8,6,2,3,1,1,2,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-401862920,UECL,09/04/2026,20:00,Mainz,Strasbourg,2,0,2,0,18,9,6,2,8,4,2,3,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-401862918,UECL,09/04/2026,20:00,Shakhtar Donetsk,AZ Alkmaar,3,0,0,0,12,9,6,3,4,7,1,2,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-401862922,UECL,16/04/2026,17:45,AZ Alkmaar,Shakhtar Donetsk,2,2,0,0,8,14,3,6,3,3,5,4,0,0,post,,,,,,,quarterfinals,2,2,5,A,2nd Leg - Shakhtar Donetsk advance 5-2 on aggregate,0
-401862923,UECL,16/04/2026,20:00,AEK Athens,Rayo Vallecano,3,1,2,0,21,10,9,4,8,2,2,3,0,0,post,,,,,,,quarterfinals,2,3,4,A,2nd Leg - Rayo Vallecano advance 4-3 on aggregate,0
-401862921,UECL,16/04/2026,20:00,Fiorentina,Crystal Palace,2,1,1,1,16,9,6,3,6,1,5,3,0,0,post,,,,,,,quarterfinals,2,2,4,A,2nd Leg - Crystal Palace advance 4-2 on aggregate,0
-401862924,UECL,16/04/2026,20:00,Strasbourg,Mainz,4,0,2,0,10,7,7,1,5,4,5,4,0,1,post,,,,,,,quarterfinals,2,4,2,H,2nd Leg - Strasbourg advance 4-2 on aggregate,0
-401862926,UECL,30/04/2026,20:00,Rayo Vallecano,Strasbourg,1,0,0,0,24,5,8,0,5,1,4,5,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0
-401862925,UECL,30/04/2026,20:00,Shakhtar Donetsk,Crystal Palace,1,3,0,1,16,10,1,7,13,1,3,2,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0
-401862927,UECL,07/05/2026,20:00,Crystal Palace,Shakhtar Donetsk,2,1,1,1,11,17,5,6,1,5,0,1,0,0,post,,,,,,,semifinals,2,5,2,H,2nd Leg - Crystal Palace advance 5-2 on aggregate,0
-401862928,UECL,07/05/2026,20:00,Strasbourg,Rayo Vallecano,0,1,0,1,11,22,3,8,5,6,2,3,0,0,post,,,,,,,semifinals,2,0,2,A,2nd Leg - Rayo Vallecano advance 2-0 on aggregate,0
-401862929,UECL,27/05/2026,20:00,Crystal Palace,Rayo Vallecano,1,0,0,0,11,10,3,1,4,1,3,6,0,0,post,,,,,,,final,,,,H,,1
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv
+757971,UECL,02/10/2025,17:45,Dynamo Kyiv,Crystal Palace,0,2,0,1,10,13,1,7,3,5,1,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757966,UECL,02/10/2025,17:45,FC Noah,Rijeka,1,0,1,0,15,2,3,1,2,1,1,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757967,UECL,02/10/2025,17:45,Jagiellonia Bialystok,Hamrun Spartans,1,0,0,0,19,8,7,4,7,5,2,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757970,UECL,02/10/2025,17:45,KuPS Kuopio,Drita Gjilan,1,1,0,0,6,12,3,4,1,2,4,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757968,UECL,02/10/2025,17:45,Lausanne Sports,Breidablik,3,0,3,0,16,13,8,2,2,7,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757965,UECL,02/10/2025,17:45,Lech Poznan,Rapid Vienna,4,1,3,0,18,9,9,2,2,4,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757973,UECL,02/10/2025,17:45,Omonia Nicosia,Mainz,0,1,0,0,8,17,3,2,4,8,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757972,UECL,02/10/2025,17:45,Rayo Vallecano,KF Shkëndija,2,0,2,0,20,1,10,1,12,0,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757969,UECL,02/10/2025,17:45,Zrinjski Mostar,Lincoln Red Imps,5,0,3,0,24,8,10,0,4,4,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757976,UECL,02/10/2025,20:00,Aberdeen,Shakhtar Donetsk,2,3,1,1,12,11,5,4,4,6,4,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757978,UECL,02/10/2025,20:00,AEK Larnaca,AZ Alkmaar,4,0,1,0,23,6,10,2,6,2,2,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757977,UECL,02/10/2025,20:00,Fiorentina,Sigma Olomouc,2,0,1,0,14,7,4,4,8,0,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757974,UECL,02/10/2025,20:00,Legia Warsaw,Samsunspor,0,1,0,1,19,6,2,2,8,2,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757982,UECL,02/10/2025,20:00,NK Celje,AEK Athens,3,1,1,1,21,9,9,5,9,4,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757975,UECL,02/10/2025,20:00,Raków Czestochowa,Universitatea Craiova,2,0,0,0,22,4,10,0,10,1,0,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757980,UECL,02/10/2025,20:00,Shelbourne,BK Häcken,0,0,0,0,7,11,1,3,3,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757981,UECL,02/10/2025,20:00,Slovan Bratislava,Strasbourg,1,2,0,2,22,5,6,4,6,1,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757979,UECL,02/10/2025,20:00,Sparta Prague,Shamrock Rovers,4,1,2,0,19,2,8,1,7,2,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757987,UECL,23/10/2025,17:45,AEK Athens,Aberdeen,6,0,3,0,27,8,10,2,5,2,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757997,UECL,23/10/2025,17:45,AZ Alkmaar,Slovan Bratislava,1,0,1,0,30,3,11,1,12,0,1,4,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757990,UECL,23/10/2025,17:45,BK Häcken,Rayo Vallecano,2,2,1,1,10,11,4,4,10,5,5,5,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757988,UECL,23/10/2025,17:45,Breidablik,KuPS Kuopio,0,0,0,0,16,8,3,2,10,6,1,0,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757989,UECL,23/10/2025,17:45,Drita Gjilan,Omonia Nicosia,1,1,1,1,4,13,2,5,2,8,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757991,UECL,23/10/2025,17:45,KF Shkëndija,Shelbourne,1,0,0,0,13,9,1,1,4,1,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757985,UECL,23/10/2025,17:45,Rapid Vienna,Fiorentina,0,3,0,1,13,17,3,7,2,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757984,UECL,23/10/2025,17:45,Shakhtar Donetsk,Legia Warsaw,1,2,0,1,11,11,3,3,3,3,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757983,UECL,23/10/2025,17:45,Strasbourg,Jagiellonia Bialystok,1,1,0,0,25,3,7,2,9,0,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758000,UECL,23/10/2025,20:00,Crystal Palace,AEK Larnaca,0,1,0,0,15,4,1,2,8,2,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757992,UECL,23/10/2025,20:00,Hamrun Spartans,Lausanne Sports,0,1,0,1,15,10,1,5,6,4,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757999,UECL,23/10/2025,20:00,Lincoln Red Imps,Lech Poznan,2,1,1,0,12,21,3,5,4,6,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757998,UECL,23/10/2025,20:00,Mainz,Zrinjski Mostar,1,0,1,0,15,2,4,0,7,2,1,4,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757993,UECL,23/10/2025,20:00,Samsunspor,Dynamo Kyiv,3,0,2,0,14,5,5,0,4,6,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757994,UECL,23/10/2025,20:00,Shamrock Rovers,NK Celje,0,2,0,2,12,14,4,4,4,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757995,UECL,23/10/2025,20:00,Sigma Olomouc,Raków Czestochowa,1,1,0,0,8,14,1,6,3,2,4,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757996,UECL,23/10/2025,20:00,Universitatea Craiova,FC Noah,1,1,1,0,6,16,2,4,2,4,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757986,UECL,24/10/2025,15:00,Rijeka,Sparta Prague,1,0,0,0,9,10,2,3,4,3,3,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758006,UECL,06/11/2025,17:45,AEK Athens,Shamrock Rovers,1,1,0,1,30,1,8,1,10,0,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758003,UECL,06/11/2025,17:45,AEK Larnaca,Aberdeen,0,0,0,0,11,5,2,0,5,5,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758008,UECL,06/11/2025,17:45,FC Noah,Sigma Olomouc,1,2,1,2,5,17,2,4,0,4,4,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758004,UECL,06/11/2025,17:45,KuPS Kuopio,Slovan Bratislava,3,1,1,1,18,7,7,2,6,0,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758009,UECL,06/11/2025,17:45,Mainz,Fiorentina,2,1,0,1,13,12,4,4,3,2,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758007,UECL,06/11/2025,17:45,NK Celje,Legia Warsaw,2,1,0,1,11,17,5,9,3,6,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758001,UECL,06/11/2025,17:45,Samsunspor,Hamrun Spartans,3,0,1,0,16,4,8,1,4,1,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758002,UECL,06/11/2025,17:45,Shakhtar Donetsk,Breidablik,2,0,1,0,16,5,4,0,8,2,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758005,UECL,06/11/2025,17:45,Sparta Prague,Raków Czestochowa,0,0,0,0,11,6,5,1,7,2,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758016,UECL,06/11/2025,20:00,BK Häcken,Strasbourg,1,2,0,1,17,9,5,6,6,3,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758018,UECL,06/11/2025,20:00,Crystal Palace,AZ Alkmaar,3,1,2,0,21,9,7,4,2,1,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758015,UECL,06/11/2025,20:00,Dynamo Kyiv,Zrinjski Mostar,6,0,1,0,10,10,7,3,4,6,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758010,UECL,06/11/2025,20:00,KF Shkëndija,Jagiellonia Bialystok,1,1,0,0,7,8,3,3,2,4,3,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+758014,UECL,06/11/2025,20:00,Lausanne Sports,Omonia Nicosia,1,1,1,1,21,7,6,3,6,4,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758017,UECL,06/11/2025,20:00,Lincoln Red Imps,Rijeka,1,1,0,1,12,10,5,5,4,2,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758012,UECL,06/11/2025,20:00,Rapid Vienna,Universitatea Craiova,0,1,0,1,10,17,1,8,3,3,5,4,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+758013,UECL,06/11/2025,20:00,Rayo Vallecano,Lech Poznan,3,2,0,2,29,9,6,3,7,6,4,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758011,UECL,06/11/2025,20:00,Shelbourne,Drita Gjilan,0,1,0,0,11,20,2,5,6,3,1,0,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758019,UECL,27/11/2025,17:45,AZ Alkmaar,Shelbourne,2,0,0,0,22,5,9,2,8,6,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758020,UECL,27/11/2025,17:45,Hamrun Spartans,Lincoln Red Imps,3,1,0,0,22,10,11,4,8,1,4,2,1,1,post,,,,,,,league-phase,,,,,,0,,,,2
+758021,UECL,27/11/2025,17:45,Lech Poznan,Lausanne Sports,2,0,0,0,6,16,3,5,3,8,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758022,UECL,27/11/2025,17:45,Omonia Nicosia,Dynamo Kyiv,2,0,1,0,11,13,5,4,4,8,2,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758023,UECL,27/11/2025,17:45,Raków Czestochowa,Rapid Vienna,4,1,2,0,15,10,5,3,8,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758025,UECL,27/11/2025,17:45,Sigma Olomouc,NK Celje,2,1,2,1,21,11,7,4,3,5,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758024,UECL,27/11/2025,17:45,Slovan Bratislava,Rayo Vallecano,2,1,0,1,9,23,3,7,10,5,5,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758026,UECL,27/11/2025,17:45,Universitatea Craiova,Mainz,1,0,0,0,8,9,2,1,1,6,4,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758027,UECL,27/11/2025,17:45,Zrinjski Mostar,BK Häcken,2,1,0,1,12,14,6,3,3,7,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758028,UECL,27/11/2025,20:00,Aberdeen,FC Noah,1,1,1,0,9,10,3,3,1,7,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758029,UECL,27/11/2025,20:00,Breidablik,Samsunspor,2,2,1,1,12,18,4,6,5,7,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758036,UECL,27/11/2025,20:00,Drita Gjilan,KF Shkëndija,1,0,1,0,5,19,2,3,2,10,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758030,UECL,27/11/2025,20:00,Fiorentina,AEK Athens,0,1,0,1,9,12,3,4,7,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758033,UECL,27/11/2025,20:00,Jagiellonia Bialystok,KuPS Kuopio,1,0,0,0,17,6,9,0,7,5,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758032,UECL,27/11/2025,20:00,Legia Warsaw,Sparta Prague,0,1,0,1,12,12,5,2,3,10,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758031,UECL,27/11/2025,20:00,Rijeka,AEK Larnaca,0,0,0,0,23,6,5,1,7,1,1,7,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758035,UECL,27/11/2025,20:00,Shamrock Rovers,Shakhtar Donetsk,1,2,0,1,6,19,3,8,4,8,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758034,UECL,27/11/2025,20:00,Strasbourg,Crystal Palace,2,1,0,1,13,16,6,4,4,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758038,UECL,11/12/2025,17:45,BK Häcken,AEK Larnaca,1,1,0,0,18,8,4,4,3,4,1,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758041,UECL,11/12/2025,17:45,Breidablik,Shamrock Rovers,3,1,1,1,10,7,4,2,5,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758042,UECL,11/12/2025,17:45,Drita Gjilan,AZ Alkmaar,0,3,0,1,6,25,1,9,4,6,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758043,UECL,11/12/2025,17:45,FC Noah,Legia Warsaw,2,1,0,1,21,11,5,3,6,5,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758044,UECL,11/12/2025,17:45,Fiorentina,Dynamo Kyiv,2,1,1,0,20,9,8,2,5,5,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758037,UECL,11/12/2025,17:45,Jagiellonia Bialystok,Rayo Vallecano,1,2,1,1,12,11,2,3,2,8,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758045,UECL,11/12/2025,17:45,KF Shkëndija,Slovan Bratislava,2,0,2,0,11,8,4,0,2,4,4,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758039,UECL,11/12/2025,17:45,Samsunspor,AEK Athens,1,2,1,0,17,13,4,3,7,4,1,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758040,UECL,11/12/2025,17:45,Universitatea Craiova,Sparta Prague,1,2,0,0,7,15,4,3,0,9,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758052,UECL,11/12/2025,20:00,Aberdeen,Strasbourg,0,1,0,1,11,9,2,6,9,7,2,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758053,UECL,11/12/2025,20:00,Hamrun Spartans,Shakhtar Donetsk,0,2,0,0,5,18,2,8,3,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758054,UECL,11/12/2025,20:00,KuPS Kuopio,Lausanne Sports,0,0,0,0,14,21,1,2,4,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758050,UECL,11/12/2025,20:00,Lech Poznan,Mainz,1,1,1,1,20,13,8,5,2,5,2,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+758046,UECL,11/12/2025,20:00,Lincoln Red Imps,Sigma Olomouc,2,1,1,1,9,18,3,3,1,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758047,UECL,11/12/2025,20:00,Raków Czestochowa,Zrinjski Mostar,1,0,1,0,13,14,3,7,7,3,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758051,UECL,11/12/2025,20:00,Rapid Vienna,Omonia Nicosia,0,1,0,1,16,4,7,2,3,1,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758048,UECL,11/12/2025,20:00,Rijeka,NK Celje,3,0,0,0,21,8,10,3,5,2,2,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+758049,UECL,11/12/2025,20:00,Shelbourne,Crystal Palace,0,3,0,3,5,28,1,10,2,9,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758056,UECL,18/12/2025,20:00,AEK Athens,Universitatea Craiova,3,2,0,1,19,15,5,5,7,4,4,4,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+758057,UECL,18/12/2025,20:00,AEK Larnaca,KF Shkëndija,1,0,0,0,17,3,3,1,5,4,1,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+758058,UECL,18/12/2025,20:00,AZ Alkmaar,Jagiellonia Bialystok,0,0,0,0,14,4,2,1,8,5,4,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+758060,UECL,18/12/2025,20:00,Crystal Palace,KuPS Kuopio,2,2,1,0,13,3,6,2,10,1,3,0,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+758061,UECL,18/12/2025,20:00,Dynamo Kyiv,FC Noah,2,0,1,0,7,8,4,2,5,4,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758062,UECL,18/12/2025,20:00,Lausanne Sports,Fiorentina,1,0,0,0,17,11,5,4,6,7,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758063,UECL,18/12/2025,20:00,Legia Warsaw,Lincoln Red Imps,4,1,1,0,31,4,9,2,10,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758055,UECL,18/12/2025,20:00,Mainz,Samsunspor,2,0,1,0,13,7,5,2,5,3,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758059,UECL,18/12/2025,20:00,NK Celje,Shelbourne,0,0,0,0,23,13,7,4,8,5,2,6,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758064,UECL,18/12/2025,20:00,Omonia Nicosia,Raków Czestochowa,0,1,0,0,13,11,2,6,1,1,4,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758065,UECL,18/12/2025,20:00,Rayo Vallecano,Drita Gjilan,3,0,1,0,17,8,5,2,3,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758067,UECL,18/12/2025,20:00,Shakhtar Donetsk,Rijeka,0,0,0,0,9,4,5,1,2,2,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758071,UECL,18/12/2025,20:00,Shamrock Rovers,Hamrun Spartans,3,1,2,1,26,10,14,3,7,4,4,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+758070,UECL,18/12/2025,20:00,Sigma Olomouc,Lech Poznan,1,2,0,2,18,7,2,4,4,0,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758066,UECL,18/12/2025,20:00,Slovan Bratislava,BK Häcken,1,0,0,0,17,18,10,1,8,7,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758069,UECL,18/12/2025,20:00,Sparta Prague,Aberdeen,3,0,2,0,13,3,6,0,6,1,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758068,UECL,18/12/2025,20:00,Strasbourg,Breidablik,3,1,1,1,22,9,11,2,8,3,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+758072,UECL,18/12/2025,20:00,Zrinjski Mostar,Rapid Vienna,1,1,0,1,19,9,5,4,6,2,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+401854526,UECL,19/02/2026,17:45,FC Noah,AZ Alkmaar,1,0,0,0,13,9,4,3,1,6,2,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401854525,UECL,19/02/2026,17:45,KuPS Kuopio,Lech Poznan,0,2,0,2,2,28,0,12,1,8,1,1,1,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401854529,UECL,19/02/2026,17:45,Sigma Olomouc,Lausanne Sports,1,1,0,1,21,9,6,2,8,3,2,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401854522,UECL,19/02/2026,17:45,Zrinjski Mostar,Crystal Palace,1,1,0,1,5,11,3,5,0,3,2,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401854523,UECL,19/02/2026,20:00,Drita Gjilan,NK Celje,2,3,0,2,18,13,5,6,7,3,2,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401854524,UECL,19/02/2026,20:00,Jagiellonia Bialystok,Fiorentina,0,3,0,0,11,13,0,6,3,4,1,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401854528,UECL,19/02/2026,20:00,KF Shkëndija,Samsunspor,0,1,0,0,3,17,1,7,0,2,0,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401854527,UECL,19/02/2026,20:00,Omonia Nicosia,Rijeka,0,1,0,0,14,8,5,4,7,2,5,2,0,1,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401854534,UECL,26/02/2026,17:45,Fiorentina,Jagiellonia Bialystok,2,4,0,2,22,15,8,10,,,2,2,0,0,post,,,,,,,knockout-round-playoffs,2,5,4,H,2nd Leg - Fiorentina advance 5-4 on aggregate,0,1,0,3,2
+401854532,UECL,26/02/2026,17:45,NK Celje,Drita Gjilan,3,2,3,1,13,17,9,7,4,5,3,4,0,0,post,,,,,,,knockout-round-playoffs,2,6,4,H,2nd Leg - NK Celje advance 6-4 on aggregate,0,,,,2
+401854530,UECL,26/02/2026,17:45,Rijeka,Omonia Nicosia,3,1,0,1,13,15,5,6,1,7,1,4,0,0,post,,,,,,,knockout-round-playoffs,2,4,1,H,2nd Leg - Rijeka advance 4-1 on aggregate,0,,,,2
+401854535,UECL,26/02/2026,17:45,Samsunspor,KF Shkëndija,4,0,0,0,17,7,9,0,6,1,1,3,0,0,post,,,,,,,knockout-round-playoffs,2,5,0,H,2nd Leg - Samsunspor advance 5-0 on aggregate,0,,,,2
+401854531,UECL,26/02/2026,20:00,AZ Alkmaar,FC Noah,4,0,2,0,16,4,7,1,7,1,3,1,0,0,post,,,,,,,knockout-round-playoffs,2,4,1,H,2nd Leg - AZ Alkmaar advance 4-1 on aggregate,0,,,,2
+401854533,UECL,26/02/2026,20:00,Crystal Palace,Zrinjski Mostar,2,0,1,0,14,4,5,0,5,3,3,3,0,0,post,,,,,,,knockout-round-playoffs,2,3,1,H,2nd Leg - Crystal Palace advance 3-1 on aggregate,0,,,,2
+401854537,UECL,26/02/2026,20:00,Lausanne Sports,Sigma Olomouc,1,2,1,2,14,7,3,3,7,5,1,3,0,0,post,,,,,,,knockout-round-playoffs,2,2,3,A,2nd Leg - Sigma Olomouc advance 3-2 on aggregate,0,,,,2
+401854536,UECL,26/02/2026,20:00,Lech Poznan,KuPS Kuopio,1,0,0,0,17,9,5,1,6,1,2,0,0,0,post,,,,,,,knockout-round-playoffs,2,3,0,H,2nd Leg - Lech Poznan advance 3-0 on aggregate,0,,,,2
+401862855,UECL,12/03/2026,17:45,AZ Alkmaar,Sparta Prague,2,1,1,0,27,6,7,3,8,2,1,3,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862853,UECL,12/03/2026,17:45,Lech Poznan,Shakhtar Donetsk,1,3,0,1,8,16,3,7,0,1,2,4,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862848,UECL,12/03/2026,17:45,Rijeka,Strasbourg,1,2,0,1,19,13,8,6,9,3,2,3,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862847,UECL,12/03/2026,17:45,Samsunspor,Rayo Vallecano,1,3,1,2,11,8,5,5,2,2,4,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862854,UECL,12/03/2026,20:00,Crystal Palace,AEK Larnaca,0,0,0,0,13,2,4,0,6,3,1,0,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862846,UECL,12/03/2026,20:00,Fiorentina,Raków Czestochowa,2,1,0,0,18,7,6,3,8,3,3,4,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862845,UECL,12/03/2026,20:00,NK Celje,AEK Athens,0,4,0,3,8,20,1,11,8,5,2,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862856,UECL,12/03/2026,20:00,Sigma Olomouc,Mainz,0,0,0,0,8,5,1,2,1,2,1,1,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862851,UECL,19/03/2026,17:45,AEK Athens,NK Celje,0,2,0,2,14,6,5,3,11,1,1,1,0,0,post,,,,,,,round-of-16,2,4,2,H,2nd Leg - AEK Athens advance 4-2 on aggregate,0,,,,2
+401862858,UECL,19/03/2026,17:45,AEK Larnaca,Crystal Palace,1,2,0,1,6,28,3,7,,,1,3,1,0,post,,,,,,,round-of-16,2,1,2,A,2nd Leg - Crystal Palace advance 2-1 on aggregate,0,1,1,1,2
+401862859,UECL,19/03/2026,17:45,Mainz,Sigma Olomouc,2,0,0,0,18,6,6,1,5,1,3,3,0,1,post,,,,,,,round-of-16,2,2,0,H,2nd Leg - Mainz advance 2-0 on aggregate,0,,,,2
+401862849,UECL,19/03/2026,17:45,Raków Czestochowa,Fiorentina,1,2,0,0,14,21,2,7,2,5,3,3,0,0,post,,,,,,,round-of-16,2,2,4,A,2nd Leg - Fiorentina advance 4-2 on aggregate,0,,,,2
+401862852,UECL,19/03/2026,20:00,Rayo Vallecano,Samsunspor,0,1,0,0,19,9,6,2,13,1,2,4,0,1,post,,,,,,,round-of-16,2,3,2,H,2nd Leg - Rayo Vallecano advance 3-2 on aggregate,0,,,,2
+401862860,UECL,19/03/2026,20:00,Shakhtar Donetsk,Lech Poznan,1,2,0,2,10,15,1,7,4,5,2,2,1,0,post,,,,,,,round-of-16,2,4,3,H,2nd Leg - Shakhtar Donetsk advance 4-3 on aggregate,0,,,,2
+401862857,UECL,19/03/2026,20:00,Sparta Prague,AZ Alkmaar,0,4,0,1,6,16,1,5,5,7,2,2,0,0,post,,,,,,,round-of-16,2,1,6,A,2nd Leg - AZ Alkmaar advance 6-1 on aggregate,0,,,,2
+401862850,UECL,19/03/2026,20:00,Strasbourg,Rijeka,1,1,0,1,15,18,4,2,4,8,0,3,0,0,post,,,,,,,round-of-16,2,3,2,H,2nd Leg - Strasbourg advance 3-2 on aggregate,0,,,,2
+401862919,UECL,09/04/2026,17:45,Rayo Vallecano,AEK Athens,3,0,2,0,10,11,4,2,1,8,1,4,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+401862917,UECL,09/04/2026,20:00,Crystal Palace,Fiorentina,3,0,2,0,17,8,6,2,3,1,1,2,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+401862920,UECL,09/04/2026,20:00,Mainz,Strasbourg,2,0,2,0,18,9,6,2,8,4,2,3,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+401862918,UECL,09/04/2026,20:00,Shakhtar Donetsk,AZ Alkmaar,3,0,0,0,12,9,6,3,4,7,1,2,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+401862922,UECL,16/04/2026,17:45,AZ Alkmaar,Shakhtar Donetsk,2,2,0,0,8,14,3,6,3,3,5,4,0,0,post,,,,,,,quarterfinals,2,2,5,A,2nd Leg - Shakhtar Donetsk advance 5-2 on aggregate,0,,,,2
+401862923,UECL,16/04/2026,20:00,AEK Athens,Rayo Vallecano,3,1,2,0,21,10,9,4,8,2,2,3,0,0,post,,,,,,,quarterfinals,2,3,4,A,2nd Leg - Rayo Vallecano advance 4-3 on aggregate,0,,,,2
+401862921,UECL,16/04/2026,20:00,Fiorentina,Crystal Palace,2,1,1,1,16,9,6,3,6,1,5,3,0,0,post,,,,,,,quarterfinals,2,2,4,A,2nd Leg - Crystal Palace advance 4-2 on aggregate,0,,,,2
+401862924,UECL,16/04/2026,20:00,Strasbourg,Mainz,4,0,2,0,10,7,7,1,5,4,5,4,0,1,post,,,,,,,quarterfinals,2,4,2,H,2nd Leg - Strasbourg advance 4-2 on aggregate,0,,,,2
+401862926,UECL,30/04/2026,20:00,Rayo Vallecano,Strasbourg,1,0,0,0,24,5,8,0,5,1,4,5,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,2
+401862925,UECL,30/04/2026,20:00,Shakhtar Donetsk,Crystal Palace,1,3,0,1,16,10,1,7,13,1,3,2,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,2
+401862927,UECL,07/05/2026,20:00,Crystal Palace,Shakhtar Donetsk,2,1,1,1,11,17,5,6,1,5,0,1,0,0,post,,,,,,,semifinals,2,5,2,H,2nd Leg - Crystal Palace advance 5-2 on aggregate,0,,,,2
+401862928,UECL,07/05/2026,20:00,Strasbourg,Rayo Vallecano,0,1,0,1,11,22,3,8,5,6,2,3,0,0,post,,,,,,,semifinals,2,0,2,A,2nd Leg - Rayo Vallecano advance 2-0 on aggregate,0,,,,2
+401862929,UECL,27/05/2026,20:00,Crystal Palace,Rayo Vallecano,1,0,0,0,11,10,3,1,4,1,3,6,0,0,post,,,,,,,final,,,,H,,1,,,,2

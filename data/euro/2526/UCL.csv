@@ -1,190 +1,190 @@
-Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral
-757653,UCL,16/09/2025,17:45,Athletic Club,Arsenal,0,2,0,0,11,11,2,6,2,2,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-757654,UCL,16/09/2025,17:45,PSV Eindhoven,Union St.-Gilloise,1,3,0,2,10,18,3,8,7,7,0,0,0,0,post,,,,,,,league-phase,,,,,,0
-757657,UCL,16/09/2025,20:00,Benfica,FK Qarabag,2,3,2,1,14,10,3,5,8,3,0,0,0,0,post,,,,,,,league-phase,,,,,,0
-757656,UCL,16/09/2025,20:00,Juventus,Borussia Dortmund,4,4,0,0,19,10,7,5,4,2,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-757655,UCL,16/09/2025,20:00,Real Madrid,Marseille,2,1,1,1,28,15,15,5,9,4,3,2,1,0,post,,,,,,,league-phase,,,,,,0
-757658,UCL,16/09/2025,20:00,Tottenham Hotspur,Villarreal,1,0,1,0,9,10,1,0,3,3,4,4,0,0,post,,,,,,,league-phase,,,,,,0
-757659,UCL,17/09/2025,17:45,Olympiacos,Pafos,0,0,0,0,18,6,3,1,9,0,3,2,0,1,post,,,,,,,league-phase,,,,,,0
-757660,UCL,17/09/2025,17:45,Slavia Prague,Bodo/Glimt,2,2,1,0,26,11,11,10,8,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-757664,UCL,17/09/2025,20:00,Ajax Amsterdam,Internazionale,0,2,0,1,7,14,2,4,3,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757663,UCL,17/09/2025,20:00,Bayern Munich,Chelsea,3,1,2,1,16,9,5,3,6,2,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757662,UCL,17/09/2025,20:00,Liverpool,Atlético Madrid,3,2,2,1,20,10,6,4,7,6,1,2,0,1,post,,,,,,,league-phase,,,,,,0
-757661,UCL,17/09/2025,20:00,Paris Saint-Germain,Atalanta,4,0,2,0,22,7,13,2,6,1,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-757665,UCL,18/09/2025,17:45,Club Brugge,AS Monaco,4,1,3,0,26,13,10,5,4,5,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757666,UCL,18/09/2025,17:45,F.C. København,Bayer Leverkusen,2,2,1,0,12,15,7,4,4,5,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757668,UCL,18/09/2025,20:00,Eintracht Frankfurt,Galatasaray,5,1,3,1,11,14,5,5,4,3,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757667,UCL,18/09/2025,20:00,Manchester City,Napoli,2,0,0,0,23,1,8,1,9,2,0,1,0,1,post,,,,,,,league-phase,,,,,,0
-757669,UCL,18/09/2025,20:00,Newcastle United,Barcelona,1,2,0,0,10,19,6,5,6,4,2,4,0,0,post,,,,,,,league-phase,,,,,,0
-757670,UCL,18/09/2025,20:00,Sporting CP,Kairat Almaty,4,1,1,0,21,9,8,4,8,3,4,2,0,0,post,,,,,,,league-phase,,,,,,0
-757672,UCL,30/09/2025,17:45,Atalanta,Club Brugge,2,1,0,1,20,7,3,2,7,1,2,0,0,0,post,,,,,,,league-phase,,,,,,0
-757671,UCL,30/09/2025,17:45,Kairat Almaty,Real Madrid,0,5,0,1,11,20,4,12,3,6,2,0,0,0,post,,,,,,,league-phase,,,,,,0
-757673,UCL,30/09/2025,20:00,Atlético Madrid,Eintracht Frankfurt,5,1,3,0,18,6,12,2,5,2,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757674,UCL,30/09/2025,20:00,Bodo/Glimt,Tottenham Hotspur,2,2,0,0,18,8,4,3,4,5,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757675,UCL,30/09/2025,20:00,Chelsea,Benfica,1,0,1,0,8,9,3,3,3,5,3,6,1,0,post,,,,,,,league-phase,,,,,,0
-757676,UCL,30/09/2025,20:00,Galatasaray,Liverpool,1,0,1,0,9,16,4,4,3,7,5,3,0,0,post,,,,,,,league-phase,,,,,,0
-757678,UCL,30/09/2025,20:00,Internazionale,Slavia Prague,3,0,2,0,21,3,6,1,5,0,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757679,UCL,30/09/2025,20:00,Marseille,Ajax Amsterdam,4,0,3,0,9,13,6,2,1,7,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-757677,UCL,30/09/2025,20:00,Pafos,Bayern Munich,1,5,1,4,6,26,2,15,2,6,1,0,0,0,post,,,,,,,league-phase,,,,,,0
-757680,UCL,01/10/2025,17:45,FK Qarabag,F.C. København,2,0,1,0,10,12,6,4,4,7,3,1,0,0,post,,,,,,,league-phase,,,,,,0
-757681,UCL,01/10/2025,17:45,Union St.-Gilloise,Newcastle United,0,4,0,2,17,13,6,6,7,5,4,1,0,0,post,,,,,,,league-phase,,,,,,0
-757688,UCL,01/10/2025,20:00,Arsenal,Olympiacos,2,0,1,0,16,10,5,3,3,5,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757686,UCL,01/10/2025,20:00,AS Monaco,Manchester City,2,2,1,2,8,18,3,6,7,3,1,5,0,0,post,,,,,,,league-phase,,,,,,0
-757687,UCL,01/10/2025,20:00,Barcelona,Paris Saint-Germain,1,2,1,1,12,16,3,7,4,9,4,2,0,0,post,,,,,,,league-phase,,,,,,0
-757684,UCL,01/10/2025,20:00,Bayer Leverkusen,PSV Eindhoven,1,1,0,0,14,6,4,1,7,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-757683,UCL,01/10/2025,20:00,Borussia Dortmund,Athletic Club,4,1,1,0,13,6,8,3,4,0,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757685,UCL,01/10/2025,20:00,Napoli,Sporting CP,2,1,1,0,12,8,3,4,7,2,0,0,0,0,post,,,,,,,league-phase,,,,,,0
-757682,UCL,01/10/2025,20:00,Villarreal,Juventus,2,2,1,0,17,13,6,4,4,3,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-757690,UCL,21/10/2025,17:45,Barcelona,Olympiacos,6,1,2,0,14,5,7,2,7,2,1,3,0,1,post,,,,,,,league-phase,,,,,,0
-757689,UCL,21/10/2025,17:45,Kairat Almaty,Pafos,0,0,0,0,22,9,2,6,6,4,3,2,0,1,post,,,,,,,league-phase,,,,,,0
-757697,UCL,21/10/2025,20:00,Arsenal,Atlético Madrid,4,0,0,0,19,11,8,1,3,4,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757693,UCL,21/10/2025,20:00,Bayer Leverkusen,Paris Saint-Germain,2,7,1,4,6,24,3,8,3,4,2,1,1,1,post,,,,,,,league-phase,,,,,,0
-757695,UCL,21/10/2025,20:00,F.C. København,Borussia Dortmund,2,4,1,1,11,9,4,5,4,7,3,1,0,0,post,,,,,,,league-phase,,,,,,0
-757696,UCL,21/10/2025,20:00,Newcastle United,Benfica,3,0,1,0,19,7,10,2,12,8,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757691,UCL,21/10/2025,20:00,PSV Eindhoven,Napoli,6,2,2,1,19,10,8,2,4,8,4,1,0,1,post,,,,,,,league-phase,,,,,,0
-757692,UCL,21/10/2025,20:00,Union St.-Gilloise,Internazionale,0,4,0,2,15,21,6,7,3,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757694,UCL,21/10/2025,20:00,Villarreal,Manchester City,0,2,0,2,11,10,2,7,1,3,5,2,0,0,post,,,,,,,league-phase,,,,,,0
-757699,UCL,22/10/2025,17:45,Athletic Club,FK Qarabag,3,1,1,1,21,9,5,4,8,3,0,0,0,0,post,,,,,,,league-phase,,,,,,0
-757698,UCL,22/10/2025,17:45,Galatasaray,Bodo/Glimt,3,1,2,0,23,8,11,2,7,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757704,UCL,22/10/2025,20:00,AS Monaco,Tottenham Hotspur,0,0,0,0,23,11,8,2,5,4,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-757700,UCL,22/10/2025,20:00,Atalanta,Slavia Prague,0,0,0,0,22,16,5,4,6,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757703,UCL,22/10/2025,20:00,Bayern Munich,Club Brugge,4,0,3,0,26,5,13,2,9,1,1,0,0,0,post,,,,,,,league-phase,,,,,,0
-757701,UCL,22/10/2025,20:00,Chelsea,Ajax Amsterdam,5,1,4,1,22,2,10,1,11,0,2,1,0,1,post,,,,,,,league-phase,,,,,,0
-757702,UCL,22/10/2025,20:00,Eintracht Frankfurt,Liverpool,1,5,1,3,4,18,1,14,2,10,2,0,0,0,post,,,,,,,league-phase,,,,,,0
-757705,UCL,22/10/2025,20:00,Real Madrid,Juventus,1,0,0,0,28,13,10,4,14,7,1,0,0,0,post,,,,,,,league-phase,,,,,,0
-757706,UCL,22/10/2025,20:00,Sporting CP,Marseille,2,1,0,1,14,10,7,3,3,1,2,4,0,1,post,,,,,,,league-phase,,,,,,0
-757708,UCL,04/11/2025,17:45,Napoli,Eintracht Frankfurt,0,0,0,0,18,7,3,3,5,3,3,1,0,0,post,,,,,,,league-phase,,,,,,0
-757707,UCL,04/11/2025,17:45,Slavia Prague,Arsenal,0,3,0,1,9,14,1,8,4,7,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-757711,UCL,04/11/2025,20:00,Atlético Madrid,Union St.-Gilloise,3,1,1,0,14,8,6,3,9,1,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-757712,UCL,04/11/2025,20:00,Bodo/Glimt,AS Monaco,0,1,0,1,17,9,4,2,4,4,1,4,1,0,post,,,,,,,league-phase,,,,,,0
-757710,UCL,04/11/2025,20:00,Juventus,Sporting CP,1,1,1,1,18,4,9,1,6,0,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-757714,UCL,04/11/2025,20:00,Liverpool,Real Madrid,1,0,0,0,17,8,9,2,4,2,1,5,0,0,post,,,,,,,league-phase,,,,,,0
-757713,UCL,04/11/2025,20:00,Olympiacos,PSV Eindhoven,1,1,1,0,18,10,4,2,3,6,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757709,UCL,04/11/2025,20:00,Paris Saint-Germain,Bayern Munich,1,2,0,2,25,9,9,5,9,1,1,3,0,1,post,,,,,,,league-phase,,,,,,0
-757715,UCL,04/11/2025,20:00,Tottenham Hotspur,F.C. København,4,0,1,0,14,12,6,4,3,6,1,3,1,0,post,,,,,,,league-phase,,,,,,0
-757716,UCL,05/11/2025,17:45,FK Qarabag,Chelsea,2,2,2,1,9,16,3,4,2,8,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-757717,UCL,05/11/2025,17:45,Pafos,Villarreal,1,0,0,0,5,18,2,5,2,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757721,UCL,05/11/2025,20:00,Ajax Amsterdam,Galatasaray,0,3,0,0,8,14,2,8,3,2,5,0,0,0,post,,,,,,,league-phase,,,,,,0
-757720,UCL,05/11/2025,20:00,Benfica,Bayer Leverkusen,0,1,0,0,21,7,6,3,6,0,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-757723,UCL,05/11/2025,20:00,Club Brugge,Barcelona,3,3,2,1,10,23,6,6,0,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-757722,UCL,05/11/2025,20:00,Internazionale,Kairat Almaty,2,1,1,0,23,7,9,3,9,3,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757718,UCL,05/11/2025,20:00,Manchester City,Borussia Dortmund,4,1,2,0,18,12,11,4,4,4,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757724,UCL,05/11/2025,20:00,Marseille,Atalanta,0,1,0,0,15,8,4,3,7,3,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-757719,UCL,05/11/2025,20:00,Newcastle United,Athletic Club,2,0,1,0,8,12,4,5,2,5,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-757725,UCL,25/11/2025,17:45,Ajax Amsterdam,Benfica,0,2,0,1,7,11,3,4,10,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757726,UCL,25/11/2025,17:45,Galatasaray,Union St.-Gilloise,0,1,0,0,15,16,3,5,4,5,5,2,1,0,post,,,,,,,league-phase,,,,,,0
-757731,UCL,25/11/2025,20:00,Bodo/Glimt,Juventus,2,3,1,0,18,23,6,16,6,8,0,4,0,0,post,,,,,,,league-phase,,,,,,0
-757727,UCL,25/11/2025,20:00,Borussia Dortmund,Villarreal,4,0,1,0,13,10,8,2,3,2,1,0,0,1,post,,,,,,,league-phase,,,,,,0
-757732,UCL,25/11/2025,20:00,Chelsea,Barcelona,3,0,1,0,15,5,6,2,4,0,2,1,0,1,post,,,,,,,league-phase,,,,,,0
-757730,UCL,25/11/2025,20:00,Manchester City,Bayer Leverkusen,0,2,0,1,19,7,7,2,9,3,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-757729,UCL,25/11/2025,20:00,Marseille,Newcastle United,2,1,0,1,18,20,7,9,11,5,5,3,0,0,post,,,,,,,league-phase,,,,,,0
-757728,UCL,25/11/2025,20:00,Napoli,FK Qarabag,2,0,0,0,17,11,8,3,6,4,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757733,UCL,25/11/2025,20:00,Slavia Prague,Athletic Club,0,0,0,0,8,12,3,4,2,5,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-757735,UCL,26/11/2025,17:45,F.C. København,Kairat Almaty,3,2,1,0,18,13,9,4,5,0,2,4,0,0,post,,,,,,,league-phase,,,,,,0
-757734,UCL,26/11/2025,17:45,Pafos,AS Monaco,2,2,1,2,17,14,4,6,5,3,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-757742,UCL,26/11/2025,20:00,Arsenal,Bayern Munich,3,1,1,1,13,8,8,2,6,1,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-757740,UCL,26/11/2025,20:00,Atlético Madrid,Internazionale,2,1,1,0,15,17,6,6,7,6,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757739,UCL,26/11/2025,20:00,Eintracht Frankfurt,Atalanta,0,3,0,0,9,21,3,7,5,6,0,0,0,0,post,,,,,,,league-phase,,,,,,0
-757738,UCL,26/11/2025,20:00,Liverpool,PSV Eindhoven,1,4,1,1,27,9,10,6,11,4,1,0,0,0,post,,,,,,,league-phase,,,,,,0
-757737,UCL,26/11/2025,20:00,Olympiacos,Real Madrid,3,4,1,3,18,15,8,7,3,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757736,UCL,26/11/2025,20:00,Paris Saint-Germain,Tottenham Hotspur,5,3,1,1,15,11,6,5,5,5,0,1,1,0,post,,,,,,,league-phase,,,,,,0
-757741,UCL,26/11/2025,20:00,Sporting CP,Club Brugge,3,0,2,0,19,8,9,1,3,5,1,4,0,0,post,,,,,,,league-phase,,,,,,0
-757743,UCL,09/12/2025,15:30,Kairat Almaty,Olympiacos,0,1,0,0,5,20,1,8,1,8,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757744,UCL,09/12/2025,17:45,Bayern Munich,Sporting CP,3,1,0,0,23,4,9,0,4,3,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757751,UCL,09/12/2025,20:00,AS Monaco,Galatasaray,1,0,0,0,19,13,5,2,8,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757747,UCL,09/12/2025,20:00,Atalanta,Chelsea,2,1,0,1,14,10,4,5,2,5,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-757746,UCL,09/12/2025,20:00,Barcelona,Eintracht Frankfurt,2,1,0,1,19,6,7,4,5,0,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757745,UCL,09/12/2025,20:00,Internazionale,Liverpool,0,1,0,0,9,12,2,5,6,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757750,UCL,09/12/2025,20:00,PSV Eindhoven,Atlético Madrid,2,3,1,1,13,15,3,9,9,5,4,4,0,0,post,,,,,,,league-phase,,,,,,0
-757749,UCL,09/12/2025,20:00,Tottenham Hotspur,Slavia Prague,3,0,1,0,16,12,10,5,8,3,2,4,0,0,post,,,,,,,league-phase,,,,,,0
-757748,UCL,09/12/2025,20:00,Union St.-Gilloise,Marseille,2,3,1,2,8,10,6,5,2,3,4,1,0,0,post,,,,,,,league-phase,,,,,,0
-757752,UCL,10/12/2025,17:45,FK Qarabag,Ajax Amsterdam,2,4,1,1,17,20,6,8,4,6,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-757753,UCL,10/12/2025,17:45,Villarreal,F.C. København,2,3,0,1,19,8,5,4,6,4,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-757759,UCL,10/12/2025,20:00,Athletic Club,Paris Saint-Germain,0,0,0,0,9,18,1,5,4,6,3,1,0,0,post,,,,,,,league-phase,,,,,,0
-757758,UCL,10/12/2025,20:00,Bayer Leverkusen,Newcastle United,2,2,1,0,17,13,7,5,9,6,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757754,UCL,10/12/2025,20:00,Benfica,Napoli,2,0,1,0,13,9,5,2,2,6,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757755,UCL,10/12/2025,20:00,Borussia Dortmund,Bodo/Glimt,2,2,1,1,22,7,9,3,10,4,1,0,0,0,post,,,,,,,league-phase,,,,,,0
-757757,UCL,10/12/2025,20:00,Club Brugge,Arsenal,0,3,0,1,18,20,7,11,1,5,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-757756,UCL,10/12/2025,20:00,Juventus,Pafos,2,0,0,0,25,12,5,3,13,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757760,UCL,10/12/2025,20:00,Real Madrid,Manchester City,1,2,1,2,16,12,1,8,3,3,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-757761,UCL,20/01/2026,15:30,Kairat Almaty,Club Brugge,1,4,0,2,8,17,2,6,1,3,2,0,0,0,post,,,,,,,league-phase,,,,,,0
-757762,UCL,20/01/2026,17:45,Bodo/Glimt,Manchester City,3,1,2,0,8,16,5,5,2,9,0,2,0,1,post,,,,,,,league-phase,,,,,,0
-757767,UCL,20/01/2026,20:00,F.C. København,Napoli,1,1,0,1,5,19,4,5,1,11,2,2,1,0,post,,,,,,,league-phase,,,,,,0
-757763,UCL,20/01/2026,20:00,Internazionale,Arsenal,1,3,1,2,18,17,4,6,4,7,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757765,UCL,20/01/2026,20:00,Olympiacos,Bayer Leverkusen,2,0,2,0,6,17,2,6,2,8,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757764,UCL,20/01/2026,20:00,Real Madrid,AS Monaco,6,1,2,0,25,20,5,6,10,6,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757768,UCL,20/01/2026,20:00,Sporting CP,Paris Saint-Germain,2,1,0,0,10,28,4,6,2,10,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757769,UCL,20/01/2026,20:00,Tottenham Hotspur,Borussia Dortmund,2,0,2,0,16,6,5,1,4,2,1,1,0,1,post,,,,,,,league-phase,,,,,,0
-757766,UCL,20/01/2026,20:00,Villarreal,Ajax Amsterdam,1,2,0,0,19,15,8,5,7,5,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757770,UCL,21/01/2026,17:45,FK Qarabag,Eintracht Frankfurt,3,2,1,1,11,8,5,5,7,1,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757771,UCL,21/01/2026,17:45,Galatasaray,Atlético Madrid,1,1,1,1,7,15,2,5,4,7,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-757772,UCL,21/01/2026,20:00,Atalanta,Athletic Club,2,3,1,0,14,4,4,3,5,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757774,UCL,21/01/2026,20:00,Bayern Munich,Union St.-Gilloise,2,0,0,0,14,5,4,1,4,1,2,1,1,0,post,,,,,,,league-phase,,,,,,0
-757773,UCL,21/01/2026,20:00,Chelsea,Pafos,1,0,0,0,21,4,7,2,15,2,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-757775,UCL,21/01/2026,20:00,Juventus,Benfica,2,0,0,0,12,16,4,3,4,7,2,0,0,0,post,,,,,,,league-phase,,,,,,0
-757776,UCL,21/01/2026,20:00,Marseille,Liverpool,0,3,0,1,15,11,4,3,7,4,1,0,0,0,post,,,,,,,league-phase,,,,,,0
-757777,UCL,21/01/2026,20:00,Newcastle United,PSV Eindhoven,3,0,2,0,11,6,4,1,3,1,2,4,0,0,post,,,,,,,league-phase,,,,,,0
-757778,UCL,21/01/2026,20:00,Slavia Prague,Barcelona,2,4,2,2,12,20,2,12,5,4,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-757779,UCL,28/01/2026,20:00,Ajax Amsterdam,Olympiacos,1,2,0,0,11,11,4,3,5,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-757780,UCL,28/01/2026,20:00,Arsenal,Kairat Almaty,3,2,3,1,25,4,11,2,11,0,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757791,UCL,28/01/2026,20:00,AS Monaco,Juventus,0,0,0,0,11,5,5,0,6,0,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757781,UCL,28/01/2026,20:00,Athletic Club,Sporting CP,2,3,2,1,9,9,2,6,6,7,4,5,0,0,post,,,,,,,league-phase,,,,,,0
-757782,UCL,28/01/2026,20:00,Atlético Madrid,Bodo/Glimt,1,2,1,1,27,11,8,7,12,1,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757783,UCL,28/01/2026,20:00,Barcelona,F.C. København,4,1,0,1,28,6,13,1,10,1,1,4,0,0,post,,,,,,,league-phase,,,,,,0
-757784,UCL,28/01/2026,20:00,Bayer Leverkusen,Villarreal,3,0,2,0,15,5,7,2,4,1,0,3,0,0,post,,,,,,,league-phase,,,,,,0
-757785,UCL,28/01/2026,20:00,Benfica,Real Madrid,4,2,2,1,22,16,12,6,6,5,2,5,0,2,post,,,,,,,league-phase,,,,,,0
-757786,UCL,28/01/2026,20:00,Borussia Dortmund,Internazionale,0,2,0,0,9,12,1,5,5,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757787,UCL,28/01/2026,20:00,Club Brugge,Marseille,3,0,2,0,11,18,5,9,4,10,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757788,UCL,28/01/2026,20:00,Eintracht Frankfurt,Tottenham Hotspur,0,2,0,0,4,15,1,6,0,6,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-757789,UCL,28/01/2026,20:00,Liverpool,FK Qarabag,6,0,2,0,38,5,12,1,14,1,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-757790,UCL,28/01/2026,20:00,Manchester City,Galatasaray,2,0,2,0,10,4,5,4,4,4,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-757792,UCL,28/01/2026,20:00,Napoli,Chelsea,2,3,2,1,8,11,5,5,4,1,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757794,UCL,28/01/2026,20:00,Pafos,Slavia Prague,4,1,1,1,17,13,8,3,8,2,2,2,0,1,post,,,,,,,league-phase,,,,,,0
-757795,UCL,28/01/2026,20:00,Paris Saint-Germain,Newcastle United,1,1,1,1,25,10,7,4,5,1,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-757793,UCL,28/01/2026,20:00,PSV Eindhoven,Bayern Munich,1,2,0,0,13,17,7,8,5,6,4,3,1,0,post,,,,,,,league-phase,,,,,,0
-757796,UCL,28/01/2026,20:00,Union St.-Gilloise,Atalanta,1,0,0,0,8,13,4,2,0,6,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-401858759,UCL,17/02/2026,17:45,Galatasaray,Juventus,5,2,1,2,22,7,9,3,5,5,1,3,0,1,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858758,UCL,17/02/2026,20:00,AS Monaco,Paris Saint-Germain,2,3,2,2,7,30,4,10,1,8,2,0,1,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858735,UCL,17/02/2026,20:00,Benfica,Real Madrid,0,1,0,0,10,16,3,7,3,6,3,2,1,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858761,UCL,17/02/2026,20:15,Borussia Dortmund,Atalanta,2,0,2,0,9,7,2,3,3,2,2,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858736,UCL,18/02/2026,17:45,FK Qarabag,Newcastle United,1,6,0,5,8,22,2,14,8,6,0,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858734,UCL,18/02/2026,20:00,Bodo/Glimt,Internazionale,3,1,1,1,8,15,6,4,3,3,1,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858760,UCL,18/02/2026,20:00,Club Brugge,Atlético Madrid,3,3,0,2,17,13,10,4,4,6,2,2,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858737,UCL,18/02/2026,20:00,Olympiacos,Bayer Leverkusen,0,2,0,0,13,8,1,5,3,3,1,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858768,UCL,24/02/2026,17:45,Atlético Madrid,Club Brugge,4,1,1,1,14,11,5,6,2,7,1,2,0,0,post,,,,,,,knockout-round-playoffs,2,7,4,H,2nd Leg - Atlético Madrid advance 7-4 on aggregate,0
-401858767,UCL,24/02/2026,20:00,Bayer Leverkusen,Olympiacos,0,0,0,0,7,7,1,1,4,5,0,1,0,0,post,,,,,,,knockout-round-playoffs,2,2,0,H,2nd Leg - Bayer Leverkusen advance 2-0 on aggregate,0
-401858766,UCL,24/02/2026,20:00,Internazionale,Bodo/Glimt,1,2,0,0,30,7,7,5,16,1,0,1,0,0,post,,,,,,,knockout-round-playoffs,2,2,5,A,2nd Leg - Bodo/Glimt advance 5-2 on aggregate,0
-401858764,UCL,24/02/2026,20:00,Newcastle United,FK Qarabag,3,2,2,0,19,13,8,6,9,6,0,1,0,0,post,,,,,,,knockout-round-playoffs,2,9,3,H,2nd Leg - Newcastle United advance 9-3 on aggregate,0
-401858762,UCL,25/02/2026,17:45,Atalanta,Borussia Dortmund,4,1,2,0,15,7,9,4,5,1,1,4,1,2,post,,,,,,,knockout-round-playoffs,2,4,3,H,2nd Leg - Atalanta advance 4-3 on aggregate,0
-401858765,UCL,25/02/2026,20:00,Juventus,Galatasaray,3,2,1,0,28,16,9,8,9,4,3,4,1,0,post,,,,,,,knockout-round-playoffs,2,5,7,A,2nd Leg - Galatasaray advance 7-5 on aggregate,0
-401858763,UCL,25/02/2026,20:00,Paris Saint-Germain,AS Monaco,2,2,0,1,21,10,6,4,8,4,1,5,0,1,post,,,,,,,knockout-round-playoffs,2,5,4,H,2nd Leg - Paris Saint-Germain advance 5-4 on aggregate,0
-401858769,UCL,25/02/2026,20:00,Real Madrid,Benfica,2,1,1,1,14,12,4,4,4,7,2,2,0,0,post,,,,,,,knockout-round-playoffs,2,3,1,H,2nd Leg - Real Madrid advance 3-1 on aggregate,0
-401862667,UCL,10/03/2026,17:45,Galatasaray,Liverpool,1,0,1,0,15,15,4,6,7,4,1,4,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862641,UCL,10/03/2026,20:00,Atalanta,Bayern Munich,1,6,0,3,11,25,3,13,2,7,1,3,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862579,UCL,10/03/2026,20:00,Atlético Madrid,Tottenham Hotspur,5,2,4,1,11,11,7,5,4,2,0,5,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862577,UCL,10/03/2026,20:00,Newcastle United,Barcelona,1,1,0,0,16,9,4,2,9,4,2,1,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862578,UCL,11/03/2026,17:45,Bayer Leverkusen,Arsenal,1,1,0,0,10,6,3,2,2,3,4,3,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862583,UCL,11/03/2026,20:00,Bodo/Glimt,Sporting CP,3,0,2,0,10,9,5,2,4,5,2,1,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862646,UCL,11/03/2026,20:00,Paris Saint-Germain,Chelsea,5,2,2,1,9,9,8,4,2,3,1,0,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862645,UCL,11/03/2026,20:00,Real Madrid,Manchester City,3,0,3,0,12,8,7,4,1,10,0,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862584,UCL,17/03/2026,17:45,Sporting CP,Bodo/Glimt,5,0,1,0,38,9,14,3,16,4,3,4,0,0,post,,,,,,,round-of-16,2,5,3,H,2nd Leg - Sporting CP advance 5-3 on aggregate,0
-401862581,UCL,17/03/2026,20:00,Arsenal,Bayer Leverkusen,2,0,1,0,21,9,12,2,10,8,0,1,0,0,post,,,,,,,round-of-16,2,3,1,H,2nd Leg - Arsenal advance 3-1 on aggregate,0
-401862648,UCL,17/03/2026,20:00,Chelsea,Paris Saint-Germain,0,3,0,2,18,8,9,5,9,3,0,0,0,0,post,,,,,,,round-of-16,2,2,8,A,2nd Leg - Paris Saint-Germain advance 8-2 on aggregate,0
-401862647,UCL,17/03/2026,20:00,Manchester City,Real Madrid,1,2,1,1,22,14,8,7,9,6,2,2,1,0,post,,,,,,,round-of-16,2,1,5,A,2nd Leg - Real Madrid advance 5-1 on aggregate,0
-401862582,UCL,18/03/2026,17:45,Barcelona,Newcastle United,7,2,3,2,18,8,13,5,6,2,1,3,0,0,post,,,,,,,round-of-16,2,8,3,H,2nd Leg - Barcelona advance 8-3 on aggregate,0
-401862642,UCL,18/03/2026,20:00,Bayern Munich,Atalanta,4,1,1,0,25,14,8,8,6,3,0,0,0,0,post,,,,,,,round-of-16,2,10,2,H,2nd Leg - Bayern Munich advance 10-2 on aggregate,0
-401862668,UCL,18/03/2026,20:00,Liverpool,Galatasaray,4,0,1,0,32,4,16,1,6,2,0,0,0,0,post,,,,,,,round-of-16,2,4,1,H,2nd Leg - Liverpool advance 4-1 on aggregate,0
-401862580,UCL,18/03/2026,20:00,Tottenham Hotspur,Atlético Madrid,3,2,1,0,18,18,11,6,7,7,5,3,0,0,post,,,,,,,round-of-16,2,5,7,A,2nd Leg - Atlético Madrid advance 7-5 on aggregate,0
-401862886,UCL,07/04/2026,20:00,Real Madrid,Bayern Munich,1,2,0,1,20,20,9,8,8,11,1,4,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-401862888,UCL,07/04/2026,20:00,Sporting CP,Arsenal,0,1,0,0,11,8,5,4,3,4,1,0,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-401862887,UCL,08/04/2026,20:00,Barcelona,Atlético Madrid,0,2,0,1,18,5,7,3,7,1,2,3,1,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-401862885,UCL,08/04/2026,20:00,Paris Saint-Germain,Liverpool,2,0,1,0,18,3,6,0,3,1,0,2,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-401862892,UCL,14/04/2026,20:00,Atlético Madrid,Barcelona,1,2,1,2,15,15,5,8,2,4,0,1,0,1,post,,,,,,,quarterfinals,2,3,2,H,2nd Leg - Atlético Madrid advance 3-2 on aggregate,0
-401862889,UCL,14/04/2026,20:00,Liverpool,Paris Saint-Germain,0,2,0,0,21,12,5,6,8,2,2,0,0,0,post,,,,,,,quarterfinals,2,0,4,A,2nd Leg - Paris Saint-Germain advance 4-0 on aggregate,0
-401862890,UCL,15/04/2026,20:00,Arsenal,Sporting CP,0,0,0,0,15,8,1,1,8,3,1,2,0,0,post,,,,,,,quarterfinals,2,1,0,H,2nd Leg - Arsenal advance 1-0 on aggregate,0
-401862891,UCL,15/04/2026,20:00,Bayern Munich,Real Madrid,4,3,2,3,21,12,9,5,9,2,2,5,0,2,post,,,,,,,quarterfinals,2,6,4,H,2nd Leg - Bayern Munich advance 6-4 on aggregate,0
-401862893,UCL,28/04/2026,20:00,Paris Saint-Germain,Bayern Munich,5,4,3,2,12,10,5,8,2,5,3,0,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0
-401862894,UCL,29/04/2026,20:00,Atlético Madrid,Arsenal,1,1,0,1,18,11,4,2,6,1,1,0,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0
-401862896,UCL,05/05/2026,20:00,Arsenal,Atlético Madrid,1,0,1,0,13,9,2,2,5,2,2,3,0,0,post,,,,,,,semifinals,2,2,1,H,2nd Leg - Arsenal advance 2-1 on aggregate,0
-401862895,UCL,06/05/2026,20:00,Bayern Munich,Paris Saint-Germain,1,1,0,1,18,15,6,7,1,8,3,3,0,0,post,,,,,,,semifinals,2,5,6,A,2nd Leg - Paris Saint-Germain advance 6-5 on aggregate,0
-401862897,UCL,30/05/2026,17:00,Paris Saint-Germain,Arsenal,1,1,0,1,21,7,4,1,11,4,2,4,0,0,post,,,,,,,final,,,,H,Paris Saint-Germain win 4-3 on penalties,1
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv
+757653,UCL,16/09/2025,17:45,Athletic Club,Arsenal,0,2,0,0,11,11,2,6,2,2,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757654,UCL,16/09/2025,17:45,PSV Eindhoven,Union St.-Gilloise,1,3,0,2,10,18,3,8,7,7,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757657,UCL,16/09/2025,20:00,Benfica,FK Qarabag,2,3,2,1,14,10,3,5,8,3,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757656,UCL,16/09/2025,20:00,Juventus,Borussia Dortmund,4,4,0,0,19,10,7,5,4,2,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757655,UCL,16/09/2025,20:00,Real Madrid,Marseille,2,1,1,1,28,15,15,5,9,4,3,2,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757658,UCL,16/09/2025,20:00,Tottenham Hotspur,Villarreal,1,0,1,0,9,10,1,0,3,3,4,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757659,UCL,17/09/2025,17:45,Olympiacos,Pafos,0,0,0,0,18,6,3,1,9,0,3,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757660,UCL,17/09/2025,17:45,Slavia Prague,Bodo/Glimt,2,2,1,0,26,11,11,10,8,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757664,UCL,17/09/2025,20:00,Ajax Amsterdam,Internazionale,0,2,0,1,7,14,2,4,3,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757663,UCL,17/09/2025,20:00,Bayern Munich,Chelsea,3,1,2,1,16,9,5,3,6,2,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757662,UCL,17/09/2025,20:00,Liverpool,Atlético Madrid,3,2,2,1,20,10,6,4,7,6,1,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757661,UCL,17/09/2025,20:00,Paris Saint-Germain,Atalanta,4,0,2,0,22,7,13,2,6,1,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757665,UCL,18/09/2025,17:45,Club Brugge,AS Monaco,4,1,3,0,26,13,10,5,4,5,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757666,UCL,18/09/2025,17:45,F.C. København,Bayer Leverkusen,2,2,1,0,12,15,7,4,4,5,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757668,UCL,18/09/2025,20:00,Eintracht Frankfurt,Galatasaray,5,1,3,1,11,14,5,5,4,3,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757667,UCL,18/09/2025,20:00,Manchester City,Napoli,2,0,0,0,23,1,8,1,9,2,0,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757669,UCL,18/09/2025,20:00,Newcastle United,Barcelona,1,2,0,0,10,19,6,5,6,4,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757670,UCL,18/09/2025,20:00,Sporting CP,Kairat Almaty,4,1,1,0,21,9,8,4,8,3,4,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757672,UCL,30/09/2025,17:45,Atalanta,Club Brugge,2,1,0,1,20,7,3,2,7,1,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757671,UCL,30/09/2025,17:45,Kairat Almaty,Real Madrid,0,5,0,1,11,20,4,12,3,6,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757673,UCL,30/09/2025,20:00,Atlético Madrid,Eintracht Frankfurt,5,1,3,0,18,6,12,2,5,2,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757674,UCL,30/09/2025,20:00,Bodo/Glimt,Tottenham Hotspur,2,2,0,0,18,8,4,3,4,5,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757675,UCL,30/09/2025,20:00,Chelsea,Benfica,1,0,1,0,8,9,3,3,3,5,2,6,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757676,UCL,30/09/2025,20:00,Galatasaray,Liverpool,1,0,1,0,9,16,4,4,3,7,5,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757678,UCL,30/09/2025,20:00,Internazionale,Slavia Prague,3,0,2,0,21,3,6,1,5,0,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757679,UCL,30/09/2025,20:00,Marseille,Ajax Amsterdam,4,0,3,0,9,13,6,2,1,7,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757677,UCL,30/09/2025,20:00,Pafos,Bayern Munich,1,5,1,4,6,26,2,15,2,6,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757680,UCL,01/10/2025,17:45,FK Qarabag,F.C. København,2,0,1,0,10,12,6,4,4,7,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757681,UCL,01/10/2025,17:45,Union St.-Gilloise,Newcastle United,0,4,0,2,17,13,6,6,7,5,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757688,UCL,01/10/2025,20:00,Arsenal,Olympiacos,2,0,1,0,16,10,5,3,3,5,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757686,UCL,01/10/2025,20:00,AS Monaco,Manchester City,2,2,1,2,8,18,3,6,7,3,1,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757687,UCL,01/10/2025,20:00,Barcelona,Paris Saint-Germain,1,2,1,1,12,16,3,7,4,9,4,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757684,UCL,01/10/2025,20:00,Bayer Leverkusen,PSV Eindhoven,1,1,0,0,14,6,4,1,7,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757683,UCL,01/10/2025,20:00,Borussia Dortmund,Athletic Club,4,1,1,0,13,6,8,3,4,0,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757685,UCL,01/10/2025,20:00,Napoli,Sporting CP,2,1,1,0,12,8,3,4,7,2,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757682,UCL,01/10/2025,20:00,Villarreal,Juventus,2,2,1,0,17,13,6,4,4,3,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757690,UCL,21/10/2025,17:45,Barcelona,Olympiacos,6,1,2,0,14,5,7,2,7,2,1,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757689,UCL,21/10/2025,17:45,Kairat Almaty,Pafos,0,0,0,0,22,9,2,6,6,4,3,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757697,UCL,21/10/2025,20:00,Arsenal,Atlético Madrid,4,0,0,0,19,11,8,1,3,4,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757693,UCL,21/10/2025,20:00,Bayer Leverkusen,Paris Saint-Germain,2,7,1,4,6,24,3,8,3,4,2,0,1,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757695,UCL,21/10/2025,20:00,F.C. København,Borussia Dortmund,2,4,1,1,11,9,4,5,4,7,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757696,UCL,21/10/2025,20:00,Newcastle United,Benfica,3,0,1,0,19,7,10,2,12,8,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757691,UCL,21/10/2025,20:00,PSV Eindhoven,Napoli,6,2,2,1,19,10,8,2,4,8,4,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757692,UCL,21/10/2025,20:00,Union St.-Gilloise,Internazionale,0,4,0,2,15,21,6,7,3,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757694,UCL,21/10/2025,20:00,Villarreal,Manchester City,0,2,0,2,11,10,2,7,1,3,5,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757699,UCL,22/10/2025,17:45,Athletic Club,FK Qarabag,3,1,1,1,21,9,5,4,8,3,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757698,UCL,22/10/2025,17:45,Galatasaray,Bodo/Glimt,3,1,2,0,23,8,11,2,7,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757704,UCL,22/10/2025,20:00,AS Monaco,Tottenham Hotspur,0,0,0,0,23,11,8,2,5,4,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757700,UCL,22/10/2025,20:00,Atalanta,Slavia Prague,0,0,0,0,22,16,5,4,6,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757703,UCL,22/10/2025,20:00,Bayern Munich,Club Brugge,4,0,3,0,26,5,13,2,9,1,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757701,UCL,22/10/2025,20:00,Chelsea,Ajax Amsterdam,5,1,4,1,22,2,10,1,11,0,2,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757702,UCL,22/10/2025,20:00,Eintracht Frankfurt,Liverpool,1,5,1,3,4,18,1,14,2,10,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757705,UCL,22/10/2025,20:00,Real Madrid,Juventus,1,0,0,0,28,13,10,4,14,7,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757706,UCL,22/10/2025,20:00,Sporting CP,Marseille,2,1,0,1,14,10,7,3,3,1,2,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757708,UCL,04/11/2025,17:45,Napoli,Eintracht Frankfurt,0,0,0,0,18,7,3,3,5,3,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757707,UCL,04/11/2025,17:45,Slavia Prague,Arsenal,0,3,0,1,9,14,1,8,4,7,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757711,UCL,04/11/2025,20:00,Atlético Madrid,Union St.-Gilloise,3,1,1,0,14,8,6,3,9,1,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757712,UCL,04/11/2025,20:00,Bodo/Glimt,AS Monaco,0,1,0,1,17,9,4,2,4,4,1,4,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757710,UCL,04/11/2025,20:00,Juventus,Sporting CP,1,1,1,1,18,4,9,1,6,0,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757714,UCL,04/11/2025,20:00,Liverpool,Real Madrid,1,0,0,0,17,8,9,2,4,2,1,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757713,UCL,04/11/2025,20:00,Olympiacos,PSV Eindhoven,1,1,1,0,18,10,4,2,3,6,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757709,UCL,04/11/2025,20:00,Paris Saint-Germain,Bayern Munich,1,2,0,2,25,9,9,5,9,1,1,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757715,UCL,04/11/2025,20:00,Tottenham Hotspur,F.C. København,4,0,1,0,14,12,6,4,3,6,1,3,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757716,UCL,05/11/2025,17:45,FK Qarabag,Chelsea,2,2,2,1,9,16,3,4,2,8,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757717,UCL,05/11/2025,17:45,Pafos,Villarreal,1,0,0,0,5,18,2,5,2,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757721,UCL,05/11/2025,20:00,Ajax Amsterdam,Galatasaray,0,3,0,0,8,14,2,8,3,2,5,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757720,UCL,05/11/2025,20:00,Benfica,Bayer Leverkusen,0,1,0,0,21,7,6,3,6,0,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757723,UCL,05/11/2025,20:00,Club Brugge,Barcelona,3,3,2,1,10,23,6,6,0,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757722,UCL,05/11/2025,20:00,Internazionale,Kairat Almaty,2,1,1,0,23,7,9,3,9,3,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757718,UCL,05/11/2025,20:00,Manchester City,Borussia Dortmund,4,1,2,0,18,12,11,4,4,4,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757724,UCL,05/11/2025,20:00,Marseille,Atalanta,0,1,0,0,15,8,4,3,7,3,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757719,UCL,05/11/2025,20:00,Newcastle United,Athletic Club,2,0,1,0,8,12,4,5,2,5,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757725,UCL,25/11/2025,17:45,Ajax Amsterdam,Benfica,0,2,0,1,7,11,3,4,10,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757726,UCL,25/11/2025,17:45,Galatasaray,Union St.-Gilloise,0,1,0,0,15,16,3,5,4,5,4,2,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757731,UCL,25/11/2025,20:00,Bodo/Glimt,Juventus,2,3,1,0,18,23,6,16,6,8,0,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757727,UCL,25/11/2025,20:00,Borussia Dortmund,Villarreal,4,0,1,0,13,10,8,2,3,2,1,0,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757732,UCL,25/11/2025,20:00,Chelsea,Barcelona,3,0,1,0,15,5,6,2,4,0,2,0,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757730,UCL,25/11/2025,20:00,Manchester City,Bayer Leverkusen,0,2,0,1,19,7,7,2,9,3,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757729,UCL,25/11/2025,20:00,Marseille,Newcastle United,2,1,0,1,18,20,7,9,11,5,5,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757728,UCL,25/11/2025,20:00,Napoli,FK Qarabag,2,0,0,0,17,11,8,3,6,4,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757733,UCL,25/11/2025,20:00,Slavia Prague,Athletic Club,0,0,0,0,8,12,3,4,2,5,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757735,UCL,26/11/2025,17:45,F.C. København,Kairat Almaty,3,2,1,0,18,13,9,4,5,0,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757734,UCL,26/11/2025,17:45,Pafos,AS Monaco,2,2,1,2,17,14,4,6,5,3,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757742,UCL,26/11/2025,20:00,Arsenal,Bayern Munich,3,1,1,1,13,8,8,2,6,1,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757740,UCL,26/11/2025,20:00,Atlético Madrid,Internazionale,2,1,1,0,15,17,6,6,7,6,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757739,UCL,26/11/2025,20:00,Eintracht Frankfurt,Atalanta,0,3,0,0,9,21,3,7,5,6,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757738,UCL,26/11/2025,20:00,Liverpool,PSV Eindhoven,1,4,1,1,27,9,10,6,11,4,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757737,UCL,26/11/2025,20:00,Olympiacos,Real Madrid,3,4,1,3,18,15,8,7,3,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757736,UCL,26/11/2025,20:00,Paris Saint-Germain,Tottenham Hotspur,5,3,1,1,15,11,6,5,5,5,0,1,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757741,UCL,26/11/2025,20:00,Sporting CP,Club Brugge,3,0,2,0,19,8,9,1,3,5,1,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757743,UCL,09/12/2025,15:30,Kairat Almaty,Olympiacos,0,1,0,0,5,20,1,8,1,8,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757744,UCL,09/12/2025,17:45,Bayern Munich,Sporting CP,3,1,0,0,23,4,9,0,4,3,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757751,UCL,09/12/2025,20:00,AS Monaco,Galatasaray,1,0,0,0,19,13,5,2,8,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757747,UCL,09/12/2025,20:00,Atalanta,Chelsea,2,1,0,1,14,10,4,5,2,5,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757746,UCL,09/12/2025,20:00,Barcelona,Eintracht Frankfurt,2,1,0,1,19,6,7,4,5,0,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757745,UCL,09/12/2025,20:00,Internazionale,Liverpool,0,1,0,0,9,12,2,5,6,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757750,UCL,09/12/2025,20:00,PSV Eindhoven,Atlético Madrid,2,3,1,1,13,15,3,9,9,5,4,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757749,UCL,09/12/2025,20:00,Tottenham Hotspur,Slavia Prague,3,0,1,0,16,12,10,5,8,3,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757748,UCL,09/12/2025,20:00,Union St.-Gilloise,Marseille,2,3,1,2,8,10,6,5,2,3,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757752,UCL,10/12/2025,17:45,FK Qarabag,Ajax Amsterdam,2,4,1,1,17,20,6,8,4,6,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757753,UCL,10/12/2025,17:45,Villarreal,F.C. København,2,3,0,1,19,8,5,4,6,4,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757759,UCL,10/12/2025,20:00,Athletic Club,Paris Saint-Germain,0,0,0,0,9,18,1,5,4,6,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757758,UCL,10/12/2025,20:00,Bayer Leverkusen,Newcastle United,2,2,1,0,17,13,7,5,9,6,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757754,UCL,10/12/2025,20:00,Benfica,Napoli,2,0,1,0,13,9,5,2,2,6,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757755,UCL,10/12/2025,20:00,Borussia Dortmund,Bodo/Glimt,2,2,1,1,22,7,9,3,10,4,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757757,UCL,10/12/2025,20:00,Club Brugge,Arsenal,0,3,0,1,18,20,7,11,1,5,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757756,UCL,10/12/2025,20:00,Juventus,Pafos,2,0,0,0,25,12,5,3,13,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757760,UCL,10/12/2025,20:00,Real Madrid,Manchester City,1,2,1,2,16,12,1,8,3,3,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757761,UCL,20/01/2026,15:30,Kairat Almaty,Club Brugge,1,4,0,2,8,17,2,6,1,3,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757762,UCL,20/01/2026,17:45,Bodo/Glimt,Manchester City,3,1,2,0,8,16,5,5,2,9,0,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757767,UCL,20/01/2026,20:00,F.C. København,Napoli,1,1,0,1,5,19,4,5,1,11,2,2,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757763,UCL,20/01/2026,20:00,Internazionale,Arsenal,1,3,1,2,18,17,4,6,4,7,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757765,UCL,20/01/2026,20:00,Olympiacos,Bayer Leverkusen,2,0,2,0,6,17,2,6,2,8,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757764,UCL,20/01/2026,20:00,Real Madrid,AS Monaco,6,1,2,0,25,20,5,6,10,6,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757768,UCL,20/01/2026,20:00,Sporting CP,Paris Saint-Germain,2,1,0,0,10,28,4,6,2,10,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757769,UCL,20/01/2026,20:00,Tottenham Hotspur,Borussia Dortmund,2,0,2,0,16,6,5,1,4,2,1,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757766,UCL,20/01/2026,20:00,Villarreal,Ajax Amsterdam,1,2,0,0,19,15,8,5,7,5,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757770,UCL,21/01/2026,17:45,FK Qarabag,Eintracht Frankfurt,3,2,1,1,11,8,5,5,7,1,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757771,UCL,21/01/2026,17:45,Galatasaray,Atlético Madrid,1,1,1,1,7,15,2,5,4,7,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757772,UCL,21/01/2026,20:00,Atalanta,Athletic Club,2,3,1,0,14,4,4,3,5,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757774,UCL,21/01/2026,20:00,Bayern Munich,Union St.-Gilloise,2,0,0,0,14,5,4,1,4,1,1,1,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757773,UCL,21/01/2026,20:00,Chelsea,Pafos,1,0,0,0,21,4,7,2,15,2,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757775,UCL,21/01/2026,20:00,Juventus,Benfica,2,0,0,0,12,16,4,3,4,7,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757776,UCL,21/01/2026,20:00,Marseille,Liverpool,0,3,0,1,15,11,4,3,7,4,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757777,UCL,21/01/2026,20:00,Newcastle United,PSV Eindhoven,3,0,2,0,11,6,4,1,3,1,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757778,UCL,21/01/2026,20:00,Slavia Prague,Barcelona,2,4,2,2,12,20,2,12,5,4,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757779,UCL,28/01/2026,20:00,Ajax Amsterdam,Olympiacos,1,2,0,0,11,11,4,3,5,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757780,UCL,28/01/2026,20:00,Arsenal,Kairat Almaty,3,2,3,1,25,4,11,2,11,0,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757791,UCL,28/01/2026,20:00,AS Monaco,Juventus,0,0,0,0,11,5,5,0,6,0,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757781,UCL,28/01/2026,20:00,Athletic Club,Sporting CP,2,3,2,1,9,9,2,6,6,7,4,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757782,UCL,28/01/2026,20:00,Atlético Madrid,Bodo/Glimt,1,2,1,1,27,11,8,7,12,1,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757783,UCL,28/01/2026,20:00,Barcelona,F.C. København,4,1,0,1,28,6,13,1,10,1,1,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757784,UCL,28/01/2026,20:00,Bayer Leverkusen,Villarreal,3,0,2,0,15,5,7,2,4,1,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757785,UCL,28/01/2026,20:00,Benfica,Real Madrid,4,2,2,1,22,16,12,6,6,5,2,3,0,2,post,,,,,,,league-phase,,,,,,0,,,,2
+757786,UCL,28/01/2026,20:00,Borussia Dortmund,Internazionale,0,2,0,0,9,12,1,5,5,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757787,UCL,28/01/2026,20:00,Club Brugge,Marseille,3,0,2,0,11,18,5,9,4,10,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757788,UCL,28/01/2026,20:00,Eintracht Frankfurt,Tottenham Hotspur,0,2,0,0,4,15,1,6,0,6,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757789,UCL,28/01/2026,20:00,Liverpool,FK Qarabag,6,0,2,0,38,5,12,1,14,1,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757790,UCL,28/01/2026,20:00,Manchester City,Galatasaray,2,0,2,0,10,4,5,4,4,4,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757792,UCL,28/01/2026,20:00,Napoli,Chelsea,2,3,2,1,8,11,5,5,4,1,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757794,UCL,28/01/2026,20:00,Pafos,Slavia Prague,4,1,1,1,17,13,8,3,8,2,2,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757795,UCL,28/01/2026,20:00,Paris Saint-Germain,Newcastle United,1,1,1,1,25,10,7,4,5,1,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757793,UCL,28/01/2026,20:00,PSV Eindhoven,Bayern Munich,1,2,0,0,13,17,7,8,5,6,3,3,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757796,UCL,28/01/2026,20:00,Union St.-Gilloise,Atalanta,1,0,0,0,8,13,4,2,0,6,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+401858759,UCL,17/02/2026,17:45,Galatasaray,Juventus,5,2,1,2,22,7,9,3,5,5,1,2,0,1,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858758,UCL,17/02/2026,20:00,AS Monaco,Paris Saint-Germain,2,3,2,2,7,30,4,10,1,8,2,0,1,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858735,UCL,17/02/2026,20:00,Benfica,Real Madrid,0,1,0,0,10,16,3,7,3,6,3,2,1,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858761,UCL,17/02/2026,20:15,Borussia Dortmund,Atalanta,2,0,2,0,9,7,2,3,3,2,2,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858736,UCL,18/02/2026,17:45,FK Qarabag,Newcastle United,1,6,0,5,8,22,2,14,8,6,0,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858734,UCL,18/02/2026,20:00,Bodo/Glimt,Internazionale,3,1,1,1,8,15,6,4,3,3,1,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858760,UCL,18/02/2026,20:00,Club Brugge,Atlético Madrid,3,3,0,2,17,13,10,4,4,6,2,2,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858737,UCL,18/02/2026,20:00,Olympiacos,Bayer Leverkusen,0,2,0,0,13,8,1,5,3,3,1,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858768,UCL,24/02/2026,17:45,Atlético Madrid,Club Brugge,4,1,1,1,14,11,5,6,2,7,1,2,0,0,post,,,,,,,knockout-round-playoffs,2,7,4,H,2nd Leg - Atlético Madrid advance 7-4 on aggregate,0,,,,2
+401858767,UCL,24/02/2026,20:00,Bayer Leverkusen,Olympiacos,0,0,0,0,7,7,1,1,4,5,0,1,0,0,post,,,,,,,knockout-round-playoffs,2,2,0,H,2nd Leg - Bayer Leverkusen advance 2-0 on aggregate,0,,,,2
+401858766,UCL,24/02/2026,20:00,Internazionale,Bodo/Glimt,1,2,0,0,30,7,7,5,16,1,0,1,0,0,post,,,,,,,knockout-round-playoffs,2,2,5,A,2nd Leg - Bodo/Glimt advance 5-2 on aggregate,0,,,,2
+401858764,UCL,24/02/2026,20:00,Newcastle United,FK Qarabag,3,2,2,0,19,13,8,6,9,6,0,1,0,0,post,,,,,,,knockout-round-playoffs,2,9,3,H,2nd Leg - Newcastle United advance 9-3 on aggregate,0,,,,2
+401858762,UCL,25/02/2026,17:45,Atalanta,Borussia Dortmund,4,1,2,0,15,7,9,4,5,1,1,3,1,2,post,,,,,,,knockout-round-playoffs,2,4,3,H,2nd Leg - Atalanta advance 4-3 on aggregate,0,,,,2
+401858765,UCL,25/02/2026,20:00,Juventus,Galatasaray,3,2,1,0,28,16,9,8,,,2,3,1,0,post,,,,,,,knockout-round-playoffs,2,5,7,A,2nd Leg - Galatasaray advance 7-5 on aggregate,0,1,3,0,2
+401858763,UCL,25/02/2026,20:00,Paris Saint-Germain,AS Monaco,2,2,0,1,21,10,6,4,8,4,1,4,0,1,post,,,,,,,knockout-round-playoffs,2,5,4,H,2nd Leg - Paris Saint-Germain advance 5-4 on aggregate,0,,,,2
+401858769,UCL,25/02/2026,20:00,Real Madrid,Benfica,2,1,1,1,14,12,4,4,4,7,2,2,0,0,post,,,,,,,knockout-round-playoffs,2,3,1,H,2nd Leg - Real Madrid advance 3-1 on aggregate,0,,,,2
+401862667,UCL,10/03/2026,17:45,Galatasaray,Liverpool,1,0,1,0,15,15,4,6,7,4,1,4,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862641,UCL,10/03/2026,20:00,Atalanta,Bayern Munich,1,6,0,3,11,25,3,13,2,7,1,3,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862579,UCL,10/03/2026,20:00,Atlético Madrid,Tottenham Hotspur,5,2,4,1,11,11,7,5,4,2,0,5,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862577,UCL,10/03/2026,20:00,Newcastle United,Barcelona,1,1,0,0,16,9,4,2,9,4,2,1,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862578,UCL,11/03/2026,17:45,Bayer Leverkusen,Arsenal,1,1,0,0,10,6,3,2,2,3,4,3,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862583,UCL,11/03/2026,20:00,Bodo/Glimt,Sporting CP,3,0,2,0,10,9,5,2,4,5,2,1,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862646,UCL,11/03/2026,20:00,Paris Saint-Germain,Chelsea,5,2,2,1,9,9,8,4,2,3,1,0,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862645,UCL,11/03/2026,20:00,Real Madrid,Manchester City,3,0,3,0,12,8,7,4,1,10,0,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862584,UCL,17/03/2026,17:45,Sporting CP,Bodo/Glimt,5,0,1,0,38,9,14,3,,,2,2,0,0,post,,,,,,,round-of-16,2,5,3,H,2nd Leg - Sporting CP advance 5-3 on aggregate,0,1,3,0,2
+401862581,UCL,17/03/2026,20:00,Arsenal,Bayer Leverkusen,2,0,1,0,21,9,12,2,10,8,0,1,0,0,post,,,,,,,round-of-16,2,3,1,H,2nd Leg - Arsenal advance 3-1 on aggregate,0,,,,2
+401862648,UCL,17/03/2026,20:00,Chelsea,Paris Saint-Germain,0,3,0,2,18,8,9,5,9,3,0,0,0,0,post,,,,,,,round-of-16,2,2,8,A,2nd Leg - Paris Saint-Germain advance 8-2 on aggregate,0,,,,2
+401862647,UCL,17/03/2026,20:00,Manchester City,Real Madrid,1,2,1,1,22,14,8,7,9,6,2,2,1,0,post,,,,,,,round-of-16,2,1,5,A,2nd Leg - Real Madrid advance 5-1 on aggregate,0,,,,2
+401862582,UCL,18/03/2026,17:45,Barcelona,Newcastle United,7,2,3,2,18,8,13,5,6,2,1,3,0,0,post,,,,,,,round-of-16,2,8,3,H,2nd Leg - Barcelona advance 8-3 on aggregate,0,,,,2
+401862642,UCL,18/03/2026,20:00,Bayern Munich,Atalanta,4,1,1,0,25,14,8,8,6,3,0,0,0,0,post,,,,,,,round-of-16,2,10,2,H,2nd Leg - Bayern Munich advance 10-2 on aggregate,0,,,,2
+401862668,UCL,18/03/2026,20:00,Liverpool,Galatasaray,4,0,1,0,32,4,16,1,6,2,0,0,0,0,post,,,,,,,round-of-16,2,4,1,H,2nd Leg - Liverpool advance 4-1 on aggregate,0,,,,2
+401862580,UCL,18/03/2026,20:00,Tottenham Hotspur,Atlético Madrid,3,2,1,0,18,18,11,6,7,7,5,3,0,0,post,,,,,,,round-of-16,2,5,7,A,2nd Leg - Atlético Madrid advance 7-5 on aggregate,0,,,,2
+401862886,UCL,07/04/2026,20:00,Real Madrid,Bayern Munich,1,2,0,1,20,20,9,8,8,11,1,4,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+401862888,UCL,07/04/2026,20:00,Sporting CP,Arsenal,0,1,0,0,11,8,5,4,3,4,1,0,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+401862887,UCL,08/04/2026,20:00,Barcelona,Atlético Madrid,0,2,0,1,18,5,7,3,7,1,2,3,1,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+401862885,UCL,08/04/2026,20:00,Paris Saint-Germain,Liverpool,2,0,1,0,18,3,6,0,3,1,0,2,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+401862892,UCL,14/04/2026,20:00,Atlético Madrid,Barcelona,1,2,1,2,15,15,5,8,2,4,0,1,0,1,post,,,,,,,quarterfinals,2,3,2,H,2nd Leg - Atlético Madrid advance 3-2 on aggregate,0,,,,2
+401862889,UCL,14/04/2026,20:00,Liverpool,Paris Saint-Germain,0,2,0,0,21,12,5,6,8,2,2,0,0,0,post,,,,,,,quarterfinals,2,0,4,A,2nd Leg - Paris Saint-Germain advance 4-0 on aggregate,0,,,,2
+401862890,UCL,15/04/2026,20:00,Arsenal,Sporting CP,0,0,0,0,15,8,1,1,8,3,1,2,0,0,post,,,,,,,quarterfinals,2,1,0,H,2nd Leg - Arsenal advance 1-0 on aggregate,0,,,,2
+401862891,UCL,15/04/2026,20:00,Bayern Munich,Real Madrid,4,3,2,3,21,12,9,5,9,2,2,3,0,2,post,,,,,,,quarterfinals,2,6,4,H,2nd Leg - Bayern Munich advance 6-4 on aggregate,0,,,,2
+401862893,UCL,28/04/2026,20:00,Paris Saint-Germain,Bayern Munich,5,4,3,2,12,10,5,8,2,5,3,0,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,2
+401862894,UCL,29/04/2026,20:00,Atlético Madrid,Arsenal,1,1,0,1,18,11,4,2,6,1,1,0,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,2
+401862896,UCL,05/05/2026,20:00,Arsenal,Atlético Madrid,1,0,1,0,13,9,2,2,5,2,2,3,0,0,post,,,,,,,semifinals,2,2,1,H,2nd Leg - Arsenal advance 2-1 on aggregate,0,,,,2
+401862895,UCL,06/05/2026,20:00,Bayern Munich,Paris Saint-Germain,1,1,0,1,18,15,6,7,1,8,3,3,0,0,post,,,,,,,semifinals,2,5,6,A,2nd Leg - Paris Saint-Germain advance 6-5 on aggregate,0,,,,2
+401862897,UCL,30/05/2026,17:00,Paris Saint-Germain,Arsenal,1,1,0,1,21,7,4,1,,,1,2,0,0,post,,,,,,,final,,,,H,Paris Saint-Germain win 4-3 on penalties,1,1,1,1,2

@@ -1,190 +1,190 @@
-Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral
-757798,UEL,24/09/2025,17:45,FC Midtjylland,SK Sturm Graz,2,0,1,0,7,11,5,4,4,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757797,UEL,24/09/2025,17:45,PAOK,Maccabi Tel-Aviv,0,0,0,0,18,9,5,3,9,3,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-757801,UEL,24/09/2025,20:00,Braga,Feyenoord Rotterdam,1,0,0,0,8,5,2,1,7,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757800,UEL,24/09/2025,20:00,Dinamo Zagreb,Fenerbahce,3,1,1,1,11,6,3,2,5,6,2,4,0,0,post,,,,,,,league-phase,,,,,,0
-757803,UEL,24/09/2025,20:00,Malmö FF,Ludogorets Razgrad,1,2,0,2,10,21,5,8,2,3,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-757804,UEL,24/09/2025,20:00,Nice,AS Roma,1,2,0,0,7,12,2,4,3,5,0,6,0,0,post,,,,,,,league-phase,,,,,,0
-757805,UEL,24/09/2025,20:00,Real Betis,Nottingham Forest,2,2,1,2,9,16,4,6,3,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757799,UEL,24/09/2025,20:00,Red Star Belgrade,Celtic,1,1,0,0,16,8,4,6,8,4,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757802,UEL,24/09/2025,20:00,SC Freiburg,FC Basel,2,1,1,0,15,15,5,4,4,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-757807,UEL,25/09/2025,17:45,Go Ahead Eagles,FCSB,0,1,0,1,17,8,7,6,7,1,2,5,0,0,post,,,,,,,league-phase,,,,,,0
-757806,UEL,25/09/2025,17:45,Lille,SK Brann,2,1,0,0,17,12,4,3,11,4,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757808,UEL,25/09/2025,20:00,Aston Villa,Bologna,1,0,1,0,12,17,4,7,8,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757813,UEL,25/09/2025,20:00,FC Utrecht,Lyon,0,1,0,0,11,12,2,4,4,5,3,5,0,0,post,,,,,,,league-phase,,,,,,0
-757812,UEL,25/09/2025,20:00,Ferencvaros,Viktoria Plzen,1,1,0,1,10,9,2,3,3,3,3,2,1,0,post,,,,,,,league-phase,,,,,,0
-757810,UEL,25/09/2025,20:00,Rangers,Racing Genk,0,1,0,0,11,18,2,4,4,2,1,3,1,0,post,,,,,,,league-phase,,,,,,0
-757811,UEL,25/09/2025,20:00,RB Salzburg,FC Porto,0,1,0,0,15,15,4,3,2,8,4,1,0,0,post,,,,,,,league-phase,,,,,,0
-757809,UEL,25/09/2025,20:00,VfB Stuttgart,Celta Vigo,2,1,0,0,19,8,6,1,9,2,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757814,UEL,25/09/2025,20:00,Young Boys,Panathinaikos,1,4,1,3,19,18,3,6,9,4,1,0,0,0,post,,,,,,,league-phase,,,,,,0
-757820,UEL,02/10/2025,17:45,AS Roma,Lille,0,1,0,1,20,9,6,5,6,3,0,4,0,0,post,,,,,,,league-phase,,,,,,0
-757822,UEL,02/10/2025,17:45,Bologna,SC Freiburg,1,1,1,0,8,12,3,6,2,8,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757815,UEL,02/10/2025,17:45,Celtic,Braga,0,2,0,1,9,13,3,6,7,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757816,UEL,02/10/2025,17:45,FCSB,Young Boys,0,2,0,2,17,16,3,9,8,3,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-757817,UEL,02/10/2025,17:45,Fenerbahce,Nice,2,1,2,1,17,10,5,3,3,4,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757818,UEL,02/10/2025,17:45,Ludogorets Razgrad,Real Betis,0,2,0,1,13,12,2,2,6,5,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-757823,UEL,02/10/2025,17:45,Panathinaikos,Go Ahead Eagles,1,2,0,0,33,7,9,4,14,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757819,UEL,02/10/2025,17:45,SK Brann,FC Utrecht,1,0,1,0,11,6,3,2,4,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757821,UEL,02/10/2025,17:45,Viktoria Plzen,Malmö FF,3,0,2,0,14,8,7,1,3,6,2,3,1,2,post,,,,,,,league-phase,,,,,,0
-757824,UEL,02/10/2025,20:00,Celta Vigo,PAOK,3,1,1,1,15,5,9,2,5,1,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757827,UEL,02/10/2025,20:00,FC Basel,VfB Stuttgart,2,0,1,0,12,29,4,7,1,9,3,0,0,0,post,,,,,,,league-phase,,,,,,0
-757828,UEL,02/10/2025,20:00,FC Porto,Red Star Belgrade,2,1,1,1,18,9,4,2,5,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-757831,UEL,02/10/2025,20:00,Feyenoord Rotterdam,Aston Villa,0,2,0,0,19,6,8,3,8,1,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-757825,UEL,02/10/2025,20:00,Lyon,RB Salzburg,2,0,1,0,15,11,6,5,2,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757826,UEL,02/10/2025,20:00,Maccabi Tel-Aviv,Dinamo Zagreb,1,3,1,2,11,6,4,5,5,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757830,UEL,02/10/2025,20:00,Nottingham Forest,FC Midtjylland,2,3,1,2,22,8,9,5,10,8,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-757829,UEL,02/10/2025,20:00,Racing Genk,Ferencvaros,0,1,0,1,13,8,3,5,5,3,0,3,0,0,post,,,,,,,league-phase,,,,,,0
-757832,UEL,02/10/2025,20:00,SK Sturm Graz,Rangers,2,1,2,0,16,16,8,10,3,7,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757835,UEL,23/10/2025,17:45,Braga,Red Star Belgrade,2,0,1,0,11,9,4,3,2,2,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-757840,UEL,23/10/2025,17:45,FCSB,Bologna,1,2,0,2,9,21,6,7,4,10,5,4,0,0,post,,,,,,,league-phase,,,,,,0
-757841,UEL,23/10/2025,17:45,Fenerbahce,VfB Stuttgart,1,0,1,0,19,12,7,2,4,7,8,5,0,0,post,,,,,,,league-phase,,,,,,0
-757837,UEL,23/10/2025,17:45,Go Ahead Eagles,Aston Villa,2,1,1,1,5,18,3,7,1,10,2,0,0,0,post,,,,,,,league-phase,,,,,,0
-757836,UEL,23/10/2025,17:45,Lyon,FC Basel,2,0,1,0,18,10,6,3,4,2,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757833,UEL,23/10/2025,17:45,Racing Genk,Real Betis,0,0,0,0,5,10,1,3,2,1,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-757839,UEL,23/10/2025,17:45,RB Salzburg,Ferencvaros,2,3,1,0,16,13,4,7,5,2,0,3,0,0,post,,,,,,,league-phase,,,,,,0
-757838,UEL,23/10/2025,17:45,SK Brann,Rangers,3,0,1,0,13,9,5,1,3,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757843,UEL,23/10/2025,20:00,AS Roma,Viktoria Plzen,1,2,0,2,20,6,8,2,10,3,2,6,0,0,post,,,,,,,league-phase,,,,,,0
-757845,UEL,23/10/2025,20:00,Celta Vigo,Nice,2,1,1,1,25,9,6,3,7,5,1,4,0,1,post,,,,,,,league-phase,,,,,,0
-757850,UEL,23/10/2025,20:00,Celtic,SK Sturm Graz,2,1,0,1,20,8,7,1,9,2,1,1,0,1,post,,,,,,,league-phase,,,,,,0
-757834,UEL,23/10/2025,20:00,Feyenoord Rotterdam,Panathinaikos,3,1,1,1,18,12,8,5,3,2,1,5,0,0,post,,,,,,,league-phase,,,,,,0
-757849,UEL,23/10/2025,20:00,Lille,PAOK,3,4,0,3,22,8,11,7,13,2,1,4,0,1,post,,,,,,,league-phase,,,,,,0
-757848,UEL,23/10/2025,20:00,Maccabi Tel-Aviv,FC Midtjylland,0,3,0,1,12,12,3,4,4,6,0,4,0,0,post,,,,,,,league-phase,,,,,,0
-757847,UEL,23/10/2025,20:00,Malmö FF,Dinamo Zagreb,1,1,1,0,6,21,3,5,3,10,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757846,UEL,23/10/2025,20:00,Nottingham Forest,FC Porto,2,0,1,0,8,10,3,2,3,8,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757844,UEL,23/10/2025,20:00,SC Freiburg,FC Utrecht,2,0,2,0,14,11,7,2,5,4,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-757842,UEL,23/10/2025,20:00,Young Boys,Ludogorets Razgrad,3,2,1,1,15,15,6,4,3,2,3,1,0,0,post,,,,,,,league-phase,,,,,,0
-757853,UEL,06/11/2025,17:45,Dinamo Zagreb,Celta Vigo,0,3,0,3,10,8,5,3,5,2,0,0,0,0,post,,,,,,,league-phase,,,,,,0
-757857,UEL,06/11/2025,17:45,FC Basel,FCSB,3,1,1,0,25,14,9,7,8,5,2,3,0,1,post,,,,,,,league-phase,,,,,,0
-757858,UEL,06/11/2025,17:45,FC Midtjylland,Celtic,3,1,3,0,24,5,12,3,4,4,0,3,0,0,post,,,,,,,league-phase,,,,,,0
-757851,UEL,06/11/2025,17:45,FC Utrecht,FC Porto,1,1,0,0,11,19,3,8,2,7,3,5,1,0,post,,,,,,,league-phase,,,,,,0
-757854,UEL,06/11/2025,17:45,Malmö FF,Panathinaikos,0,1,0,0,12,11,2,4,4,2,2,4,0,0,post,,,,,,,league-phase,,,,,,0
-757855,UEL,06/11/2025,17:45,Nice,SC Freiburg,1,3,1,3,17,16,4,7,5,4,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757852,UEL,06/11/2025,17:45,RB Salzburg,Go Ahead Eagles,2,0,0,0,17,10,8,2,3,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-757856,UEL,06/11/2025,17:45,Red Star Belgrade,Lille,1,0,0,0,11,11,3,3,5,3,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-757859,UEL,06/11/2025,17:45,SK Sturm Graz,Nottingham Forest,0,0,0,0,3,9,2,2,0,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757861,UEL,06/11/2025,20:00,Aston Villa,Maccabi Tel-Aviv,2,0,1,0,14,6,8,3,3,1,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-757862,UEL,06/11/2025,20:00,Bologna,SK Brann,0,0,0,0,16,9,3,0,11,3,3,2,1,0,post,,,,,,,league-phase,,,,,,0
-757867,UEL,06/11/2025,20:00,Braga,Racing Genk,3,4,1,1,20,9,6,8,9,2,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757864,UEL,06/11/2025,20:00,Ferencvaros,Ludogorets Razgrad,3,1,1,0,19,14,7,2,7,5,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-757868,UEL,06/11/2025,20:00,PAOK,Young Boys,4,0,0,0,23,7,10,1,7,0,1,3,0,1,post,,,,,,,league-phase,,,,,,0
-757865,UEL,06/11/2025,20:00,Rangers,AS Roma,0,2,0,2,11,14,2,3,2,6,0,0,0,0,post,,,,,,,league-phase,,,,,,0
-757866,UEL,06/11/2025,20:00,Real Betis,Lyon,2,0,2,0,9,10,6,3,2,6,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-757860,UEL,06/11/2025,20:00,VfB Stuttgart,Feyenoord Rotterdam,2,0,0,0,13,12,6,4,2,5,4,4,0,0,post,,,,,,,league-phase,,,,,,0
-757863,UEL,06/11/2025,20:00,Viktoria Plzen,Fenerbahce,0,0,0,0,18,10,6,4,11,2,3,5,0,0,post,,,,,,,league-phase,,,,,,0
-757876,UEL,27/11/2025,17:45,AS Roma,FC Midtjylland,2,1,1,0,13,12,6,2,6,6,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-757869,UEL,27/11/2025,17:45,Aston Villa,Young Boys,2,1,2,0,19,6,8,1,7,0,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757870,UEL,27/11/2025,17:45,FC Porto,Nice,3,0,2,0,6,8,3,0,4,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757871,UEL,27/11/2025,17:45,Fenerbahce,Ferencvaros,1,1,0,0,19,5,6,1,7,4,5,4,1,0,post,,,,,,,league-phase,,,,,,0
-757872,UEL,27/11/2025,17:45,Feyenoord Rotterdam,Celtic,1,3,1,2,14,6,4,4,6,2,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-757873,UEL,27/11/2025,17:45,Lille,Dinamo Zagreb,4,0,2,0,17,3,9,0,5,1,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757874,UEL,27/11/2025,17:45,Ludogorets Razgrad,Celta Vigo,3,2,1,0,7,19,4,7,1,7,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-757875,UEL,27/11/2025,17:45,PAOK,SK Brann,1,1,0,0,16,9,7,5,6,8,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757877,UEL,27/11/2025,17:45,Viktoria Plzen,SC Freiburg,0,0,0,0,19,10,7,6,7,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757886,UEL,27/11/2025,20:00,Bologna,RB Salzburg,4,1,1,1,30,9,14,4,6,2,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-757879,UEL,27/11/2025,20:00,Go Ahead Eagles,VfB Stuttgart,0,4,0,2,6,20,2,9,2,5,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-757884,UEL,27/11/2025,20:00,Maccabi Tel-Aviv,Lyon,0,6,0,3,5,18,0,8,0,3,4,2,1,0,post,,,,,,,league-phase,,,,,,0
-757885,UEL,27/11/2025,20:00,Nottingham Forest,Malmö FF,3,0,2,0,22,1,10,1,7,0,4,1,0,0,post,,,,,,,league-phase,,,,,,0
-757882,UEL,27/11/2025,20:00,Panathinaikos,SK Sturm Graz,2,1,1,1,8,7,4,2,7,3,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-757880,UEL,27/11/2025,20:00,Racing Genk,FC Basel,2,1,2,0,13,13,7,4,2,6,4,1,0,0,post,,,,,,,league-phase,,,,,,0
-757878,UEL,27/11/2025,20:00,Rangers,Braga,1,1,1,0,12,9,6,5,8,3,2,4,1,1,post,,,,,,,league-phase,,,,,,0
-757883,UEL,27/11/2025,20:00,Real Betis,FC Utrecht,2,1,1,0,18,6,7,3,3,3,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757881,UEL,27/11/2025,20:00,Red Star Belgrade,FCSB,1,0,0,0,14,13,5,2,6,5,1,1,1,0,post,,,,,,,league-phase,,,,,,0
-757891,UEL,11/12/2025,17:45,Dinamo Zagreb,Real Betis,1,3,0,3,8,15,2,5,5,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-757895,UEL,11/12/2025,17:45,FC Midtjylland,Racing Genk,1,0,1,0,14,11,7,4,5,5,2,4,0,0,post,,,,,,,league-phase,,,,,,0
-757888,UEL,11/12/2025,17:45,FC Utrecht,Nottingham Forest,1,2,0,0,10,19,3,11,7,5,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757893,UEL,11/12/2025,17:45,Ferencvaros,Rangers,2,1,1,1,16,7,3,2,5,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757894,UEL,11/12/2025,17:45,Ludogorets Razgrad,PAOK,3,3,1,1,15,16,3,8,2,4,3,1,0,0,post,,,,,,,league-phase,,,,,,0
-757892,UEL,11/12/2025,17:45,Nice,Braga,0,1,0,1,11,9,4,4,7,3,5,2,0,0,post,,,,,,,league-phase,,,,,,0
-757889,UEL,11/12/2025,17:45,SK Sturm Graz,Red Star Belgrade,0,1,0,0,16,15,1,2,7,5,3,6,0,0,post,,,,,,,league-phase,,,,,,0
-757890,UEL,11/12/2025,17:45,VfB Stuttgart,Maccabi Tel-Aviv,4,1,2,0,15,7,7,2,7,2,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757887,UEL,11/12/2025,17:45,Young Boys,Lille,1,0,0,0,11,10,5,1,1,3,1,1,1,1,post,,,,,,,league-phase,,,,,,0
-757901,UEL,11/12/2025,20:00,Celta Vigo,Bologna,1,2,1,0,3,15,1,4,0,5,3,1,0,0,post,,,,,,,league-phase,,,,,,0
-757902,UEL,11/12/2025,20:00,Celtic,AS Roma,0,3,0,3,9,12,2,5,4,4,0,5,0,0,post,,,,,,,league-phase,,,,,,0
-757904,UEL,11/12/2025,20:00,FC Basel,Aston Villa,1,2,1,1,11,7,4,4,2,4,2,4,0,0,post,,,,,,,league-phase,,,,,,0
-757903,UEL,11/12/2025,20:00,FC Porto,Malmö FF,2,1,2,0,22,7,11,2,5,0,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-757899,UEL,11/12/2025,20:00,FCSB,Feyenoord Rotterdam,4,3,1,2,7,14,4,5,3,4,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757898,UEL,11/12/2025,20:00,Lyon,Go Ahead Eagles,2,1,2,1,17,7,6,3,7,1,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757897,UEL,11/12/2025,20:00,Panathinaikos,Viktoria Plzen,0,0,0,0,20,5,4,2,9,2,3,4,0,1,post,,,,,,,league-phase,,,,,,0
-757896,UEL,11/12/2025,20:00,SC Freiburg,RB Salzburg,1,0,0,0,28,6,5,3,10,2,2,1,0,1,post,,,,,,,league-phase,,,,,,0
-757900,UEL,11/12/2025,20:00,SK Brann,Fenerbahce,0,4,0,3,6,20,2,10,1,10,1,1,1,0,post,,,,,,,league-phase,,,,,,0
-757913,UEL,22/01/2026,17:45,Bologna,Celtic,2,2,0,2,36,8,10,5,16,2,1,3,0,1,post,,,,,,,league-phase,,,,,,0
-757908,UEL,22/01/2026,17:45,Fenerbahce,Aston Villa,0,1,0,1,13,12,8,4,5,5,4,5,0,0,post,,,,,,,league-phase,,,,,,0
-757911,UEL,22/01/2026,17:45,Feyenoord Rotterdam,SK Sturm Graz,3,0,1,0,18,4,6,2,5,2,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757907,UEL,22/01/2026,17:45,Malmö FF,Red Star Belgrade,0,1,0,1,4,11,0,3,3,7,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757905,UEL,22/01/2026,17:45,PAOK,Real Betis,2,0,0,0,12,19,4,2,5,9,4,2,0,0,post,,,,,,,league-phase,,,,,,0
-757912,UEL,22/01/2026,17:45,SC Freiburg,Maccabi Tel-Aviv,1,0,0,0,21,4,6,3,5,4,0,3,0,0,post,,,,,,,league-phase,,,,,,0
-757910,UEL,22/01/2026,17:45,SK Brann,FC Midtjylland,3,3,1,2,23,10,11,7,11,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-757909,UEL,22/01/2026,17:45,Viktoria Plzen,FC Porto,1,1,1,0,10,19,2,8,2,7,2,4,1,0,post,,,,,,,league-phase,,,,,,0
-757906,UEL,22/01/2026,17:45,Young Boys,Lyon,0,1,0,1,7,13,1,4,3,3,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-757920,UEL,22/01/2026,20:00,AS Roma,VfB Stuttgart,2,0,1,0,12,15,4,5,2,4,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-757921,UEL,22/01/2026,20:00,Braga,Nottingham Forest,1,0,0,0,6,12,0,5,3,1,3,3,0,1,post,,,,,,,league-phase,,,,,,0
-757914,UEL,22/01/2026,20:00,Celta Vigo,Lille,2,1,1,0,7,20,4,4,3,7,4,2,1,0,post,,,,,,,league-phase,,,,,,0
-757915,UEL,22/01/2026,20:00,Dinamo Zagreb,FCSB,4,1,2,1,16,7,7,3,4,6,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757917,UEL,22/01/2026,20:00,Ferencvaros,Panathinaikos,1,1,0,0,10,12,2,3,5,5,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757922,UEL,22/01/2026,20:00,Nice,Go Ahead Eagles,3,1,2,0,19,17,6,5,6,12,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-757919,UEL,22/01/2026,20:00,Rangers,Ludogorets Razgrad,1,0,1,0,14,12,7,4,6,2,6,1,0,0,post,,,,,,,league-phase,,,,,,0
-757918,UEL,22/01/2026,20:00,RB Salzburg,FC Basel,3,1,3,0,21,9,8,3,8,2,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-757916,UEL,22/01/2026,20:50,FC Utrecht,Racing Genk,0,2,0,0,17,12,7,5,2,3,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-757939,UEL,29/01/2026,20:00,Aston Villa,RB Salzburg,3,2,0,1,14,14,9,7,4,2,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-757937,UEL,29/01/2026,20:00,Celtic,FC Utrecht,4,2,3,1,10,6,5,3,9,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757935,UEL,29/01/2026,20:00,FC Basel,Viktoria Plzen,0,1,0,1,13,15,3,3,6,7,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-757940,UEL,29/01/2026,20:00,FC Midtjylland,Dinamo Zagreb,2,0,0,0,10,10,5,3,5,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757934,UEL,29/01/2026,20:00,FC Porto,Rangers,3,1,3,1,12,5,3,2,4,3,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-757933,UEL,29/01/2026,20:00,FCSB,Fenerbahce,1,1,0,1,15,17,8,8,7,5,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-757931,UEL,29/01/2026,20:00,Go Ahead Eagles,Braga,0,0,0,0,4,9,0,1,1,3,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757923,UEL,29/01/2026,20:00,Lille,SC Freiburg,1,0,0,0,10,4,4,0,8,2,2,0,0,1,post,,,,,,,league-phase,,,,,,0
-757924,UEL,29/01/2026,20:00,Ludogorets Razgrad,Nice,1,0,1,0,19,19,8,4,5,8,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-757925,UEL,29/01/2026,20:00,Lyon,PAOK,4,2,1,1,19,5,8,3,3,2,1,2,0,2,post,,,,,,,league-phase,,,,,,0
-757926,UEL,29/01/2026,20:00,Maccabi Tel-Aviv,Bologna,0,3,0,1,5,24,1,11,5,9,1,0,0,0,post,,,,,,,league-phase,,,,,,0
-757930,UEL,29/01/2026,20:00,Nottingham Forest,Ferencvaros,4,0,2,0,20,9,10,3,6,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757929,UEL,29/01/2026,20:00,Panathinaikos,AS Roma,1,1,0,0,11,11,1,4,6,4,1,2,0,1,post,,,,,,,league-phase,,,,,,0
-757932,UEL,29/01/2026,20:00,Racing Genk,Malmö FF,2,1,1,1,25,8,9,3,8,6,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-757928,UEL,29/01/2026,20:00,Real Betis,Feyenoord Rotterdam,2,1,2,0,16,14,5,5,2,4,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-757936,UEL,29/01/2026,20:00,Red Star Belgrade,Celta Vigo,1,1,0,0,12,5,2,3,4,1,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-757927,UEL,29/01/2026,20:00,SK Sturm Graz,SK Brann,1,0,0,0,15,17,5,6,2,4,3,0,0,0,post,,,,,,,league-phase,,,,,,0
-757938,UEL,29/01/2026,20:00,VfB Stuttgart,Young Boys,3,2,2,1,28,12,10,4,8,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-401858777,UEL,19/02/2026,17:45,Dinamo Zagreb,Racing Genk,1,3,1,2,8,12,2,6,4,3,2,0,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858776,UEL,19/02/2026,17:45,Fenerbahce,Nottingham Forest,0,3,0,2,6,23,2,7,3,10,6,0,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858773,UEL,19/02/2026,17:45,PAOK,Celta Vigo,1,2,0,2,5,9,2,8,3,3,1,2,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858770,UEL,19/02/2026,17:45,SK Brann,Bologna,0,1,0,1,4,13,2,5,7,4,1,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858771,UEL,19/02/2026,20:00,Celtic,VfB Stuttgart,1,4,1,2,11,16,2,5,4,2,0,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858775,UEL,19/02/2026,20:00,Lille,Red Star Belgrade,0,1,0,1,7,8,1,4,6,7,1,4,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858774,UEL,19/02/2026,20:00,Ludogorets Razgrad,Ferencvaros,2,1,1,1,10,17,4,4,4,4,4,4,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858772,UEL,19/02/2026,20:00,Panathinaikos,Viktoria Plzen,2,2,1,1,11,14,5,7,4,0,3,2,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-401858782,UEL,26/02/2026,17:45,Ferencvaros,Ludogorets Razgrad,2,0,2,0,16,13,8,3,3,6,5,4,0,0,post,,,,,,,knockout-round-playoffs,2,3,2,H,2nd Leg - Ferencvaros advance 3-2 on aggregate,0
-401858783,UEL,26/02/2026,17:45,Red Star Belgrade,Lille,0,2,0,1,15,16,3,8,8,8,3,1,0,0,post,,,,,,,knockout-round-playoffs,2,1,2,A,2nd Leg - Lille advance 2-1 on aggregate,0
-401858779,UEL,26/02/2026,17:45,VfB Stuttgart,Celtic,0,1,0,1,24,3,8,2,13,7,0,1,0,0,post,,,,,,,knockout-round-playoffs,2,4,2,H,2nd Leg - VfB Stuttgart advance 4-2 on aggregate,0
-401858785,UEL,26/02/2026,17:45,Viktoria Plzen,Panathinaikos,1,1,0,1,17,10,2,3,7,3,1,5,0,1,post,,,,,,,knockout-round-playoffs,2,3,3,A,2nd Leg - Tied on aggregate - Panathinaikos advance 4-3 on penalties,0
-401858778,UEL,26/02/2026,20:00,Bologna,SK Brann,1,0,0,0,16,7,5,3,13,1,3,1,0,1,post,,,,,,,knockout-round-playoffs,2,2,0,H,2nd Leg - Bologna advance 2-0 on aggregate,0
-401858784,UEL,26/02/2026,20:00,Celta Vigo,PAOK,1,0,0,0,14,4,3,0,6,2,1,0,0,0,post,,,,,,,knockout-round-playoffs,2,3,1,H,2nd Leg - Celta Vigo advance 3-1 on aggregate,0
-401858780,UEL,26/02/2026,20:00,Nottingham Forest,Fenerbahce,1,2,0,1,13,11,4,4,5,3,1,0,0,0,post,,,,,,,knockout-round-playoffs,2,4,2,H,2nd Leg - Nottingham Forest advance 4-2 on aggregate,0
-401858781,UEL,26/02/2026,20:00,Racing Genk,Dinamo Zagreb,3,3,0,1,22,17,7,6,8,7,3,3,0,1,post,,,,,,,knockout-round-playoffs,2,6,4,H,2nd Leg - Racing Genk advance 6-4 on aggregate,0
-401862871,UEL,12/03/2026,17:45,Bologna,AS Roma,1,1,0,0,13,8,4,2,7,3,3,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862754,UEL,12/03/2026,17:45,Lille,Aston Villa,0,1,0,0,7,9,3,1,3,2,0,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862753,UEL,12/03/2026,17:45,Panathinaikos,Real Betis,1,0,0,0,7,13,1,6,5,7,1,4,1,1,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862752,UEL,12/03/2026,17:45,VfB Stuttgart,FC Porto,1,2,1,2,14,14,7,6,1,3,2,4,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862872,UEL,12/03/2026,20:00,Celta Vigo,Lyon,1,1,1,0,5,20,3,6,0,7,3,2,1,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862755,UEL,12/03/2026,20:00,Ferencvaros,Braga,2,0,1,0,12,8,3,4,2,11,1,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862770,UEL,12/03/2026,20:00,Nottingham Forest,FC Midtjylland,0,1,0,0,22,6,6,2,7,2,1,1,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862769,UEL,12/03/2026,20:00,Racing Genk,SC Freiburg,1,0,1,0,17,5,3,2,5,7,1,1,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-401862758,UEL,18/03/2026,15:30,Braga,Ferencvaros,4,0,3,0,9,4,6,3,4,1,6,1,0,0,post,,,,,,,round-of-16,2,4,2,H,2nd Leg - Braga advance 4-2 on aggregate,0
-401862875,UEL,19/03/2026,17:45,FC Midtjylland,Nottingham Forest,1,2,0,1,12,20,3,8,4,11,4,2,0,0,post,,,,,,,round-of-16,2,2,2,A,2nd Leg - Tied on aggregate - Nottingham Forest advance 3-0 on penalties,0
-401862876,UEL,19/03/2026,17:45,Lyon,Celta Vigo,0,2,0,0,4,14,1,8,1,6,1,5,2,0,post,,,,,,,round-of-16,2,1,3,A,2nd Leg - Celta Vigo advance 3-1 on aggregate,0
-401862873,UEL,19/03/2026,17:45,SC Freiburg,Racing Genk,5,1,2,1,15,13,6,3,3,5,5,2,0,0,post,,,,,,,round-of-16,2,5,2,H,2nd Leg - SC Freiburg advance 5-2 on aggregate,0
-401862874,UEL,19/03/2026,20:00,AS Roma,Bologna,3,4,1,2,24,14,7,9,8,4,3,6,0,0,post,,,,,,,round-of-16,2,4,5,A,2nd Leg - Bologna advance 5-4 on aggregate,0
-401862759,UEL,19/03/2026,20:00,Aston Villa,Lille,2,0,0,0,8,8,3,3,5,5,1,1,0,0,post,,,,,,,round-of-16,2,3,0,H,2nd Leg - Aston Villa advance 3-0 on aggregate,0
-401862756,UEL,19/03/2026,20:00,FC Porto,VfB Stuttgart,2,0,1,0,10,20,4,6,4,11,3,4,0,1,post,,,,,,,round-of-16,2,4,1,H,2nd Leg - FC Porto advance 4-1 on aggregate,0
-401862757,UEL,19/03/2026,20:00,Real Betis,Panathinaikos,4,0,2,0,22,4,11,2,4,1,1,4,0,0,post,,,,,,,round-of-16,2,4,1,H,2nd Leg - Real Betis advance 4-1 on aggregate,0
-401862899,UEL,08/04/2026,17:45,Braga,Real Betis,1,1,1,0,7,11,3,6,4,1,3,3,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-401862902,UEL,09/04/2026,20:00,Bologna,Aston Villa,1,3,0,1,19,8,4,4,4,3,2,1,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-401862901,UEL,09/04/2026,20:00,FC Porto,Nottingham Forest,1,1,1,1,16,6,8,2,5,2,1,0,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-401862900,UEL,09/04/2026,20:00,SC Freiburg,Celta Vigo,3,0,2,0,13,4,7,0,3,0,1,0,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-401862904,UEL,16/04/2026,17:45,Celta Vigo,SC Freiburg,1,3,0,2,15,9,3,6,6,3,4,2,0,0,post,,,,,,,quarterfinals,2,1,6,A,2nd Leg - SC Freiburg advance 6-1 on aggregate,0
-401862906,UEL,16/04/2026,20:00,Aston Villa,Bologna,4,0,3,0,13,11,7,4,4,2,0,1,0,0,post,,,,,,,quarterfinals,2,7,1,H,2nd Leg - Aston Villa advance 7-1 on aggregate,0
-401862905,UEL,16/04/2026,20:00,Nottingham Forest,FC Porto,1,0,1,0,20,10,5,1,8,1,1,3,0,1,post,,,,,,,quarterfinals,2,2,1,H,2nd Leg - Nottingham Forest advance 2-1 on aggregate,0
-401862903,UEL,16/04/2026,20:00,Real Betis,Braga,2,4,2,1,11,6,5,5,5,1,4,3,0,0,post,,,,,,,quarterfinals,2,3,5,A,2nd Leg - Braga advance 5-3 on aggregate,0
-401862907,UEL,30/04/2026,20:00,Braga,SC Freiburg,2,1,1,1,13,10,6,2,3,1,2,3,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0
-401862908,UEL,30/04/2026,20:00,Nottingham Forest,Aston Villa,1,0,0,0,11,10,5,4,5,7,0,1,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0
-401862910,UEL,07/05/2026,20:00,Aston Villa,Nottingham Forest,4,0,1,0,18,7,10,2,6,3,0,2,0,0,post,,,,,,,semifinals,2,4,1,H,2nd Leg - Aston Villa advance 4-1 on aggregate,0
-401862909,UEL,07/05/2026,20:00,SC Freiburg,Braga,3,1,2,0,19,14,8,5,4,8,0,4,0,1,post,,,,,,,semifinals,2,4,3,H,2nd Leg - SC Freiburg advance 4-3 on aggregate,0
-401862911,UEL,20/05/2026,20:00,SC Freiburg,Aston Villa,0,3,0,2,4,17,2,6,1,8,1,3,0,0,post,,,,,,,final,,,,A,,1
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv
+757798,UEL,24/09/2025,17:45,FC Midtjylland,SK Sturm Graz,2,0,1,0,7,11,5,4,4,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757797,UEL,24/09/2025,17:45,PAOK,Maccabi Tel-Aviv,0,0,0,0,18,9,5,3,9,3,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757801,UEL,24/09/2025,20:00,Braga,Feyenoord Rotterdam,1,0,0,0,8,5,2,1,7,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757800,UEL,24/09/2025,20:00,Dinamo Zagreb,Fenerbahce,3,1,1,1,11,6,3,2,5,6,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757803,UEL,24/09/2025,20:00,Malmö FF,Ludogorets Razgrad,1,2,0,2,10,21,5,8,2,3,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757804,UEL,24/09/2025,20:00,Nice,AS Roma,1,2,0,0,7,12,2,4,3,5,0,6,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757805,UEL,24/09/2025,20:00,Real Betis,Nottingham Forest,2,2,1,2,9,16,4,6,3,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757799,UEL,24/09/2025,20:00,Red Star Belgrade,Celtic,1,1,0,0,16,8,4,6,8,4,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757802,UEL,24/09/2025,20:00,SC Freiburg,FC Basel,2,1,1,0,15,15,5,4,4,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757807,UEL,25/09/2025,17:45,Go Ahead Eagles,FCSB,0,1,0,1,17,8,7,6,7,1,2,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757806,UEL,25/09/2025,17:45,Lille,SK Brann,2,1,0,0,17,12,4,3,11,4,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757808,UEL,25/09/2025,20:00,Aston Villa,Bologna,1,0,1,0,12,17,4,7,8,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757813,UEL,25/09/2025,20:00,FC Utrecht,Lyon,0,1,0,0,11,12,2,4,4,5,3,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757812,UEL,25/09/2025,20:00,Ferencvaros,Viktoria Plzen,1,1,0,1,10,9,2,3,3,3,2,2,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757810,UEL,25/09/2025,20:00,Rangers,Racing Genk,0,1,0,0,11,18,2,4,4,2,1,3,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757811,UEL,25/09/2025,20:00,RB Salzburg,FC Porto,0,1,0,0,15,15,4,3,2,8,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757809,UEL,25/09/2025,20:00,VfB Stuttgart,Celta Vigo,2,1,0,0,19,8,6,1,9,2,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757814,UEL,25/09/2025,20:00,Young Boys,Panathinaikos,1,4,1,3,19,18,3,6,9,4,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757820,UEL,02/10/2025,17:45,AS Roma,Lille,0,1,0,1,20,9,6,5,6,3,0,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757822,UEL,02/10/2025,17:45,Bologna,SC Freiburg,1,1,1,0,8,12,3,6,2,8,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757815,UEL,02/10/2025,17:45,Celtic,Braga,0,2,0,1,9,13,3,6,7,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757816,UEL,02/10/2025,17:45,FCSB,Young Boys,0,2,0,2,17,16,3,9,8,3,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757817,UEL,02/10/2025,17:45,Fenerbahce,Nice,2,1,2,1,17,10,5,3,3,4,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757818,UEL,02/10/2025,17:45,Ludogorets Razgrad,Real Betis,0,2,0,1,13,12,2,2,6,5,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757823,UEL,02/10/2025,17:45,Panathinaikos,Go Ahead Eagles,1,2,0,0,33,7,9,4,14,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757819,UEL,02/10/2025,17:45,SK Brann,FC Utrecht,1,0,1,0,11,6,3,2,4,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757821,UEL,02/10/2025,17:45,Viktoria Plzen,Malmö FF,3,0,2,0,14,8,7,1,3,6,2,2,1,2,post,,,,,,,league-phase,,,,,,0,,,,2
+757824,UEL,02/10/2025,20:00,Celta Vigo,PAOK,3,1,1,1,15,5,9,2,5,1,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757827,UEL,02/10/2025,20:00,FC Basel,VfB Stuttgart,2,0,1,0,12,29,4,7,1,9,3,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757828,UEL,02/10/2025,20:00,FC Porto,Red Star Belgrade,2,1,1,1,18,9,4,2,5,3,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757831,UEL,02/10/2025,20:00,Feyenoord Rotterdam,Aston Villa,0,2,0,0,19,6,8,3,8,1,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757825,UEL,02/10/2025,20:00,Lyon,RB Salzburg,2,0,1,0,15,11,6,5,2,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757826,UEL,02/10/2025,20:00,Maccabi Tel-Aviv,Dinamo Zagreb,1,3,1,2,11,6,4,5,5,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757830,UEL,02/10/2025,20:00,Nottingham Forest,FC Midtjylland,2,3,1,2,22,8,9,5,10,8,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757829,UEL,02/10/2025,20:00,Racing Genk,Ferencvaros,0,1,0,1,13,8,3,5,5,3,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757832,UEL,02/10/2025,20:00,SK Sturm Graz,Rangers,2,1,2,0,16,16,8,10,3,7,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757835,UEL,23/10/2025,17:45,Braga,Red Star Belgrade,2,0,1,0,11,9,4,3,2,2,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757840,UEL,23/10/2025,17:45,FCSB,Bologna,1,2,0,2,9,21,6,7,4,10,5,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757841,UEL,23/10/2025,17:45,Fenerbahce,VfB Stuttgart,1,0,1,0,19,12,7,2,4,7,8,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757837,UEL,23/10/2025,17:45,Go Ahead Eagles,Aston Villa,2,1,1,1,5,18,3,7,1,10,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757836,UEL,23/10/2025,17:45,Lyon,FC Basel,2,0,1,0,18,10,6,3,4,2,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757833,UEL,23/10/2025,17:45,Racing Genk,Real Betis,0,0,0,0,5,10,1,3,2,1,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757839,UEL,23/10/2025,17:45,RB Salzburg,Ferencvaros,2,3,1,0,16,13,4,7,5,2,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757838,UEL,23/10/2025,17:45,SK Brann,Rangers,3,0,1,0,13,9,5,1,3,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757843,UEL,23/10/2025,20:00,AS Roma,Viktoria Plzen,1,2,0,2,20,6,8,2,10,3,2,6,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757845,UEL,23/10/2025,20:00,Celta Vigo,Nice,2,1,1,1,25,9,6,3,7,5,1,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757850,UEL,23/10/2025,20:00,Celtic,SK Sturm Graz,2,1,0,1,20,8,7,1,9,2,1,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757834,UEL,23/10/2025,20:00,Feyenoord Rotterdam,Panathinaikos,3,1,1,1,18,12,8,5,3,2,1,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757849,UEL,23/10/2025,20:00,Lille,PAOK,3,4,0,3,22,8,11,7,13,2,1,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757848,UEL,23/10/2025,20:00,Maccabi Tel-Aviv,FC Midtjylland,0,3,0,1,12,12,3,4,4,6,0,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757847,UEL,23/10/2025,20:00,Malmö FF,Dinamo Zagreb,1,1,1,0,6,21,3,5,3,10,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757846,UEL,23/10/2025,20:00,Nottingham Forest,FC Porto,2,0,1,0,8,10,3,2,3,8,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757844,UEL,23/10/2025,20:00,SC Freiburg,FC Utrecht,2,0,2,0,14,11,7,2,5,4,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757842,UEL,23/10/2025,20:00,Young Boys,Ludogorets Razgrad,3,2,1,1,15,15,6,4,3,2,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757853,UEL,06/11/2025,17:45,Dinamo Zagreb,Celta Vigo,0,3,0,3,10,8,5,3,5,2,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757857,UEL,06/11/2025,17:45,FC Basel,FCSB,3,1,1,0,25,14,9,7,8,5,2,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757858,UEL,06/11/2025,17:45,FC Midtjylland,Celtic,3,1,3,0,24,5,12,3,4,4,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757851,UEL,06/11/2025,17:45,FC Utrecht,FC Porto,1,1,0,0,11,19,3,8,2,7,3,5,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757854,UEL,06/11/2025,17:45,Malmö FF,Panathinaikos,0,1,0,0,12,11,2,4,4,2,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757855,UEL,06/11/2025,17:45,Nice,SC Freiburg,1,3,1,3,17,16,4,7,5,4,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757852,UEL,06/11/2025,17:45,RB Salzburg,Go Ahead Eagles,2,0,0,0,17,10,8,2,3,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757856,UEL,06/11/2025,17:45,Red Star Belgrade,Lille,1,0,0,0,11,11,3,3,5,3,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757859,UEL,06/11/2025,17:45,SK Sturm Graz,Nottingham Forest,0,0,0,0,3,9,2,2,0,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757861,UEL,06/11/2025,20:00,Aston Villa,Maccabi Tel-Aviv,2,0,1,0,14,6,8,3,3,1,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757862,UEL,06/11/2025,20:00,Bologna,SK Brann,0,0,0,0,16,9,3,0,11,3,3,2,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757867,UEL,06/11/2025,20:00,Braga,Racing Genk,3,4,1,1,20,9,6,8,9,2,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757864,UEL,06/11/2025,20:00,Ferencvaros,Ludogorets Razgrad,3,1,1,0,19,14,7,2,7,5,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757868,UEL,06/11/2025,20:00,PAOK,Young Boys,4,0,0,0,23,7,10,1,7,0,1,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757865,UEL,06/11/2025,20:00,Rangers,AS Roma,0,2,0,2,11,14,2,3,2,6,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757866,UEL,06/11/2025,20:00,Real Betis,Lyon,2,0,2,0,9,10,6,3,2,6,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757860,UEL,06/11/2025,20:00,VfB Stuttgart,Feyenoord Rotterdam,2,0,0,0,13,12,6,4,2,5,4,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757863,UEL,06/11/2025,20:00,Viktoria Plzen,Fenerbahce,0,0,0,0,18,10,6,4,11,2,3,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757876,UEL,27/11/2025,17:45,AS Roma,FC Midtjylland,2,1,1,0,13,12,6,2,6,6,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757869,UEL,27/11/2025,17:45,Aston Villa,Young Boys,2,1,2,0,19,6,8,1,7,0,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757870,UEL,27/11/2025,17:45,FC Porto,Nice,3,0,2,0,6,8,3,0,4,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757871,UEL,27/11/2025,17:45,Fenerbahce,Ferencvaros,1,1,0,0,19,5,6,1,7,4,5,4,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757872,UEL,27/11/2025,17:45,Feyenoord Rotterdam,Celtic,1,3,1,2,14,6,4,4,6,2,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757873,UEL,27/11/2025,17:45,Lille,Dinamo Zagreb,4,0,2,0,17,3,9,0,5,1,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757874,UEL,27/11/2025,17:45,Ludogorets Razgrad,Celta Vigo,3,2,1,0,7,19,4,7,1,7,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757875,UEL,27/11/2025,17:45,PAOK,SK Brann,1,1,0,0,16,9,7,5,6,8,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757877,UEL,27/11/2025,17:45,Viktoria Plzen,SC Freiburg,0,0,0,0,19,10,7,6,7,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757886,UEL,27/11/2025,20:00,Bologna,RB Salzburg,4,1,1,1,30,9,14,4,6,2,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757879,UEL,27/11/2025,20:00,Go Ahead Eagles,VfB Stuttgart,0,4,0,2,6,20,2,9,2,5,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757884,UEL,27/11/2025,20:00,Maccabi Tel-Aviv,Lyon,0,6,0,3,5,18,0,8,0,3,3,2,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757885,UEL,27/11/2025,20:00,Nottingham Forest,Malmö FF,3,0,2,0,22,1,10,1,7,0,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757882,UEL,27/11/2025,20:00,Panathinaikos,SK Sturm Graz,2,1,1,1,8,7,4,2,7,3,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757880,UEL,27/11/2025,20:00,Racing Genk,FC Basel,2,1,2,0,13,13,7,4,2,6,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757878,UEL,27/11/2025,20:00,Rangers,Braga,1,1,1,0,12,9,6,5,8,3,1,4,1,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757883,UEL,27/11/2025,20:00,Real Betis,FC Utrecht,2,1,1,0,18,6,7,3,3,3,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757881,UEL,27/11/2025,20:00,Red Star Belgrade,FCSB,1,0,0,0,14,13,5,2,6,5,1,1,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757891,UEL,11/12/2025,17:45,Dinamo Zagreb,Real Betis,1,3,0,3,8,15,2,5,5,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757895,UEL,11/12/2025,17:45,FC Midtjylland,Racing Genk,1,0,1,0,14,11,7,4,5,5,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757888,UEL,11/12/2025,17:45,FC Utrecht,Nottingham Forest,1,2,0,0,10,19,3,11,7,5,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757893,UEL,11/12/2025,17:45,Ferencvaros,Rangers,2,1,1,1,16,7,3,2,5,5,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757894,UEL,11/12/2025,17:45,Ludogorets Razgrad,PAOK,3,3,1,1,15,16,3,8,2,4,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757892,UEL,11/12/2025,17:45,Nice,Braga,0,1,0,1,11,9,4,4,7,3,5,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757889,UEL,11/12/2025,17:45,SK Sturm Graz,Red Star Belgrade,0,1,0,0,16,15,1,2,7,5,3,6,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757890,UEL,11/12/2025,17:45,VfB Stuttgart,Maccabi Tel-Aviv,4,1,2,0,15,7,7,2,7,2,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757887,UEL,11/12/2025,17:45,Young Boys,Lille,1,0,0,0,11,10,5,1,1,3,0,1,1,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757901,UEL,11/12/2025,20:00,Celta Vigo,Bologna,1,2,1,0,3,15,1,4,0,5,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757902,UEL,11/12/2025,20:00,Celtic,AS Roma,0,3,0,3,9,12,2,5,4,4,0,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757904,UEL,11/12/2025,20:00,FC Basel,Aston Villa,1,2,1,1,11,7,4,4,2,4,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757903,UEL,11/12/2025,20:00,FC Porto,Malmö FF,2,1,2,0,22,7,11,2,5,0,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757899,UEL,11/12/2025,20:00,FCSB,Feyenoord Rotterdam,4,3,1,2,7,14,4,5,3,4,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757898,UEL,11/12/2025,20:00,Lyon,Go Ahead Eagles,2,1,2,1,17,7,6,3,7,1,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757897,UEL,11/12/2025,20:00,Panathinaikos,Viktoria Plzen,0,0,0,0,20,5,4,2,9,2,3,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757896,UEL,11/12/2025,20:00,SC Freiburg,RB Salzburg,1,0,0,0,28,6,5,3,10,2,2,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757900,UEL,11/12/2025,20:00,SK Brann,Fenerbahce,0,4,0,3,6,20,2,10,1,10,1,1,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757913,UEL,22/01/2026,17:45,Bologna,Celtic,2,2,0,2,36,8,10,5,16,2,1,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757908,UEL,22/01/2026,17:45,Fenerbahce,Aston Villa,0,1,0,1,13,12,8,4,5,5,4,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757911,UEL,22/01/2026,17:45,Feyenoord Rotterdam,SK Sturm Graz,3,0,1,0,18,4,6,2,5,2,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757907,UEL,22/01/2026,17:45,Malmö FF,Red Star Belgrade,0,1,0,1,4,11,0,3,3,7,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757905,UEL,22/01/2026,17:45,PAOK,Real Betis,2,0,0,0,12,19,4,2,5,9,4,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757912,UEL,22/01/2026,17:45,SC Freiburg,Maccabi Tel-Aviv,1,0,0,0,21,4,6,3,5,4,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757910,UEL,22/01/2026,17:45,SK Brann,FC Midtjylland,3,3,1,2,23,10,11,7,11,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757909,UEL,22/01/2026,17:45,Viktoria Plzen,FC Porto,1,1,1,0,10,19,2,8,2,7,2,4,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757906,UEL,22/01/2026,17:45,Young Boys,Lyon,0,1,0,1,7,13,1,4,3,3,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757920,UEL,22/01/2026,20:00,AS Roma,VfB Stuttgart,2,0,1,0,12,15,4,5,2,4,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757921,UEL,22/01/2026,20:00,Braga,Nottingham Forest,1,0,0,0,6,12,0,5,3,1,3,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757914,UEL,22/01/2026,20:00,Celta Vigo,Lille,2,1,1,0,7,20,4,4,3,7,4,2,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757915,UEL,22/01/2026,20:00,Dinamo Zagreb,FCSB,4,1,2,1,16,7,7,3,4,6,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757917,UEL,22/01/2026,20:00,Ferencvaros,Panathinaikos,1,1,0,0,10,12,2,3,5,5,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757922,UEL,22/01/2026,20:00,Nice,Go Ahead Eagles,3,1,2,0,19,17,6,5,6,12,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757919,UEL,22/01/2026,20:00,Rangers,Ludogorets Razgrad,1,0,1,0,14,12,7,4,6,2,6,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757918,UEL,22/01/2026,20:00,RB Salzburg,FC Basel,3,1,3,0,21,9,8,3,8,2,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757916,UEL,22/01/2026,20:50,FC Utrecht,Racing Genk,0,2,0,0,17,12,7,5,2,3,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757939,UEL,29/01/2026,20:00,Aston Villa,RB Salzburg,3,2,0,1,14,14,9,7,4,2,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757937,UEL,29/01/2026,20:00,Celtic,FC Utrecht,4,2,3,1,10,6,5,3,9,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757935,UEL,29/01/2026,20:00,FC Basel,Viktoria Plzen,0,1,0,1,13,15,3,3,6,7,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757940,UEL,29/01/2026,20:00,FC Midtjylland,Dinamo Zagreb,2,0,0,0,10,10,5,3,5,5,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757934,UEL,29/01/2026,20:00,FC Porto,Rangers,3,1,3,1,12,5,3,2,4,3,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757933,UEL,29/01/2026,20:00,FCSB,Fenerbahce,1,1,0,1,15,17,8,8,7,5,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757931,UEL,29/01/2026,20:00,Go Ahead Eagles,Braga,0,0,0,0,4,9,0,1,1,3,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757923,UEL,29/01/2026,20:00,Lille,SC Freiburg,1,0,0,0,10,4,4,0,8,2,2,0,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757924,UEL,29/01/2026,20:00,Ludogorets Razgrad,Nice,1,0,1,0,19,19,8,4,5,8,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757925,UEL,29/01/2026,20:00,Lyon,PAOK,4,2,1,1,19,5,8,3,3,2,1,1,0,2,post,,,,,,,league-phase,,,,,,0,,,,2
+757926,UEL,29/01/2026,20:00,Maccabi Tel-Aviv,Bologna,0,3,0,1,5,24,1,11,5,9,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757930,UEL,29/01/2026,20:00,Nottingham Forest,Ferencvaros,4,0,2,0,20,9,10,3,6,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757929,UEL,29/01/2026,20:00,Panathinaikos,AS Roma,1,1,0,0,11,11,1,4,6,4,1,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+757932,UEL,29/01/2026,20:00,Racing Genk,Malmö FF,2,1,1,1,25,8,9,3,8,6,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757928,UEL,29/01/2026,20:00,Real Betis,Feyenoord Rotterdam,2,1,2,0,16,14,5,5,2,4,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757936,UEL,29/01/2026,20:00,Red Star Belgrade,Celta Vigo,1,1,0,0,12,5,2,3,4,1,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757927,UEL,29/01/2026,20:00,SK Sturm Graz,SK Brann,1,0,0,0,15,17,5,6,2,4,3,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+757938,UEL,29/01/2026,20:00,VfB Stuttgart,Young Boys,3,2,2,1,28,12,10,4,8,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+401858777,UEL,19/02/2026,17:45,Dinamo Zagreb,Racing Genk,1,3,1,2,8,12,2,6,4,3,2,0,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858776,UEL,19/02/2026,17:45,Fenerbahce,Nottingham Forest,0,3,0,2,6,23,2,7,3,10,6,0,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858773,UEL,19/02/2026,17:45,PAOK,Celta Vigo,1,2,0,2,5,9,2,8,3,3,1,2,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858770,UEL,19/02/2026,17:45,SK Brann,Bologna,0,1,0,1,4,13,2,5,7,4,1,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858771,UEL,19/02/2026,20:00,Celtic,VfB Stuttgart,1,4,1,2,11,16,2,5,4,2,0,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858775,UEL,19/02/2026,20:00,Lille,Red Star Belgrade,0,1,0,1,7,8,1,4,6,7,1,4,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858774,UEL,19/02/2026,20:00,Ludogorets Razgrad,Ferencvaros,2,1,1,1,10,17,4,4,4,4,4,4,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858772,UEL,19/02/2026,20:00,Panathinaikos,Viktoria Plzen,2,2,1,1,11,14,5,7,4,0,3,2,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+401858782,UEL,26/02/2026,17:45,Ferencvaros,Ludogorets Razgrad,2,0,2,0,16,13,8,3,3,6,5,4,0,0,post,,,,,,,knockout-round-playoffs,2,3,2,H,2nd Leg - Ferencvaros advance 3-2 on aggregate,0,,,,2
+401858783,UEL,26/02/2026,17:45,Red Star Belgrade,Lille,0,2,0,1,15,16,3,8,,,2,1,0,0,post,,,,,,,knockout-round-playoffs,2,1,2,A,2nd Leg - Lille advance 2-1 on aggregate,0,1,0,1,2
+401858779,UEL,26/02/2026,17:45,VfB Stuttgart,Celtic,0,1,0,1,24,3,8,2,13,7,0,1,0,0,post,,,,,,,knockout-round-playoffs,2,4,2,H,2nd Leg - VfB Stuttgart advance 4-2 on aggregate,0,,,,2
+401858785,UEL,26/02/2026,17:45,Viktoria Plzen,Panathinaikos,1,1,0,1,17,10,2,3,,,1,4,0,0,post,,,,,,,knockout-round-playoffs,2,3,3,A,2nd Leg - Tied on aggregate - Panathinaikos advance 4-3 on penalties,0,1,1,1,2
+401858778,UEL,26/02/2026,20:00,Bologna,SK Brann,1,0,0,0,16,7,5,3,13,1,3,1,0,1,post,,,,,,,knockout-round-playoffs,2,2,0,H,2nd Leg - Bologna advance 2-0 on aggregate,0,,,,2
+401858784,UEL,26/02/2026,20:00,Celta Vigo,PAOK,1,0,0,0,14,4,3,0,6,2,1,0,0,0,post,,,,,,,knockout-round-playoffs,2,3,1,H,2nd Leg - Celta Vigo advance 3-1 on aggregate,0,,,,2
+401858780,UEL,26/02/2026,20:00,Nottingham Forest,Fenerbahce,1,2,0,1,13,11,4,4,5,3,1,0,0,0,post,,,,,,,knockout-round-playoffs,2,4,2,H,2nd Leg - Nottingham Forest advance 4-2 on aggregate,0,,,,2
+401858781,UEL,26/02/2026,20:00,Racing Genk,Dinamo Zagreb,3,3,0,1,22,17,7,6,,,3,1,0,0,post,,,,,,,knockout-round-playoffs,2,6,4,H,2nd Leg - Racing Genk advance 6-4 on aggregate,0,1,1,3,2
+401862871,UEL,12/03/2026,17:45,Bologna,AS Roma,1,1,0,0,13,8,4,2,7,3,3,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862754,UEL,12/03/2026,17:45,Lille,Aston Villa,0,1,0,0,7,9,3,1,3,2,0,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862753,UEL,12/03/2026,17:45,Panathinaikos,Real Betis,1,0,0,0,7,13,1,6,5,7,0,3,1,1,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862752,UEL,12/03/2026,17:45,VfB Stuttgart,FC Porto,1,2,1,2,14,14,7,6,1,3,2,4,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862872,UEL,12/03/2026,20:00,Celta Vigo,Lyon,1,1,1,0,5,20,3,6,0,7,2,2,1,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862755,UEL,12/03/2026,20:00,Ferencvaros,Braga,2,0,1,0,12,8,3,4,2,11,1,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862770,UEL,12/03/2026,20:00,Nottingham Forest,FC Midtjylland,0,1,0,0,22,6,6,2,7,2,1,1,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862769,UEL,12/03/2026,20:00,Racing Genk,SC Freiburg,1,0,1,0,17,5,3,2,5,7,1,1,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+401862758,UEL,18/03/2026,15:30,Braga,Ferencvaros,4,0,3,0,9,4,6,3,4,1,6,1,0,0,post,,,,,,,round-of-16,2,4,2,H,2nd Leg - Braga advance 4-2 on aggregate,0,,,,2
+401862875,UEL,19/03/2026,17:45,FC Midtjylland,Nottingham Forest,1,2,0,1,12,20,3,8,,,3,0,0,0,post,,,,,,,round-of-16,2,2,2,A,2nd Leg - Tied on aggregate - Nottingham Forest advance 3-0 on penalties,0,1,1,2,2
+401862876,UEL,19/03/2026,17:45,Lyon,Celta Vigo,0,2,0,0,4,14,1,8,1,6,0,5,2,0,post,,,,,,,round-of-16,2,1,3,A,2nd Leg - Celta Vigo advance 3-1 on aggregate,0,,,,2
+401862873,UEL,19/03/2026,17:45,SC Freiburg,Racing Genk,5,1,2,1,15,13,6,3,3,5,5,2,0,0,post,,,,,,,round-of-16,2,5,2,H,2nd Leg - SC Freiburg advance 5-2 on aggregate,0,,,,2
+401862874,UEL,19/03/2026,20:00,AS Roma,Bologna,3,4,1,2,24,14,7,9,,,2,3,0,0,post,,,,,,,round-of-16,2,4,5,A,2nd Leg - Bologna advance 5-4 on aggregate,0,1,3,3,2
+401862759,UEL,19/03/2026,20:00,Aston Villa,Lille,2,0,0,0,8,8,3,3,5,5,1,1,0,0,post,,,,,,,round-of-16,2,3,0,H,2nd Leg - Aston Villa advance 3-0 on aggregate,0,,,,2
+401862756,UEL,19/03/2026,20:00,FC Porto,VfB Stuttgart,2,0,1,0,10,20,4,6,4,11,3,3,0,1,post,,,,,,,round-of-16,2,4,1,H,2nd Leg - FC Porto advance 4-1 on aggregate,0,,,,2
+401862757,UEL,19/03/2026,20:00,Real Betis,Panathinaikos,4,0,2,0,22,4,11,2,4,1,1,4,0,0,post,,,,,,,round-of-16,2,4,1,H,2nd Leg - Real Betis advance 4-1 on aggregate,0,,,,2
+401862899,UEL,08/04/2026,17:45,Braga,Real Betis,1,1,1,0,7,11,3,6,4,1,3,3,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+401862902,UEL,09/04/2026,20:00,Bologna,Aston Villa,1,3,0,1,19,8,4,4,4,3,2,1,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+401862901,UEL,09/04/2026,20:00,FC Porto,Nottingham Forest,1,1,1,1,16,6,8,2,5,2,1,0,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+401862900,UEL,09/04/2026,20:00,SC Freiburg,Celta Vigo,3,0,2,0,13,4,7,0,3,0,1,0,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+401862904,UEL,16/04/2026,17:45,Celta Vigo,SC Freiburg,1,3,0,2,15,9,3,6,6,3,4,2,0,0,post,,,,,,,quarterfinals,2,1,6,A,2nd Leg - SC Freiburg advance 6-1 on aggregate,0,,,,2
+401862906,UEL,16/04/2026,20:00,Aston Villa,Bologna,4,0,3,0,13,11,7,4,4,2,0,1,0,0,post,,,,,,,quarterfinals,2,7,1,H,2nd Leg - Aston Villa advance 7-1 on aggregate,0,,,,2
+401862905,UEL,16/04/2026,20:00,Nottingham Forest,FC Porto,1,0,1,0,20,10,5,1,8,1,1,3,0,1,post,,,,,,,quarterfinals,2,2,1,H,2nd Leg - Nottingham Forest advance 2-1 on aggregate,0,,,,2
+401862903,UEL,16/04/2026,20:00,Real Betis,Braga,2,4,2,1,11,6,5,5,5,1,4,3,0,0,post,,,,,,,quarterfinals,2,3,5,A,2nd Leg - Braga advance 5-3 on aggregate,0,,,,2
+401862907,UEL,30/04/2026,20:00,Braga,SC Freiburg,2,1,1,1,13,10,6,2,3,1,2,3,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,2
+401862908,UEL,30/04/2026,20:00,Nottingham Forest,Aston Villa,1,0,0,0,11,10,5,4,5,7,0,1,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,2
+401862910,UEL,07/05/2026,20:00,Aston Villa,Nottingham Forest,4,0,1,0,18,7,10,2,6,3,0,2,0,0,post,,,,,,,semifinals,2,4,1,H,2nd Leg - Aston Villa advance 4-1 on aggregate,0,,,,2
+401862909,UEL,07/05/2026,20:00,SC Freiburg,Braga,3,1,2,0,19,14,8,5,4,8,0,4,0,1,post,,,,,,,semifinals,2,4,3,H,2nd Leg - SC Freiburg advance 4-3 on aggregate,0,,,,2
+401862911,UEL,20/05/2026,20:00,SC Freiburg,Aston Villa,0,3,0,2,4,17,2,6,1,8,1,3,0,0,post,,,,,,,final,,,,A,,1,,,,2

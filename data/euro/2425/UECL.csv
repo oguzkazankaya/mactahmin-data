@@ -1,154 +1,154 @@
-Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral
-720609,UECL,02/10/2024,15:30,Istanbul Basaksehir,Rapid Vienna,1,2,1,1,16,11,4,5,6,5,0,3,0,0,post,,,,,,,league-phase,,,,,,0
-720610,UECL,02/10/2024,15:30,Vitória de Guimaraes,NK Celje,3,1,2,1,17,5,10,2,5,5,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-720615,UECL,03/10/2024,17:45,1. FC Heidenheim 1846,Olimpija Ljubljana,2,1,1,1,18,14,8,3,6,4,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-720618,UECL,03/10/2024,17:45,Cercle Brugge KSV,St. Gallen,6,2,3,0,16,14,12,6,6,8,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-720614,UECL,03/10/2024,17:45,Dinamo Minsk,Heart of Midlothian,1,2,1,1,11,10,4,5,0,7,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-720612,UECL,03/10/2024,17:45,FC Astana,FK TSC,1,0,1,0,12,24,4,6,3,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-720616,UECL,03/10/2024,17:45,FC Noah,Mlada Boleslav,2,0,0,0,25,14,8,7,7,6,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-720613,UECL,03/10/2024,17:45,Legia Warsaw,Real Betis,1,0,1,0,10,16,2,3,6,6,4,4,0,0,post,,,,,,,league-phase,,,,,,0
-720611,UECL,03/10/2024,17:45,Molde,Larne,3,0,0,0,17,4,9,1,7,0,2,1,0,1,post,,,,,,,league-phase,,,,,,0
-720617,UECL,03/10/2024,17:45,Omonia Nicosia,Vikingur Reykjavik,4,0,0,0,12,9,6,4,6,3,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-720619,UECL,03/10/2024,20:00,Borac Banja Luka,Panathinaikos,1,1,0,1,13,17,5,2,5,6,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-720626,UECL,03/10/2024,20:00,Chelsea,KAA Gent,4,2,0,0,20,9,6,3,10,4,0,0,0,0,post,,,,,,,league-phase,,,,,,0
-720620,UECL,03/10/2024,20:00,F.C. København,Jagiellonia Bialystok,1,2,1,0,20,4,5,3,5,2,2,5,0,0,post,,,,,,,league-phase,,,,,,0
-720622,UECL,03/10/2024,20:00,FC Lugano,HJK Helsinki,3,0,1,0,23,8,8,4,5,2,1,0,0,0,post,,,,,,,league-phase,,,,,,0
-720624,UECL,03/10/2024,20:00,Fiorentina,The New Saints,2,0,0,0,28,2,10,1,12,0,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-720623,UECL,03/10/2024,20:00,LASK Linz,Djurgården,2,2,1,0,9,10,3,6,3,4,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-720621,UECL,03/10/2024,20:00,Petrocub,Pafos,1,4,1,2,6,16,1,10,1,1,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-720625,UECL,03/10/2024,20:00,Shamrock Rovers,Apoel Nicosia,1,1,0,0,4,14,3,2,2,8,2,2,1,0,post,,,,,,,league-phase,,,,,,0
-720638,UECL,24/10/2024,15:30,Vikingur Reykjavik,Cercle Brugge KSV,3,1,1,1,11,12,6,3,3,5,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-720627,UECL,24/10/2024,17:45,Apoel Nicosia,Borac Banja Luka,0,1,0,0,23,4,3,2,6,1,2,6,0,0,post,,,,,,,league-phase,,,,,,0
-720635,UECL,24/10/2024,17:45,Djurgården,Vitória de Guimaraes,1,2,0,0,7,14,3,3,3,6,2,5,0,0,post,,,,,,,league-phase,,,,,,0
-720634,UECL,24/10/2024,17:45,Heart of Midlothian,Omonia Nicosia,2,0,2,0,12,9,3,1,4,4,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-720633,UECL,24/10/2024,17:45,Jagiellonia Bialystok,Petrocub,2,0,0,0,17,4,6,0,5,1,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-720632,UECL,24/10/2024,17:45,KAA Gent,Molde,2,1,1,0,10,9,5,3,5,2,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-720628,UECL,24/10/2024,17:45,Larne,Shamrock Rovers,1,4,0,3,9,12,3,6,2,8,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-720636,UECL,24/10/2024,17:45,NK Celje,Istanbul Basaksehir,5,1,3,0,18,20,8,6,3,5,2,5,0,1,post,,,,,,,league-phase,,,,,,0
-720631,UECL,24/10/2024,17:45,Panathinaikos,Chelsea,1,4,0,1,8,14,3,9,5,6,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-720630,UECL,24/10/2024,17:45,Rapid Vienna,FC Noah,1,0,1,0,22,11,7,2,7,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-720629,UECL,24/10/2024,17:45,St. Gallen,Fiorentina,2,4,1,0,8,25,4,15,2,7,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-720639,UECL,24/10/2024,20:00,FK TSC,Legia Warsaw,0,3,0,1,10,17,2,7,6,2,4,3,0,0,post,,,,,,,league-phase,,,,,,0
-720644,UECL,24/10/2024,20:00,HJK Helsinki,Dinamo Minsk,1,0,0,0,15,21,6,3,4,11,2,3,0,1,post,,,,,,,league-phase,,,,,,0
-720642,UECL,24/10/2024,20:00,Mlada Boleslav,FC Lugano,0,1,0,1,12,13,5,5,5,3,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-720641,UECL,24/10/2024,20:00,Olimpija Ljubljana,LASK Linz,2,0,1,0,11,11,4,5,5,4,4,2,0,0,post,,,,,,,league-phase,,,,,,0
-720637,UECL,24/10/2024,20:00,Pafos,1. FC Heidenheim 1846,0,1,0,1,15,9,3,3,6,3,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-720640,UECL,24/10/2024,20:00,Real Betis,F.C. København,1,1,1,0,16,6,5,2,4,1,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-720643,UECL,24/10/2024,20:00,The New Saints,FC Astana,2,0,1,0,15,14,7,3,5,2,1,0,0,0,post,,,,,,,league-phase,,,,,,0
-720652,UECL,07/11/2024,14:30,Vikingur Reykjavik,Borac Banja Luka,2,0,2,0,13,5,8,3,2,3,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-720651,UECL,07/11/2024,17:45,FK TSC,FC Lugano,4,1,1,0,21,9,9,3,2,3,4,3,0,1,post,,,,,,,league-phase,,,,,,0
-720646,UECL,07/11/2024,17:45,HJK Helsinki,Olimpija Ljubljana,0,2,0,0,10,5,3,4,5,3,4,2,0,0,post,,,,,,,league-phase,,,,,,0
-720645,UECL,07/11/2024,17:45,KAA Gent,Omonia Nicosia,1,0,1,0,17,13,6,5,11,6,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-720650,UECL,07/11/2024,17:45,Legia Warsaw,Dinamo Minsk,4,0,1,0,12,10,7,3,5,2,1,4,0,0,post,,,,,,,league-phase,,,,,,0
-720649,UECL,07/11/2024,17:45,Pafos,FC Astana,1,0,0,0,32,2,13,0,12,2,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-720648,UECL,07/11/2024,17:45,Petrocub,Rapid Vienna,0,3,0,1,13,14,4,7,4,2,1,0,0,0,post,,,,,,,league-phase,,,,,,0
-720647,UECL,07/11/2024,17:45,Shamrock Rovers,The New Saints,2,1,2,1,23,10,6,3,4,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-720660,UECL,07/11/2024,20:00,Apoel Nicosia,Fiorentina,2,1,2,0,9,14,2,6,2,4,4,3,0,0,post,,,,,,,league-phase,,,,,,0
-720659,UECL,07/11/2024,20:00,Chelsea,FC Noah,8,0,6,0,31,15,18,7,4,3,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-720658,UECL,07/11/2024,20:00,Djurgården,Panathinaikos,2,1,0,1,13,6,6,1,3,3,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-720662,UECL,07/11/2024,20:00,F.C. København,Istanbul Basaksehir,2,2,0,1,23,8,9,4,7,0,3,6,0,0,post,,,,,,,league-phase,,,,,,0
-720657,UECL,07/11/2024,20:00,Heart of Midlothian,1. FC Heidenheim 1846,0,2,0,0,17,10,4,3,5,1,0,1,0,0,post,,,,,,,league-phase,,,,,,0
-720656,UECL,07/11/2024,20:00,Jagiellonia Bialystok,Molde,3,0,1,0,14,7,5,2,2,3,0,0,0,0,post,,,,,,,league-phase,,,,,,0
-720654,UECL,07/11/2024,20:00,Larne,St. Gallen,1,2,1,1,1,19,1,6,0,16,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-720653,UECL,07/11/2024,20:00,LASK Linz,Cercle Brugge KSV,0,0,0,0,18,4,2,2,5,3,1,3,0,1,post,,,,,,,league-phase,,,,,,0
-720661,UECL,07/11/2024,20:00,Real Betis,NK Celje,2,1,0,0,20,8,6,2,4,1,0,4,0,0,post,,,,,,,league-phase,,,,,,0
-720655,UECL,07/11/2024,20:00,Vitória de Guimaraes,Mlada Boleslav,2,1,1,0,25,12,12,5,11,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-720663,UECL,27/11/2024,15:30,Istanbul Basaksehir,Petrocub,1,1,1,0,14,5,5,2,5,1,3,2,0,0,post,,,,,,,league-phase,,,,,,0
-720664,UECL,28/11/2024,15:30,FC Astana,Vitória de Guimaraes,1,1,1,0,6,34,4,7,1,12,5,4,0,0,post,,,,,,,league-phase,,,,,,0
-720674,UECL,28/11/2024,17:45,1. FC Heidenheim 1846,Chelsea,0,2,0,0,16,17,11,9,3,6,2,4,0,1,post,,,,,,,league-phase,,,,,,0
-720665,UECL,28/11/2024,17:45,Borac Banja Luka,LASK Linz,2,1,0,0,20,4,8,2,7,2,3,6,0,1,post,,,,,,,league-phase,,,,,,0
-720666,UECL,28/11/2024,17:45,Cercle Brugge KSV,Heart of Midlothian,2,0,1,0,12,13,6,6,4,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-720673,UECL,28/11/2024,17:45,Dinamo Minsk,F.C. København,1,2,1,1,9,13,4,4,2,7,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-720671,UECL,28/11/2024,17:45,FC Noah,Vikingur Reykjavik,0,0,0,0,11,6,5,2,7,3,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-720672,UECL,28/11/2024,17:45,Molde,Apoel Nicosia,0,1,0,1,11,5,5,3,6,6,3,5,0,0,post,,,,,,,league-phase,,,,,,0
-720667,UECL,28/11/2024,17:45,NK Celje,Jagiellonia Bialystok,3,3,1,1,19,16,6,7,9,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-720670,UECL,28/11/2024,17:45,Panathinaikos,HJK Helsinki,1,0,1,0,22,6,10,3,11,2,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-720669,UECL,28/11/2024,17:45,St. Gallen,FK TSC,2,2,1,1,24,16,7,4,6,6,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-720668,UECL,28/11/2024,17:45,The New Saints,Djurgården,0,1,0,1,8,16,0,5,1,6,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-720677,UECL,28/11/2024,20:00,FC Lugano,KAA Gent,2,0,1,0,10,17,3,6,3,10,4,4,0,0,post,,,,,,,league-phase,,,,,,0
-720678,UECL,28/11/2024,20:00,Fiorentina,Pafos,3,2,1,0,13,9,4,3,4,5,2,4,0,0,post,,,,,,,league-phase,,,,,,0
-720676,UECL,28/11/2024,20:00,Mlada Boleslav,Real Betis,2,1,0,1,18,14,9,4,4,5,2,2,0,1,post,,,,,,,league-phase,,,,,,0
-720679,UECL,28/11/2024,20:00,Olimpija Ljubljana,Larne,1,0,0,0,17,4,5,1,12,0,1,2,0,1,post,,,,,,,league-phase,,,,,,0
-720675,UECL,28/11/2024,20:00,Omonia Nicosia,Legia Warsaw,0,3,0,1,8,13,3,4,5,5,2,2,0,0,post,,,,,,,league-phase,,,,,,0
-720680,UECL,28/11/2024,20:00,Rapid Vienna,Shamrock Rovers,1,1,1,0,19,6,3,3,15,2,0,5,0,0,post,,,,,,,league-phase,,,,,,0
-720694,UECL,12/12/2024,13:00,Vikingur Reykjavik,Djurgården,1,2,0,0,11,13,1,5,4,1,3,4,0,1,post,,,,,,,league-phase,,,,,,0
-720681,UECL,12/12/2024,15:30,FC Astana,Chelsea,1,3,1,3,6,24,3,13,2,4,1,0,0,0,post,,,,,,,league-phase,,,,,,0
-720686,UECL,12/12/2024,17:45,Dinamo Minsk,Larne,2,0,0,0,11,8,4,2,9,2,2,5,0,1,post,,,,,,,league-phase,,,,,,0
-720685,UECL,12/12/2024,17:45,F.C. København,Heart of Midlothian,2,0,0,0,19,2,8,0,4,3,0,3,0,0,post,,,,,,,league-phase,,,,,,0
-720687,UECL,12/12/2024,17:45,FC Noah,Apoel Nicosia,1,3,1,1,14,9,7,5,5,4,2,0,0,0,post,,,,,,,league-phase,,,,,,0
-720684,UECL,12/12/2024,17:45,Fiorentina,LASK Linz,7,0,3,0,23,7,9,3,5,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0
-720683,UECL,12/12/2024,17:45,HJK Helsinki,Molde,2,2,1,2,10,10,2,2,5,6,3,1,0,0,post,,,,,,,league-phase,,,,,,0
-720682,UECL,12/12/2024,17:45,Istanbul Basaksehir,1. FC Heidenheim 1846,3,1,2,0,10,16,6,4,9,6,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-720690,UECL,12/12/2024,17:45,Legia Warsaw,FC Lugano,1,2,1,1,12,16,2,11,1,2,6,3,1,0,post,,,,,,,league-phase,,,,,,0
-720689,UECL,12/12/2024,17:45,Olimpija Ljubljana,Cercle Brugge KSV,1,4,1,2,10,16,2,8,3,10,5,2,1,0,post,,,,,,,league-phase,,,,,,0
-720688,UECL,12/12/2024,17:45,Petrocub,Real Betis,0,1,0,0,3,15,1,4,0,8,3,1,0,0,post,,,,,,,league-phase,,,,,,0
-720696,UECL,12/12/2024,20:00,KAA Gent,FK TSC,3,0,3,0,13,15,6,6,2,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-720692,UECL,12/12/2024,20:00,Mlada Boleslav,Jagiellonia Bialystok,1,0,0,0,11,13,5,3,4,4,6,4,0,1,post,,,,,,,league-phase,,,,,,0
-720691,UECL,12/12/2024,20:00,Omonia Nicosia,Rapid Vienna,3,1,0,0,11,19,7,4,6,6,1,2,0,0,post,,,,,,,league-phase,,,,,,0
-720693,UECL,12/12/2024,20:00,Pafos,NK Celje,2,0,0,0,10,6,4,1,3,4,4,1,0,0,post,,,,,,,league-phase,,,,,,0
-720698,UECL,12/12/2024,20:00,Shamrock Rovers,Borac Banja Luka,3,0,1,0,9,6,6,3,4,2,3,1,0,0,post,,,,,,,league-phase,,,,,,0
-720697,UECL,12/12/2024,20:00,St. Gallen,Vitória de Guimaraes,1,4,0,1,10,30,4,16,2,8,5,4,0,0,post,,,,,,,league-phase,,,,,,0
-720695,UECL,12/12/2024,20:00,The New Saints,Panathinaikos,0,2,0,1,9,16,4,8,4,7,3,1,0,0,post,,,,,,,league-phase,,,,,,0
-720713,UECL,19/12/2024,20:00,1. FC Heidenheim 1846,St. Gallen,1,1,1,0,20,7,5,2,9,6,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-720712,UECL,19/12/2024,20:00,Apoel Nicosia,FC Astana,1,1,0,0,19,11,4,3,2,6,4,4,1,1,post,,,,,,,league-phase,,,,,,0
-720710,UECL,19/12/2024,20:00,Borac Banja Luka,Omonia Nicosia,0,0,0,0,8,6,2,2,6,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-720709,UECL,19/12/2024,20:00,Cercle Brugge KSV,Istanbul Basaksehir,1,1,0,0,21,12,9,4,4,3,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-720708,UECL,19/12/2024,20:00,Chelsea,Shamrock Rovers,5,1,4,1,20,6,10,4,7,3,0,2,0,0,post,,,,,,,league-phase,,,,,,0
-720699,UECL,19/12/2024,20:00,Djurgården,Legia Warsaw,3,1,2,0,12,15,6,4,3,6,3,5,0,0,post,,,,,,,league-phase,,,,,,0
-720704,UECL,19/12/2024,20:00,FC Lugano,Pafos,2,2,2,1,12,15,5,3,2,4,5,4,0,0,post,,,,,,,league-phase,,,,,,0
-720711,UECL,19/12/2024,20:00,FK TSC,FC Noah,4,3,1,2,26,10,11,7,8,3,4,1,0,0,post,,,,,,,league-phase,,,,,,0
-720700,UECL,19/12/2024,20:00,Heart of Midlothian,Petrocub,2,2,0,1,13,8,4,3,15,0,2,3,0,0,post,,,,,,,league-phase,,,,,,0
-720701,UECL,19/12/2024,20:00,Jagiellonia Bialystok,Olimpija Ljubljana,0,0,0,0,7,12,2,3,2,8,3,4,0,0,post,,,,,,,league-phase,,,,,,0
-720703,UECL,19/12/2024,20:00,Larne,KAA Gent,1,0,0,0,6,16,2,6,2,9,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-720702,UECL,19/12/2024,20:00,LASK Linz,Vikingur Reykjavik,1,1,1,1,13,5,5,2,2,4,1,5,0,1,post,,,,,,,league-phase,,,,,,0
-720705,UECL,19/12/2024,20:00,Molde,Mlada Boleslav,4,3,2,1,21,14,7,6,3,2,2,1,0,0,post,,,,,,,league-phase,,,,,,0
-720716,UECL,19/12/2024,20:00,NK Celje,The New Saints,3,2,2,2,25,7,11,2,8,5,3,3,1,0,post,,,,,,,league-phase,,,,,,0
-720707,UECL,19/12/2024,20:00,Panathinaikos,Dinamo Minsk,4,0,1,0,17,7,8,1,8,4,3,3,0,0,post,,,,,,,league-phase,,,,,,0
-720714,UECL,19/12/2024,20:00,Rapid Vienna,F.C. København,3,0,1,0,22,12,9,2,7,4,4,4,0,0,post,,,,,,,league-phase,,,,,,0
-720715,UECL,19/12/2024,20:00,Real Betis,HJK Helsinki,1,0,1,0,18,2,8,2,6,1,1,3,0,0,post,,,,,,,league-phase,,,,,,0
-720706,UECL,19/12/2024,20:00,Vitória de Guimaraes,Fiorentina,1,1,1,0,17,12,5,2,2,7,5,2,0,0,post,,,,,,,league-phase,,,,,,0
-727375,UECL,13/02/2025,17:45,FK TSC,Jagiellonia Bialystok,1,3,1,1,5,14,1,6,4,2,1,0,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-727377,UECL,13/02/2025,17:45,Molde,Shamrock Rovers,0,1,0,0,4,5,1,2,3,2,3,3,1,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-727382,UECL,13/02/2025,17:45,NK Celje,Apoel Nicosia,2,2,1,1,8,7,5,5,2,2,1,5,0,1,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-727379,UECL,13/02/2025,17:45,Vikingur Reykjavik,Panathinaikos,2,1,1,0,9,15,4,6,2,6,3,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-727376,UECL,13/02/2025,20:00,Borac Banja Luka,Olimpija Ljubljana,1,0,0,0,18,10,4,2,9,1,1,4,0,1,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-727381,UECL,13/02/2025,20:00,F.C. København,1. FC Heidenheim 1846,1,2,1,0,15,11,7,7,5,4,3,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-727380,UECL,13/02/2025,20:00,KAA Gent,Real Betis,0,3,0,0,8,18,1,8,5,8,1,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-727378,UECL,13/02/2025,20:00,Omonia Nicosia,Pafos,1,1,0,0,9,16,2,5,0,9,2,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0
-727387,UECL,20/02/2025,17:45,1. FC Heidenheim 1846,F.C. København,1,3,0,1,22,15,7,6,2,5,3,3,0,0,post,,,,,,,knockout-round-playoffs,2,3,4,A,2nd Leg - F.C. København advance 4-3 on aggregate,0
-727383,UECL,20/02/2025,17:45,Olimpija Ljubljana,Borac Banja Luka,0,0,0,0,13,14,2,4,7,7,2,7,0,1,post,,,,,,,knockout-round-playoffs,2,0,1,A,2nd Leg - Borac Banja Luka advance 1-0 on aggregate,0
-727384,UECL,20/02/2025,17:45,Pafos,Omonia Nicosia,2,1,1,0,20,7,11,2,7,1,1,2,0,0,post,,,,,,,knockout-round-playoffs,2,3,2,H,2nd Leg - Pafos advance 3-2 on aggregate,0
-727386,UECL,20/02/2025,17:45,Real Betis,KAA Gent,0,1,0,0,16,9,7,1,6,4,1,1,1,0,post,,,,,,,knockout-round-playoffs,2,3,1,H,2nd Leg - Real Betis advance 3-1 on aggregate,0
-727388,UECL,20/02/2025,20:00,Apoel Nicosia,NK Celje,0,2,0,1,9,18,4,8,4,7,4,3,0,0,post,,,,,,,knockout-round-playoffs,2,2,4,A,2nd Leg - NK Celje advance 4-2 on aggregate,0
-727389,UECL,20/02/2025,20:00,Jagiellonia Bialystok,FK TSC,3,1,1,1,13,13,7,2,6,6,2,3,0,0,post,,,,,,,knockout-round-playoffs,2,6,2,H,2nd Leg - Jagiellonia Bialystok advance 6-2 on aggregate,0
-727385,UECL,20/02/2025,20:00,Panathinaikos,Vikingur Reykjavik,2,0,0,0,17,4,5,2,11,3,4,4,0,0,post,,,,,,,knockout-round-playoffs,2,3,2,H,2nd Leg - Panathinaikos advance 3-2 on aggregate,0
-727390,UECL,20/02/2025,20:00,Shamrock Rovers,Molde,0,1,0,1,9,11,3,4,9,1,4,2,0,1,post,,,,,,,knockout-round-playoffs,2,1,1,A,2nd Leg - Tied on aggregate - Molde advance 5-4 on penalties,0
-733654,UECL,06/03/2025,17:45,F.C. København,Chelsea,1,2,0,0,5,5,2,2,1,0,4,1,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-733653,UECL,06/03/2025,17:45,Molde,Legia Warsaw,3,2,3,0,12,16,7,6,2,10,1,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-733652,UECL,06/03/2025,17:45,Panathinaikos,Fiorentina,3,2,2,2,12,14,6,5,4,6,1,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-733655,UECL,06/03/2025,17:45,Real Betis,Vitória de Guimaraes,2,2,0,0,14,8,6,2,7,2,4,0,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-733656,UECL,06/03/2025,20:00,Borac Banja Luka,Rapid Vienna,1,1,0,1,14,15,5,3,4,4,2,3,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-733651,UECL,06/03/2025,20:00,Jagiellonia Bialystok,Cercle Brugge KSV,3,0,0,0,17,9,7,4,3,2,2,3,0,1,post,,,,,,,round-of-16,1,,,,1st Leg,0
-733650,UECL,06/03/2025,20:00,NK Celje,FC Lugano,1,0,1,0,6,14,3,5,6,5,2,2,0,1,post,,,,,,,round-of-16,1,,,,1st Leg,0
-733657,UECL,06/03/2025,20:00,Pafos,Djurgården,1,0,0,0,16,11,6,3,6,2,2,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0
-733660,UECL,13/03/2025,17:45,Cercle Brugge KSV,Jagiellonia Bialystok,2,0,1,0,23,5,7,2,17,2,1,4,0,0,post,,,,,,,round-of-16,2,2,3,A,2nd Leg - Jagiellonia Bialystok advance 3-2 on aggregate,0
-733665,UECL,13/03/2025,17:45,Djurgården,Pafos,3,0,1,0,14,13,8,2,4,4,3,7,0,0,post,,,,,,,round-of-16,2,3,1,H,2nd Leg - Djurgården advance 3-1 on aggregate,0
-733659,UECL,13/03/2025,17:45,FC Lugano,NK Celje,5,4,3,1,16,16,8,7,5,2,6,3,1,0,post,,,,,,,round-of-16,2,5,5,A,2nd Leg - Tied on aggregate - NK Celje advance 3-1 on penalties,0
-733664,UECL,13/03/2025,17:45,Rapid Vienna,Borac Banja Luka,2,1,0,0,35,4,11,1,19,0,1,5,0,0,post,,,,,,,round-of-16,2,3,2,H,2nd Leg - Rapid Vienna advance 3-2 on aggregate,0
-733663,UECL,13/03/2025,20:00,Chelsea,F.C. København,1,0,0,0,11,10,5,1,1,6,2,2,0,0,post,,,,,,,round-of-16,2,3,1,H,2nd Leg - Chelsea advance 3-1 on aggregate,0
-733658,UECL,13/03/2025,20:00,Fiorentina,Panathinaikos,3,1,2,0,16,18,9,2,5,5,5,5,0,1,post,,,,,,,round-of-16,2,5,4,H,2nd Leg - Fiorentina advance 5-4 on aggregate,0
-733661,UECL,13/03/2025,20:00,Legia Warsaw,Molde,2,0,1,0,18,18,6,4,7,8,2,4,1,1,post,,,,,,,round-of-16,2,4,3,H,2nd Leg - Legia Warsaw advance 4-3 on aggregate,0
-733662,UECL,13/03/2025,20:00,Vitória de Guimaraes,Real Betis,0,4,0,2,7,8,2,6,3,3,6,2,0,0,post,,,,,,,round-of-16,2,2,6,A,2nd Leg - Real Betis advance 6-2 on aggregate,0
-733668,UECL,10/04/2025,17:45,Legia Warsaw,Chelsea,0,3,0,0,8,23,1,10,6,8,0,0,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-734501,UECL,10/04/2025,20:00,Djurgården,Rapid Vienna,0,1,0,0,13,14,5,4,8,8,1,3,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-733666,UECL,10/04/2025,20:00,NK Celje,Fiorentina,1,2,0,1,12,10,4,2,4,1,1,5,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-733667,UECL,10/04/2025,20:00,Real Betis,Jagiellonia Bialystok,2,0,2,0,27,4,8,1,6,1,1,2,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0
-733670,UECL,17/04/2025,17:45,Fiorentina,NK Celje,2,2,1,0,10,12,5,4,6,4,2,1,0,0,post,,,,,,,quarterfinals,2,4,3,H,2nd Leg - Fiorentina advance 4-3 on aggregate,0
-733669,UECL,17/04/2025,17:45,Jagiellonia Bialystok,Real Betis,1,1,0,0,8,12,1,5,4,5,3,2,0,0,post,,,,,,,quarterfinals,2,1,3,A,2nd Leg - Real Betis advance 3-1 on aggregate,0
-733671,UECL,17/04/2025,20:00,Chelsea,Legia Warsaw,1,2,1,1,16,13,8,5,2,3,2,0,0,0,post,,,,,,,quarterfinals,2,4,2,H,2nd Leg - Chelsea advance 4-2 on aggregate,0
-734502,UECL,17/04/2025,20:00,Rapid Vienna,Djurgården,1,4,1,1,16,30,5,12,4,5,3,3,2,0,post,,,,,,,quarterfinals,2,2,4,A,2nd Leg - Djurgården advance 4-2 on aggregate,0
-733673,UECL,01/05/2025,20:00,Djurgården,Chelsea,1,4,0,2,16,12,5,7,3,4,1,2,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0
-733672,UECL,01/05/2025,20:00,Real Betis,Fiorentina,2,1,1,0,14,7,5,2,6,2,2,4,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0
-733675,UECL,08/05/2025,20:00,Chelsea,Djurgården,1,0,1,0,17,12,5,3,7,3,1,1,0,0,post,,,,,,,semifinals,2,5,1,H,2nd Leg - Chelsea advance 5-1 on aggregate,0
-733674,UECL,08/05/2025,20:00,Fiorentina,Real Betis,2,2,2,1,23,28,7,10,12,9,7,4,0,0,post,,,,,,,semifinals,2,3,4,A,2nd Leg - Real Betis advance 4-3 on aggregate,0
-733676,UECL,28/05/2025,20:00,Real Betis,Chelsea,1,4,1,0,13,11,3,7,4,4,2,3,0,0,post,,,,,,,final,,,,A,,1
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv
+720609,UECL,02/10/2024,15:30,Istanbul Basaksehir,Rapid Vienna,1,2,1,1,16,11,4,5,6,5,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720610,UECL,02/10/2024,15:30,Vitória de Guimaraes,NK Celje,3,1,2,1,17,5,10,2,5,5,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720615,UECL,03/10/2024,17:45,1. FC Heidenheim 1846,Olimpija Ljubljana,2,1,1,1,18,14,8,3,6,4,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720618,UECL,03/10/2024,17:45,Cercle Brugge KSV,St. Gallen,6,2,3,0,16,14,12,6,6,8,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720614,UECL,03/10/2024,17:45,Dinamo Minsk,Heart of Midlothian,1,2,1,1,11,10,4,5,0,7,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720612,UECL,03/10/2024,17:45,FC Astana,FK TSC,1,0,1,0,12,24,4,6,3,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720616,UECL,03/10/2024,17:45,FC Noah,Mlada Boleslav,2,0,0,0,25,14,8,7,7,6,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720613,UECL,03/10/2024,17:45,Legia Warsaw,Real Betis,1,0,1,0,10,16,2,3,6,6,4,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720611,UECL,03/10/2024,17:45,Molde,Larne,3,0,0,0,17,4,9,1,7,0,2,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+720617,UECL,03/10/2024,17:45,Omonia Nicosia,Vikingur Reykjavik,4,0,0,0,12,9,6,4,6,3,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720619,UECL,03/10/2024,20:00,Borac Banja Luka,Panathinaikos,1,1,0,1,13,17,5,2,5,6,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720626,UECL,03/10/2024,20:00,Chelsea,KAA Gent,4,2,0,0,20,9,6,3,10,4,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720620,UECL,03/10/2024,20:00,F.C. København,Jagiellonia Bialystok,1,2,1,0,20,4,5,3,5,2,2,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720622,UECL,03/10/2024,20:00,FC Lugano,HJK Helsinki,3,0,1,0,23,8,8,4,5,2,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720624,UECL,03/10/2024,20:00,Fiorentina,The New Saints,2,0,0,0,28,2,10,1,12,0,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720623,UECL,03/10/2024,20:00,LASK Linz,Djurgården,2,2,1,0,9,10,3,6,3,4,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720621,UECL,03/10/2024,20:00,Petrocub,Pafos,1,4,1,2,6,16,1,10,1,1,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720625,UECL,03/10/2024,20:00,Shamrock Rovers,Apoel Nicosia,1,1,0,0,4,14,3,2,2,8,1,2,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720638,UECL,24/10/2024,15:30,Vikingur Reykjavik,Cercle Brugge KSV,3,1,1,1,11,12,6,3,3,5,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720627,UECL,24/10/2024,17:45,Apoel Nicosia,Borac Banja Luka,0,1,0,0,23,4,3,2,6,1,2,6,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720635,UECL,24/10/2024,17:45,Djurgården,Vitória de Guimaraes,1,2,0,0,7,14,3,3,3,6,2,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720634,UECL,24/10/2024,17:45,Heart of Midlothian,Omonia Nicosia,2,0,2,0,12,9,3,1,4,4,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720633,UECL,24/10/2024,17:45,Jagiellonia Bialystok,Petrocub,2,0,0,0,17,4,6,0,5,1,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720632,UECL,24/10/2024,17:45,KAA Gent,Molde,2,1,1,0,10,9,5,3,5,2,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720628,UECL,24/10/2024,17:45,Larne,Shamrock Rovers,1,4,0,3,9,12,3,6,2,8,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720636,UECL,24/10/2024,17:45,NK Celje,Istanbul Basaksehir,5,1,3,0,18,20,8,6,3,5,2,5,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+720631,UECL,24/10/2024,17:45,Panathinaikos,Chelsea,1,4,0,1,8,14,3,9,5,6,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720630,UECL,24/10/2024,17:45,Rapid Vienna,FC Noah,1,0,1,0,22,11,7,2,7,2,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720629,UECL,24/10/2024,17:45,St. Gallen,Fiorentina,2,4,1,0,8,25,4,15,2,7,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720639,UECL,24/10/2024,20:00,FK TSC,Legia Warsaw,0,3,0,1,10,17,2,7,6,2,4,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720644,UECL,24/10/2024,20:00,HJK Helsinki,Dinamo Minsk,1,0,0,0,15,21,6,3,4,11,2,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+720642,UECL,24/10/2024,20:00,Mlada Boleslav,FC Lugano,0,1,0,1,12,13,5,5,5,3,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720641,UECL,24/10/2024,20:00,Olimpija Ljubljana,LASK Linz,2,0,1,0,11,11,4,5,5,4,4,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720637,UECL,24/10/2024,20:00,Pafos,1. FC Heidenheim 1846,0,1,0,1,15,9,3,3,6,3,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720640,UECL,24/10/2024,20:00,Real Betis,F.C. København,1,1,1,0,16,6,5,2,4,1,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720643,UECL,24/10/2024,20:00,The New Saints,FC Astana,2,0,1,0,15,14,7,3,5,2,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720652,UECL,07/11/2024,14:30,Vikingur Reykjavik,Borac Banja Luka,2,0,2,0,13,5,8,3,2,3,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720651,UECL,07/11/2024,17:45,FK TSC,FC Lugano,4,1,1,0,21,9,9,3,2,3,4,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+720646,UECL,07/11/2024,17:45,HJK Helsinki,Olimpija Ljubljana,0,2,0,0,10,5,3,4,5,3,4,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720645,UECL,07/11/2024,17:45,KAA Gent,Omonia Nicosia,1,0,1,0,17,13,6,5,11,6,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720650,UECL,07/11/2024,17:45,Legia Warsaw,Dinamo Minsk,4,0,1,0,12,10,7,3,5,2,1,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720649,UECL,07/11/2024,17:45,Pafos,FC Astana,1,0,0,0,32,2,13,0,12,2,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720648,UECL,07/11/2024,17:45,Petrocub,Rapid Vienna,0,3,0,1,13,14,4,7,4,2,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720647,UECL,07/11/2024,17:45,Shamrock Rovers,The New Saints,2,1,2,1,23,10,6,3,4,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720660,UECL,07/11/2024,20:00,Apoel Nicosia,Fiorentina,2,1,2,0,9,14,2,6,2,4,4,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720659,UECL,07/11/2024,20:00,Chelsea,FC Noah,8,0,6,0,31,15,18,7,4,3,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720658,UECL,07/11/2024,20:00,Djurgården,Panathinaikos,2,1,0,1,13,6,6,1,3,3,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720662,UECL,07/11/2024,20:00,F.C. København,Istanbul Basaksehir,2,2,0,1,23,8,9,4,7,0,3,6,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720657,UECL,07/11/2024,20:00,Heart of Midlothian,1. FC Heidenheim 1846,0,2,0,0,17,10,4,3,5,1,0,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720656,UECL,07/11/2024,20:00,Jagiellonia Bialystok,Molde,3,0,1,0,14,7,5,2,2,3,0,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720654,UECL,07/11/2024,20:00,Larne,St. Gallen,1,2,1,1,1,19,1,6,0,16,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720653,UECL,07/11/2024,20:00,LASK Linz,Cercle Brugge KSV,0,0,0,0,18,4,2,2,5,3,1,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+720661,UECL,07/11/2024,20:00,Real Betis,NK Celje,2,1,0,0,20,8,6,2,4,1,0,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720655,UECL,07/11/2024,20:00,Vitória de Guimaraes,Mlada Boleslav,2,1,1,0,25,12,12,5,11,4,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720663,UECL,27/11/2024,15:30,Istanbul Basaksehir,Petrocub,1,1,1,0,14,5,5,2,5,1,3,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720664,UECL,28/11/2024,15:30,FC Astana,Vitória de Guimaraes,1,1,1,0,6,34,4,7,1,12,5,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720674,UECL,28/11/2024,17:45,1. FC Heidenheim 1846,Chelsea,0,2,0,0,16,17,11,9,3,6,2,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+720665,UECL,28/11/2024,17:45,Borac Banja Luka,LASK Linz,2,1,0,0,20,4,8,2,7,2,3,6,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+720666,UECL,28/11/2024,17:45,Cercle Brugge KSV,Heart of Midlothian,2,0,1,0,12,13,6,6,4,3,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720673,UECL,28/11/2024,17:45,Dinamo Minsk,F.C. København,1,2,1,1,9,13,4,4,2,7,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720671,UECL,28/11/2024,17:45,FC Noah,Vikingur Reykjavik,0,0,0,0,11,6,5,2,7,3,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720672,UECL,28/11/2024,17:45,Molde,Apoel Nicosia,0,1,0,1,11,5,5,3,6,6,3,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720667,UECL,28/11/2024,17:45,NK Celje,Jagiellonia Bialystok,3,3,1,1,19,16,6,7,9,3,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720670,UECL,28/11/2024,17:45,Panathinaikos,HJK Helsinki,1,0,1,0,22,6,10,3,11,2,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720669,UECL,28/11/2024,17:45,St. Gallen,FK TSC,2,2,1,1,24,16,7,4,6,6,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720668,UECL,28/11/2024,17:45,The New Saints,Djurgården,0,1,0,1,8,16,0,5,1,6,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720677,UECL,28/11/2024,20:00,FC Lugano,KAA Gent,2,0,1,0,10,17,3,6,3,10,4,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720678,UECL,28/11/2024,20:00,Fiorentina,Pafos,3,2,1,0,13,9,4,3,4,5,2,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720676,UECL,28/11/2024,20:00,Mlada Boleslav,Real Betis,2,1,0,1,18,14,9,4,4,5,2,2,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+720679,UECL,28/11/2024,20:00,Olimpija Ljubljana,Larne,1,0,0,0,17,4,5,1,12,0,1,1,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+720675,UECL,28/11/2024,20:00,Omonia Nicosia,Legia Warsaw,0,3,0,1,8,13,3,4,5,5,2,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720680,UECL,28/11/2024,20:00,Rapid Vienna,Shamrock Rovers,1,1,1,0,19,6,3,3,15,2,0,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720694,UECL,12/12/2024,13:00,Vikingur Reykjavik,Djurgården,1,2,0,0,11,13,1,5,4,1,3,3,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+720681,UECL,12/12/2024,15:30,FC Astana,Chelsea,1,3,1,3,6,24,3,13,2,4,1,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720686,UECL,12/12/2024,17:45,Dinamo Minsk,Larne,2,0,0,0,11,8,4,2,9,2,2,4,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+720685,UECL,12/12/2024,17:45,F.C. København,Heart of Midlothian,2,0,0,0,19,2,8,0,4,3,0,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720687,UECL,12/12/2024,17:45,FC Noah,Apoel Nicosia,1,3,1,1,14,9,7,5,5,4,2,0,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720684,UECL,12/12/2024,17:45,Fiorentina,LASK Linz,7,0,3,0,23,7,9,3,5,1,1,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720683,UECL,12/12/2024,17:45,HJK Helsinki,Molde,2,2,1,2,10,10,2,2,5,6,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720682,UECL,12/12/2024,17:45,Istanbul Basaksehir,1. FC Heidenheim 1846,3,1,2,0,10,16,6,4,9,6,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720690,UECL,12/12/2024,17:45,Legia Warsaw,FC Lugano,1,2,1,1,12,16,2,11,1,2,5,3,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720689,UECL,12/12/2024,17:45,Olimpija Ljubljana,Cercle Brugge KSV,1,4,1,2,10,16,2,8,3,10,5,2,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720688,UECL,12/12/2024,17:45,Petrocub,Real Betis,0,1,0,0,3,15,1,4,0,8,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720696,UECL,12/12/2024,20:00,KAA Gent,FK TSC,3,0,3,0,13,15,6,6,2,4,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720692,UECL,12/12/2024,20:00,Mlada Boleslav,Jagiellonia Bialystok,1,0,0,0,11,13,5,3,4,4,6,4,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+720691,UECL,12/12/2024,20:00,Omonia Nicosia,Rapid Vienna,3,1,0,0,11,19,7,4,6,6,1,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720693,UECL,12/12/2024,20:00,Pafos,NK Celje,2,0,0,0,10,6,4,1,3,4,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720698,UECL,12/12/2024,20:00,Shamrock Rovers,Borac Banja Luka,3,0,1,0,9,6,6,3,4,2,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720697,UECL,12/12/2024,20:00,St. Gallen,Vitória de Guimaraes,1,4,0,1,10,30,4,16,2,8,5,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720695,UECL,12/12/2024,20:00,The New Saints,Panathinaikos,0,2,0,1,9,16,4,8,4,7,3,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720713,UECL,19/12/2024,20:00,1. FC Heidenheim 1846,St. Gallen,1,1,1,0,20,7,5,2,9,6,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720712,UECL,19/12/2024,20:00,Apoel Nicosia,FC Astana,1,1,0,0,19,11,4,3,2,6,3,3,1,1,post,,,,,,,league-phase,,,,,,0,,,,2
+720710,UECL,19/12/2024,20:00,Borac Banja Luka,Omonia Nicosia,0,0,0,0,8,6,2,2,6,4,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720709,UECL,19/12/2024,20:00,Cercle Brugge KSV,Istanbul Basaksehir,1,1,0,0,21,12,9,4,4,3,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720708,UECL,19/12/2024,20:00,Chelsea,Shamrock Rovers,5,1,4,1,20,6,10,4,7,3,0,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720699,UECL,19/12/2024,20:00,Djurgården,Legia Warsaw,3,1,2,0,12,15,6,4,3,6,3,5,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720704,UECL,19/12/2024,20:00,FC Lugano,Pafos,2,2,2,1,12,15,5,3,2,4,5,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720711,UECL,19/12/2024,20:00,FK TSC,FC Noah,4,3,1,2,26,10,11,7,8,3,4,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720700,UECL,19/12/2024,20:00,Heart of Midlothian,Petrocub,2,2,0,1,13,8,4,3,15,0,2,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720701,UECL,19/12/2024,20:00,Jagiellonia Bialystok,Olimpija Ljubljana,0,0,0,0,7,12,2,3,2,8,3,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720703,UECL,19/12/2024,20:00,Larne,KAA Gent,1,0,0,0,6,16,2,6,2,9,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720702,UECL,19/12/2024,20:00,LASK Linz,Vikingur Reykjavik,1,1,1,1,13,5,5,2,2,4,1,4,0,1,post,,,,,,,league-phase,,,,,,0,,,,2
+720705,UECL,19/12/2024,20:00,Molde,Mlada Boleslav,4,3,2,1,21,14,7,6,3,2,2,1,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720716,UECL,19/12/2024,20:00,NK Celje,The New Saints,3,2,2,2,25,7,11,2,8,5,3,3,1,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720707,UECL,19/12/2024,20:00,Panathinaikos,Dinamo Minsk,4,0,1,0,17,7,8,1,8,4,3,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720714,UECL,19/12/2024,20:00,Rapid Vienna,F.C. København,3,0,1,0,22,12,9,2,7,4,4,4,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720715,UECL,19/12/2024,20:00,Real Betis,HJK Helsinki,1,0,1,0,18,2,8,2,6,1,1,3,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+720706,UECL,19/12/2024,20:00,Vitória de Guimaraes,Fiorentina,1,1,1,0,17,12,5,2,2,7,5,2,0,0,post,,,,,,,league-phase,,,,,,0,,,,2
+727375,UECL,13/02/2025,17:45,FK TSC,Jagiellonia Bialystok,1,3,1,1,5,14,1,6,4,2,1,0,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+727377,UECL,13/02/2025,17:45,Molde,Shamrock Rovers,0,1,0,0,4,5,1,2,3,2,3,3,1,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+727382,UECL,13/02/2025,17:45,NK Celje,Apoel Nicosia,2,2,1,1,8,7,5,5,2,2,1,4,0,1,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+727379,UECL,13/02/2025,17:45,Vikingur Reykjavik,Panathinaikos,2,1,1,0,9,15,4,6,2,6,3,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+727376,UECL,13/02/2025,20:00,Borac Banja Luka,Olimpija Ljubljana,1,0,0,0,18,10,4,2,9,1,1,3,0,1,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+727381,UECL,13/02/2025,20:00,F.C. København,1. FC Heidenheim 1846,1,2,1,0,15,11,7,7,5,4,3,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+727380,UECL,13/02/2025,20:00,KAA Gent,Real Betis,0,3,0,0,8,18,1,8,5,8,1,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+727378,UECL,13/02/2025,20:00,Omonia Nicosia,Pafos,1,1,0,0,9,16,2,5,0,9,2,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,1st Leg,0,,,,2
+727387,UECL,20/02/2025,17:45,1. FC Heidenheim 1846,F.C. København,1,3,0,1,22,15,7,6,,,2,2,0,0,post,,,,,,,knockout-round-playoffs,2,3,4,A,2nd Leg - F.C. København advance 4-3 on aggregate,0,1,1,2,2
+727383,UECL,20/02/2025,17:45,Olimpija Ljubljana,Borac Banja Luka,0,0,0,0,13,14,2,4,7,7,2,7,0,1,post,,,,,,,knockout-round-playoffs,2,0,1,A,2nd Leg - Borac Banja Luka advance 1-0 on aggregate,0,,,,2
+727384,UECL,20/02/2025,17:45,Pafos,Omonia Nicosia,2,1,1,0,20,7,11,2,7,1,1,2,0,0,post,,,,,,,knockout-round-playoffs,2,3,2,H,2nd Leg - Pafos advance 3-2 on aggregate,0,,,,2
+727386,UECL,20/02/2025,17:45,Real Betis,KAA Gent,0,1,0,0,16,9,7,1,6,4,1,1,1,0,post,,,,,,,knockout-round-playoffs,2,3,1,H,2nd Leg - Real Betis advance 3-1 on aggregate,0,,,,2
+727388,UECL,20/02/2025,20:00,Apoel Nicosia,NK Celje,0,2,0,1,9,18,4,8,4,7,4,3,0,0,post,,,,,,,knockout-round-playoffs,2,2,4,A,2nd Leg - NK Celje advance 4-2 on aggregate,0,,,,2
+727389,UECL,20/02/2025,20:00,Jagiellonia Bialystok,FK TSC,3,1,1,1,13,13,7,2,6,6,2,3,0,0,post,,,,,,,knockout-round-playoffs,2,6,2,H,2nd Leg - Jagiellonia Bialystok advance 6-2 on aggregate,0,,,,2
+727385,UECL,20/02/2025,20:00,Panathinaikos,Vikingur Reykjavik,2,0,0,0,17,4,5,2,11,3,4,4,0,0,post,,,,,,,knockout-round-playoffs,2,3,2,H,2nd Leg - Panathinaikos advance 3-2 on aggregate,0,,,,2
+727390,UECL,20/02/2025,20:00,Shamrock Rovers,Molde,0,1,0,1,9,11,3,4,,,1,1,0,1,post,,,,,,,knockout-round-playoffs,2,1,1,A,2nd Leg - Tied on aggregate - Molde advance 5-4 on penalties,0,1,0,1,2
+733654,UECL,06/03/2025,17:45,F.C. København,Chelsea,1,2,0,0,5,5,2,2,1,0,4,1,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+733653,UECL,06/03/2025,17:45,Molde,Legia Warsaw,3,2,3,0,12,16,7,6,2,10,1,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+733652,UECL,06/03/2025,17:45,Panathinaikos,Fiorentina,3,2,2,2,12,14,6,5,4,6,1,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+733655,UECL,06/03/2025,17:45,Real Betis,Vitória de Guimaraes,2,2,0,0,14,8,6,2,7,2,4,0,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+733656,UECL,06/03/2025,20:00,Borac Banja Luka,Rapid Vienna,1,1,0,1,14,15,5,3,4,4,2,3,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+733651,UECL,06/03/2025,20:00,Jagiellonia Bialystok,Cercle Brugge KSV,3,0,0,0,17,9,7,4,3,2,2,2,0,1,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+733650,UECL,06/03/2025,20:00,NK Celje,FC Lugano,1,0,1,0,6,14,3,5,6,5,2,2,0,1,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+733657,UECL,06/03/2025,20:00,Pafos,Djurgården,1,0,0,0,16,11,6,3,6,2,2,2,0,0,post,,,,,,,round-of-16,1,,,,1st Leg,0,,,,2
+733660,UECL,13/03/2025,17:45,Cercle Brugge KSV,Jagiellonia Bialystok,2,0,1,0,23,5,7,2,17,2,1,4,0,0,post,,,,,,,round-of-16,2,2,3,A,2nd Leg - Jagiellonia Bialystok advance 3-2 on aggregate,0,,,,2
+733665,UECL,13/03/2025,17:45,Djurgården,Pafos,3,0,1,0,14,13,8,2,4,4,3,7,0,0,post,,,,,,,round-of-16,2,3,1,H,2nd Leg - Djurgården advance 3-1 on aggregate,0,,,,2
+733659,UECL,13/03/2025,17:45,FC Lugano,NK Celje,5,4,3,1,16,16,8,7,,,2,1,1,0,post,,,,,,,round-of-16,2,5,5,A,2nd Leg - Tied on aggregate - NK Celje advance 3-1 on penalties,0,1,4,3,2
+733664,UECL,13/03/2025,17:45,Rapid Vienna,Borac Banja Luka,2,1,0,0,35,4,11,1,,,1,3,0,0,post,,,,,,,round-of-16,2,3,2,H,2nd Leg - Rapid Vienna advance 3-2 on aggregate,0,1,1,1,2
+733663,UECL,13/03/2025,20:00,Chelsea,F.C. København,1,0,0,0,11,10,5,1,1,6,2,2,0,0,post,,,,,,,round-of-16,2,3,1,H,2nd Leg - Chelsea advance 3-1 on aggregate,0,,,,2
+733658,UECL,13/03/2025,20:00,Fiorentina,Panathinaikos,3,1,2,0,16,18,9,2,5,5,5,4,0,1,post,,,,,,,round-of-16,2,5,4,H,2nd Leg - Fiorentina advance 5-4 on aggregate,0,,,,2
+733661,UECL,13/03/2025,20:00,Legia Warsaw,Molde,2,0,1,0,18,18,6,4,,,1,0,0,0,post,,,,,,,round-of-16,2,4,3,H,2nd Leg - Legia Warsaw advance 4-3 on aggregate,0,1,1,0,2
+733662,UECL,13/03/2025,20:00,Vitória de Guimaraes,Real Betis,0,4,0,2,7,8,2,6,3,3,6,2,0,0,post,,,,,,,round-of-16,2,2,6,A,2nd Leg - Real Betis advance 6-2 on aggregate,0,,,,2
+733668,UECL,10/04/2025,17:45,Legia Warsaw,Chelsea,0,3,0,0,8,23,1,10,6,8,0,0,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+734501,UECL,10/04/2025,20:00,Djurgården,Rapid Vienna,0,1,0,0,13,14,5,4,8,8,1,3,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+733666,UECL,10/04/2025,20:00,NK Celje,Fiorentina,1,2,0,1,12,10,4,2,4,1,1,5,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+733667,UECL,10/04/2025,20:00,Real Betis,Jagiellonia Bialystok,2,0,2,0,27,4,8,1,6,1,1,2,0,0,post,,,,,,,quarterfinals,1,,,,1st Leg,0,,,,2
+733670,UECL,17/04/2025,17:45,Fiorentina,NK Celje,2,2,1,0,10,12,5,4,6,4,2,1,0,0,post,,,,,,,quarterfinals,2,4,3,H,2nd Leg - Fiorentina advance 4-3 on aggregate,0,,,,2
+733669,UECL,17/04/2025,17:45,Jagiellonia Bialystok,Real Betis,1,1,0,0,8,12,1,5,4,5,3,2,0,0,post,,,,,,,quarterfinals,2,1,3,A,2nd Leg - Real Betis advance 3-1 on aggregate,0,,,,2
+733671,UECL,17/04/2025,20:00,Chelsea,Legia Warsaw,1,2,1,1,16,13,8,5,2,3,2,0,0,0,post,,,,,,,quarterfinals,2,4,2,H,2nd Leg - Chelsea advance 4-2 on aggregate,0,,,,2
+734502,UECL,17/04/2025,20:00,Rapid Vienna,Djurgården,1,4,1,1,16,30,5,12,,,2,3,1,0,post,,,,,,,quarterfinals,2,2,4,A,2nd Leg - Djurgården advance 4-2 on aggregate,0,1,1,2,2
+733673,UECL,01/05/2025,20:00,Djurgården,Chelsea,1,4,0,2,16,12,5,7,3,4,1,2,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,2
+733672,UECL,01/05/2025,20:00,Real Betis,Fiorentina,2,1,1,0,14,7,5,2,6,2,2,4,0,0,post,,,,,,,semifinals,1,,,,1st Leg,0,,,,2
+733675,UECL,08/05/2025,20:00,Chelsea,Djurgården,1,0,1,0,17,12,5,3,7,3,1,1,0,0,post,,,,,,,semifinals,2,5,1,H,2nd Leg - Chelsea advance 5-1 on aggregate,0,,,,2
+733674,UECL,08/05/2025,20:00,Fiorentina,Real Betis,2,2,2,1,23,28,7,10,,,5,2,0,0,post,,,,,,,semifinals,2,3,4,A,2nd Leg - Real Betis advance 4-3 on aggregate,0,1,2,1,2
+733676,UECL,28/05/2025,20:00,Real Betis,Chelsea,1,4,1,0,13,11,3,7,4,4,2,3,0,0,post,,,,,,,final,,,,A,,1,,,,2
