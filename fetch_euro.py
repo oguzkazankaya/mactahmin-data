@@ -49,6 +49,14 @@ TABLE_FIELDS = ["Rank", "Team", "P", "W", "D", "L", "GF", "GA", "GD", "Pts", "No
 AHEAD_DAYS = 120
 
 
+NEAR_DAYS = 14
+
+
+def full_scan():
+    """Günün ilk çalışması (00:17 UTC) uzak günleri de tarar; TAM_TARAMA=1 ile her zaman."""
+    return os.environ.get("TAM_TARAMA") == "1" or datetime.now(timezone.utc).hour < 3
+
+
 def get(url, tries=3):
     for i in range(tries):
         try:
@@ -194,7 +202,8 @@ def update_comp(code, slug, start_year, today):
     complete = bool(rows) and all(r.get("Stage") for r in rows.values())
     if complete:
         first = max(s_start, today - timedelta(days=4))  # yalnız son günler + gelecek
-        last = min(s_end, today + timedelta(days=AHEAD_DAYS))
+        # uzak gelecek (14 günden sonrası) günde bir kez taranır; arada eski kayıtlar aynen kalır
+        last = min(s_end, today + timedelta(days=AHEAD_DAYS if full_scan() else NEAR_DAYS))
     else:
         first, last = s_start, s_end
     # eski ayrıştırıcıyla yazılmış biten maçların günleri yeniden çekilir (en yenisinden başlayarak, sınırlı sayıda)
@@ -248,8 +257,11 @@ def update_comp(code, slug, start_year, today):
     return rows, path
 
 
-def update_table(code, slug, start_year):
-    """Lig aşaması resmi puan tablosu (ESPN). Tablo yoksa (ör. eski format) dosya yazılmaz."""
+def update_table(code, slug, start_year, finished=False):
+    """Lig aşaması resmi puan tablosu (ESPN). Tablo yoksa (ör. eski format) dosya yazılmaz.
+    Biten sezonun tablosu değişmez: dosyası varsa yeniden indirilmez."""
+    if finished and os.path.exists(f"{ROOT}/euro/{season_code(start_year)}/{code}_table.csv"):
+        return
     txt = get(f"https://site.api.espn.com/apis/v2/sports/soccer/{slug}/standings?season={start_year}")
     if not txt:
         return
@@ -427,7 +439,7 @@ def main():
 
     for sy in (start - 2, start - 1, start):
         for code, slug in COMPS.items():
-            update_table(code, slug, sy)
+            update_table(code, slug, sy, finished=sy < start)
             res = update_comp(code, slug, sy, today)
             if isinstance(res, dict):
                 continue

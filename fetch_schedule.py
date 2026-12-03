@@ -36,6 +36,14 @@ def get(url, tries=3):
     return None
 
 
+NEAR_DAYS = 14  # her çalışmada taranan yakın gelecek; daha ötesi günde bir
+
+
+def full_scan():
+    """Günün ilk çalışması (00:17 UTC) uzak günleri de tarar; TAM_TARAMA=1 ile her zaman."""
+    return os.environ.get("TAM_TARAMA") == "1" or datetime.now(timezone.utc).hour < 3
+
+
 def scoreboard(slug, d):
     return get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={d:%Y%m%d}")
 
@@ -72,6 +80,12 @@ def main():
             mode = "gün gün"
         rows = {}
         failed = set()
+        # uzak günler (14 günden sonrası) günde bir kez taranır; diğer çalışmalarda o günlerin maçları
+        # eski dosyadan aynen korunur (alınamayan gün gibi)
+        skip_after = None
+        if not full_scan():
+            skip_after = today + timedelta(days=NEAR_DAYS)
+            days = [d for d in days if d <= skip_after]
         for d in days:
             js = first if d == today else scoreboard(slug, d)
             time.sleep(0.12)
@@ -101,15 +115,18 @@ def main():
         kept = []
         # başka bir güne taşınıp yeni yerinde görülen maç eski gününden tekrar eklenmesin
         pairs = {(r["HomeTeam"], r["AwayTeam"]) for r in rows.values()}
-        if failed and os.path.exists(path):
+        if (failed or skip_after) and os.path.exists(path):
             with open(path, encoding="utf-8") as f:
                 for r in csv.DictReader(f):
                     try:
-                        if datetime.strptime(r["Date"], "%d/%m/%Y").date() in failed and (r["HomeTeam"], r["AwayTeam"]) not in pairs:
+                        rd = datetime.strptime(r["Date"], "%d/%m/%Y").date()
+                        far_kept = skip_after is not None and rd > skip_after
+                        if (rd in failed or far_kept) and (r["HomeTeam"], r["AwayTeam"]) not in pairs:
                             kept.append({k: r.get(k, "") for k in FIELDS})
                     except (KeyError, ValueError):
                         pass
-            print(f"{div}: {len(failed)} gün alınamadı, o günlerin {len(kept)} maçı eski dosyadan korundu")
+            print(f"{div}: {len(failed)} gün alınamadı" + (f", {NEAR_DAYS} günden uzak tarihler bu çalışmada taranmadı" if skip_after else "") +
+                  f"; {len(kept)} maç eski dosyadan korundu")
         os.makedirs(f"{ROOT}/schedule/{code}", exist_ok=True)
         ordered = sorted(list(rows.values()) + kept, key=lambda r: (datetime.strptime(r["Date"], "%d/%m/%Y"), r["Time"]))
         with open(path, "w", encoding="utf-8", newline="") as f:
