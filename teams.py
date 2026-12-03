@@ -253,7 +253,11 @@ def main():
 
     # geçmiş sezonların lig takımları (ligden düşen / çıkan takımlar): eski maçlara bakarken de logo görünsün.
     # Lig listeleriyle aynı sıklıkta (günde bir) bakılır; bulunanlar kütüphanede kalır (aşağıdaki kalıcılık).
-    known_ids = {t.get("id") for t in teams.values() if t.get("id")} | set(old_by_id)
+    # kimliği bilinen ve veri kaynağındaki adla eşlenmiş takım atlanır; yalnızca ESPN adıyla duran (ör. kupadan gelen
+    # "Sheffield Wednesday") takımın veri adı ("Sheffield Weds") öğrenilir (aynı kimlik iki ad olursa aşağıda veri adı kalır)
+    id_name = {i: n for i, (n, _) in old_by_id.items()}
+    id_name.update({t["id"]: n for n, t in teams.items() if t.get("id")})
+    known_ids = {i for i, n in id_name.items() if n in all_fd}
     past_added = 0
     if not fresh:
         for div, slug in LEAGUES.items():
@@ -262,7 +266,7 @@ def main():
                 if not rows:
                     continue
                 names = {r["HomeTeam"] for r in rows} | {r["AwayTeam"] for r in rows}
-                have = {n for n in names if n in teams or n in old_teams}
+                have = {n for n in names if (teams.get(n) or old_teams.get(n) or {}).get("logo")}
                 if have == names:
                     continue  # bu sezonun bütün takımları zaten kütüphanede
                 start_year = 2000 + int(s[:2])
@@ -283,7 +287,7 @@ def main():
                     if name is None:
                         name = learn(slug, rec["id"], rows, start_year)
                         time.sleep(0.15)
-                    if name is None or name in teams or name in old_teams:
+                    if name is None or (name in teams or name in old_teams) and (teams.get(name) or old_teams.get(name) or {}).get("logo"):
                         if name is None:
                             print(f"  geçmiş sezon eşlenemedi {div} {s}: {rec['espn']} (id {rec['id']})")
                         continue
