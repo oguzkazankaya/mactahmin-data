@@ -177,7 +177,7 @@ def compact_fixture(f, old=None):
     """Fikstür / ayrıntı yanıtından saklanacak alanlar. Ayrıntı yoksa eski kaydın ayrıntısı korunur."""
     fx, lg, tm, sc = f["fixture"], f["league"], f["teams"], f.get("score") or {}
     r = {
-        "id": fx["id"], "d": fx["date"], "st": (fx.get("status") or {}).get("short", ""),
+        "id": fx["id"], "d": fx["date"], "st": ((fx.get("status") or {}).get("short") or "").upper(),
         "el": (fx.get("status") or {}).get("elapsed"),
         "r": lg.get("round", ""),
         "h": [tm["home"]["id"], tm["home"]["name"]], "a": [tm["away"]["id"], tm["away"]["name"]],
@@ -243,11 +243,12 @@ def kickoff(r):
     return datetime.fromisoformat(r["d"])
 
 
-def needs_detail(r, now):
-    """Ayrıntısı alınacak maç: bitmiş ama ayrıntısı kesinleşmemiş."""
+def needs_detail(r, now, code):
+    """Ayrıntısı alınacak maç: bitmiş ama ayrıntısı kesinleşmemiş, kullandığımız bir turda."""
     if r.get("fin") or r["st"] not in FINISHED:
         return False
-    return True
+    stg = stage_of(code, r["r"])
+    return stg is not None and not stg.startswith("?")
 
 
 def finalize(r, now):
@@ -317,11 +318,16 @@ def _steps(client, seasons, comps, today, now, cur, stores, metas, dirty, merge,
             for code, fs in mine.items():
                 merge(cur, code, fs)
 
+    if "TKF" in comps:
+        for s in seasons:
+            fetch_tkf_groups(client, s, list(stores[(s, "TKF")].values()))
+    if getattr(client, "lists_only", False):
+        return
     # 3) ayrıntılar: 20'li paketler, en yeni maçlar önce (süren sezon kullanıcıya en yakın olan)
     todo = []
     for (s, code), st in stores.items():
         for r in st.values():
-            if needs_detail(r, now):
+            if needs_detail(r, now, code):
                 todo.append((kickoff(r), s, code, r["id"]))
     todo.sort(reverse=True)
     where = {fid: (s, code) for _, s, code, fid in todo}
@@ -348,6 +354,10 @@ def _steps(client, seasons, comps, today, now, cur, stores, metas, dirty, merge,
                 s, code = where[fid]
                 stores[(s, code)][fid]["fin"] = True
                 dirty.add((s, code))
+        # ara kayıt: iş yarıda kesilse de alınan veri kaybolmasın (istek boşa gitmesin)
+        if (i // 20) % 10 == 9:
+            for key in list(dirty):
+                save_store(*key, stores[key])
 
 
 # ---------------------------------------------------------------- takım adları
@@ -430,10 +440,21 @@ def stage_of(code, rnd):
     """API tur adı -> uygulamadaki tur kodu (ESPN'den gelen kodlarla aynı). None: dışarıda kalır (ön eleme)."""
     x = rnd.strip()
     lo = x.lower()
+    # tekrar maçı (replay) kendi turunun maçıdır
+    lo = re.sub(r"\s+replays?$", "", lo)
+    # ön eleme turları kullanılmaz (ESPN verisinde de yoktu): ayrıntıları hiç istenmez
+    if "qualifying" in lo or lo.startswith("extra preliminary"):
+        return None
+    if code in ("FAC",) and lo.startswith("preliminary"):
+        return None
     if lo.startswith("regular season"):
         return ""
+    if code in DOMESTIC:
+        return None   # play-off / küme düşme maçları eski veride de yoktu
     if lo.startswith("league stage") or lo.startswith("league phase"):
         return "league-phase"
+    if lo.startswith("group stage"):
+        return "group-stage"
     m = re.match(r"group\s+([a-z])\b", lo)
     if m:
         return f"group-{m.group(1)}" if code == "TKF" else "group-stage"
@@ -454,6 +475,70 @@ def stage_of(code, rnd):
     if m and m.group(1) in ORD:
         return f"{ORD[m.group(1)]}-round"
     return "?" + x
+
+
+# Yerel kupaların tur merdiveni: eski (ESPN / TFF) verideki tur kodları ve tur başına tipik eşleşme sayısı.
+# API'nin tur adları sezondan sezona değişiyor (ör. 2026-27'de "Round of 128" = FA Cup 2. tur; Türkiye Kupası 4. turu
+# "Semi-finals" diye geliyor). Bu yüzden tur, tarih sırası korunarak eşleşme sayısı en yakın basamağa oturtulur.
+LADDER = {
+    "FAC": [("first-round", 40), ("second-round", 20), ("third-round", 32), ("fourth-round", 16), ("fifth-round", 8),
+            ("quarterfinals", 4), ("semifinals", 2), ("final", 1)],
+    "EFL": [("preliminary-round", 1), ("first-round", 35), ("second-round", 25), ("third-round", 16), ("fourth-round", 8),
+            ("quarterfinals", 4), ("semifinals", 2), ("final", 1)],
+    "CDR": [("qualifying-round", 10), ("first-round", 55), ("second-round", 28), ("round-of-32", 16), ("round-of-16", 8),
+            ("quarterfinals", 4), ("semifinals", 2), ("final", 1)],
+    "CDF": [("seventh-round", 90), ("eighth-round", 46), ("round-of-64", 32), ("round-of-32", 16), ("round-of-16", 8),
+            ("quarterfinals", 4), ("semifinals", 2), ("final", 1)],
+    "CIT": [("preliminary-round", 4), ("first-round", 16), ("second-round", 8), ("round-of-16", 8),
+            ("quarterfinals", 4), ("semifinals", 2), ("final", 1)],
+    "DFB": [("first-round", 32), ("second-round", 16), ("round-of-16", 8), ("quarterfinals", 4), ("semifinals", 2), ("final", 1)],
+    "TKF": [("preliminary-round", 14), ("first-round", 18), ("second-round", 32), ("third-round", 35), ("fourth-round", 29),
+            ("fifth-round", 19), ("round-of-16", 8), ("quarterfinals", 4), ("semifinals", 2), ("final", 1)],
+}
+
+
+def ladder_stages(code, rounds, done):
+    """rounds: [(tur adı, eşleşme sayısı)] tarih sırasıyla. done: sezon bitti mi (son tur eksik olabilir mi).
+    Dönüş: tur adı -> tur kodu. Sıra korunur, her basamak en fazla bir tura verilir."""
+    lad = LADDER[code]
+    names = {x for x, _ in lad}
+    n, m = len(rounds), len(lad)
+    if n == 0:
+        return {}
+    INF = float("inf")
+
+    def cost(i, j):
+        ties, exp = rounds[i][1], lad[j][1]
+        # sürmekte olan sezonun son turu eksik olabilir: az eşleşme ucuz, fazla eşleşme pahalı
+        if i == n - 1 and not done and ties < exp:
+            return 0.2 * (exp - ties) / exp
+        c = abs(ties - exp) / exp
+        hint = stage_of(code, rounds[i][0].split("#")[0])
+        if hint == lad[j][0]:
+            return c * 0.2
+        # etiket merdivendeki başka bir basamağı açıkça söylüyorsa (ve bölünmüş yanlış etiket değilse) ceza
+        if hint in names and "#" not in rounds[i][0]:
+            return c + 0.3
+        return c
+
+    dp = [[INF] * m for _ in range(n)]
+    back = [[-1] * m for _ in range(n)]
+    for j in range(m):
+        dp[0][j] = cost(0, j)
+    GAP = 0.5   # iki tur arasında basamak atlamak (ör. 4. tur yerine 5. tur demek) ancak eşleşme sayısı çok farklıysa
+    for i in range(1, n):
+        for j in range(1, m):
+            for k in range(j):
+                if dp[i - 1][k] < INF:
+                    v = dp[i - 1][k] + GAP * (j - k - 1) + cost(i, j)
+                    if v < dp[i][j]:
+                        dp[i][j], back[i][j] = v, k
+    j = min(range(m), key=lambda k: dp[n - 1][k])
+    out = {}
+    for i in range(n - 1, -1, -1):
+        out[rounds[i][0]] = lad[j][0]
+        j = back[i][j]
+    return out
 
 
 def cards(r, in_reg_only):
@@ -488,6 +573,99 @@ def st_of(r, side, key):
     tid = r["h"][0] if side == 0 else r["a"][0]
     v = ((r.get("det") or {}).get("s") or {}).get(str(tid), {}).get(key)
     return "" if v is None else v
+
+
+def round_keys(code, rows):
+    """Grup dışı eleme maçı -> tur anahtarı: API etiketi (tekrar maçı kendi turunda) + tarih kümesi.
+    API bazen iki ayrı turu aynı etiketle veriyor (Türkiye Kupası 2025-26: Aralık'taki 4. tur ve Mayıs'taki final
+    ikisi de "Final"): aynı etiketli maçlar arasında 25 günden uzun ara varsa ayrı tur sayılır."""
+    by = {}
+    for r in rows:
+        stg = stage_of(code, r["r"])
+        if stg is None or stg.startswith("group-") or stg == "group-stage":
+            continue
+        base = re.sub(r"\s+replays?$", "", r["r"].strip(), flags=re.I)
+        by.setdefault(base, []).append(r)
+    out = {}
+    cap = {"final": 1, "semifinals": 2, "quarterfinals": 4}
+    for base, rs in by.items():
+        rs.sort(key=lambda r: r["d"])
+        hint = stage_of(code, base)
+        nties = len({tuple(sorted((r["h"][0], r["a"][0]))) for r in rs})
+        # yalnızca bariz yanlış etiket bölünür (ertelenen tek maçlar kendi turunda kalsın)
+        if hint not in cap or nties <= cap[hint] * 1.5:
+            for r in rs:
+                out[r["id"]] = base
+            continue
+        k, prev = 0, None
+        for r in rs:
+            t = kickoff(r)
+            if prev is not None and t - prev > timedelta(days=25):
+                k += 1
+            prev = t
+            out[r["id"]] = base if k == 0 else f"{base}#{k}"
+    return out
+
+
+def group_letters(rows, standings):
+    """Grup aşaması maçı -> "group-a" ...: grup, birbiriyle oynayan takımlardan (bağlı bileşen) çıkar;
+    harf puan durumundaki çoğunluktan, yoksa grubun ilk maç tarihine göre sırayla verilir."""
+    gs = [r for r in rows if stage_of("TKF", r["r"]) == "group-stage"]
+    parent = {}
+
+    def find(x):
+        while parent.setdefault(x, x) != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+    for r in gs:
+        parent[find(r["h"][0])] = find(r["a"][0])
+    comps = {}
+    for r in gs:
+        comps.setdefault(find(r["h"][0]), []).append(r)
+    order = sorted(comps.values(), key=lambda rs: min(r["d"] for r in rs))
+    used, letter_of = set(), {}
+    for i, rs in enumerate(order):
+        votes = {}
+        for r in rs:
+            for t in (r["h"][0], r["a"][0]):
+                if t in standings:
+                    votes[standings[t]] = votes.get(standings[t], 0) + 1
+        best = max((v for v in votes.items() if v[0] not in used), key=lambda kv: kv[1], default=(None, 0))[0]
+        if best is None:
+            best = next(f"group-{c}" for c in "abcdefgh" if f"group-{c}" not in used)
+        used.add(best)
+        for r in rs:
+            letter_of[r["id"]] = best
+    return letter_of
+
+
+def tkf_groups(season):
+    """Türkiye Kupası grup aşaması: takım kimliği -> "group-a" ... (puan durumu isteğinden, kayıtta)"""
+    p = os.path.join(STORE, season_code(season), "TKF_groups.json")
+    if not os.path.exists(p):
+        return {}
+    with open(p, encoding="utf-8") as f:
+        return {int(k): v for k, v in json.load(f).items()}
+
+
+def fetch_tkf_groups(client, season, rows):
+    """Grup aşaması olan sezonda bir kez: standings isteği (1 istek)."""
+    p = os.path.join(STORE, season_code(season), "TKF_groups.json")
+    if os.path.exists(p) or not any(r["r"].lower().startswith("group") for r in rows):
+        return
+    resp = client.get("standings", league=ALL["TKF"], season=season)
+    if not resp:
+        return
+    out = {}
+    for table in resp[0]["league"].get("standings", []):
+        for t in table:
+            m = re.search(r"group\s+([a-z])\b", (t.get("group") or "").lower())
+            if m:
+                out[t["team"]["id"]] = f"group-{m.group(1)}"
+    if out:
+        with open(p, "w", encoding="utf-8") as f:
+            json.dump(out, f, sort_keys=True)
 
 
 def export(stores, names, out_dir, log):
@@ -527,10 +705,29 @@ def export(stores, names, out_dir, log):
             out = []
             # iki ayaklı eşleşmeler: aynı tur, aynı iki takım
             ties = {}
+            plan = {}
+            tkf_letters = group_letters(rows, tkf_groups(s)) if code == "TKF" else {}
+            if code in LADDER:
+                # grup dışı turlar: tarih sırasıyla, eşleşme (iki takım) sayısıyla merdivene oturtulur
+                first, pairs = {}, {}
+                rkey = round_keys(code, rows)
+                for r in rows:
+                    base = rkey.get(r["id"])
+                    if base is None:
+                        continue
+                    first[base] = min(first.get(base, r["d"]), r["d"])
+                    pairs.setdefault(base, set()).add(tuple(sorted((r["h"][0], r["a"][0]))))
+                order = sorted(first, key=lambda b: first[b])
+                done = s < season_start(datetime.now(LONDON).date())
+                plan = ladder_stages(code, [(b, len(pairs[b])) for b in order], done)
             for r in rows:
                 stg = stage_of(code, r["r"])
                 if stg is None:
                     continue
+                if code in LADDER and r["id"] in rkey:
+                    stg = plan.get(rkey[r["id"]], stg)
+                if stg == "group-stage" and code == "TKF":
+                    stg = tkf_letters.get(r["id"], "group-stage")
                 if stg.startswith("?"):
                     unknown_rounds.add(f"{code}: {stg[1:]}")
                     continue
@@ -619,6 +816,7 @@ def main():
     ap.add_argument("--reserve", type=int, default=int(os.environ.get("APIF_RESERVE", "5")))
     ap.add_argument("--gap", type=float, default=float(os.environ.get("APIF_GAP", "7")))
     ap.add_argument("--offline", action="store_true", help="istek atma, yalnızca kayıttan CSV üret")
+    ap.add_argument("--lists-only", action="store_true", help="yalnızca sezon listeleri (ayrıntı isteme)")
     ap.add_argument("--export", action="store_true", help="CSV üret")
     ap.add_argument("--out", default=os.path.join(ROOT, "apif", "out"))
     ap.add_argument("--data", default=os.path.join(ROOT, "data"), help="ad eşleme için eski veri")
@@ -633,6 +831,7 @@ def main():
         sys.exit(f"bilinmeyen yarışma: {bad}")
     log = []
     client = Client(a.budget, a.reserve, a.gap)
+    client.lists_only = a.lists_only
     if a.offline:
         stores = {(s, c): load_store(s, c) for s in seasons for c in comps}
     else:
