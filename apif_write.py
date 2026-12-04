@@ -275,6 +275,7 @@ def write_players(stores, names, cur, data, squads, prof, lib_names, now, log):
             o = {"id": str(pid), "name": full_name(pr, short), "short": short, "pos": pos,
                  "no": str(sq[3]) if sq and sq[3] is not None else None,
                  "age": years(dob, today) or (sq[2] if sq else None), "dob": dob, "h": pr.get("h"), "w": pr.get("w"),
+                 "bp": pr.get("bp") or None, "bc": pr.get("bc") or None,
                  "nat": pr.get("nat"), "ph": f"{MEDIA}/players/{pid}.png",
                  "log": sorted(logs.get((tid, pid), []), key=lambda g: (g[1], g[0]))}
             if roster and pid not in roster:

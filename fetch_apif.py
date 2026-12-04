@@ -735,6 +735,7 @@ def extras(client, cur, comps, stores, now, log):
                     continue
                 prof[str(p["id"])] = {"n": p.get("name"), "fn": p.get("firstname"), "ln": p.get("lastname"),
                                       "dob": (p.get("birth") or {}).get("date"), "nat": p.get("nationality"),
+                                      "bp": (p.get("birth") or {}).get("place"), "bc": (p.get("birth") or {}).get("country"),
                                       "h": num((p.get("height") or "").replace("cm", "").strip() or None),
                                       "w": num((p.get("weight") or "").replace("kg", "").strip() or None)}
             prof.setdefault("_team", {})[str(tid)] = {"t": now.isoformat(timespec="seconds")}
@@ -752,6 +753,7 @@ def extras(client, cur, comps, stores, now, log):
                 if p.get("id"):
                     prof[str(p["id"])] = {"n": p.get("name"), "fn": p.get("firstname"), "ln": p.get("lastname"),
                                           "dob": (p.get("birth") or {}).get("date"), "nat": p.get("nationality"),
+                                      "bp": (p.get("birth") or {}).get("place"), "bc": (p.get("birth") or {}).get("country"),
                                           "h": num((p.get("height") or "").replace("cm", "").strip() or None),
                                           "w": num((p.get("weight") or "").replace("kg", "").strip() or None)}
     except Stop as e:
