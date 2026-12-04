@@ -3,9 +3,11 @@ name: Mac oncesi
 # Maç öncesi motoru: 75 dakika içinde başlayacak maç varsa ilk 11'leri ve son oranları alır (prematch.py),
 # tahminleri günceller (bulletin.sh: bülten + data/frozen). Maç başlayınca tahmin kilitlenir.
 # Yaklaşan maç yoksa hiç istek atmaz ve hemen biter.
+# Asıl tetikleyici Supabase zamanlayıcısı (uygulama deposunda supabase/prematch_v32.sql): GitHub'ın zamanlayıcısı
+# yoğunlukta 1-2 saat gecikiyor, elle tetikleme hemen başlar. Buradaki zamanlama yalnızca yedek.
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "12,42 * * * *"
   workflow_dispatch:
 
 permissions:
