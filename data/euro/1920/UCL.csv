@@ -1,0 +1,120 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+240513,UCL,17/09/2019,17:55,Lyon,Zenit Saint Petersburg,1,1,0,1,20,12,7,2,10,1,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,80,596
+240514,UCL,17/09/2019,17:55,Internazionale,Slavia Prague,1,1,0,0,16,12,5,5,2,3,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,560
+240515,UCL,17/09/2019,20:00,Chelsea,Valencia,0,1,0,0,22,8,6,2,10,2,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,49,532
+240516,UCL,17/09/2019,20:00,Ajax Amsterdam,Lille,3,0,1,0,15,16,6,5,4,5,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,194,79
+240517,UCL,17/09/2019,20:00,Benfica,RB Leipzig,1,2,0,0,16,12,7,3,5,4,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,173
+240518,UCL,17/09/2019,20:00,Borussia Dortmund,Barcelona,0,0,0,0,13,7,4,1,3,8,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,165,529
+240519,UCL,17/09/2019,20:00,Napoli,Liverpool,2,0,0,0,10,13,5,4,7,6,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,40
+240520,UCL,17/09/2019,20:00,RB Salzburg,Racing Genk,6,2,5,1,26,10,13,4,6,6,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,571,742
+240521,UCL,18/09/2019,17:55,Club Brugge,Galatasaray,0,0,0,0,12,10,2,1,5,4,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,645
+240522,UCL,18/09/2019,17:55,Olympiacos,Tottenham Hotspur,2,2,1,2,17,10,5,5,2,4,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,553,47
+240523,UCL,18/09/2019,20:00,Paris Saint-Germain,Real Madrid,3,0,2,0,9,10,5,0,3,1,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,541
+240524,UCL,18/09/2019,20:00,Bayern Munich,Red Star Belgrade,3,0,1,0,33,7,11,0,14,2,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,598
+240525,UCL,18/09/2019,20:00,Shakhtar Donetsk,Manchester City,0,3,0,2,6,18,1,5,0,5,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,50
+240526,UCL,18/09/2019,20:00,Dinamo Zagreb,Atalanta,4,0,3,0,13,13,6,2,3,2,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,499
+240527,UCL,18/09/2019,20:00,Atlético Madrid,Juventus,2,2,0,0,19,11,8,6,11,5,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,530,496
+240528,UCL,18/09/2019,20:00,Bayer Leverkusen,Lokomotiv Moscow,1,2,1,2,17,8,5,4,9,2,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,597
+240529,UCL,01/10/2019,17:55,Real Madrid,Club Brugge,2,2,0,2,27,7,7,4,14,1,1,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,541,569
+240530,UCL,01/10/2019,17:55,Atalanta,Shakhtar Donetsk,1,2,1,1,13,12,5,6,3,4,4,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,499,550
+240531,UCL,01/10/2019,20:00,Galatasaray,Paris Saint-Germain,0,1,0,0,8,16,1,6,5,7,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,645,85
+240532,UCL,01/10/2019,20:00,Tottenham Hotspur,Bayern Munich,2,7,1,2,15,19,8,10,6,4,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,157
+240533,UCL,01/10/2019,20:00,Red Star Belgrade,Olympiacos,3,1,0,1,20,11,6,2,8,1,5,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,598,553
+240534,UCL,01/10/2019,20:00,Manchester City,Dinamo Zagreb,2,0,0,0,20,2,6,1,10,1,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,620
+240535,UCL,01/10/2019,20:00,Juventus,Bayer Leverkusen,3,0,1,0,11,9,7,0,2,4,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,168
+240536,UCL,01/10/2019,20:00,Lokomotiv Moscow,Atlético Madrid,0,2,0,0,11,20,3,9,7,7,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,597,530
+240537,UCL,02/10/2019,17:55,Racing Genk,Napoli,0,0,0,0,14,18,2,3,12,7,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,742,492
+240538,UCL,02/10/2019,17:55,Slavia Prague,Borussia Dortmund,0,2,0,1,16,9,7,4,6,2,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,560,165
+240539,UCL,02/10/2019,20:00,Liverpool,RB Salzburg,4,3,3,1,10,10,5,5,6,2,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,40,571
+240540,UCL,02/10/2019,20:00,Zenit Saint Petersburg,Benfica,3,1,1,0,17,18,6,7,4,9,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,596,211
+240541,UCL,02/10/2019,20:00,RB Leipzig,Lyon,0,2,0,1,17,11,5,2,5,4,3,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,173,80
+240542,UCL,02/10/2019,20:00,Barcelona,Internazionale,2,1,0,1,17,11,7,3,3,3,4,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,505
+240543,UCL,02/10/2019,20:00,Valencia,Ajax Amsterdam,0,3,0,2,14,13,4,7,4,2,3,6,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,532,194
+240544,UCL,02/10/2019,20:00,Lille,Chelsea,1,2,1,1,7,11,3,3,8,4,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,79,49
+240545,UCL,22/10/2019,17:55,Shakhtar Donetsk,Dinamo Zagreb,2,2,1,1,12,12,4,4,3,5,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,620
+240546,UCL,22/10/2019,17:55,Atlético Madrid,Bayer Leverkusen,1,0,0,0,6,12,2,1,2,7,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,530,168
+240547,UCL,22/10/2019,20:00,Club Brugge,Paris Saint-Germain,0,5,0,1,8,13,0,8,3,3,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,85
+240548,UCL,22/10/2019,20:00,Galatasaray,Real Madrid,0,1,0,1,11,26,3,12,8,3,4,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,645,541
+240549,UCL,22/10/2019,20:00,Tottenham Hotspur,Red Star Belgrade,5,0,3,0,19,13,12,5,4,2,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,598
+240550,UCL,22/10/2019,20:00,Olympiacos,Bayern Munich,2,3,1,1,10,17,3,6,7,7,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,553,157
+240551,UCL,22/10/2019,20:00,Manchester City,Atalanta,5,1,2,1,15,13,10,6,7,6,4,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,499
+240552,UCL,22/10/2019,20:00,Juventus,Lokomotiv Moscow,2,1,0,1,28,5,7,3,11,0,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,597
+240553,UCL,23/10/2019,17:55,RB Leipzig,Zenit Saint Petersburg,2,1,0,1,17,6,6,2,6,2,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,173,596
+240554,UCL,23/10/2019,17:55,Ajax Amsterdam,Chelsea,0,1,0,0,10,16,2,4,6,9,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,194,49
+240555,UCL,23/10/2019,20:00,RB Salzburg,Napoli,2,3,1,1,18,12,5,4,8,1,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,571,492
+240556,UCL,23/10/2019,20:00,Racing Genk,Liverpool,1,4,0,1,8,17,4,7,2,7,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,742,40
+240557,UCL,23/10/2019,20:00,Benfica,Lyon,2,1,1,0,7,15,2,2,0,6,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,80
+240558,UCL,23/10/2019,20:00,Internazionale,Borussia Dortmund,2,0,1,0,8,5,4,2,2,4,4,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,165
+240559,UCL,23/10/2019,20:00,Slavia Prague,Barcelona,1,2,0,1,24,13,9,7,5,5,4,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,560,529
+240560,UCL,23/10/2019,20:00,Lille,Valencia,1,1,0,0,27,6,6,3,9,4,4,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,79,532
+240561,UCL,05/11/2019,17:55,Zenit Saint Petersburg,RB Leipzig,0,2,0,1,10,21,5,7,8,8,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,596,173
+240562,UCL,05/11/2019,17:55,Barcelona,Slavia Prague,0,0,0,0,14,5,6,0,6,9,3,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,560
+240563,UCL,05/11/2019,20:00,Liverpool,Racing Genk,2,1,1,1,27,6,8,3,9,1,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,40,742
+240564,UCL,05/11/2019,20:00,Napoli,RB Salzburg,1,1,1,1,29,12,4,1,7,8,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,571
+240565,UCL,05/11/2019,20:00,Lyon,Benfica,3,1,2,0,13,15,6,3,3,7,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,80,211
+240566,UCL,05/11/2019,20:00,Borussia Dortmund,Internazionale,3,2,0,2,21,9,6,4,6,1,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,165,505
+240567,UCL,05/11/2019,20:00,Chelsea,Ajax Amsterdam,4,4,1,3,23,8,9,5,3,6,2,3,0,2,post,,,,,,,group-stage,,,,,,0,,,,api1,49,194
+240568,UCL,05/11/2019,20:00,Valencia,Lille,4,1,0,1,16,15,8,4,4,3,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,532,79
+240569,UCL,06/11/2019,17:55,Bayern Munich,Olympiacos,2,0,0,0,27,3,11,0,14,1,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,553
+240570,UCL,06/11/2019,17:55,Lokomotiv Moscow,Juventus,1,2,1,1,17,17,6,9,5,7,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,597,496
+240571,UCL,06/11/2019,20:00,Paris Saint-Germain,Club Brugge,1,0,1,0,10,14,2,2,8,6,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,569
+240572,UCL,06/11/2019,20:00,Real Madrid,Galatasaray,6,0,4,0,20,7,11,1,7,3,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,645
+240573,UCL,06/11/2019,20:00,Red Star Belgrade,Tottenham Hotspur,0,4,0,1,5,17,3,6,3,4,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,598,47
+240574,UCL,06/11/2019,20:00,Dinamo Zagreb,Shakhtar Donetsk,3,3,1,1,9,15,5,8,2,2,4,1,1,1,post,,,,,,,group-stage,,,,,,0,,,,api1,620,550
+240575,UCL,06/11/2019,20:00,Atalanta,Manchester City,1,1,0,1,8,10,2,4,2,9,4,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,499,50
+240576,UCL,06/11/2019,20:00,Bayer Leverkusen,Atlético Madrid,2,1,1,0,15,13,3,8,11,3,3,2,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,530
+240577,UCL,26/11/2019,17:55,Galatasaray,Club Brugge,1,1,1,0,7,13,3,6,0,4,5,3,0,2,post,,,,,,,group-stage,,,,,,0,,,,api1,645,569
+240578,UCL,26/11/2019,17:55,Lokomotiv Moscow,Bayer Leverkusen,0,2,0,1,11,15,5,6,4,5,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,597,168
+240579,UCL,26/11/2019,20:00,Real Madrid,Paris Saint-Germain,2,2,1,0,27,13,12,4,9,5,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,85
+240580,UCL,26/11/2019,20:00,Tottenham Hotspur,Olympiacos,4,2,1,2,12,9,5,3,4,4,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,553
+240581,UCL,26/11/2019,20:00,Red Star Belgrade,Bayern Munich,0,6,0,1,3,29,1,16,1,14,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,598,157
+240582,UCL,26/11/2019,20:00,Manchester City,Shakhtar Donetsk,1,1,0,0,16,7,7,3,8,3,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,550
+240583,UCL,26/11/2019,20:00,Atalanta,Dinamo Zagreb,2,0,1,0,23,8,9,1,9,6,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,499,620
+240584,UCL,26/11/2019,20:00,Juventus,Atlético Madrid,1,0,1,0,6,15,2,2,3,6,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,530
+240585,UCL,27/11/2019,17:55,Zenit Saint Petersburg,Lyon,2,0,1,0,11,15,4,5,6,6,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,596,80
+240586,UCL,27/11/2019,17:55,Valencia,Chelsea,2,2,1,1,18,16,6,6,6,7,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,532,49
+240587,UCL,27/11/2019,20:00,Liverpool,Napoli,1,1,0,1,15,4,5,1,10,2,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,40,492
+240588,UCL,27/11/2019,20:00,Racing Genk,RB Salzburg,1,4,0,2,14,18,5,6,7,8,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,742,571
+240589,UCL,27/11/2019,20:00,RB Leipzig,Benfica,2,2,0,1,25,11,10,4,7,5,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,173,211
+240590,UCL,27/11/2019,20:00,Barcelona,Borussia Dortmund,3,1,2,0,13,9,7,5,1,0,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,165
+240591,UCL,27/11/2019,20:00,Slavia Prague,Internazionale,1,3,1,1,16,13,5,5,2,0,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,560,505
+240592,UCL,27/11/2019,20:00,Lille,Ajax Amsterdam,0,2,0,1,12,13,5,3,3,4,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,79,194
+240593,UCL,10/12/2019,17:55,Napoli,Racing Genk,4,0,3,0,14,15,5,3,5,5,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,742
+240594,UCL,10/12/2019,17:55,RB Salzburg,Liverpool,0,2,0,0,11,22,7,7,2,4,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,571,40
+240595,UCL,10/12/2019,20:00,Benfica,Zenit Saint Petersburg,3,0,0,0,16,3,7,1,8,6,1,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,211,596
+240596,UCL,10/12/2019,20:00,Lyon,RB Leipzig,2,2,0,2,13,13,6,4,7,8,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,80,173
+240597,UCL,10/12/2019,20:00,Borussia Dortmund,Slavia Prague,2,1,1,1,16,18,8,8,2,7,3,2,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,165,560
+240598,UCL,10/12/2019,20:00,Internazionale,Barcelona,1,2,1,1,18,18,8,5,4,3,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,529
+240599,UCL,10/12/2019,20:00,Chelsea,Lille,2,1,2,0,20,7,9,2,10,2,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,49,79
+240600,UCL,10/12/2019,20:00,Ajax Amsterdam,Valencia,0,1,0,1,17,8,3,3,13,2,5,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,194,532
+240601,UCL,11/12/2019,17:55,Shakhtar Donetsk,Atalanta,0,3,0,0,9,17,2,8,5,3,1,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,499
+240602,UCL,11/12/2019,17:55,Dinamo Zagreb,Manchester City,1,4,1,1,6,13,2,7,5,2,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,50
+240603,UCL,11/12/2019,20:00,Paris Saint-Germain,Galatasaray,5,0,2,0,14,7,10,0,3,1,1,6,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,645
+240604,UCL,11/12/2019,20:00,Club Brugge,Real Madrid,1,3,0,0,8,11,2,5,6,5,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,541
+240605,UCL,11/12/2019,20:00,Bayern Munich,Tottenham Hotspur,3,1,2,1,24,7,11,5,9,1,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,47
+240606,UCL,11/12/2019,20:00,Olympiacos,Red Star Belgrade,1,0,0,0,27,8,9,2,9,2,4,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,553,598
+240607,UCL,11/12/2019,20:00,Atlético Madrid,Lokomotiv Moscow,2,0,1,0,23,3,6,1,5,0,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,530,597
+240608,UCL,11/12/2019,20:00,Bayer Leverkusen,Juventus,0,2,0,0,14,6,1,2,6,2,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,496
+292852,UCL,18/02/2020,20:00,Borussia Dortmund,Paris Saint-Germain,2,1,0,0,12,10,3,3,3,3,1,4,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,165,85
+292854,UCL,18/02/2020,20:00,Atlético Madrid,Liverpool,1,0,1,0,7,8,2,0,2,7,1,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,530,40
+292856,UCL,19/02/2020,20:00,Atalanta,Valencia,4,1,2,0,11,18,5,4,6,4,1,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,499,532
+292858,UCL,19/02/2020,20:00,Tottenham Hotspur,RB Leipzig,0,1,0,0,12,16,5,5,6,7,3,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,47,173
+292860,UCL,25/02/2020,20:00,Chelsea,Bayern Munich,0,3,0,0,9,16,3,6,3,5,1,2,1,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,49,157
+292862,UCL,25/02/2020,20:00,Napoli,Barcelona,1,1,1,0,7,8,4,2,2,1,2,4,0,1,post,,,,,,,round-of-16,1,,,,,0,,,,api1,492,529
+292864,UCL,26/02/2020,20:00,Real Madrid,Manchester City,1,2,0,0,9,16,3,8,1,4,2,1,1,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,541,50
+292866,UCL,26/02/2020,20:00,Lyon,Juventus,1,0,1,0,12,14,2,0,5,3,2,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,80,496
+292857,UCL,10/03/2020,20:00,Valencia,Atalanta,3,4,1,2,16,11,7,5,9,2,4,1,0,0,post,,,,,,,round-of-16,2,4,8,A,,0,,,,api1,532,499
+292859,UCL,10/03/2020,20:00,RB Leipzig,Tottenham Hotspur,3,0,2,0,13,6,5,3,6,3,2,4,0,0,post,,,,,,,round-of-16,2,4,0,H,,0,,,,api1,173,47
+292853,UCL,11/03/2020,20:00,Paris Saint-Germain,Borussia Dortmund,2,0,2,0,8,11,4,2,5,4,5,2,0,1,post,,,,,,,round-of-16,2,3,2,H,,0,,,,api1,85,165
+292855,UCL,11/03/2020,20:00,Liverpool,Atlético Madrid,2,3,1,0,34,10,11,6,,,0,0,0,0,post,,,,,,,round-of-16,2,2,4,A,,0,1,1,0,api1,40,530
+292865,UCL,07/08/2020,20:00,Manchester City,Real Madrid,2,1,1,1,19,9,7,4,7,3,0,1,0,0,post,,,,,,,round-of-16,2,4,2,H,,0,,,,api1,50,541
+292867,UCL,07/08/2020,20:00,Juventus,Lyon,2,1,1,1,16,6,6,2,6,3,3,7,0,0,post,,,,,,,round-of-16,2,2,2,H,,0,,,,api1,496,80
+292861,UCL,08/08/2020,20:00,Bayern Munich,Chelsea,4,1,2,1,18,10,7,4,4,3,0,2,0,0,post,,,,,,,round-of-16,2,7,1,H,,0,,,,api1,157,49
+292863,UCL,08/08/2020,20:00,Barcelona,Napoli,3,1,3,1,7,18,4,3,2,6,1,1,0,0,post,,,,,,,round-of-16,2,4,2,H,,0,,,,api1,529,492
+570966,UCL,12/08/2020,20:00,Atalanta,Paris Saint-Germain,1,2,1,0,9,17,4,6,4,3,6,3,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,499,85
+570967,UCL,13/08/2020,20:00,RB Leipzig,Atlético Madrid,2,1,0,0,10,9,4,3,3,7,3,2,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,173,530
+585042,UCL,14/08/2020,20:00,Barcelona,Bayern Munich,2,8,1,4,7,26,5,13,6,9,3,3,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,529,157
+584118,UCL,15/08/2020,20:00,Manchester City,Lyon,1,3,0,1,18,7,7,6,11,3,2,2,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,50,80
+589000,UCL,18/08/2020,20:00,RB Leipzig,Paris Saint-Germain,0,3,0,2,14,14,3,9,5,4,3,1,0,0,post,,,,,,,semifinals,,,,A,,0,,,,api1,173,85
+589197,UCL,19/08/2020,20:00,Lyon,Bayern Munich,0,3,0,2,9,19,3,8,4,6,3,0,0,0,post,,,,,,,semifinals,,,,A,,0,,,,api1,80,157
+591151,UCL,23/08/2020,20:00,Paris Saint-Germain,Bayern Munich,0,1,0,0,10,12,3,2,4,4,4,4,0,0,post,,,,,,,final,,,,A,,1,,,,api1,85,157

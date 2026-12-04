@@ -1,0 +1,142 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+946753,UEL,08/09/2022,17:45,FC Zurich,Arsenal,1,2,1,1,10,18,4,8,5,8,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,783,42
+946754,UEL,08/09/2022,17:45,PSV Eindhoven,Bodo/Glimt,1,1,0,1,15,9,7,4,5,4,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,327
+946755,UEL,08/09/2022,17:45,AEK Larnaca,Stade Rennais,1,2,1,1,7,18,2,8,3,9,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,614,94
+946756,UEL,08/09/2022,17:45,Fenerbahce,Dynamo Kyiv,2,1,1,0,9,5,6,3,8,2,5,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,611,572
+946757,UEL,08/09/2022,17:45,Ludogorets Razgrad,AS Roma,2,1,0,0,10,19,3,6,4,9,3,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,566,497
+946758,UEL,08/09/2022,17:45,HJK Helsinki,Real Betis,0,2,0,1,4,20,1,5,4,6,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,649,543
+946759,UEL,08/09/2022,17:45,Malmö FF,Braga,0,2,0,1,10,15,2,6,4,5,5,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,375,217
+946760,UEL,08/09/2022,17:45,1. FC Union Berlin,Union St.-Gilloise,0,1,0,1,10,7,3,3,5,2,2,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,182,1393
+946761,UEL,08/09/2022,20:00,Manchester United,Real Sociedad,0,1,0,0,15,7,3,3,5,3,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,548
+946762,UEL,08/09/2022,20:00,Omonia Nicosia,Sheriff Tiraspol,0,3,0,1,9,13,1,4,3,4,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,3402,568
+946763,UEL,08/09/2022,20:00,Lazio,Feyenoord Rotterdam,4,2,3,0,15,17,8,4,7,2,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,487,209
+946764,UEL,08/09/2022,20:00,SK Sturm Graz,FC Midtjylland,1,0,1,0,14,9,6,2,5,3,5,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,637,397
+946765,UEL,08/09/2022,20:00,SC Freiburg,FK Qarabag,2,1,2,1,14,17,6,6,2,4,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,160,556
+946766,UEL,08/09/2022,20:00,Nantes,Olympiacos,2,1,1,0,14,3,5,0,10,2,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,83,553
+946767,UEL,08/09/2022,20:00,Red Star Belgrade,AS Monaco,0,1,0,0,13,11,5,3,8,5,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,598,91
+946768,UEL,08/09/2022,20:00,Ferencvaros,Trabzonspor,3,2,3,1,11,23,5,8,6,6,4,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,651,998
+946769,UEL,15/09/2022,17:45,Real Sociedad,Omonia Nicosia,2,1,1,0,11,2,4,1,6,1,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,548,3402
+946770,UEL,15/09/2022,17:45,Sheriff Tiraspol,Manchester United,0,2,0,2,11,8,2,4,2,4,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,568,33
+946771,UEL,15/09/2022,17:45,FC Midtjylland,Lazio,5,1,2,0,15,13,7,2,2,4,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,397,487
+946772,UEL,15/09/2022,17:45,Feyenoord Rotterdam,SK Sturm Graz,6,0,4,0,12,9,8,3,7,4,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,209,637
+946773,UEL,15/09/2022,17:45,Olympiacos,SC Freiburg,0,3,0,2,7,16,2,8,4,4,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,553,160
+946774,UEL,15/09/2022,17:45,FK Qarabag,Nantes,3,0,0,0,14,12,9,4,5,5,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,556,83
+946775,UEL,15/09/2022,17:45,Trabzonspor,Red Star Belgrade,2,1,1,0,18,7,6,2,6,3,2,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,998,598
+946776,UEL,15/09/2022,17:45,AS Monaco,Ferencvaros,0,1,0,0,13,8,6,3,9,5,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,91,651
+946778,UEL,15/09/2022,20:00,Bodo/Glimt,FC Zurich,2,1,0,0,19,12,4,4,6,3,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,327,783
+946779,UEL,15/09/2022,20:00,Dynamo Kyiv,AEK Larnaca,0,1,0,1,11,8,2,4,7,2,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,614
+946780,UEL,15/09/2022,20:00,Stade Rennais,Fenerbahce,2,2,0,0,9,8,4,3,7,4,4,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,94,611
+946781,UEL,15/09/2022,20:00,Real Betis,Ludogorets Razgrad,3,2,2,1,18,9,10,6,4,8,4,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,543,566
+946782,UEL,15/09/2022,20:00,AS Roma,HJK Helsinki,3,0,0,0,29,4,10,0,7,1,2,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,497,649
+946783,UEL,15/09/2022,20:00,Union St.-Gilloise,Malmö FF,3,2,1,1,11,3,7,2,5,4,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1393,375
+946784,UEL,15/09/2022,20:00,Braga,1. FC Union Berlin,1,0,0,0,12,12,4,5,4,3,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,217,182
+946785,UEL,06/10/2022,17:45,FC Zurich,PSV Eindhoven,1,5,0,4,11,16,5,8,0,3,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,783,197
+946786,UEL,06/10/2022,17:45,HJK Helsinki,Ludogorets Razgrad,1,1,0,1,16,13,5,7,6,2,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,649,566
+946787,UEL,06/10/2022,17:45,Malmö FF,1. FC Union Berlin,0,1,0,0,7,19,4,7,2,6,2,1,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,375,182
+946788,UEL,06/10/2022,17:45,Sheriff Tiraspol,Real Sociedad,0,2,0,0,9,7,3,3,2,6,2,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,568,548
+946789,UEL,06/10/2022,17:45,Omonia Nicosia,Manchester United,2,3,1,0,8,28,4,8,4,5,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,3402,33
+946790,UEL,06/10/2022,17:45,SK Sturm Graz,Lazio,0,0,0,0,15,7,5,4,6,2,4,2,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,637,487
+946791,UEL,06/10/2022,17:45,Red Star Belgrade,Ferencvaros,4,1,2,0,16,10,8,3,1,5,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,598,651
+946792,UEL,06/10/2022,17:45,AS Monaco,Trabzonspor,3,1,2,0,23,6,8,2,6,1,2,1,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,91,998
+946793,UEL,06/10/2022,20:00,Arsenal,Bodo/Glimt,3,0,2,0,18,8,6,4,6,0,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,327
+946794,UEL,06/10/2022,20:00,Stade Rennais,Dynamo Kyiv,2,1,1,1,22,8,6,3,9,3,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,94,572
+946795,UEL,06/10/2022,20:00,Fenerbahce,AEK Larnaca,2,0,1,0,16,5,8,1,4,2,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,611,614
+946796,UEL,06/10/2022,20:00,AS Roma,Real Betis,1,2,1,1,13,12,5,5,6,0,1,4,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,497,543
+946797,UEL,06/10/2022,20:00,Braga,Union St.-Gilloise,1,2,0,0,10,18,7,4,2,3,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,217,1393
+946798,UEL,06/10/2022,20:00,FC Midtjylland,Feyenoord Rotterdam,2,2,0,2,18,11,5,4,6,1,6,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,397,209
+946799,UEL,06/10/2022,20:00,SC Freiburg,Nantes,2,0,0,0,16,15,6,2,5,5,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,160,83
+946800,UEL,06/10/2022,20:00,Olympiacos,FK Qarabag,0,3,0,0,14,15,4,12,3,4,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,553,556
+946801,UEL,13/10/2022,17:45,Bodo/Glimt,Arsenal,0,1,0,1,6,7,1,1,3,5,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,327,42
+946802,UEL,13/10/2022,17:45,AEK Larnaca,Fenerbahce,1,2,0,1,6,15,2,8,4,8,6,4,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,614,611
+946803,UEL,13/10/2022,17:45,Dynamo Kyiv,Stade Rennais,0,1,0,0,6,15,2,3,6,9,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,94
+946804,UEL,13/10/2022,17:45,Real Betis,AS Roma,1,1,1,0,7,4,2,2,4,4,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,543,497
+946805,UEL,13/10/2022,17:45,Union St.-Gilloise,Braga,3,3,1,3,12,16,6,8,4,4,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1393,217
+946806,UEL,13/10/2022,17:45,Feyenoord Rotterdam,FC Midtjylland,2,2,1,1,14,9,6,4,8,6,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,209,397
+946807,UEL,13/10/2022,17:45,Nantes,SC Freiburg,0,4,0,1,11,16,3,9,6,5,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,83,160
+946808,UEL,13/10/2022,17:45,FK Qarabag,Olympiacos,0,0,0,0,9,6,0,2,6,0,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,556,553
+946809,UEL,13/10/2022,20:00,PSV Eindhoven,FC Zurich,5,0,3,0,22,11,8,2,4,4,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,783
+946810,UEL,13/10/2022,20:00,Ludogorets Razgrad,HJK Helsinki,2,0,1,0,24,6,6,1,7,1,1,4,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,566,649
+946811,UEL,13/10/2022,20:00,1. FC Union Berlin,Malmö FF,1,0,0,0,14,3,7,0,2,2,5,5,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,182,375
+946812,UEL,13/10/2022,20:00,Manchester United,Omonia Nicosia,1,0,0,0,34,3,13,1,13,1,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,3402
+946813,UEL,13/10/2022,20:00,Real Sociedad,Sheriff Tiraspol,3,0,1,0,27,2,8,0,5,1,1,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,548,568
+946814,UEL,13/10/2022,20:00,Lazio,SK Sturm Graz,2,2,1,0,9,19,3,7,2,0,3,6,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,487,637
+946815,UEL,13/10/2022,20:00,Trabzonspor,AS Monaco,4,0,1,0,15,17,9,4,3,11,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,998,91
+946816,UEL,13/10/2022,20:00,Ferencvaros,Red Star Belgrade,2,1,1,0,13,20,5,3,4,10,5,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,651,598
+946777,UEL,20/10/2022,18:00,Arsenal,PSV Eindhoven,1,0,0,0,25,4,8,1,7,0,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,197
+946817,UEL,27/10/2022,17:45,FC Zurich,Bodo/Glimt,2,1,0,1,24,7,7,2,9,5,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,783,327
+946818,UEL,27/10/2022,17:45,PSV Eindhoven,Arsenal,2,0,0,0,8,15,5,3,3,6,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,42
+946819,UEL,27/10/2022,17:45,Lazio,FC Midtjylland,2,1,1,1,16,8,9,3,6,1,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,487,397
+946820,UEL,27/10/2022,17:45,AEK Larnaca,Dynamo Kyiv,3,3,1,1,11,8,4,4,3,3,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,614,572
+946821,UEL,27/10/2022,17:45,Fenerbahce,Stade Rennais,3,3,1,3,14,6,6,4,5,1,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,611,94
+946822,UEL,27/10/2022,17:45,Ludogorets Razgrad,Real Betis,0,1,0,0,14,5,5,1,4,2,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,566,543
+946823,UEL,27/10/2022,17:45,Malmö FF,Union St.-Gilloise,0,2,0,2,17,11,3,6,7,7,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,375,1393
+946824,UEL,27/10/2022,17:45,1. FC Union Berlin,Braga,1,0,0,0,14,5,4,3,7,1,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,182,217
+946825,UEL,27/10/2022,20:00,Manchester United,Sheriff Tiraspol,3,0,1,0,24,0,10,0,8,0,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,568
+946826,UEL,27/10/2022,20:00,Omonia Nicosia,Real Sociedad,0,2,0,1,5,16,1,4,1,2,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,3402,548
+946827,UEL,27/10/2022,20:00,HJK Helsinki,AS Roma,1,2,0,1,6,18,3,4,2,6,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,649,497
+946828,UEL,27/10/2022,20:00,SK Sturm Graz,Feyenoord Rotterdam,1,0,0,0,11,14,3,4,3,4,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,637,209
+946829,UEL,27/10/2022,20:00,SC Freiburg,Olympiacos,1,1,0,1,20,7,8,3,9,0,1,7,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,160,553
+946830,UEL,27/10/2022,20:00,Nantes,FK Qarabag,2,1,1,0,17,11,8,7,6,9,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,83,556
+946831,UEL,27/10/2022,20:00,Red Star Belgrade,Trabzonspor,2,1,1,1,14,16,4,6,2,4,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,598,998
+946832,UEL,27/10/2022,20:00,Ferencvaros,AS Monaco,1,1,0,1,9,13,3,1,4,4,4,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,651,91
+946833,UEL,03/11/2022,17:45,Real Sociedad,Manchester United,0,1,0,1,13,4,4,1,5,2,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,548,33
+946834,UEL,03/11/2022,17:45,Sheriff Tiraspol,Omonia Nicosia,1,0,0,0,18,15,3,5,3,6,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,568,3402
+946835,UEL,03/11/2022,17:45,FC Midtjylland,SK Sturm Graz,2,0,1,0,7,15,3,3,2,5,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,397,637
+946836,UEL,03/11/2022,17:45,Feyenoord Rotterdam,Lazio,1,0,0,0,11,12,3,4,2,4,2,8,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,209,487
+946837,UEL,03/11/2022,17:45,Olympiacos,Nantes,0,2,0,0,12,11,5,4,4,5,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,553,83
+946838,UEL,03/11/2022,17:45,FK Qarabag,SC Freiburg,1,1,0,1,12,8,5,2,9,1,4,4,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,556,160
+946839,UEL,03/11/2022,17:45,Trabzonspor,Ferencvaros,1,0,1,0,18,6,7,1,5,2,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,998,651
+946840,UEL,03/11/2022,17:45,AS Monaco,Red Star Belgrade,4,1,2,0,16,7,6,2,5,3,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,91,598
+946841,UEL,03/11/2022,20:00,Arsenal,FC Zurich,1,0,1,0,17,7,4,2,8,4,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,783
+946842,UEL,03/11/2022,20:00,Bodo/Glimt,PSV Eindhoven,1,2,0,1,11,9,3,6,12,3,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,327,197
+946843,UEL,03/11/2022,20:00,Dynamo Kyiv,Fenerbahce,0,2,0,2,4,11,0,4,2,5,3,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,611
+946844,UEL,03/11/2022,20:00,Stade Rennais,AEK Larnaca,1,1,1,0,15,12,1,2,2,3,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,94,614
+946845,UEL,03/11/2022,20:00,Real Betis,HJK Helsinki,3,0,2,0,20,7,8,3,6,1,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,543,649
+946846,UEL,03/11/2022,20:00,AS Roma,Ludogorets Razgrad,3,1,0,1,20,9,9,5,8,1,3,6,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,497,566
+946847,UEL,03/11/2022,20:00,Union St.-Gilloise,1. FC Union Berlin,0,1,0,1,6,10,2,2,1,2,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1393,182
+946848,UEL,03/11/2022,20:00,Braga,Malmö FF,2,1,1,0,20,7,11,2,7,1,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,217,375
+971761,UEL,16/02/2023,17:45,Barcelona,Manchester United,2,2,0,0,18,18,8,5,8,5,2,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,529,33
+971763,UEL,16/02/2023,17:45,Shakhtar Donetsk,Stade Rennais,2,1,2,0,14,17,4,6,2,9,3,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,550,94
+971765,UEL,16/02/2023,17:45,Ajax Amsterdam,1. FC Union Berlin,0,0,0,0,8,13,0,3,3,4,0,2,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,194,182
+971767,UEL,16/02/2023,17:45,RB Salzburg,AS Roma,1,0,0,0,14,9,2,3,2,6,3,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,571,497
+971769,UEL,16/02/2023,20:00,Juventus,Nantes,1,1,1,0,14,7,6,1,3,5,2,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,496,83
+971771,UEL,16/02/2023,20:00,Sporting CP,FC Midtjylland,1,1,0,0,16,5,2,2,4,4,2,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,228,397
+971773,UEL,16/02/2023,20:00,Bayer Leverkusen,AS Monaco,2,3,0,1,17,10,8,5,2,4,3,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,168,91
+971775,UEL,16/02/2023,20:00,Sevilla,PSV Eindhoven,3,0,1,0,15,14,4,4,8,3,2,0,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,536,197
+971770,UEL,23/02/2023,17:45,Nantes,Juventus,0,3,0,2,10,19,4,12,4,6,2,1,1,0,post,,,,,,,knockout-round-playoffs,2,1,4,A,,0,,,,api1,83,496
+971772,UEL,23/02/2023,17:45,FC Midtjylland,Sporting CP,0,4,0,1,5,14,2,7,7,4,3,2,1,0,post,,,,,,,knockout-round-playoffs,2,1,5,A,,0,,,,api1,397,228
+971774,UEL,23/02/2023,17:45,AS Monaco,Bayer Leverkusen,2,3,1,2,12,17,4,8,,,1,1,0,0,post,,,,,,,knockout-round-playoffs,2,5,5,A,Penaltılar 3-5,0,1,2,3,api1,91,168
+971776,UEL,23/02/2023,17:45,PSV Eindhoven,Sevilla,2,0,0,0,16,11,5,3,4,7,2,4,1,0,post,,,,,,,knockout-round-playoffs,2,2,3,A,,0,,,,api1,197,536
+971762,UEL,23/02/2023,20:00,Manchester United,Barcelona,2,1,0,1,12,6,5,3,1,2,3,3,0,0,post,,,,,,,knockout-round-playoffs,2,4,3,H,,0,,,,api1,33,529
+971764,UEL,23/02/2023,20:00,Stade Rennais,Shakhtar Donetsk,2,1,0,0,23,7,9,2,,,1,4,0,0,post,,,,,,,knockout-round-playoffs,2,3,3,A,Penaltılar 4-5,0,1,1,0,api1,94,550
+971766,UEL,23/02/2023,20:00,1. FC Union Berlin,Ajax Amsterdam,3,1,2,0,10,11,6,3,6,4,2,6,0,1,post,,,,,,,knockout-round-playoffs,2,3,1,H,,0,,,,api1,182,194
+971768,UEL,23/02/2023,20:00,AS Roma,RB Salzburg,2,0,2,0,16,15,6,3,8,0,4,0,0,0,post,,,,,,,knockout-round-playoffs,2,2,1,H,,0,,,,api1,497,571
+1010822,UEL,09/03/2023,17:45,1. FC Union Berlin,Union St.-Gilloise,3,3,1,1,20,7,8,4,7,1,2,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,182,1393
+1010824,UEL,09/03/2023,17:45,Bayer Leverkusen,Ferencvaros,2,0,1,0,9,8,2,1,0,2,3,4,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,168,651
+1010826,UEL,09/03/2023,17:45,Sporting CP,Arsenal,2,2,1,1,10,14,6,7,3,9,2,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,228,42
+1010828,UEL,09/03/2023,17:45,AS Roma,Real Sociedad,2,0,1,0,9,9,3,1,3,5,1,5,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,497,548
+1010830,UEL,09/03/2023,20:00,Juventus,SC Freiburg,1,0,0,0,20,1,6,0,3,2,2,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,496,160
+1010832,UEL,09/03/2023,20:00,Sevilla,Fenerbahce,2,0,0,0,9,12,5,5,4,1,2,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,536,611
+1010834,UEL,09/03/2023,20:00,Manchester United,Real Betis,4,1,1,1,25,6,13,2,8,3,2,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,33,543
+1010836,UEL,09/03/2023,20:00,Shakhtar Donetsk,Feyenoord Rotterdam,1,1,0,0,5,21,1,6,2,6,0,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,550,209
+1010831,UEL,16/03/2023,17:45,SC Freiburg,Juventus,0,2,0,1,12,15,4,8,6,1,3,2,1,0,post,,,,,,,round-of-16,2,0,3,A,,0,,,,api1,160,496
+1010833,UEL,16/03/2023,17:45,Fenerbahce,Sevilla,1,0,1,0,15,3,3,3,5,5,2,2,0,0,post,,,,,,,round-of-16,2,1,2,A,,0,,,,api1,611,536
+1010835,UEL,16/03/2023,17:45,Real Betis,Manchester United,0,1,0,0,15,17,2,4,6,5,0,1,0,0,post,,,,,,,round-of-16,2,1,5,A,,0,,,,api1,543,33
+1010837,UEL,16/03/2023,17:45,Feyenoord Rotterdam,Shakhtar Donetsk,7,1,3,0,16,7,10,2,3,1,0,2,0,0,post,,,,,,,round-of-16,2,8,2,H,,0,,,,api1,209,550
+1010823,UEL,16/03/2023,20:00,Union St.-Gilloise,1. FC Union Berlin,3,0,1,0,13,6,9,1,0,3,1,4,0,1,post,,,,,,,round-of-16,2,6,3,H,,0,,,,api1,1393,182
+1010825,UEL,16/03/2023,20:00,Ferencvaros,Bayer Leverkusen,0,2,0,1,9,17,2,9,3,9,0,0,0,0,post,,,,,,,round-of-16,2,0,4,A,,0,,,,api1,651,168
+1010827,UEL,16/03/2023,20:00,Arsenal,Sporting CP,1,1,1,0,13,15,9,2,,,3,1,0,0,post,,,,,,,round-of-16,2,3,3,A,Penaltılar 3-5,0,1,1,1,api1,42,228
+1010829,UEL,16/03/2023,20:00,Real Sociedad,AS Roma,0,0,0,0,19,3,3,0,9,3,3,3,1,0,post,,,,,,,round-of-16,2,0,2,A,,0,,,,api1,548,497
+1016039,UEL,13/04/2023,17:45,Feyenoord Rotterdam,AS Roma,1,0,0,0,12,17,2,3,5,5,2,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,209,497
+1016041,UEL,13/04/2023,20:00,Manchester United,Sevilla,2,2,2,0,12,13,5,3,6,6,3,5,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,33,536
+1016043,UEL,13/04/2023,20:00,Juventus,Sporting CP,1,0,0,0,9,15,3,6,3,9,2,1,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,496,228
+1016045,UEL,13/04/2023,20:00,Bayer Leverkusen,Union St.-Gilloise,1,1,0,0,15,8,2,4,8,4,1,3,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,168,1393
+1016040,UEL,20/04/2023,20:00,AS Roma,Feyenoord Rotterdam,4,1,0,0,33,15,13,6,,,1,4,0,0,post,,,,,,,quarterfinals,2,4,2,H,,0,1,2,1,api1,497,209
+1016042,UEL,20/04/2023,20:00,Sevilla,Manchester United,3,0,1,0,20,16,6,3,8,5,1,3,0,0,post,,,,,,,quarterfinals,2,5,2,H,,0,,,,api1,536,33
+1016044,UEL,20/04/2023,20:00,Sporting CP,Juventus,1,1,1,1,13,8,2,1,5,4,2,2,0,0,post,,,,,,,quarterfinals,2,1,2,A,,0,,,,api1,228,496
+1016046,UEL,20/04/2023,20:00,Union St.-Gilloise,Bayer Leverkusen,1,4,0,2,13,10,2,7,4,4,1,0,0,0,post,,,,,,,quarterfinals,2,2,5,A,,0,,,,api1,1393,168
+1022970,UEL,11/05/2023,20:00,Juventus,Sevilla,1,1,0,1,11,13,2,5,5,4,3,4,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,496,536
+1022972,UEL,11/05/2023,20:00,AS Roma,Bayer Leverkusen,1,0,0,0,12,10,5,2,2,3,4,3,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,497,168
+1022971,UEL,18/05/2023,20:00,Sevilla,Juventus,2,1,0,0,28,17,10,7,,,1,1,0,0,post,,,,,,,semifinals,2,3,2,H,,0,1,1,1,api1,536,496
+1022973,UEL,18/05/2023,20:00,Bayer Leverkusen,AS Roma,0,0,0,0,23,1,6,0,5,1,5,3,0,0,post,,,,,,,semifinals,2,0,1,A,,0,,,,api1,168,497
+1027580,UEL,31/05/2023,20:00,Sevilla,AS Roma,1,1,0,1,19,11,3,4,,,3,5,0,0,post,,,,,,,final,,,,H,Penaltılar 4-1,1,1,1,1,api1,536,497

@@ -1,0 +1,80 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+56122,CIT,28/07/2018,19:30,Casertana,AZ Picerno,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,885,1587
+56121,CIT,29/07/2018,15:30,Alessandria,Giana Erminio,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,878,865
+56120,CIT,29/07/2018,16:00,Monza,Matelica,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1579,888
+56119,CIT,29/07/2018,16:30,Sudtirol,Albalonga,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1578,1586
+56171,CIT,29/07/2018,17:00,Renate,Rezzato,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,875,1588
+56172,CIT,29/07/2018,17:00,Viterbese,Rende,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1585,886
+56168,CIT,29/07/2018,17:30,Albinoleffe,Pordenone,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,879,862
+56169,CIT,29/07/2018,17:30,Sambenedettese,S.S.D. Unione Sanremo,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,871,1593
+56170,CIT,29/07/2018,17:30,Vicenza,Chieri,2,1,2,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1584,1594
+56160,CIT,29/07/2018,19:30,Carrarese,Imolese,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1581,893
+56161,CIT,29/07/2018,19:30,Catania,Como,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1580,895
+56162,CIT,29/07/2018,19:30,FeralpiSalo,Virtus Francavilla,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,884,873
+56163,CIT,29/07/2018,19:30,Juve Stabia,Pistoiese,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,863,1589
+56164,CIT,29/07/2018,19:30,Monopoli,Piacenza,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 5-3,0,,,,api1,1582,872
+56165,CIT,29/07/2018,19:30,Robur Siena,Sicula Leonzio,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1583,1590
+56166,CIT,29/07/2018,19:30,Ternana,Pontedera,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-2,0,,,,api1,516,1591
+56167,CIT,29/07/2018,19:30,Trapani,Campodarsego,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,803,1592
+56159,CIT,29/07/2018,19:45,Pisa,Triestina,3,3,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 5-3,0,,,,api1,801,877
+56158,CIT,04/08/2018,17:00,Ascoli,Viterbese,0,4,0,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,507,1585
+56155,CIT,04/08/2018,19:30,Carpi,Ternana,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,519,516
+56156,CIT,04/08/2018,19:30,Spezia,Sambenedettese,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,515,871
+56157,CIT,04/08/2018,19:30,Trapani,Cosenza,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,api1,803,10137
+56152,CIT,05/08/2018,19:00,Benevento,Imolese,3,1,3,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,506,893
+56153,CIT,05/08/2018,19:00,Cittadella,Monopoli,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,510,1582
+56154,CIT,05/08/2018,19:00,Venezia,Sudtirol,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,517,1578
+56143,CIT,05/08/2018,19:30,Brescia,Pro Vercelli,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 4-1,0,,,,api1,518,526
+56144,CIT,05/08/2018,19:30,Cremonese,Pisa,5,5,2,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,Penaltılar 2-4,0,,,,api1,520,801
+56145,CIT,05/08/2018,19:30,Livorno,Casertana,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 7-6,0,,,,api1,868,885
+56146,CIT,05/08/2018,19:30,Padova,Monza,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,870,1579
+56147,CIT,05/08/2018,19:30,Palermo,Vicenza,3,3,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 6-5,0,,,,api1,522,1584
+56148,CIT,05/08/2018,19:30,Perugia,Novara,1,3,0,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,524,513
+56149,CIT,05/08/2018,19:30,Pescara,Pordenone,4,4,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 4-3,0,,,,api1,525,862
+56150,CIT,05/08/2018,19:30,Hellas Verona,Juve Stabia,4,1,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,504,863
+56151,CIT,05/08/2018,19:30,Virtus Entella,Robur Siena,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,527,1583
+56140,CIT,05/08/2018,19:45,Crotone,Giana Erminio,4,0,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,501,865
+56141,CIT,05/08/2018,19:45,Foggia,Catania,1,3,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,521,1580
+56142,CIT,05/08/2018,19:45,Salernitana,Rezzato,6,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,514,1588
+56139,CIT,07/08/2018,19:30,Lecce,FeralpiSalo,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,0,0,api1,867,884
+56138,CIT,11/08/2018,19:00,Udinese,Benevento,1,2,1,0,,,,,,,1,2,0,0,post,,,,,,,third-round,,,,A,,0,1,1,1,api1,494,506
+56137,CIT,11/08/2018,20:15,Genoa,Lecce,4,0,4,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,495,867
+56136,CIT,12/08/2018,17:00,Chievo,Pescara,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,491,525
+56135,CIT,12/08/2018,17:30,Spezia,SPAL,0,1,0,0,,,,,,,2,3,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,515,493
+56134,CIT,12/08/2018,19:00,Catania,Hellas Verona,2,0,2,0,,,,,,,0,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1580,504
+56125,CIT,12/08/2018,19:30,Brescia,Novara,4,4,1,0,,,,,,,2,4,0,0,post,,,,,,,third-round,,,,A,Penaltılar 4-5,0,,,,api1,518,513
+56126,CIT,12/08/2018,19:30,Cagliari,Palermo,2,1,1,0,,,,,,,1,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,490,522
+56127,CIT,12/08/2018,19:30,Empoli,Cittadella,0,3,0,1,,,,,,,0,1,0,1,post,,,,,,,third-round,,,,A,,0,,,,api1,511,510
+56128,CIT,12/08/2018,19:30,Frosinone,Sudtirol,0,2,0,1,,,,,,,3,2,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,512,1578
+56129,CIT,12/08/2018,19:30,Livorno,Crotone,0,1,0,0,,,,,,,2,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,868,501
+56130,CIT,12/08/2018,19:30,Parma,Pisa,0,1,0,1,,,,,,,1,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,523,801
+56131,CIT,12/08/2018,19:30,Sampdoria,Viterbese,1,0,0,0,,,,,,,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,498,1585
+56132,CIT,12/08/2018,19:30,Sassuolo,Ternana,5,1,4,0,,,,,,,2,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,488,516
+56133,CIT,12/08/2018,19:30,Virtus Entella,Salernitana,2,0,2,0,,,,,,,1,4,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,527,514
+56124,CIT,12/08/2018,19:45,Torino,Cosenza,4,0,2,0,,,,,,,1,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,503,10137
+56123,CIT,12/08/2018,20:00,Bologna,Padova,2,0,0,0,,,,,,,0,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,500,870
+56173,CIT,04/12/2018,14:00,Benevento,Cittadella,1,0,0,0,6,11,5,4,3,3,2,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,506,510
+56174,CIT,04/12/2018,17:00,Bologna,Crotone,3,0,1,0,16,8,7,1,8,4,0,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,500,501
+56175,CIT,04/12/2018,19:45,Sampdoria,SPAL,2,1,1,1,17,7,6,3,8,2,0,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,498,493
+56176,CIT,05/12/2018,14:00,Novara,Pisa,3,2,1,1,,,,,,,2,4,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,513,801
+56177,CIT,05/12/2018,17:00,Sassuolo,Catania,2,1,1,1,,,,,,,2,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,488,1580
+56178,CIT,05/12/2018,19:45,Chievo,Cagliari,1,2,1,1,12,16,7,9,3,11,3,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,491,490
+56179,CIT,06/12/2018,17:00,Genoa,Virtus Entella,3,3,1,1,,,,,,,2,5,0,0,post,,,,,,,fourth-round,,,,A,Penaltılar 6-7,0,,,,api1,495,527
+56180,CIT,06/12/2018,19:45,Torino,Sudtirol,2,0,1,0,11,8,4,0,6,4,1,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,503,1578
+65923,CIT,12/01/2019,14:00,Lazio,Novara,4,1,4,0,20,8,11,3,6,1,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,487,513
+65924,CIT,12/01/2019,17:00,Sampdoria,AC Milan,0,2,0,0,26,21,12,8,,,2,2,0,0,post,,,,,,,round-of-16,,,,A,,0,1,0,0,api1,498,489
+65925,CIT,12/01/2019,19:45,Bologna,Juventus,0,2,0,1,14,14,0,5,3,7,1,3,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,500,496
+65926,CIT,13/01/2019,14:00,Torino,Fiorentina,0,2,0,0,11,15,0,6,6,7,1,4,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,503,502
+65927,CIT,13/01/2019,17:00,Internazionale,Benevento,6,2,3,0,15,20,8,10,5,8,2,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,505,506
+65928,CIT,13/01/2019,19:45,Napoli,Sassuolo,2,0,1,0,11,12,5,5,6,2,3,4,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,492,488
+65929,CIT,14/01/2019,16:30,Cagliari,Atalanta,0,2,0,0,14,24,5,7,7,7,2,3,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,490,499
+65930,CIT,14/01/2019,20:00,AS Roma,Virtus Entella,4,0,2,0,21,7,13,4,5,3,1,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,497,527
+75325,CIT,29/01/2019,19:45,AC Milan,Napoli,2,0,2,0,6,22,3,6,1,7,0,3,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,489,492
+75326,CIT,30/01/2019,17:15,Fiorentina,AS Roma,7,1,3,1,15,11,9,2,1,5,1,3,0,1,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,502,497
+75327,CIT,30/01/2019,19:45,Atalanta,Juventus,3,0,2,0,10,10,6,1,3,5,3,2,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,499,496
+75328,CIT,31/01/2019,20:00,Internazionale,Lazio,1,1,0,0,21,18,5,10,6,8,4,5,0,1,post,,,,,,,quarterfinals,,,,A,Penaltılar 3-4,0,,,,api1,505,487
+77299,CIT,26/02/2019,20:00,Lazio,AC Milan,0,0,0,0,16,7,4,1,5,1,2,3,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,487,489
+77297,CIT,27/02/2019,20:00,Fiorentina,Atalanta,3,3,2,2,13,13,3,4,5,6,3,3,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,502,499
+77296,CIT,24/04/2019,19:45,AC Milan,Lazio,0,1,0,0,9,17,2,10,7,5,2,2,0,0,post,,,,,,,semifinals,2,0,1,A,,0,,,,api1,489,487
+77298,CIT,25/04/2019,19:45,Atalanta,Fiorentina,2,1,1,1,16,19,4,4,9,3,1,3,0,0,post,,,,,,,semifinals,2,5,4,H,,0,,,,api1,499,502
+116575,CIT,15/05/2019,19:45,Atalanta,Lazio,0,2,0,0,12,13,3,2,8,4,4,3,0,0,post,,,,,,,final,,,,A,,1,,,,api1,499,487

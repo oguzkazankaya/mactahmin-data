@@ -1,0 +1,126 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+354983,UCL,15/09/2015,19:45,Paris Saint-Germain,Malmö FF,2,0,1,0,22,6,10,1,12,2,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,375
+354984,UCL,15/09/2015,19:45,Real Madrid,Shakhtar Donetsk,4,0,1,0,26,5,9,1,6,2,0,4,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,541,550
+354985,UCL,15/09/2015,19:45,VfL Wolfsburg,CSKA Moscow,1,0,1,0,21,8,7,3,5,1,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,161,555
+354986,UCL,15/09/2015,19:45,PSV Eindhoven,Manchester United,2,1,1,1,6,17,4,5,3,9,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,33
+354987,UCL,15/09/2015,19:45,Galatasaray,Atlético Madrid,0,2,0,2,22,15,3,8,8,4,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,645,530
+354988,UCL,15/09/2015,19:45,Benfica,FC Astana,2,0,0,0,17,14,8,1,2,1,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,562
+354989,UCL,15/09/2015,19:45,Manchester City,Juventus,1,2,0,0,13,10,5,3,6,1,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,496
+354990,UCL,15/09/2015,19:45,Sevilla,Borussia Mönchengladbach,3,0,0,0,20,9,6,1,5,1,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,536,163
+354991,UCL,16/09/2015,19:45,Bayer Leverkusen,Bate Borisov,4,1,1,1,20,2,9,2,3,3,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,388
+354992,UCL,16/09/2015,19:45,AS Roma,Barcelona,1,1,1,1,8,16,3,3,1,7,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,497,529
+354993,UCL,16/09/2015,19:45,Dinamo Zagreb,Arsenal,2,1,1,0,14,13,4,5,2,7,3,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,620,42
+354994,UCL,16/09/2015,19:45,Olympiacos,Bayern Munich,0,3,0,0,8,22,4,8,4,3,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,553,157
+354995,UCL,16/09/2015,19:45,Dynamo Kyiv,FC Porto,2,2,1,1,13,8,5,3,7,2,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,212
+354996,UCL,16/09/2015,19:45,Chelsea,Maccabi Tel-Aviv,4,0,2,0,15,7,5,1,8,2,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,49,604
+354997,UCL,16/09/2015,19:45,Valencia,Zenit Saint Petersburg,2,3,0,2,15,8,3,6,12,2,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,532,596
+354998,UCL,16/09/2015,19:45,KAA Gent,Lyon,1,1,0,0,13,17,6,4,4,8,1,3,2,0,post,,,,,,,group-stage,,,,,,0,,,,api1,631,80
+354999,UCL,29/09/2015,19:45,Barcelona,Bayer Leverkusen,2,1,0,1,17,9,9,3,4,1,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,168
+355000,UCL,29/09/2015,19:45,Bate Borisov,AS Roma,3,2,3,0,14,23,7,7,1,8,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,388,497
+355001,UCL,29/09/2015,19:45,Bayern Munich,Dinamo Zagreb,5,0,4,0,27,6,9,1,12,1,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,620
+355002,UCL,29/09/2015,19:45,Arsenal,Olympiacos,2,3,1,2,18,9,9,4,8,4,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,553
+355003,UCL,29/09/2015,19:45,Maccabi Tel-Aviv,Dynamo Kyiv,0,2,0,1,8,15,1,7,6,5,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,604,572
+355004,UCL,29/09/2015,19:45,FC Porto,Chelsea,2,1,1,1,22,12,6,3,8,4,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,212,49
+355005,UCL,29/09/2015,19:45,Lyon,Valencia,0,1,0,1,21,6,4,2,9,5,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,80,532
+355006,UCL,29/09/2015,19:45,Zenit Saint Petersburg,KAA Gent,2,1,1,0,11,6,4,1,8,2,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,596,631
+355007,UCL,30/09/2015,17:00,FC Astana,Galatasaray,2,2,0,1,16,12,8,7,7,1,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,562,645
+355008,UCL,30/09/2015,19:45,Shakhtar Donetsk,Paris Saint-Germain,0,3,0,2,19,9,3,4,6,5,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,85
+355009,UCL,30/09/2015,19:45,Malmö FF,Real Madrid,0,2,0,1,5,20,3,7,1,7,3,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,375,541
+355010,UCL,30/09/2015,19:45,Manchester United,VfL Wolfsburg,2,1,1,1,15,6,6,2,3,2,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,161
+355011,UCL,30/09/2015,19:45,CSKA Moscow,PSV Eindhoven,3,2,3,0,16,14,5,8,8,3,1,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,555,197
+355012,UCL,30/09/2015,19:45,Atlético Madrid,Benfica,1,2,1,1,22,6,7,4,12,1,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,530,211
+355013,UCL,30/09/2015,19:45,Borussia Mönchengladbach,Manchester City,1,2,0,0,13,25,6,6,4,11,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,163,50
+355014,UCL,30/09/2015,19:45,Juventus,Sevilla,2,0,1,0,20,1,6,1,3,0,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,536
+355015,UCL,20/10/2015,19:45,Bate Borisov,Barcelona,0,2,0,0,4,21,1,6,0,9,6,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,388,529
+355016,UCL,20/10/2015,19:45,Bayer Leverkusen,AS Roma,4,4,2,2,15,15,8,9,4,6,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,497
+355017,UCL,20/10/2015,19:45,Arsenal,Bayern Munich,2,0,0,0,13,20,8,6,5,11,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,157
+355018,UCL,20/10/2015,19:45,Dinamo Zagreb,Olympiacos,0,1,0,0,14,16,3,5,7,5,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,553
+355019,UCL,20/10/2015,19:45,FC Porto,Maccabi Tel-Aviv,2,0,2,0,16,12,5,1,13,0,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,212,604
+355020,UCL,20/10/2015,19:45,Dynamo Kyiv,Chelsea,0,0,0,0,9,12,4,5,6,4,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,49
+355021,UCL,20/10/2015,19:45,Zenit Saint Petersburg,Lyon,3,1,1,0,13,14,6,3,4,7,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,596,80
+355022,UCL,20/10/2015,19:45,Valencia,KAA Gent,2,1,1,1,21,12,7,4,5,6,4,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,532,631
+355023,UCL,21/10/2015,19:45,Malmö FF,Shakhtar Donetsk,1,0,1,0,12,16,6,2,4,10,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,375,550
+355024,UCL,21/10/2015,19:45,Paris Saint-Germain,Real Madrid,0,0,0,0,11,18,1,4,4,9,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,541
+355025,UCL,21/10/2015,19:45,CSKA Moscow,Manchester United,1,1,1,0,6,7,4,3,3,1,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,555,33
+355026,UCL,21/10/2015,19:45,VfL Wolfsburg,PSV Eindhoven,2,0,0,0,16,9,7,2,3,5,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,161,197
+355027,UCL,21/10/2015,19:45,Atlético Madrid,FC Astana,4,0,2,0,23,10,10,3,10,2,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,530,562
+355028,UCL,21/10/2015,19:45,Galatasaray,Benfica,2,1,2,1,15,18,6,5,5,4,4,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,645,211
+355029,UCL,21/10/2015,19:45,Juventus,Borussia Mönchengladbach,0,0,0,0,22,5,2,0,12,5,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,163
+355030,UCL,21/10/2015,19:45,Manchester City,Sevilla,2,1,1,1,16,12,6,2,5,12,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,536
+355031,UCL,03/11/2015,15:00,FC Astana,Atlético Madrid,0,0,0,0,8,14,2,3,4,7,3,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,562,530
+355032,UCL,03/11/2015,19:45,Shakhtar Donetsk,Malmö FF,4,0,1,0,23,6,14,2,10,2,4,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,550,375
+355033,UCL,03/11/2015,19:45,Real Madrid,Paris Saint-Germain,1,0,1,0,13,15,8,3,5,3,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,85
+355034,UCL,03/11/2015,19:45,Manchester United,CSKA Moscow,1,0,0,0,15,5,5,3,10,2,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,555
+355035,UCL,03/11/2015,19:45,PSV Eindhoven,VfL Wolfsburg,2,0,0,0,9,11,5,3,1,2,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,161
+355036,UCL,03/11/2015,19:45,Benfica,Galatasaray,2,1,0,0,18,12,8,3,8,4,4,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,645
+355037,UCL,03/11/2015,19:45,Borussia Mönchengladbach,Juventus,1,1,1,1,21,17,6,3,8,8,0,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,163,496
+355038,UCL,03/11/2015,19:45,Sevilla,Manchester City,1,3,1,3,11,22,2,11,9,2,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,536,50
+355039,UCL,04/11/2015,19:45,Barcelona,Bate Borisov,3,0,1,0,23,5,7,2,7,1,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,388
+355040,UCL,04/11/2015,19:45,AS Roma,Bayer Leverkusen,3,2,2,0,13,6,6,5,2,0,2,1,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,497,168
+355041,UCL,04/11/2015,19:45,Bayern Munich,Arsenal,5,1,3,0,23,7,13,2,9,1,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,42
+355042,UCL,04/11/2015,19:45,Olympiacos,Dinamo Zagreb,2,1,0,1,18,4,5,2,8,2,0,4,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,553,620
+355043,UCL,04/11/2015,19:45,Maccabi Tel-Aviv,FC Porto,1,3,0,1,9,19,5,8,4,10,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,604,212
+355044,UCL,04/11/2015,19:45,Chelsea,Dynamo Kyiv,2,1,1,0,14,14,5,2,7,7,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,49,572
+355045,UCL,04/11/2015,19:45,Lyon,Zenit Saint Petersburg,0,2,0,1,22,8,6,6,6,0,1,6,1,1,post,,,,,,,group-stage,,,,,,0,,,,api1,80,596
+355046,UCL,04/11/2015,19:45,KAA Gent,Valencia,1,0,0,0,15,9,5,1,4,7,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,631,532
+355047,UCL,24/11/2015,17:00,Bate Borisov,Bayer Leverkusen,1,1,1,0,5,22,1,7,0,7,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,388,168
+355048,UCL,24/11/2015,17:00,Zenit Saint Petersburg,Valencia,2,0,1,0,15,7,6,4,6,6,3,1,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,596,532
+355049,UCL,24/11/2015,19:45,Barcelona,AS Roma,6,1,3,0,19,8,12,4,11,3,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,497
+355050,UCL,24/11/2015,19:45,Arsenal,Dinamo Zagreb,3,0,2,0,15,9,7,1,9,7,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,620
+355051,UCL,24/11/2015,19:45,Bayern Munich,Olympiacos,4,0,3,0,20,8,8,0,5,2,1,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,553
+355052,UCL,24/11/2015,19:45,FC Porto,Dynamo Kyiv,0,2,0,1,10,15,4,6,4,5,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,212,572
+355053,UCL,24/11/2015,19:45,Maccabi Tel-Aviv,Chelsea,0,4,0,1,9,21,2,10,4,6,0,2,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,604,49
+355054,UCL,24/11/2015,19:45,Lyon,KAA Gent,1,2,1,1,19,9,7,4,8,6,2,6,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,80,631
+355055,UCL,25/11/2015,15:00,FC Astana,Benfica,2,2,2,1,11,17,5,8,3,4,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,562,211
+355056,UCL,25/11/2015,17:00,CSKA Moscow,VfL Wolfsburg,0,2,0,0,11,11,2,3,5,5,4,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,555,161
+355057,UCL,25/11/2015,19:45,Malmö FF,Paris Saint-Germain,0,5,0,2,10,11,3,6,7,4,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,375,85
+355058,UCL,25/11/2015,19:45,Shakhtar Donetsk,Real Madrid,3,4,0,1,10,20,3,8,3,4,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,541
+355059,UCL,25/11/2015,19:45,Manchester United,PSV Eindhoven,0,0,0,0,13,8,7,4,9,3,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,197
+355060,UCL,25/11/2015,19:45,Atlético Madrid,Galatasaray,2,0,1,0,24,4,11,1,8,3,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,530,645
+355061,UCL,25/11/2015,19:45,Juventus,Manchester City,1,0,1,0,13,13,5,2,2,8,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,50
+355062,UCL,25/11/2015,19:45,Borussia Mönchengladbach,Sevilla,4,2,1,0,28,19,13,7,6,8,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,163,536
+355063,UCL,08/12/2015,19:45,Paris Saint-Germain,Shakhtar Donetsk,2,0,0,0,18,13,6,3,7,5,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,550
+355064,UCL,08/12/2015,19:45,Real Madrid,Malmö FF,8,0,3,0,32,5,16,2,5,3,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,375
+355065,UCL,08/12/2015,19:45,VfL Wolfsburg,Manchester United,3,2,2,1,10,18,6,6,6,5,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,161,33
+355066,UCL,08/12/2015,19:45,PSV Eindhoven,CSKA Moscow,2,1,0,0,11,6,3,2,4,5,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,555
+355067,UCL,08/12/2015,19:45,Benfica,Atlético Madrid,1,2,0,1,12,8,3,5,2,5,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,530
+355068,UCL,08/12/2015,19:45,Galatasaray,FC Astana,1,1,0,0,22,17,7,5,8,5,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,645,562
+355069,UCL,08/12/2015,19:45,Manchester City,Borussia Mönchengladbach,4,2,1,2,20,12,9,4,7,0,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,163
+355070,UCL,08/12/2015,19:45,Sevilla,Juventus,1,0,0,0,18,19,6,8,4,3,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,536,496
+355071,UCL,09/12/2015,19:45,Bayer Leverkusen,Barcelona,1,1,1,1,26,6,10,2,6,1,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,529
+355072,UCL,09/12/2015,19:45,AS Roma,Bate Borisov,0,0,0,0,24,8,9,2,7,1,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,497,388
+355073,UCL,09/12/2015,19:45,Dinamo Zagreb,Bayern Munich,0,2,0,0,12,25,4,13,5,11,3,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,157
+355074,UCL,09/12/2015,19:45,Olympiacos,Arsenal,0,3,0,1,12,11,4,5,7,6,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,553,42
+355075,UCL,09/12/2015,19:45,Dynamo Kyiv,Maccabi Tel-Aviv,1,0,1,0,13,6,5,2,4,2,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,604
+355076,UCL,09/12/2015,19:45,Chelsea,FC Porto,2,0,1,0,11,16,6,3,5,6,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,49,212
+355077,UCL,09/12/2015,19:45,Valencia,Lyon,0,2,0,1,16,13,4,6,14,3,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,532,80
+355078,UCL,09/12/2015,19:45,KAA Gent,Zenit Saint Petersburg,2,1,1,0,10,9,9,3,5,4,2,6,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,631,596
+354967,UCL,16/02/2016,19:45,Benfica,Zenit Saint Petersburg,1,0,0,0,15,5,4,2,5,3,4,3,0,1,post,,,,,,,round-of-16,1,,,,,0,,,,api1,211,596
+354969,UCL,16/02/2016,19:45,Paris Saint-Germain,Chelsea,2,1,1,1,20,10,8,5,9,3,3,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,85,49
+354971,UCL,17/02/2016,19:45,KAA Gent,VfL Wolfsburg,2,3,0,1,12,16,6,4,7,3,1,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,631,161
+354973,UCL,17/02/2016,19:45,AS Roma,Real Madrid,0,2,0,0,11,19,2,5,7,5,0,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,497,541
+354975,UCL,23/02/2016,19:45,Arsenal,Barcelona,0,2,0,0,8,15,3,4,1,7,1,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,42,529
+354977,UCL,23/02/2016,19:45,Juventus,Bayern Munich,2,2,0,1,11,13,7,5,3,4,1,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,496,157
+354979,UCL,24/02/2016,19:45,PSV Eindhoven,Atlético Madrid,0,0,0,0,5,12,1,5,1,10,1,1,1,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,197,530
+354981,UCL,24/02/2016,19:45,Dynamo Kyiv,Manchester City,1,3,0,2,11,12,3,5,6,3,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,572,50
+354972,UCL,08/03/2016,19:45,VfL Wolfsburg,KAA Gent,1,0,0,0,17,7,5,2,6,1,0,0,0,0,post,,,,,,,round-of-16,2,4,2,H,,0,,,,api1,161,631
+354974,UCL,08/03/2016,19:45,Real Madrid,AS Roma,2,0,0,0,37,12,10,4,11,7,1,1,0,0,post,,,,,,,round-of-16,2,4,0,H,,0,,,,api1,541,497
+354968,UCL,09/03/2016,17:00,Zenit Saint Petersburg,Benfica,1,2,0,0,14,12,4,9,7,5,1,2,0,0,post,,,,,,,round-of-16,2,1,3,A,,0,,,,api1,596,211
+354970,UCL,09/03/2016,19:45,Chelsea,Paris Saint-Germain,1,2,1,1,15,10,7,5,5,4,3,3,0,0,post,,,,,,,round-of-16,2,2,4,A,,0,,,,api1,49,85
+354980,UCL,15/03/2016,19:45,Atlético Madrid,PSV Eindhoven,0,0,0,0,26,10,7,2,,,0,2,0,0,post,,,,,,,round-of-16,2,0,0,H,Penaltılar 8-7,0,1,0,0,api1,530,197
+354982,UCL,15/03/2016,19:45,Manchester City,Dynamo Kyiv,0,0,0,0,6,5,1,3,2,1,1,2,0,0,post,,,,,,,round-of-16,2,3,1,H,,0,,,,api1,50,572
+354976,UCL,16/03/2016,19:45,Barcelona,Arsenal,3,1,1,0,17,20,8,3,7,8,1,4,0,0,post,,,,,,,round-of-16,2,5,1,H,,0,,,,api1,529,42
+354978,UCL,16/03/2016,19:45,Bayern Munich,Juventus,4,2,0,2,26,16,7,11,,,3,5,0,0,post,,,,,,,round-of-16,2,6,4,H,,0,1,2,2,api1,157,496
+354959,UCL,05/04/2016,19:45,Bayern Munich,Benfica,1,0,1,0,16,10,6,1,5,2,2,2,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,157,211
+354961,UCL,05/04/2016,19:45,Barcelona,Atlético Madrid,2,1,0,1,21,7,5,2,2,2,3,7,0,1,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,529,530
+354963,UCL,06/04/2016,19:45,VfL Wolfsburg,Real Madrid,2,0,2,0,10,21,7,3,1,6,4,1,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,161,541
+354965,UCL,06/04/2016,19:45,Paris Saint-Germain,Manchester City,2,2,1,1,16,11,5,3,4,4,2,4,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,85,50
+354964,UCL,12/04/2016,19:45,Real Madrid,VfL Wolfsburg,3,0,2,0,16,9,7,3,12,4,1,4,0,0,post,,,,,,,quarterfinals,2,3,2,H,,0,,,,api1,541,161
+354966,UCL,12/04/2016,19:45,Manchester City,Paris Saint-Germain,1,0,0,0,9,6,1,4,6,5,1,3,0,0,post,,,,,,,quarterfinals,2,3,2,H,,0,,,,api1,50,85
+354960,UCL,13/04/2016,19:45,Benfica,Bayern Munich,2,2,1,1,9,15,5,7,3,6,2,1,0,0,post,,,,,,,quarterfinals,2,2,3,A,,0,,,,api1,211,157
+354962,UCL,13/04/2016,19:45,Atlético Madrid,Barcelona,2,0,1,0,9,13,6,4,1,5,4,4,0,0,post,,,,,,,quarterfinals,2,3,2,H,,0,,,,api1,530,529
+354955,UCL,26/04/2016,19:45,Manchester City,Real Madrid,0,0,0,0,4,13,1,3,4,6,1,2,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,50,541
+354957,UCL,27/04/2016,19:45,Atlético Madrid,Bayern Munich,1,0,1,0,11,20,5,7,5,5,1,4,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,530,157
+354958,UCL,03/05/2016,19:45,Bayern Munich,Atlético Madrid,2,1,1,0,33,7,11,4,12,2,1,1,0,0,post,,,,,,,semifinals,2,2,2,H,,0,,,,api1,157,530
+354956,UCL,04/05/2016,19:45,Real Madrid,Manchester City,1,0,1,0,15,5,5,1,5,3,1,3,0,0,post,,,,,,,semifinals,2,1,0,H,,0,,,,api1,541,50
+354954,UCL,28/05/2016,19:45,Real Madrid,Atlético Madrid,1,1,1,0,25,17,8,4,,,4,2,0,0,post,,,,,,,final,,,,H,Penaltılar 5-3,1,1,1,1,api1,541,530

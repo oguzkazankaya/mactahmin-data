@@ -1,0 +1,94 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+455005,EFL,14/08/2018,19:30,Nottingham Forest,Bury,1,1,0,1,,,,,,,2,4,1,0,post,,,,,,,first-round,,,,H,Penaltılar 10-9,0,,,,api1,65,1344
+455006,EFL,14/08/2018,19:45,Rotherham United,Wigan Athletic,3,1,2,0,,,,,,,0,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,73,61
+455007,EFL,14/08/2018,19:45,Tranmere Rovers,Walsall,1,3,0,1,,,,,,,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1381,1342
+455008,EFL,14/08/2018,19:45,Crewe Alexandra,Fleetwood Town,1,1,1,0,,,,,,,0,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,,,,api1,1363,1336
+455009,EFL,14/08/2018,19:45,Scunthorpe United,Doncaster Rovers,1,2,0,1,,,,,,,2,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1340,1354
+455010,EFL,14/08/2018,19:45,Macclesfield FC,Bradford City,1,1,0,0,,,,,,,2,2,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-2,0,,,,api1,1380,1343
+455011,EFL,14/08/2018,19:45,Grimsby Town,Rochdale,0,2,0,1,,,,,,,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1365,1339
+455012,EFL,14/08/2018,19:45,Sheffield United,Hull City,1,1,0,1,20,10,6,1,8,4,1,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 4-5,0,,,,api1,62,64
+455013,EFL,14/08/2018,19:45,Middlesbrough,Notts County,3,3,2,2,,,,,,,1,1,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-3,0,,,,api1,70,1376
+455014,EFL,14/08/2018,19:45,Leeds United,Bolton Wanderers,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,63,68
+455015,EFL,14/08/2018,19:45,Carlisle United,Blackburn Rovers,1,5,1,4,,,,,,,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1371,67
+455016,EFL,14/08/2018,19:45,Mansfield Town,Accrington Stanley,6,1,4,1,,,,,,,2,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1374,1360
+455017,EFL,14/08/2018,19:45,Port Vale,Lincoln City,0,4,0,1,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1351,1379
+455018,EFL,14/08/2018,19:45,Preston North End,Morecambe,3,1,2,1,,,,,,,1,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,59,1375
+455019,EFL,14/08/2018,19:45,Oldham Athletic,Derby County,0,2,0,1,,,,,,,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1349,69
+455020,EFL,14/08/2018,19:45,Shrewsbury Town,Burton Albion,1,2,1,1,,,,,,,3,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1352,748
+455021,EFL,14/08/2018,19:45,Blackpool,Barnsley,3,1,0,1,,,,,,,2,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1356,747
+455022,EFL,14/08/2018,19:45,Millwall,Gillingham,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 3-1,0,,,,api1,58,1347
+455023,EFL,14/08/2018,19:45,Portsmouth,AFC Wimbledon,1,2,0,0,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1355,1333
+455024,EFL,14/08/2018,19:45,Cheltenham Town,Colchester United,2,2,1,0,,,,,,,3,2,0,0,post,,,,,,,first-round,,,,H,Penaltılar 6-5,0,,,,api1,1372,1361
+455025,EFL,14/08/2018,19:45,Yeovil Town,Aston Villa,0,1,0,0,10,12,2,4,3,7,2,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1377,66
+455026,EFL,14/08/2018,19:45,Southend United,Brentford,2,4,0,1,,,,,,,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1341,55
+455027,EFL,14/08/2018,19:45,Wycombe Wanderers,Northampton Town,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 7-6,0,,,,api1,1358,1337
+455028,EFL,14/08/2018,19:45,Swindon Town,Forest Green Rovers,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1353,1378
+455029,EFL,14/08/2018,19:45,Norwich City,Stevenage,3,1,1,1,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,71,1368
+455030,EFL,14/08/2018,19:45,Exeter City,Ipswich Town,1,1,0,1,,,,,,,1,2,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-2,0,,,,api1,1364,57
+455031,EFL,14/08/2018,19:45,Milton Keynes Dons,Charlton Athletic,3,0,2,0,,,,,,,0,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1348,1335
+455032,EFL,14/08/2018,19:45,Bristol Rovers,Crawley Town,2,1,1,0,,,,,,,3,3,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,1334,1362
+455033,EFL,14/08/2018,19:45,Bristol City,Plymouth Argyle,0,1,0,1,,,,,,,1,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,56,1357
+455034,EFL,14/08/2018,19:45,Cambridge United,Newport County,1,4,0,2,,,,,,,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1370,1367
+455035,EFL,14/08/2018,19:45,Queens Park Rangers,Peterborough United,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,72,1350
+455036,EFL,14/08/2018,19:45,Oxford United,Coventry City,2,0,1,0,,,,,,,1,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1338,1346
+455037,EFL,14/08/2018,20:00,Reading,Birmingham City,2,0,1,0,,,,,,,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,53,54
+455038,EFL,14/08/2018,20:00,West Bromwich Albion,Luton Town,1,0,0,0,17,7,5,2,12,8,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,60,1359
+455039,EFL,16/08/2018,19:45,Sunderland,Sheffield Wednesday,0,2,0,1,13,9,1,6,7,2,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,746,74
+454980,EFL,28/08/2018,19:30,Swansea City,Crystal Palace,0,1,0,0,9,21,2,6,2,7,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,76,52
+454981,EFL,28/08/2018,19:45,AFC Wimbledon,West Ham United,1,3,1,0,2,28,1,11,2,9,1,1,1,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1333,48
+454982,EFL,28/08/2018,19:45,Blackburn Rovers,Lincoln City,4,1,1,1,,,,,,,0,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,67,1379
+454983,EFL,28/08/2018,19:45,AFC Bournemouth,Milton Keynes Dons,3,0,2,0,,,,,,,0,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,35,1348
+454984,EFL,28/08/2018,19:45,Brentford,Cheltenham Town,1,0,1,0,,,,,,,0,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,55,1372
+454985,EFL,28/08/2018,19:45,Brighton & Hove Albion,Southampton,0,1,0,0,15,17,5,10,1,2,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,51,41
+454986,EFL,28/08/2018,19:45,Burton Albion,Aston Villa,1,0,0,0,,,,,,,0,2,1,0,post,,,,,,,second-round,,,,H,,0,,,,api1,748,66
+454987,EFL,28/08/2018,19:45,Cardiff City,Norwich City,1,3,0,1,,,,,,,2,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,43,71
+454988,EFL,28/08/2018,19:45,Doncaster Rovers,Blackpool,1,2,1,1,,,,,,,3,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1354,1356
+454989,EFL,28/08/2018,19:45,Fulham,Exeter City,2,0,1,0,21,4,8,0,8,5,0,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,36,1364
+454990,EFL,28/08/2018,19:45,Hull City,Derby County,0,4,0,2,9,17,2,7,6,5,3,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,64,69
+454991,EFL,28/08/2018,19:45,Leeds United,Preston North End,0,2,0,2,,,,,,,3,5,0,1,post,,,,,,,second-round,,,,A,,0,,,,api1,63,59
+454992,EFL,28/08/2018,19:45,Leicester City,Fleetwood Town,4,0,2,0,25,3,10,1,9,2,1,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,46,1336
+454993,EFL,28/08/2018,19:45,Middlesbrough,Rochdale,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,70,1339
+454994,EFL,28/08/2018,19:45,Newport County,Oxford United,0,3,0,2,,,,,,,1,2,0,1,post,,,,,,,second-round,,,,A,,0,,,,api1,1367,1338
+454995,EFL,28/08/2018,19:45,Queens Park Rangers,Bristol Rovers,3,1,2,0,,,,,,,1,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,72,1334
+454996,EFL,28/08/2018,19:45,Sheffield Wednesday,Wolverhampton Wanderers,0,2,0,0,6,12,2,5,6,2,2,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,74,39
+454997,EFL,28/08/2018,19:45,Walsall,Macclesfield FC,3,3,1,2,,,,,,,1,2,0,0,post,,,,,,,second-round,,,,A,Penaltılar 1-3,0,,,,api1,1342,1380
+454998,EFL,28/08/2018,19:45,Wycombe Wanderers,Forest Green Rovers,2,2,0,0,,,,,,,1,1,0,0,post,,,,,,,second-round,,,,H,Penaltılar 4-3,0,,,,api1,1358,1378
+454999,EFL,28/08/2018,20:00,Stoke City,Huddersfield Town,2,0,0,0,,,,,,,1,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,75,37
+455000,EFL,28/08/2018,20:00,West Bromwich Albion,Mansfield Town,2,1,1,0,13,20,6,5,6,3,2,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,60,1374
+455001,EFL,29/08/2018,19:45,Everton,Rotherham United,3,1,1,0,19,12,9,3,4,5,1,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,45,73
+455002,EFL,29/08/2018,19:45,Millwall,Plymouth Argyle,3,2,0,1,,,,,,,0,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,58,1357
+455003,EFL,29/08/2018,19:45,Nottingham Forest,Newcastle United,3,1,1,0,11,10,7,1,5,3,3,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,65,34
+455004,EFL,29/08/2018,20:00,Reading,Watford,0,2,0,1,,,,,,,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,53,38
+454964,EFL,25/09/2018,19:45,Burton Albion,Burnley,2,1,0,1,,,,,,,1,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,748,44
+454965,EFL,25/09/2018,19:45,Wycombe Wanderers,Norwich City,3,4,1,3,,,,,,,3,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1358,71
+454966,EFL,25/09/2018,19:45,Oxford United,Manchester City,0,3,0,1,1,29,0,7,1,11,2,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1338,50
+454967,EFL,25/09/2018,19:45,Millwall,Fulham,1,3,0,1,8,18,4,7,7,2,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,58,36
+454968,EFL,25/09/2018,19:45,AFC Bournemouth,Blackburn Rovers,3,2,1,0,,,,,,,1,1,0,1,post,,,,,,,third-round,,,,H,,0,,,,api1,35,67
+454969,EFL,25/09/2018,19:45,Preston North End,Middlesbrough,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,Penaltılar 3-4,0,,,,api1,59,70
+454970,EFL,25/09/2018,19:45,Wolverhampton Wanderers,Leicester City,0,0,0,0,8,16,2,3,6,4,1,2,0,0,post,,,,,,,third-round,,,,A,Penaltılar 1-3,0,,,,api1,39,46
+454971,EFL,25/09/2018,19:45,Blackpool,Queens Park Rangers,2,0,1,0,,,,,,,1,4,0,1,post,,,,,,,third-round,,,,H,,0,,,,api1,1356,72
+454972,EFL,25/09/2018,20:00,West Bromwich Albion,Crystal Palace,0,3,0,1,9,22,4,11,4,8,1,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,60,52
+454973,EFL,25/09/2018,20:00,Manchester United,Derby County,2,2,1,0,14,16,4,6,5,5,2,2,1,0,post,,,,,,,third-round,,,,A,Penaltılar 7-8,0,,,,api1,33,69
+454974,EFL,26/09/2018,19:45,Arsenal,Brentford,3,1,2,0,9,8,6,5,9,6,2,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,42,55
+454975,EFL,26/09/2018,19:45,West Ham United,Macclesfield FC,8,0,3,0,24,6,13,2,13,0,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,48,1380
+454976,EFL,26/09/2018,19:45,Liverpool,Chelsea,1,2,0,0,18,13,7,7,4,3,5,3,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,40,49
+454977,EFL,26/09/2018,19:45,Nottingham Forest,Stoke City,3,2,2,0,,,,,,,2,2,1,0,post,,,,,,,third-round,,,,H,,0,,,,api1,65,75
+454978,EFL,26/09/2018,20:00,Tottenham Hotspur,Watford,2,2,0,0,13,9,3,6,4,3,1,0,0,1,post,,,,,,,third-round,,,,H,Penaltılar 4-2,0,,,,api1,47,38
+454979,EFL,02/10/2018,19:45,Everton,Southampton,1,1,0,1,16,11,6,4,8,6,1,1,0,0,post,,,,,,,third-round,,,,A,Penaltılar 3-4,0,,,,api1,45,41
+454956,EFL,30/10/2018,19:45,Burton Albion,Nottingham Forest,3,2,0,0,14,16,7,8,5,6,0,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,748,65
+454957,EFL,30/10/2018,19:45,AFC Bournemouth,Norwich City,2,1,1,0,6,16,3,7,4,7,1,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,35,71
+454958,EFL,31/10/2018,19:45,West Ham United,Tottenham Hotspur,1,3,0,1,13,6,4,5,11,3,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,48,47
+454959,EFL,31/10/2018,19:45,Chelsea,Derby County,3,2,3,2,14,9,5,7,8,3,1,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,49,69
+454960,EFL,31/10/2018,19:45,Arsenal,Blackpool,2,1,1,0,9,6,2,1,6,6,1,1,1,1,post,,,,,,,fourth-round,,,,H,,0,,,,api1,42,1356
+454961,EFL,31/10/2018,20:00,Middlesbrough,Crystal Palace,1,0,1,0,12,14,2,4,1,9,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,70,52
+454962,EFL,01/11/2018,19:45,Manchester City,Fulham,2,0,1,0,27,5,7,2,10,1,1,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,50,36
+454963,EFL,27/11/2018,19:45,Leicester City,Southampton,0,0,0,0,10,12,2,3,6,6,2,0,0,0,post,,,,,,,fourth-round,,,,H,Penaltılar 6-5,0,,,,api1,46,41
+454952,EFL,18/12/2018,19:45,Middlesbrough,Burton Albion,0,1,0,0,8,11,3,2,7,7,2,2,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,70,748
+454953,EFL,18/12/2018,19:45,Leicester City,Manchester City,1,1,0,1,7,12,2,3,4,7,0,2,0,0,post,,,,,,,quarterfinals,,,,A,Penaltılar 1-3,0,,,,api1,46,50
+454954,EFL,19/12/2018,19:45,Arsenal,Tottenham Hotspur,0,2,0,1,14,9,2,3,7,3,2,2,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,42,47
+454955,EFL,19/12/2018,19:45,Chelsea,AFC Bournemouth,1,0,0,0,25,11,11,3,6,2,1,2,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,49,35
+454948,EFL,08/01/2019,20:00,Tottenham Hotspur,Chelsea,1,0,1,0,6,17,4,5,2,7,3,1,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,47,49
+454950,EFL,09/01/2019,19:45,Manchester City,Burton Albion,9,0,4,0,28,4,14,1,7,1,0,0,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,50,748
+454951,EFL,23/01/2019,19:45,Burton Albion,Manchester City,0,1,0,1,6,10,2,5,0,2,0,0,0,0,post,,,,,,,semifinals,2,0,10,A,,0,,,,api1,748,50
+454949,EFL,24/01/2019,19:45,Chelsea,Tottenham Hotspur,2,1,2,0,21,5,5,1,8,4,3,1,0,0,post,,,,,,,semifinals,2,2,2,H,Penaltılar 4-2,0,,,,api1,49,47
+454947,EFL,24/02/2019,16:30,Chelsea,Manchester City,0,0,0,0,7,13,0,3,,,3,2,0,0,post,,,,,,,final,,,,A,Penaltılar 3-4,1,1,0,0,api1,49,50

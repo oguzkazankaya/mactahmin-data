@@ -1,0 +1,206 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+541314,UEL,18/09/2014,17:00,FK Qarabag,Saint-Étienne,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,556,1063
+541315,UEL,18/09/2014,18:00,Borussia Mönchengladbach,Villarreal,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,163,533
+541316,UEL,18/09/2014,18:00,Apollon Limassol,FC Zurich,3,2,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,602,783
+541317,UEL,18/09/2014,18:00,Club Brugge,Torino,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,503
+541318,UEL,18/09/2014,18:00,F.C. København,HJK Helsinki,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,400,649
+541319,UEL,18/09/2014,18:00,FK Partizan,Tottenham Hotspur,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,573,47
+541320,UEL,18/09/2014,18:00,Besiktas,Asteras Tripolis,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,549,955
+541321,UEL,18/09/2014,18:00,RB Salzburg,Celtic,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,571,247
+541322,UEL,18/09/2014,18:00,Dinamo Zagreb,FC Astra Giurgiu,5,1,3,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,636
+541323,UEL,18/09/2014,18:00,PSV Eindhoven,Estoril,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,230
+541324,UEL,18/09/2014,18:00,Panathinaikos,Dinamo Moscow,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,617,1088
+541325,UEL,18/09/2014,18:00,Dnipro Dnipropetrovsk,Internazionale,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,9151,505
+541326,UEL,18/09/2014,20:05,Standard Liege,Rijeka,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,733,561
+541327,UEL,18/09/2014,20:05,Sevilla,Feyenoord Rotterdam,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,536,209
+541328,UEL,18/09/2014,20:05,Lille,Krasnodar,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,79,621
+541329,UEL,18/09/2014,20:05,Everton,VfL Wolfsburg,4,1,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,45,161
+541330,UEL,18/09/2014,20:05,Young Boys,Slovan Bratislava,5,0,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,565,656
+541331,UEL,18/09/2014,20:05,Napoli,Sparta Prague,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,628
+541332,UEL,18/09/2014,20:05,FCSB,Aalborg,6,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,559,402
+541333,UEL,18/09/2014,20:05,Rio Ave,Dynamo Kyiv,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,226,572
+541334,UEL,18/09/2014,20:05,PAOK,Dinamo Minsk,6,1,4,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,619,394
+541335,UEL,18/09/2014,20:05,Fiorentina,Guingamp,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,502,90
+541336,UEL,18/09/2014,20:05,Metalist,Trabzonspor,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,10697,998
+541337,UEL,18/09/2014,20:05,Legia Warsaw,Lokeren,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,339,737
+541338,UEL,02/10/2014,16:00,Dinamo Moscow,PSV Eindhoven,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1088,197
+541339,UEL,02/10/2014,17:00,Krasnodar,Everton,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,621,45
+541340,UEL,02/10/2014,18:00,Feyenoord Rotterdam,Standard Liege,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,209,733
+541341,UEL,02/10/2014,18:00,Rijeka,Sevilla,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,561,536
+541342,UEL,02/10/2014,18:00,VfL Wolfsburg,Lille,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,161,79
+541343,UEL,02/10/2014,18:00,Sparta Prague,Young Boys,3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,628,565
+541344,UEL,02/10/2014,18:00,Slovan Bratislava,Napoli,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,656,492
+541345,UEL,02/10/2014,18:00,Dynamo Kyiv,FCSB,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,559
+541346,UEL,02/10/2014,18:00,Aalborg,Rio Ave,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,402,226
+541347,UEL,02/10/2014,18:00,Guingamp,PAOK,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,90,619
+541348,UEL,02/10/2014,18:00,Dinamo Minsk,Fiorentina,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,394,502
+541349,UEL,02/10/2014,18:00,Lokeren,Metalist,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,737,10697
+541350,UEL,02/10/2014,18:00,Trabzonspor,Legia Warsaw,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,998,339
+541351,UEL,02/10/2014,20:05,FC Zurich,Borussia Mönchengladbach,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,783,163
+541352,UEL,02/10/2014,20:05,Villarreal,Apollon Limassol,4,0,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,533,602
+541353,UEL,02/10/2014,20:05,HJK Helsinki,Club Brugge,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,649,569
+541354,UEL,02/10/2014,20:05,Torino,F.C. København,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,503,400
+541355,UEL,02/10/2014,20:05,Asteras Tripolis,FK Partizan,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,955,573
+541356,UEL,02/10/2014,20:05,Tottenham Hotspur,Besiktas,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,549
+541357,UEL,02/10/2014,20:05,FC Astra Giurgiu,RB Salzburg,1,2,1,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,636,571
+541358,UEL,02/10/2014,20:05,Celtic,Dinamo Zagreb,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,620
+541359,UEL,02/10/2014,20:05,Estoril,Panathinaikos,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,230,617
+541360,UEL,02/10/2014,20:05,Saint-Étienne,Dnipro Dnipropetrovsk,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1063,9151
+541361,UEL,02/10/2014,20:05,Internazionale,FK Qarabag,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,556
+541362,UEL,22/10/2014,17:00,Metalist,Legia Warsaw,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,10697,339
+541363,UEL,23/10/2014,17:00,Krasnodar,VfL Wolfsburg,2,4,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,621,161
+541364,UEL,23/10/2014,18:00,Rijeka,Feyenoord Rotterdam,3,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,561,209
+541365,UEL,23/10/2014,18:00,Standard Liege,Sevilla,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,733,536
+541366,UEL,23/10/2014,18:00,Lille,Everton,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,79,45
+541367,UEL,23/10/2014,18:00,Slovan Bratislava,Sparta Prague,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,656,628
+541368,UEL,23/10/2014,18:00,Young Boys,Napoli,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,565,492
+541369,UEL,23/10/2014,18:00,Aalborg,Dynamo Kyiv,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,402,572
+541370,UEL,23/10/2014,18:00,FCSB,Rio Ave,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,559,226
+541371,UEL,23/10/2014,18:00,Dinamo Minsk,Guingamp,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,394,90
+541372,UEL,23/10/2014,18:00,PAOK,Fiorentina,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,619,502
+541373,UEL,23/10/2014,18:00,Trabzonspor,Lokeren,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,998,737
+541374,UEL,23/10/2014,20:05,Villarreal,FC Zurich,4,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,533,783
+541375,UEL,23/10/2014,20:05,Borussia Mönchengladbach,Apollon Limassol,5,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,163,602
+541376,UEL,23/10/2014,20:05,Torino,HJK Helsinki,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,503,649
+541377,UEL,23/10/2014,20:05,Club Brugge,F.C. København,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,400
+541378,UEL,23/10/2014,20:05,Tottenham Hotspur,Asteras Tripolis,5,1,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,955
+541379,UEL,23/10/2014,20:05,FK Partizan,Besiktas,0,4,0,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,573,549
+541380,UEL,23/10/2014,20:05,Celtic,FC Astra Giurgiu,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,636
+541381,UEL,23/10/2014,20:05,RB Salzburg,Dinamo Zagreb,4,2,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,571,620
+541382,UEL,23/10/2014,20:05,Estoril,Dinamo Moscow,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,230,1088
+541383,UEL,23/10/2014,20:05,PSV Eindhoven,Panathinaikos,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,617
+541384,UEL,23/10/2014,20:05,Internazionale,Saint-Étienne,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,1063
+541385,UEL,23/10/2014,20:05,Dnipro Dnipropetrovsk,FK Qarabag,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,9151,556
+541386,UEL,06/11/2014,17:00,Dinamo Moscow,Estoril,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1088,230
+541387,UEL,06/11/2014,17:00,FK Qarabag,Dnipro Dnipropetrovsk,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,556,9151
+541388,UEL,06/11/2014,18:00,FC Zurich,Villarreal,3,2,3,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,783,533
+541389,UEL,06/11/2014,18:00,Apollon Limassol,Borussia Mönchengladbach,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,602,163
+541390,UEL,06/11/2014,18:00,HJK Helsinki,Torino,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,649,503
+541391,UEL,06/11/2014,18:00,F.C. København,Club Brugge,0,4,0,3,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,400,569
+541392,UEL,06/11/2014,18:00,Asteras Tripolis,Tottenham Hotspur,1,2,0,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,955,47
+541393,UEL,06/11/2014,18:00,Besiktas,FK Partizan,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,549,573
+541394,UEL,06/11/2014,18:00,FC Astra Giurgiu,Celtic,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,636,247
+541395,UEL,06/11/2014,18:00,Dinamo Zagreb,RB Salzburg,1,5,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,571
+541396,UEL,06/11/2014,18:00,Panathinaikos,PSV Eindhoven,2,3,2,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,617,197
+541397,UEL,06/11/2014,18:00,Saint-Étienne,Internazionale,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1063,505
+541398,UEL,06/11/2014,20:05,Feyenoord Rotterdam,Rijeka,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,209,561
+541399,UEL,06/11/2014,20:05,Sevilla,Standard Liege,3,1,2,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,536,733
+541400,UEL,06/11/2014,20:05,VfL Wolfsburg,Krasnodar,5,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,161,621
+541401,UEL,06/11/2014,20:05,Everton,Lille,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,45,79
+541402,UEL,06/11/2014,20:05,Sparta Prague,Slovan Bratislava,4,0,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,628,656
+541403,UEL,06/11/2014,20:05,Napoli,Young Boys,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,565
+541404,UEL,06/11/2014,20:05,Dynamo Kyiv,Aalborg,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,402
+541405,UEL,06/11/2014,20:05,Rio Ave,FCSB,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,226,559
+541406,UEL,06/11/2014,20:05,Guingamp,Dinamo Minsk,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,90,394
+541407,UEL,06/11/2014,20:05,Fiorentina,PAOK,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,502,619
+541408,UEL,06/11/2014,20:05,Lokeren,Trabzonspor,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,737,998
+541409,UEL,06/11/2014,20:05,Legia Warsaw,Metalist,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,339,10697
+541410,UEL,27/11/2014,16:00,Dinamo Moscow,Panathinaikos,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1088,617
+541411,UEL,27/11/2014,17:00,Krasnodar,Lille,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,621,79
+541412,UEL,27/11/2014,18:00,Rijeka,Standard Liege,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,561,733
+541413,UEL,27/11/2014,18:00,Feyenoord Rotterdam,Sevilla,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,209,536
+541414,UEL,27/11/2014,18:00,VfL Wolfsburg,Everton,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,161,45
+541415,UEL,27/11/2014,18:00,Slovan Bratislava,Young Boys,1,3,1,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,656,565
+541416,UEL,27/11/2014,18:00,Sparta Prague,Napoli,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,628,492
+541417,UEL,27/11/2014,18:00,Aalborg,FCSB,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,402,559
+541418,UEL,27/11/2014,18:00,Dynamo Kyiv,Rio Ave,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,226
+541419,UEL,27/11/2014,18:00,Dinamo Minsk,PAOK,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,394,619
+541420,UEL,27/11/2014,18:00,Guingamp,Fiorentina,1,2,1,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,90,502
+541421,UEL,27/11/2014,18:00,Trabzonspor,Metalist,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,998,10697
+541422,UEL,27/11/2014,18:00,Lokeren,Legia Warsaw,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,737,339
+541423,UEL,27/11/2014,20:05,Villarreal,Borussia Mönchengladbach,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,533,163
+541424,UEL,27/11/2014,20:05,FC Zurich,Apollon Limassol,3,1,2,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,783,602
+541425,UEL,27/11/2014,20:05,Torino,Club Brugge,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,503,569
+541426,UEL,27/11/2014,20:05,HJK Helsinki,F.C. København,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,649,400
+541427,UEL,27/11/2014,20:05,Tottenham Hotspur,FK Partizan,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,573
+541428,UEL,27/11/2014,20:05,Asteras Tripolis,Besiktas,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,955,549
+541429,UEL,27/11/2014,20:05,Celtic,RB Salzburg,1,3,1,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,571
+541430,UEL,27/11/2014,20:05,FC Astra Giurgiu,Dinamo Zagreb,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,636,620
+541431,UEL,27/11/2014,20:05,Internazionale,Dnipro Dnipropetrovsk,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,9151
+541432,UEL,27/11/2014,20:05,Saint-Étienne,FK Qarabag,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1063,556
+541433,UEL,28/11/2014,16:00,Estoril,PSV Eindhoven,3,3,3,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,230,197
+541434,UEL,11/12/2014,17:00,Dnipro Dnipropetrovsk,Saint-Étienne,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,9151,1063
+541435,UEL,11/12/2014,17:00,FK Qarabag,Internazionale,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,556,505
+541436,UEL,11/12/2014,18:00,Borussia Mönchengladbach,FC Zurich,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,163,783
+541437,UEL,11/12/2014,18:00,Apollon Limassol,Villarreal,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,602,533
+541438,UEL,11/12/2014,18:00,Club Brugge,HJK Helsinki,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,649
+541439,UEL,11/12/2014,18:00,F.C. København,Torino,1,5,1,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,400,503
+541440,UEL,11/12/2014,18:00,FK Partizan,Asteras Tripolis,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,573,955
+541441,UEL,11/12/2014,18:00,Besiktas,Tottenham Hotspur,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,549,47
+541442,UEL,11/12/2014,18:00,RB Salzburg,FC Astra Giurgiu,5,1,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,571,636
+541443,UEL,11/12/2014,18:00,Dinamo Zagreb,Celtic,4,3,2,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,247
+541444,UEL,11/12/2014,18:00,PSV Eindhoven,Dinamo Moscow,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,1088
+541445,UEL,11/12/2014,18:00,Panathinaikos,Estoril,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,617,230
+541446,UEL,11/12/2014,20:05,Standard Liege,Feyenoord Rotterdam,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,733,209
+541447,UEL,11/12/2014,20:05,Sevilla,Rijeka,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,536,561
+541448,UEL,11/12/2014,20:05,Lille,VfL Wolfsburg,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,79,161
+541449,UEL,11/12/2014,20:05,Everton,Krasnodar,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,45,621
+541450,UEL,11/12/2014,20:05,Young Boys,Sparta Prague,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,565,628
+541451,UEL,11/12/2014,20:05,Napoli,Slovan Bratislava,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,656
+541452,UEL,11/12/2014,20:05,FCSB,Dynamo Kyiv,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,559,572
+541453,UEL,11/12/2014,20:05,Rio Ave,Aalborg,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,226,402
+541454,UEL,11/12/2014,20:05,PAOK,Guingamp,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,619,90
+541455,UEL,11/12/2014,20:05,Fiorentina,Dinamo Minsk,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,502,394
+541456,UEL,11/12/2014,20:05,Metalist,Lokeren,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,10697,737
+541457,UEL,11/12/2014,20:05,Legia Warsaw,Trabzonspor,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,339,998
+541282,UEL,19/02/2015,18:00,PSV Eindhoven,Zenit Saint Petersburg,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,197,596
+541284,UEL,19/02/2015,18:00,Young Boys,Everton,1,4,1,3,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,565,45
+541286,UEL,19/02/2015,18:00,Aalborg,Club Brugge,1,3,0,2,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,402,569
+541288,UEL,19/02/2015,18:00,Torino,Athletic Club,2,2,2,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,503,531
+541290,UEL,19/02/2015,18:00,VfL Wolfsburg,Sporting CP,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,161,228
+541292,UEL,19/02/2015,18:00,Dnipro Dnipropetrovsk,Olympiacos,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,9151,553
+541294,UEL,19/02/2015,18:00,Trabzonspor,Napoli,0,4,0,3,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,998,492
+541296,UEL,19/02/2015,18:00,AS Roma,Feyenoord Rotterdam,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,497,209
+541298,UEL,19/02/2015,20:05,Anderlecht,Dinamo Moscow,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,554,1088
+541300,UEL,19/02/2015,20:05,Sevilla,Borussia Mönchengladbach,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,536,163
+541302,UEL,19/02/2015,20:05,Ajax Amsterdam,Legia Warsaw,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,194,339
+541304,UEL,19/02/2015,20:05,Guingamp,Dynamo Kyiv,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,90,572
+541306,UEL,19/02/2015,20:05,Villarreal,RB Salzburg,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,533,571
+541308,UEL,19/02/2015,20:05,Liverpool,Besiktas,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,40,549
+541310,UEL,19/02/2015,20:05,Tottenham Hotspur,Fiorentina,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,47,502
+541312,UEL,19/02/2015,20:05,Celtic,Internazionale,3,3,2,3,,,,,,,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,247,505
+541283,UEL,26/02/2015,17:00,Zenit Saint Petersburg,PSV Eindhoven,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,4,0,H,,0,,,,api1,596,197
+541299,UEL,26/02/2015,17:00,Dinamo Moscow,Anderlecht,3,1,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,3,1,H,,0,,,,api1,1088,554
+541301,UEL,26/02/2015,18:00,Borussia Mönchengladbach,Sevilla,2,3,2,2,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,2,4,A,,0,,,,api1,163,536
+541303,UEL,26/02/2015,18:00,Legia Warsaw,Ajax Amsterdam,0,3,0,3,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,0,4,A,,0,,,,api1,339,194
+541305,UEL,26/02/2015,18:00,Dynamo Kyiv,Guingamp,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,4,3,H,,0,,,,api1,572,90
+541307,UEL,26/02/2015,18:00,RB Salzburg,Villarreal,1,3,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,2,5,A,,0,,,,api1,571,533
+541309,UEL,26/02/2015,18:00,Besiktas,Liverpool,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,1,1,H,Penaltılar 5-4,0,1,1,0,api1,549,40
+541311,UEL,26/02/2015,18:00,Fiorentina,Tottenham Hotspur,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,3,1,H,,0,,,,api1,502,47
+541313,UEL,26/02/2015,18:00,Internazionale,Celtic,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,4,3,H,,0,,,,api1,505,247
+541285,UEL,26/02/2015,20:05,Everton,Young Boys,3,1,3,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,7,2,H,,0,,,,api1,45,565
+541287,UEL,26/02/2015,20:05,Club Brugge,Aalborg,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,6,1,H,,0,,,,api1,569,402
+541289,UEL,26/02/2015,20:05,Athletic Club,Torino,2,3,1,2,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,4,5,A,,0,,,,api1,531,503
+541291,UEL,26/02/2015,20:05,Sporting CP,VfL Wolfsburg,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,0,2,A,,0,,,,api1,228,161
+541293,UEL,26/02/2015,20:05,Olympiacos,Dnipro Dnipropetrovsk,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,2,4,A,,0,,,,api1,553,9151
+541295,UEL,26/02/2015,20:05,Napoli,Trabzonspor,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,5,0,H,,0,,,,api1,492,998
+541297,UEL,26/02/2015,20:05,Feyenoord Rotterdam,AS Roma,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,2,2,3,A,,0,,,,api1,209,497
+541266,UEL,12/03/2015,17:00,Zenit Saint Petersburg,Torino,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,596,503
+541268,UEL,12/03/2015,18:00,Dnipro Dnipropetrovsk,Ajax Amsterdam,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,9151,194
+541270,UEL,12/03/2015,18:00,VfL Wolfsburg,Internazionale,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,161,505
+541272,UEL,12/03/2015,18:00,Club Brugge,Besiktas,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,569,549
+541274,UEL,12/03/2015,20:05,Napoli,Dinamo Moscow,3,1,2,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,492,1088
+541276,UEL,12/03/2015,20:05,Everton,Dynamo Kyiv,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,45,572
+541278,UEL,12/03/2015,20:05,Fiorentina,AS Roma,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,502,497
+541280,UEL,12/03/2015,20:05,Villarreal,Sevilla,1,3,0,2,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,533,536
+541275,UEL,19/03/2015,17:00,Dinamo Moscow,Napoli,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,1,3,A,,0,,,,api1,1088,492
+541277,UEL,19/03/2015,18:00,Dynamo Kyiv,Everton,5,2,3,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,6,4,H,,0,,,,api1,572,45
+541279,UEL,19/03/2015,18:00,AS Roma,Fiorentina,0,3,0,3,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,1,4,A,,0,,,,api1,497,502
+541267,UEL,19/03/2015,20:05,Torino,Zenit Saint Petersburg,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,1,2,A,,0,,,,api1,503,596
+541269,UEL,19/03/2015,20:05,Ajax Amsterdam,Dnipro Dnipropetrovsk,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,2,2,H,,0,1,1,0,api1,194,9151
+541271,UEL,19/03/2015,20:05,Internazionale,VfL Wolfsburg,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,2,5,A,,0,,,,api1,505,161
+541273,UEL,19/03/2015,20:05,Besiktas,Club Brugge,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,2,5,A,,0,,,,api1,549,569
+541281,UEL,19/03/2015,20:05,Sevilla,Villarreal,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,5,2,H,,0,,,,api1,536,533
+541258,UEL,16/04/2015,20:05,Sevilla,Zenit Saint Petersburg,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,536,596
+541260,UEL,16/04/2015,20:05,Club Brugge,Dnipro Dnipropetrovsk,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,569,9151
+541262,UEL,16/04/2015,20:05,Dynamo Kyiv,Fiorentina,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,572,502
+541264,UEL,16/04/2015,20:05,VfL Wolfsburg,Napoli,1,4,0,2,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,161,492
+541259,UEL,23/04/2015,20:05,Zenit Saint Petersburg,Sevilla,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,2,3,4,A,,0,,,,api1,596,536
+541261,UEL,23/04/2015,20:05,Dnipro Dnipropetrovsk,Club Brugge,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,2,1,0,H,,0,,,,api1,9151,569
+541263,UEL,23/04/2015,20:05,Fiorentina,Dynamo Kyiv,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,2,3,1,H,,0,,,,api1,502,572
+541265,UEL,23/04/2015,20:05,Napoli,VfL Wolfsburg,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,2,6,3,H,,0,,,,api1,492,161
+541254,UEL,07/05/2015,20:05,Napoli,Dnipro Dnipropetrovsk,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,492,9151
+541256,UEL,07/05/2015,20:05,Sevilla,Fiorentina,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,536,502
+541255,UEL,14/05/2015,20:05,Dnipro Dnipropetrovsk,Napoli,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,2,2,1,H,,0,,,,api1,9151,492
+541257,UEL,14/05/2015,20:05,Fiorentina,Sevilla,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,semifinals,2,0,5,A,,0,,,,api1,502,536
+541253,UEL,27/05/2015,19:45,Dnipro Dnipropetrovsk,Sevilla,2,3,2,2,,,,,,,0,0,0,0,post,,,,,,,final,,,,A,,1,,,,api1,9151,536

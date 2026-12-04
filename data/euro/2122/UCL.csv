@@ -1,0 +1,126 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+787560,UCL,14/09/2021,17:45,Young Boys,Manchester United,2,1,0,1,19,2,5,2,8,1,2,1,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,565,33
+787561,UCL,14/09/2021,17:45,Sevilla,RB Salzburg,1,1,1,1,11,16,2,8,4,6,5,4,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,536,571
+787562,UCL,14/09/2021,20:00,Barcelona,Bayern Munich,0,3,0,1,5,17,0,7,2,1,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,157
+787563,UCL,14/09/2021,20:00,Dynamo Kyiv,Benfica,0,0,0,0,8,12,4,4,5,3,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,211
+787564,UCL,14/09/2021,20:00,Villarreal,Atalanta,2,2,1,1,14,13,7,4,7,4,4,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,533,499
+787565,UCL,14/09/2021,20:00,Lille,VfL Wolfsburg,0,0,0,0,17,2,4,0,5,0,2,5,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,79,161
+787566,UCL,14/09/2021,20:00,Chelsea,Zenit Saint Petersburg,1,0,0,0,11,6,2,2,7,4,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,49,596
+787567,UCL,14/09/2021,20:00,Malmö FF,Juventus,0,3,0,3,9,16,1,8,3,3,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,375,496
+787568,UCL,15/09/2021,17:45,Besiktas,Borussia Dortmund,1,2,0,2,12,14,3,7,4,5,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,549,165
+787569,UCL,15/09/2021,17:45,Sheriff Tiraspol,Shakhtar Donetsk,2,0,1,0,11,20,4,3,5,17,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,568,550
+787570,UCL,15/09/2021,20:00,Manchester City,RB Leipzig,6,3,3,1,16,10,8,3,6,3,1,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,50,173
+787571,UCL,15/09/2021,20:00,Club Brugge,Paris Saint-Germain,1,1,1,1,16,9,7,4,6,2,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,85
+787572,UCL,15/09/2021,20:00,Atlético Madrid,FC Porto,0,0,0,0,6,5,2,1,4,2,3,6,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,530,212
+787573,UCL,15/09/2021,20:00,Liverpool,AC Milan,3,2,1,2,23,7,8,4,15,2,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,40,489
+787574,UCL,15/09/2021,20:00,Sporting CP,Ajax Amsterdam,1,5,1,3,9,13,3,6,5,4,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,228,194
+787575,UCL,15/09/2021,20:00,Internazionale,Real Madrid,0,1,0,0,18,12,5,2,4,5,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,541
+787576,UCL,28/09/2021,17:45,Ajax Amsterdam,Besiktas,2,0,2,0,22,4,7,0,2,3,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,194,549
+787577,UCL,28/09/2021,17:45,Shakhtar Donetsk,Internazionale,0,0,0,0,12,11,2,2,2,5,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,505
+787578,UCL,28/09/2021,20:00,Paris Saint-Germain,Manchester City,2,0,1,0,6,18,3,7,2,10,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,50
+787579,UCL,28/09/2021,20:00,RB Leipzig,Club Brugge,1,2,1,2,13,8,4,5,4,5,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,173,569
+787580,UCL,28/09/2021,20:00,FC Porto,Liverpool,1,5,0,2,6,21,3,13,2,4,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,212,40
+787581,UCL,28/09/2021,20:00,AC Milan,Atlético Madrid,1,2,1,0,7,22,3,5,2,5,5,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,489,530
+787582,UCL,28/09/2021,20:00,Borussia Dortmund,Sporting CP,1,0,1,0,6,7,3,1,5,5,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,165,228
+787583,UCL,28/09/2021,20:00,Real Madrid,Sheriff Tiraspol,1,2,0,1,31,4,11,3,13,0,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,568
+787584,UCL,29/09/2021,17:45,Atalanta,Young Boys,1,0,0,0,13,3,7,1,5,3,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,499,565
+787585,UCL,29/09/2021,17:45,Zenit Saint Petersburg,Malmö FF,4,0,1,0,24,11,9,3,10,0,0,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,596,375
+787586,UCL,29/09/2021,20:00,Bayern Munich,Dynamo Kyiv,5,0,2,0,22,6,8,2,8,4,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,572
+787587,UCL,29/09/2021,20:00,Benfica,Barcelona,3,0,1,0,12,8,6,1,4,5,4,4,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,211,529
+787588,UCL,29/09/2021,20:00,Manchester United,Villarreal,2,1,0,0,14,15,7,7,4,4,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,533
+787589,UCL,29/09/2021,20:00,RB Salzburg,Lille,2,1,1,0,12,10,4,2,5,3,2,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,571,79
+787590,UCL,29/09/2021,20:00,VfL Wolfsburg,Sevilla,1,1,0,0,9,10,2,4,1,11,6,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,161,536
+787591,UCL,29/09/2021,20:00,Juventus,Chelsea,1,0,0,0,6,16,1,1,1,8,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,49
+787592,UCL,19/10/2021,17:45,Club Brugge,Manchester City,1,5,0,2,5,22,2,9,4,4,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,50
+787593,UCL,19/10/2021,17:45,Besiktas,Sporting CP,1,4,1,3,9,20,2,9,5,7,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,549,228
+787594,UCL,19/10/2021,20:00,Paris Saint-Germain,RB Leipzig,3,2,1,1,12,18,4,4,5,4,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,173
+787595,UCL,19/10/2021,20:00,Atlético Madrid,Liverpool,2,3,2,2,8,11,5,6,2,5,1,2,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,530,40
+787596,UCL,19/10/2021,20:00,FC Porto,AC Milan,1,0,0,0,20,4,2,1,7,1,2,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,212,489
+787597,UCL,19/10/2021,20:00,Ajax Amsterdam,Borussia Dortmund,4,0,2,0,18,10,9,4,2,2,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,194,165
+787598,UCL,19/10/2021,20:00,Shakhtar Donetsk,Real Madrid,0,5,0,1,7,23,4,10,4,6,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,541
+787599,UCL,19/10/2021,20:00,Internazionale,Sheriff Tiraspol,3,1,1,0,29,8,8,3,13,4,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,568
+787600,UCL,20/10/2021,17:45,Barcelona,Dynamo Kyiv,1,0,1,0,11,3,3,0,11,0,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,572
+787601,UCL,20/10/2021,17:45,RB Salzburg,VfL Wolfsburg,3,1,1,1,14,8,6,2,10,4,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,571,161
+787602,UCL,20/10/2021,20:00,Benfica,Bayern Munich,0,4,0,0,8,21,3,7,4,3,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,157
+787603,UCL,20/10/2021,20:00,Young Boys,Villarreal,1,4,0,2,18,13,5,6,3,3,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,565,533
+787604,UCL,20/10/2021,20:00,Manchester United,Atalanta,3,2,0,2,22,13,9,6,8,5,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,499
+787605,UCL,20/10/2021,20:00,Lille,Sevilla,0,0,0,0,9,13,2,6,1,2,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,79,536
+787606,UCL,20/10/2021,20:00,Chelsea,Malmö FF,4,0,2,0,20,2,7,0,7,2,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,49,375
+787607,UCL,20/10/2021,20:00,Zenit Saint Petersburg,Juventus,0,1,0,0,12,11,2,2,7,4,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,596,496
+787608,UCL,02/11/2021,17:45,VfL Wolfsburg,RB Salzburg,2,1,1,1,8,12,4,6,1,4,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,161,571
+787609,UCL,02/11/2021,17:45,Malmö FF,Chelsea,0,1,0,0,4,22,0,11,1,8,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,375,49
+787610,UCL,02/11/2021,20:00,Bayern Munich,Benfica,5,2,2,1,24,7,12,2,9,1,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,211
+787611,UCL,02/11/2021,20:00,Dynamo Kyiv,Barcelona,0,1,0,0,11,15,3,3,1,7,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,529
+787612,UCL,02/11/2021,20:00,Atalanta,Manchester United,2,2,1,1,10,13,4,4,5,1,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,499,33
+787613,UCL,02/11/2021,20:00,Villarreal,Young Boys,2,0,1,0,13,10,7,4,6,3,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,533,565
+787614,UCL,02/11/2021,20:00,Sevilla,Lille,1,2,1,1,11,12,3,4,8,3,5,6,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,536,79
+787615,UCL,02/11/2021,20:00,Juventus,Zenit Saint Petersburg,4,2,1,1,26,12,11,4,5,5,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,596
+787616,UCL,03/11/2021,17:45,AC Milan,FC Porto,1,1,0,1,8,11,2,5,6,5,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,489,212
+787617,UCL,03/11/2021,17:45,Real Madrid,Shakhtar Donetsk,2,1,1,1,13,13,6,5,4,1,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,550
+787618,UCL,03/11/2021,20:00,Manchester City,Club Brugge,4,1,1,1,22,7,8,3,7,3,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,569
+787619,UCL,03/11/2021,20:00,RB Leipzig,Paris Saint-Germain,2,2,1,2,17,7,6,4,4,4,3,6,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,173,85
+787620,UCL,03/11/2021,20:00,Liverpool,Atlético Madrid,2,0,2,0,19,5,6,0,5,3,3,4,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,40,530
+787621,UCL,03/11/2021,20:00,Borussia Dortmund,Ajax Amsterdam,1,3,1,0,14,15,4,5,4,6,1,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,165,194
+787622,UCL,03/11/2021,20:00,Sporting CP,Besiktas,4,0,3,0,14,12,7,4,3,4,0,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,228,549
+787623,UCL,03/11/2021,20:00,Sheriff Tiraspol,Internazionale,1,3,0,0,7,22,2,8,2,5,4,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,568,505
+787624,UCL,23/11/2021,17:45,Dynamo Kyiv,Bayern Munich,1,2,0,2,9,11,5,5,5,6,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,157
+787625,UCL,23/11/2021,17:45,Villarreal,Manchester United,0,2,0,0,13,11,3,6,8,6,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,533,33
+787626,UCL,23/11/2021,20:00,Barcelona,Benfica,0,0,0,0,14,7,3,3,6,3,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,211
+787627,UCL,23/11/2021,20:00,Young Boys,Atalanta,3,3,1,1,15,14,7,5,8,5,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,565,499
+787628,UCL,23/11/2021,20:00,Sevilla,VfL Wolfsburg,2,0,1,0,15,6,7,1,7,1,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,536,161
+787629,UCL,23/11/2021,20:00,Lille,RB Salzburg,1,0,1,0,6,11,2,2,4,5,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,79,571
+787630,UCL,23/11/2021,20:00,Chelsea,Juventus,4,0,1,0,21,8,8,2,13,3,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,49,496
+787631,UCL,23/11/2021,20:00,Malmö FF,Zenit Saint Petersburg,1,1,1,0,4,9,1,3,0,3,5,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,375,596
+787632,UCL,24/11/2021,17:45,Besiktas,Ajax Amsterdam,1,2,1,0,11,18,3,6,4,5,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,549,194
+787633,UCL,24/11/2021,17:45,Internazionale,Shakhtar Donetsk,2,0,0,0,21,7,9,2,8,3,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,550
+787634,UCL,24/11/2021,20:00,Manchester City,Paris Saint-Germain,2,1,0,0,16,7,6,2,7,0,3,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,85
+787635,UCL,24/11/2021,20:00,Club Brugge,RB Leipzig,0,5,0,4,10,23,3,13,13,5,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,173
+787636,UCL,24/11/2021,20:00,Atlético Madrid,AC Milan,0,1,0,0,6,14,2,4,2,3,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,530,489
+787637,UCL,24/11/2021,20:00,Liverpool,FC Porto,2,0,0,0,11,9,5,1,7,4,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,40,212
+787638,UCL,24/11/2021,20:00,Sporting CP,Borussia Dortmund,3,1,2,0,9,12,6,5,2,9,6,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,228,165
+787639,UCL,24/11/2021,20:00,Sheriff Tiraspol,Real Madrid,0,3,0,2,12,17,5,8,3,5,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,568,541
+787640,UCL,07/12/2021,17:45,Paris Saint-Germain,Club Brugge,4,1,3,0,17,15,9,6,7,6,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,569
+787641,UCL,07/12/2021,17:45,RB Leipzig,Manchester City,2,1,1,0,9,13,5,3,2,9,2,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,173,50
+787642,UCL,07/12/2021,20:00,AC Milan,Liverpool,1,2,1,1,8,22,3,7,3,9,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,489,40
+787643,UCL,07/12/2021,20:00,FC Porto,Atlético Madrid,1,3,0,0,14,13,6,7,7,4,3,1,2,1,post,,,,,,,group-stage,,,,,,0,,,,api1,212,530
+787644,UCL,07/12/2021,20:00,Borussia Dortmund,Besiktas,5,0,2,0,29,1,7,0,9,0,0,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,165,549
+787645,UCL,07/12/2021,20:00,Ajax Amsterdam,Sporting CP,4,2,2,1,16,10,7,4,7,3,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,194,228
+787646,UCL,07/12/2021,20:00,Real Madrid,Internazionale,2,0,1,0,15,17,5,3,5,7,1,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,541,505
+787647,UCL,07/12/2021,20:00,Shakhtar Donetsk,Sheriff Tiraspol,1,1,1,0,20,12,5,4,7,2,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,568
+787648,UCL,08/12/2021,17:45,Juventus,Malmö FF,1,0,1,0,16,6,7,2,4,2,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,375
+787649,UCL,08/12/2021,17:45,Zenit Saint Petersburg,Chelsea,3,3,2,1,18,13,7,8,10,8,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,596,49
+787650,UCL,08/12/2021,20:00,Bayern Munich,Barcelona,3,0,2,0,10,7,6,2,2,5,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,529
+787651,UCL,08/12/2021,20:00,Benfica,Dynamo Kyiv,2,0,2,0,11,11,6,3,4,7,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,572
+787652,UCL,08/12/2021,20:00,Manchester United,Young Boys,1,1,1,1,7,17,5,5,2,4,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,565
+787654,UCL,08/12/2021,20:00,RB Salzburg,Sevilla,1,0,0,0,6,11,2,1,1,5,2,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,571,536
+787655,UCL,08/12/2021,20:00,VfL Wolfsburg,Lille,1,3,0,1,9,13,3,6,8,3,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,161,79
+787653,UCL,09/12/2021,18:00,Atalanta,Villarreal,2,3,0,2,19,9,5,6,3,1,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,499,533
+816240,UCL,15/02/2022,20:00,Sporting CP,Manchester City,0,5,0,4,3,15,0,6,0,6,3,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,228,50
+816242,UCL,15/02/2022,20:00,Paris Saint-Germain,Real Madrid,1,0,0,0,21,3,8,0,7,1,4,4,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,85,541
+816244,UCL,16/02/2022,20:00,RB Salzburg,Bayern Munich,1,1,1,0,11,22,6,9,5,10,1,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,571,157
+816246,UCL,16/02/2022,20:00,Internazionale,Liverpool,0,2,0,0,9,13,0,2,7,7,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,505,40
+816248,UCL,22/02/2022,20:00,Chelsea,Lille,2,0,1,0,9,15,4,2,4,6,1,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,49,79
+816250,UCL,22/02/2022,20:00,Villarreal,Juventus,1,1,0,1,9,7,3,2,4,0,1,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,533,496
+816252,UCL,23/02/2022,20:00,Benfica,Ajax Amsterdam,2,2,1,2,17,11,4,8,7,2,3,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,211,194
+816254,UCL,23/02/2022,20:00,Atlético Madrid,Manchester United,1,1,1,0,13,7,1,2,8,3,4,5,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,530,33
+816245,UCL,08/03/2022,20:00,Bayern Munich,RB Salzburg,7,1,4,0,18,7,9,4,6,2,0,0,0,0,post,,,,,,,round-of-16,2,8,2,H,,0,,,,api1,157,571
+816247,UCL,08/03/2022,20:00,Liverpool,Internazionale,0,1,0,0,12,6,2,3,8,2,3,4,0,1,post,,,,,,,round-of-16,2,2,1,H,,0,,,,api1,40,505
+816241,UCL,09/03/2022,20:00,Manchester City,Sporting CP,0,0,0,0,14,6,4,3,7,2,1,2,0,0,post,,,,,,,round-of-16,2,5,0,H,,0,,,,api1,50,228
+816243,UCL,09/03/2022,20:00,Real Madrid,Paris Saint-Germain,3,1,0,1,21,10,7,4,5,2,4,4,0,0,post,,,,,,,round-of-16,2,3,2,H,,0,,,,api1,541,85
+816253,UCL,15/03/2022,20:00,Ajax Amsterdam,Benfica,0,1,0,0,16,4,2,1,10,4,3,1,0,0,post,,,,,,,round-of-16,2,2,3,A,,0,,,,api1,194,211
+816255,UCL,15/03/2022,20:00,Manchester United,Atlético Madrid,0,1,0,1,11,8,5,3,5,2,2,2,0,0,post,,,,,,,round-of-16,2,1,2,A,,0,,,,api1,33,530
+816249,UCL,16/03/2022,20:00,Lille,Chelsea,1,2,1,1,8,8,1,4,4,1,2,1,0,0,post,,,,,,,round-of-16,2,1,4,A,,0,,,,api1,79,49
+816251,UCL,16/03/2022,20:00,Juventus,Villarreal,0,3,0,0,14,8,5,3,7,2,1,0,0,0,post,,,,,,,round-of-16,2,1,4,A,,0,,,,api1,496,533
+851364,UCL,05/04/2022,20:00,Manchester City,Atlético Madrid,1,0,0,0,15,0,2,0,9,0,2,3,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,50,530
+851366,UCL,05/04/2022,20:00,Benfica,Liverpool,1,3,0,2,9,17,3,8,2,6,1,1,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,211,40
+851368,UCL,06/04/2022,20:00,Chelsea,Real Madrid,1,3,1,2,20,8,5,5,5,2,1,1,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,49,541
+851370,UCL,06/04/2022,20:00,Villarreal,Bayern Munich,1,0,1,0,12,22,1,4,3,6,1,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,533,157
+851369,UCL,12/04/2022,20:00,Real Madrid,Chelsea,2,3,0,1,10,28,4,7,,,3,2,0,0,post,,,,,,,quarterfinals,2,5,4,H,,0,1,1,3,api1,541,49
+851371,UCL,12/04/2022,20:00,Bayern Munich,Villarreal,1,1,0,0,23,4,4,1,6,0,1,2,0,0,post,,,,,,,quarterfinals,2,1,2,A,,0,,,,api1,157,533
+851365,UCL,13/04/2022,20:00,Atlético Madrid,Manchester City,0,0,0,0,14,10,3,1,2,4,3,5,1,0,post,,,,,,,quarterfinals,2,0,1,A,,0,,,,api1,530,50
+851367,UCL,13/04/2022,20:00,Liverpool,Benfica,3,3,1,1,17,6,6,4,8,0,0,0,0,0,post,,,,,,,quarterfinals,2,6,4,H,,0,,,,api1,40,211
+857630,UCL,26/04/2022,20:00,Manchester City,Real Madrid,4,3,2,1,16,11,6,5,5,3,1,1,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,50,541
+857632,UCL,27/04/2022,20:00,Liverpool,Villarreal,2,0,0,0,19,1,5,0,10,2,1,2,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,40,533
+857633,UCL,03/05/2022,20:00,Villarreal,Liverpool,2,3,2,0,5,15,2,5,1,2,3,1,1,0,post,,,,,,,semifinals,2,2,5,A,,0,,,,api1,533,40
+857631,UCL,04/05/2022,20:00,Real Madrid,Manchester City,3,1,0,0,14,15,5,10,,,4,1,0,0,post,,,,,,,semifinals,2,6,5,H,,0,1,2,1,api1,541,50
+861089,UCL,28/05/2022,20:00,Liverpool,Real Madrid,0,1,0,0,24,4,9,2,6,2,1,0,0,0,post,,,,,,,final,,,,A,,1,,,,api1,40,541

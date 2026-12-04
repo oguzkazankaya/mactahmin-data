@@ -1,0 +1,196 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+967703,CDF,28/10/2022,18:30,Poitiers,Chateauroux,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3097,107
+967705,CDF,28/10/2022,19:00,Angoulême,Trelissac FC,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3011,9246
+967757,CDF,28/10/2022,19:00,Le Puy,Andrézieux,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3069,3009
+967699,CDF,29/10/2022,13:00,Mérignac-Arlac,Chamois Niortais FC,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3206,113
+967711,CDF,29/10/2022,13:00,Olympique St Quentin,Hienghène Sport,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3091,8002
+967745,CDF,29/10/2022,13:00,Oissel,Poissy,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3089,9242
+967748,CDF,29/10/2022,13:00,Gallia Lucciana,Drancy,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3182,1293
+967759,CDF,29/10/2022,13:00,Velay,Mâcon,2,3,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,15121,3277
+967765,CDF,29/10/2022,13:00,Les Ulis,Paris FC,1,3,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3196,114
+967768,CDF,29/10/2022,13:00,Sochaux,Hombourg-Haut,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,115,9282
+967716,CDF,29/10/2022,14:00,Illzach Modenheim,Grenoble,1,4,1,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13731,101
+967724,CDF,29/10/2022,14:00,Salinieres Aigues Mortes,Pau,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3112,1297
+967727,CDF,29/10/2022,14:00,Orvault SF,Stade Laval,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13616,433
+967756,CDF,29/10/2022,14:00,Saint-Étienne,Rodez Aveyron,0,0,0,0,,,,,,,2,1,0,0,post,,,,,,,seventh-round,,,,A,Penaltılar 0-1,0,,,,api1,1063,1301
+967763,CDF,29/10/2022,14:00,Liancourt Clermont,Gobelins,0,5,0,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,20575,9238
+967773,CDF,29/10/2022,14:00,Reipertswiller,AS Nancy Lorraine,3,2,1,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3101,102
+967741,CDF,29/10/2022,14:30,Chartres-de-Bretagne,Avranches,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13683,1303
+968576,CDF,29/10/2022,14:30,Golden Lion,Aiglon,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3053,3008
+967708,CDF,29/10/2022,15:00,Prix-lès-Mézières,Bastia,0,0,0,0,,,,,,,0,0,1,0,post,,,,,,,seventh-round,,,,A,Penaltılar 0-1,0,,,,api1,3099,1305
+967721,CDF,29/10/2022,15:00,Toulon,Aubagne,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3125,9930
+967751,CDF,29/10/2022,15:00,Aubervilliers,US Quevilly,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3148,431
+967762,CDF,29/10/2022,15:00,St-Pryvé St-Hilaire,Dijon FCO,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3117,89
+968564,CDF,29/10/2022,15:00,Annecy,Diables Noirs,8,1,4,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3012,20600
+967714,CDF,29/10/2022,16:00,Chambéry Savoie,FC Bourgoin-Jallieu,1,1,0,1,,,,,,,0,0,0,1,post,,,,,,,seventh-round,,,,H,,0,,,,api1,9969,9268
+967730,CDF,29/10/2022,16:00,Vannes OC,Concarneau,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3129,1300
+967733,CDF,29/10/2022,16:00,Vitre,Ergué-Gaberic,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Penaltılar 0-1,0,,,,api1,3138,9960
+967774,CDF,29/10/2022,16:00,FCSR Haguenau,Jura Dolois,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3058,9937
+967712,CDF,29/10/2022,17:00,Valenciennes,Red Star,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,105,104
+967717,CDF,29/10/2022,17:00,Saint-Priest,Lyon-Duchère,0,1,0,0,,,,,,,0,0,0,1,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3296,1295
+967719,CDF,29/10/2022,17:00,Jura Sud Foot,Vaulx,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,9255,3313
+967722,CDF,29/10/2022,17:00,Montauban TG,"Olympique d""Alès",2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3202,3093
+967736,CDF,29/10/2022,17:00,Chateaubriant,Lannion,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9272,3067
+967737,CDF,29/10/2022,17:00,NDC Angers,Granville,2,4,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,20579,3185
+967738,CDF,29/10/2022,17:00,Évreux 27,Grand-Quevilly,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,10167,3054
+967740,CDF,29/10/2022,17:00,Saint-Malo,Caen,2,2,1,0,,,,,,,0,0,1,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3108,88
+967742,CDF,29/10/2022,17:00,Drapeau Fougères,Le Mans,2,2,0,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,9959,1298
+967743,CDF,29/10/2022,17:00,Alençon,Le Havre AC,3,3,2,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3248,111
+967744,CDF,29/10/2022,17:00,Saint-Grégoire,Stade Pontivy,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,20583,3119
+967749,CDF,29/10/2022,17:00,Beauvais,Dunkerque,0,3,0,0,,,,,,,0,0,1,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3153,1304
+967750,CDF,29/10/2022,17:00,Éperlecques,Stade Béthunois,0,1,0,1,,,,,,,0,0,0,1,post,,,,,,,seventh-round,,,,A,,0,,,,api1,20586,18153
+967753,CDF,29/10/2022,17:00,Onet-le-Château,US Feurs,2,1,1,0,,,,,,,0,0,1,1,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13705,3177
+967754,CDF,29/10/2022,17:00,Cournon,Grasse,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9273,9257
+967755,CDF,29/10/2022,17:00,Roche Saint-Genest,Savigneux Montbrison,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13709,3299
+967758,CDF,29/10/2022,17:00,Chamalières,Gueugnon,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3033,3056
+967761,CDF,29/10/2022,17:00,Bourges Foot,Saint-Apollinaire,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,Penaltılar 1-0,0,,,,api1,17360,14775
+967767,CDF,29/10/2022,17:00,Sarre Union,ES Thaon,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3297,3123
+967769,CDF,29/10/2022,17:00,Geispolsheim,Louhans-Cuiseaux,2,5,1,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3183,3073
+968577,CDF,29/10/2022,17:00,Thiers,Fréjus St-Raphaël,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3311,3051
+967731,CDF,29/10/2022,17:30,Mareuil,Les Herbiers,1,6,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,20576,1308
+967734,CDF,29/10/2022,17:30,Plabennec,Cholet,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,9311,1292
+967700,CDF,29/10/2022,18:00,Biars-Bretenoux,Bergerac Périgord FC,1,2,1,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3024,3022
+967701,CDF,29/10/2022,18:00,Châtellerault,Sport Athlétique Mérignacais,4,2,2,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3041,20581
+967702,CDF,29/10/2022,18:00,Chauray,Avoine OCC,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3037,3151
+967723,CDF,29/10/2022,18:00,Nimes,Bastia-Borgo,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,92,3019
+967747,CDF,29/10/2022,18:00,Pays de Cassel,Chaumont,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,20580,3165
+967778,CDF,29/10/2022,18:00,Vénus,Belfort,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,10161,1311
+967706,CDF,29/10/2022,19:00,Stade Bordelais,Bordeaux,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3228,78
+967720,CDF,29/10/2022,19:00,Lescar,Boé Bon Encontre,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,20574,20569
+967704,CDF,30/10/2022,13:00,Merpins,Lège-Cap-Ferret,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Penaltılar 0-1,0,,,,api1,20578,3075
+967707,CDF,30/10/2022,13:00,JA Armentières,Marnaval,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13732,20577
+967709,CDF,30/10/2022,13:00,FC Fleury 91,Reims Sainte-Anne,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3179,9303
+967713,CDF,30/10/2022,13:00,Feignies,Escaudain,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3176,20570
+967718,CDF,30/10/2022,13:00,Vénissieux,FC Limonest,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13754,3071
+967725,CDF,30/10/2022,13:00,Agde,Colomiers,2,3,1,1,,,,,,,0,0,1,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9263,3169
+967732,CDF,30/10/2022,13:00,Auray,Guingamp,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13678,90
+967735,CDF,30/10/2022,13:00,Bellevue Nantes,Basse Goulaine,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3021,20568
+967760,CDF,30/10/2022,13:00,Pont Saintte-Maxence,Vierzon FC,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9302,19617
+967764,CDF,30/10/2022,13:00,AC Paris 15,Linas-Montlhery,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,20567,9288
+967766,CDF,30/10/2022,13:00,Saint-Doulchard,Union Cosnoise,1,3,0,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,20582,16417
+967770,CDF,30/10/2022,13:00,Strasbourg Koenigshoffen,Gandrange,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,16416,20571
+967772,CDF,30/10/2022,13:00,Villerupt Thil,Villers-lès-Nancy,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13675,20585
+968563,CDF,30/10/2022,13:00,Bondues,Wasquehal,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,20599,3140
+968578,CDF,30/10/2022,13:00,Saint-Estève Perpignan,Narbonne,3,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,20603,13740
+968579,CDF,30/10/2022,13:00,Marcoussis Nozay,Le Pays Du Valois,3,2,2,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,20602,20601
+968580,CDF,30/10/2022,13:00,Heillecourt,Epinal,0,4,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3060,1309
+967715,CDF,30/10/2022,13:30,Rumilly Vallières,Saint-Louis Neuweg,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,9973,3106
+967729,CDF,30/10/2022,13:30,Plouvorn,Sablé FC,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,Penaltılar 1-0,0,,,,api1,3096,9304
+967739,CDF,30/10/2022,13:30,Havre Caucriauville,Vire,0,4,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,20572,3243
+967752,CDF,30/10/2022,13:30,FC Chambly,SC Amiens,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,1291,87
+967726,CDF,30/10/2022,14:00,Hyères,Alberes Argelès,2,2,1,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3061,3143
+967728,CDF,30/10/2022,14:00,Séné,La Châtaigneraie,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3234,3066
+967746,CDF,30/10/2022,14:00,Téteghem,Loon Plage FC,1,4,1,4,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,20584,13654
+967776,CDF,30/10/2022,14:30,Le Geldar,Grand Santi,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3194,15587
+967710,CDF,30/10/2022,15:00,Olympique Marcquois,Cambrai,3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3090,3160
+967775,CDF,30/10/2022,15:00,Etoile de Morne-à-l'Eau,Sporting Club Baie-Mahault,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3173,18187
+967777,CDF,30/10/2022,15:00,Saint-Pierroise,La Tamponnaise,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Penaltılar 0-1,0,,,,api1,3295,20573
+970020,CDF,01/11/2022,12:30,Tarentaise,Villefranche,0,5,0,3,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3236,1302
+967771,CDF,01/11/2022,17:00,Raon-l'Etape,Metz,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3100,112
+969959,CDF,18/11/2022,18:00,Lyon-Duchère,Annecy,2,3,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,1295,3012
+969956,CDF,18/11/2022,19:00,Bergerac Périgord FC,Chamois Niortais FC,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,Penaltılar 0-1,0,,,,api1,3022,113
+969997,CDF,19/11/2022,12:30,Marnaval,Bastia,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,20577,1305
+970013,CDF,19/11/2022,12:30,Linas-Montlhery,Gobelins,2,1,2,1,,,,,,,0,0,1,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,9288,9238
+970010,CDF,19/11/2022,13:00,Oissel,Loon Plage FC,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3089,13654
+969963,CDF,19/11/2022,13:30,Granville,Etoile de Morne-à-l'Eau,6,0,4,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3185,3173
+970005,CDF,19/11/2022,13:30,Orvault SF,La Châtaigneraie,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13616,3066
+969961,CDF,19/11/2022,14:00,Montauban TG,Nimes,0,4,0,2,,,,,,,0,0,2,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3202,92
+970000,CDF,19/11/2022,14:00,Feignies,Valenciennes,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3176,105
+971705,CDF,19/11/2022,14:00,Grenoble,Villefranche,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,101,1302
+970017,CDF,19/11/2022,14:30,Grand Santi,Évreux 27,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,15587,10167
+970019,CDF,19/11/2022,15:00,FCSR Haguenau,Belfort,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3058,1311
+969960,CDF,19/11/2022,16:00,Boé Bon Encontre,Aubagne,1,4,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,20569,9930
+969965,CDF,19/11/2022,16:00,Alençon,Stade Pontivy,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,Penaltılar 0-1,0,,,,api1,3248,3119
+969970,CDF,19/11/2022,16:00,Thiers,Le Puy,2,3,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3311,3069
+969971,CDF,19/11/2022,16:00,Chamalières,Mâcon,4,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3033,3277
+969973,CDF,19/11/2022,16:00,ES Thaon,Sochaux,2,2,0,1,,,,,,,0,0,1,1,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3123,115
+970001,CDF,19/11/2022,16:00,Chambéry Savoie,Rumilly Vallières,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,9969,9973
+970014,CDF,19/11/2022,16:00,Union Cosnoise,Paris FC,0,2,0,1,,,,,,,0,0,0,1,post,,,,,,,eighth-round,,,,A,,0,,,,api1,16417,114
+970018,CDF,19/11/2022,16:00,SC Amiens,Aiglon,10,0,4,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,87,3008
+971704,CDF,19/11/2022,16:00,Epinal,Metz,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,1309,112
+969962,CDF,19/11/2022,17:00,Ergué-Gaberic,Plabennec,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,9960,9311
+969964,CDF,19/11/2022,17:00,Drapeau Fougères,Avranches,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,9959,1303
+969967,CDF,19/11/2022,17:00,Stade Béthunois,Dunkerque,0,4,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,18153,1304
+969968,CDF,19/11/2022,17:00,Onet-le-Château,Grasse,0,1,0,1,,,,,,,0,0,1,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13705,9257
+969969,CDF,19/11/2022,17:00,Roche Saint-Genest,Rodez Aveyron,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13709,1301
+969972,CDF,19/11/2022,17:00,Bourges Foot,St-Pryvé St-Hilaire,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,17360,3117
+970003,CDF,19/11/2022,17:00,Colomiers,Pau,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3169,1297
+970007,CDF,19/11/2022,17:00,Les Herbiers,Guingamp,2,2,1,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,1308,90
+969957,CDF,19/11/2022,18:00,Châtellerault,Avoine OCC,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3041,3151
+969996,CDF,19/11/2022,18:00,Lège-Cap-Ferret,Chateauroux,1,4,1,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3075,107
+969958,CDF,19/11/2022,19:00,Trelissac FC,Bordeaux,2,3,2,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,9246,78
+969966,CDF,20/11/2022,12:30,Pays de Cassel,Drancy,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,20580,1293
+969998,CDF,20/11/2022,12:30,Reims Sainte-Anne,Wasquehal,3,0,3,0,,,,,,,0,0,1,1,post,,,,,,,eighth-round,,,,H,,0,,,,api1,9303,3140
+970008,CDF,20/11/2022,12:30,Bellevue Nantes,Lannion,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,Penaltılar 0-1,0,,,,api1,3021,3067
+970006,CDF,20/11/2022,13:00,Plouvorn,Vannes OC,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,Penaltılar 0-1,0,,,,api1,3096,3129
+970012,CDF,20/11/2022,13:00,Marcoussis Nozay,Vierzon FC,0,6,0,4,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,20602,19617
+970015,CDF,20/11/2022,13:00,Strasbourg Koenigshoffen,Louhans-Cuiseaux,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,16416,3073
+970016,CDF,20/11/2022,13:00,Villerupt Thil,Reipertswiller,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,13675,3101
+970004,CDF,20/11/2022,13:30,Saint-Estève Perpignan,Hyères,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,20603,3061
+969999,CDF,20/11/2022,14:00,Olympique Marcquois,Olympique St Quentin,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3090,3091
+970011,CDF,20/11/2022,14:00,La Tamponnaise,Aubervilliers,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,20573,3148
+970002,CDF,30/11/2022,19:00,Jura Sud Foot,FC Limonest,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,9255,3071
+970009,CDF,21/12/2022,19:00,Vire,Caen,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3243,88
+974179,CDF,06/01/2023,17:00,Grenoble,Nimes,1,0,0,0,14,2,6,0,5,1,3,3,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,101,92
+974181,CDF,06/01/2023,17:00,Pau,Montpellier,2,1,1,0,7,14,2,4,1,10,0,0,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,1297,82
+974193,CDF,06/01/2023,17:00,Paris FC,Valenciennes,3,1,1,1,9,6,4,3,3,5,1,2,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,114,105
+974202,CDF,06/01/2023,17:00,Strasbourg,Angers,0,0,0,0,11,12,5,4,5,11,0,0,0,0,post,,,,,,,round-of-64,,,,A,Penaltılar 4-5,0,,,,api1,95,77
+974206,CDF,06/01/2023,20:00,Chateauroux,Paris Saint-Germain,1,3,1,1,11,12,2,9,5,9,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,107,85
+974180,CDF,07/01/2023,12:00,Grasse,La Tamponnaise,1,0,1,0,15,4,4,0,9,2,0,1,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,9257,20573
+974201,CDF,07/01/2023,12:00,Évreux 27,Bastia,1,1,1,0,10,18,3,4,3,5,3,2,0,0,post,,,,,,,round-of-64,,,,A,Penaltılar 3-4,0,,,,api1,10167,1305
+974184,CDF,07/01/2023,14:30,Marseille,Hyères,2,0,1,0,12,12,2,4,1,3,0,1,0,1,post,,,,,,,round-of-64,,,,H,,0,,,,api1,81,3061
+974186,CDF,07/01/2023,14:30,Avranches,Brest,0,2,0,0,4,21,1,9,2,9,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,1303,106
+974196,CDF,07/01/2023,14:30,Linas-Montlhery,Lens,0,2,0,0,4,16,1,5,5,10,1,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,9288,116
+974199,CDF,07/01/2023,14:30,Strasbourg Koenigshoffen,Clermont Foot,0,0,0,0,4,12,3,4,1,9,0,0,0,0,post,,,,,,,round-of-64,,,,H,Penaltılar 4-3,0,,,,api1,16416,99
+974203,CDF,07/01/2023,14:30,Lyon,Metz,2,1,0,0,19,6,4,1,9,5,0,0,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,80,112
+974182,CDF,07/01/2023,17:00,AS Monaco,Rodez Aveyron,2,2,2,1,19,10,10,4,7,5,1,2,0,0,post,,,,,,,round-of-64,,,,A,Penaltılar 4-5,0,,,,api1,91,1301
+974183,CDF,07/01/2023,17:00,Le Puy,Nice,1,0,1,0,5,21,2,4,2,5,0,0,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,3069,84
+974189,CDF,07/01/2023,17:00,Plabennec,Vannes OC,2,0,1,0,,,,,0,0,1,4,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,9311,3129
+974190,CDF,07/01/2023,17:00,Granville,Chamois Niortais FC,0,3,0,0,11,11,3,7,5,1,2,1,1,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3185,113
+974195,CDF,07/01/2023,17:00,ES Thaon,SC Amiens,0,0,0,0,18,18,2,3,9,7,2,3,1,0,post,,,,,,,round-of-64,,,,H,Penaltılar 4-2,0,,,,api1,3123,87
+974204,CDF,07/01/2023,17:00,Villerupt Thil,Annecy,1,6,1,4,4,21,2,12,2,4,2,1,1,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,13675,3012
+981285,CDF,07/01/2023,17:00,Vire,Nantes,0,2,0,1,9,18,3,7,0,7,1,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3243,83
+974191,CDF,07/01/2023,19:45,Bordeaux,Stade Rennais,1,2,1,1,13,13,2,5,4,7,0,1,1,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,78,94
+974187,CDF,08/01/2023,14:30,La Châtaigneraie,Lorient,0,6,0,2,,,,,2,13,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3066,97
+974194,CDF,08/01/2023,14:30,Belfort,Olympique St Quentin,3,1,2,1,12,16,4,6,2,6,3,2,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,1311,3091
+974197,CDF,08/01/2023,14:30,Loon Plage FC,Stade de Reims,0,7,0,1,5,15,1,9,1,9,2,2,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,13654,93
+974205,CDF,08/01/2023,14:30,Chamalières,Bourges Foot,0,0,0,0,8,11,3,3,4,6,2,1,0,0,post,,,,,,,round-of-64,,,,H,Penaltılar 6-5,0,,,,api1,3033,17360
+977793,CDF,08/01/2023,14:30,Jura Sud Foot,Ajaccio,1,2,0,1,8,12,4,3,3,4,3,1,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,9255,98
+974178,CDF,08/01/2023,17:00,Aubagne,Chambéry Savoie,1,3,0,0,11,9,3,6,2,3,2,2,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,9930,9969
+974185,CDF,08/01/2023,17:00,Lannion,Toulouse,1,7,1,3,10,21,4,13,2,7,0,1,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3067,96
+974188,CDF,08/01/2023,17:00,Stade Pontivy,Les Herbiers,1,4,0,2,5,26,3,11,2,6,0,0,1,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3119,1308
+974192,CDF,08/01/2023,17:00,Dunkerque,AJ Auxerre,2,2,1,2,11,23,4,9,3,8,2,1,0,0,post,,,,,,,round-of-64,,,,A,Penaltılar 4-5,0,,,,api1,1304,108
+974200,CDF,08/01/2023,17:00,Avoine OCC,Vierzon FC,1,2,1,1,,,,,,,1,1,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3151,19617
+974198,CDF,08/01/2023,19:45,Lille,Troyes,2,0,1,0,22,6,8,3,3,6,0,3,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,79,110
+986797,CDF,14/01/2023,17:00,Pays de Cassel,Wasquehal,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,H,Penaltılar 5-4,0,,,,api1,20580,3140
+986136,CDF,20/01/2023,20:10,Marseille,Stade Rennais,1,0,0,0,11,5,3,1,2,4,1,2,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,81,94
+986127,CDF,21/01/2023,14:30,Chambéry Savoie,Lyon,0,3,0,2,15,19,6,12,5,5,0,1,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,9969,80
+986123,CDF,21/01/2023,17:00,Plabennec,Grenoble,0,1,0,1,11,4,5,2,6,3,1,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,9311,101
+986124,CDF,21/01/2023,17:00,Chamalières,Paris FC,0,4,0,2,12,7,2,7,2,4,2,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,3033,114
+986130,CDF,21/01/2023,17:00,Bastia,Lorient,1,1,0,0,15,6,5,2,6,5,2,1,0,0,post,,,,,,,round-of-32,,,,A,Penaltılar 1-4,0,,,,api1,1305,97
+986134,CDF,21/01/2023,17:00,Les Herbiers,Stade de Reims,0,3,0,1,7,12,1,5,8,1,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,1308,93
+986137,CDF,21/01/2023,17:00,Toulouse,Ajaccio,2,0,0,0,12,9,3,2,,,1,1,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,96,98
+986138,CDF,21/01/2023,17:00,Grasse,Rodez Aveyron,0,0,0,0,16,9,5,3,5,8,2,0,0,0,post,,,,,,,round-of-32,,,,A,Penaltılar 4-5,0,,,,api1,9257,1301
+986128,CDF,21/01/2023,19:45,Strasbourg Koenigshoffen,Angers,0,1,0,1,11,20,3,8,2,12,0,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,16416,77
+986125,CDF,22/01/2023,17:30,Chamois Niortais FC,AJ Auxerre,0,4,0,2,12,18,3,8,6,9,0,1,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,113,108
+986126,CDF,22/01/2023,17:30,Lille,Pau,2,0,1,0,23,1,8,1,5,1,0,0,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,79,1297
+986129,CDF,22/01/2023,17:30,ES Thaon,Nantes,0,0,0,0,3,14,0,2,1,8,3,3,0,0,post,,,,,,,round-of-32,,,,A,Penaltılar 2-4,0,,,,api1,3123,83
+986131,CDF,22/01/2023,17:30,Le Puy,Vierzon FC,0,0,0,0,19,9,4,1,7,8,0,0,0,0,post,,,,,,,round-of-32,,,,A,Penaltılar 3-5,0,,,,api1,3069,19617
+986135,CDF,22/01/2023,17:30,Belfort,Annecy,1,1,1,0,8,8,2,3,6,1,2,2,1,1,post,,,,,,,round-of-32,,,,A,Penaltılar 3-4,0,,,,api1,1311,3012
+986133,CDF,22/01/2023,20:00,Brest,Lens,1,3,1,3,16,12,4,5,5,0,1,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,106,116
+986132,CDF,23/01/2023,19:45,Pays de Cassel,Paris Saint-Germain,0,7,0,4,1,26,1,13,1,3,1,1,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,20580,85
+993909,CDF,08/02/2023,17:15,Lyon,Lille,2,2,2,1,9,11,5,4,5,13,2,3,0,0,post,,,,,,,round-of-16,,,,H,Penaltılar 4-2,0,,,,api1,80,79
+993910,CDF,08/02/2023,17:15,Toulouse,Stade de Reims,3,1,2,0,11,17,6,4,2,7,2,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,96,93
+993911,CDF,08/02/2023,17:15,Vierzon FC,Grenoble,0,1,0,0,13,17,2,9,8,7,1,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,19617,101
+993912,CDF,08/02/2023,17:15,AJ Auxerre,Rodez Aveyron,2,3,1,1,23,12,11,3,11,2,2,2,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,108,1301
+993914,CDF,08/02/2023,17:15,Paris FC,Annecy,1,1,0,0,7,9,1,6,5,6,0,0,0,0,post,,,,,,,round-of-16,,,,A,Penaltılar 5-6,0,,,,api1,114,3012
+993915,CDF,08/02/2023,17:15,Angers,Nantes,1,1,1,0,9,18,4,8,5,13,0,2,0,0,post,,,,,,,round-of-16,,,,A,Penaltılar 2-4,0,,,,api1,77,83
+993916,CDF,08/02/2023,20:10,Marseille,Paris Saint-Germain,2,1,1,1,16,8,8,3,6,1,2,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,81,85
+993913,CDF,09/02/2023,20:00,Lorient,Lens,1,1,0,1,12,16,5,5,4,4,0,3,0,0,post,,,,,,,round-of-16,,,,A,Penaltılar 2-4,0,,,,api1,97,116
+1004064,CDF,28/02/2023,20:10,Lyon,Grenoble,2,1,2,0,17,17,7,5,3,1,0,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,80,101
+1004066,CDF,01/03/2023,17:15,Nantes,Lens,2,1,1,1,9,20,4,7,3,7,0,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,83,116
+1004065,CDF,01/03/2023,17:45,Toulouse,Rodez Aveyron,6,1,5,0,23,10,13,1,12,6,0,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,96,1301
+1004063,CDF,01/03/2023,20:00,Marseille,Annecy,2,2,1,0,19,4,6,4,10,3,0,0,0,0,post,,,,,,,quarterfinals,,,,A,Penaltılar 6-7,0,,,,api1,81,3012
+1011758,CDF,05/04/2023,20:10,Nantes,Lyon,1,0,0,0,11,14,6,1,4,7,1,2,0,0,post,,,,,,,semifinals,,,,H,,0,,,,api1,83,80
+1011759,CDF,06/04/2023,19:45,Annecy,Toulouse,1,2,1,1,8,12,6,3,5,4,2,1,0,0,post,,,,,,,semifinals,,,,A,,0,,,,api1,3012,96
+1020767,CDF,29/04/2023,20:00,Nantes,Toulouse,1,5,0,4,7,13,3,7,4,5,3,2,0,0,post,,,,,,,final,,,,A,,1,,,,api1,83,96

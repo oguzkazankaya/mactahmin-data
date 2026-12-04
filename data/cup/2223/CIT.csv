@@ -1,0 +1,46 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+897501,CIT,30/07/2022,17:00,Sudtirol,FeralpiSalo,1,3,0,1,,,,,,,1,1,0,0,post,,,,,,,preliminary-round,,,,A,,0,,,,api1,1578,884
+897502,CIT,31/07/2022,19:30,Modena,Catanzaro,3,1,2,0,,,,,3,6,2,1,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,api1,899,1687
+897503,CIT,31/07/2022,20:00,Bari,Padova,3,0,2,0,,,,,3,5,1,0,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,api1,508,870
+897504,CIT,31/07/2022,20:00,Palermo,Reggiana,3,2,2,0,,,,,3,1,1,3,0,0,post,,,,,,,preliminary-round,,,,H,,0,,,,api1,522,880
+897489,CIT,05/08/2022,16:45,Cagliari,Perugia,3,2,1,1,12,9,3,3,7,2,0,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,490,524
+927060,CIT,05/08/2022,17:00,Udinese,FeralpiSalo,2,1,1,0,10,7,2,5,8,2,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,494,884
+897490,CIT,05/08/2022,20:00,Lecce,Cittadella,2,3,0,0,16,20,3,6,,,1,3,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,867,510
+897491,CIT,05/08/2022,20:15,Sampdoria,Reggina,1,0,0,0,10,8,3,2,3,7,0,5,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,498,1692
+897492,CIT,06/08/2022,16:45,Pisa,Brescia,1,4,1,1,13,19,5,7,8,0,0,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,801,518
+897493,CIT,06/08/2022,17:00,Spezia,Como,5,1,1,0,15,7,9,2,8,2,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,515,895
+897494,CIT,06/08/2022,20:00,Empoli,Spal,1,2,0,0,23,12,6,3,,,2,2,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,511,493
+927061,CIT,06/08/2022,20:15,Torino,Palermo,3,0,0,0,15,7,4,5,7,2,1,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,503,522
+897495,CIT,07/08/2022,16:45,Venezia,Ascoli,2,3,0,1,9,15,3,8,2,6,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,517,507
+927062,CIT,07/08/2022,17:00,Hellas Verona,Bari,1,4,1,2,9,11,7,9,4,2,1,2,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,504,508
+897496,CIT,07/08/2022,20:00,Salernitana,Parma,0,2,0,0,20,18,5,7,2,3,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,514,523
+897497,CIT,07/08/2022,20:15,Monza,Frosinone,3,2,2,0,10,14,5,4,3,8,3,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1579,512
+897498,CIT,08/08/2022,16:45,Genoa,Benevento,3,2,2,1,11,4,6,3,9,2,4,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,495,506
+927063,CIT,08/08/2022,17:00,Modena,Sassuolo,3,2,2,1,19,14,8,2,6,10,1,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,899,488
+897499,CIT,08/08/2022,20:00,Cremonese,Ternana,3,2,2,0,15,14,6,5,4,5,3,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,520,516
+897500,CIT,08/08/2022,20:15,Bologna,Cosenza,1,0,0,0,23,4,10,0,6,5,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,500,10137
+964062,CIT,18/10/2022,17:00,Genoa,Spal,1,0,1,0,12,5,4,0,4,3,2,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,495,493
+932180,CIT,18/10/2022,20:00,Torino,Cittadella,4,0,1,0,14,12,8,3,5,4,0,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,503,510
+932179,CIT,19/10/2022,14:00,Spezia,Brescia,3,1,1,0,10,18,6,5,2,12,2,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,515,518
+964063,CIT,19/10/2022,17:00,Parma,Bari,1,0,1,0,11,11,3,5,1,5,0,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,523,508
+964064,CIT,19/10/2022,20:00,Udinese,Monza,2,3,0,1,22,13,5,10,7,3,2,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,494,1579
+964065,CIT,20/10/2022,14:00,Cremonese,Modena,4,2,0,0,35,21,15,5,,,2,2,0,1,post,,,,,,,second-round,,,,H,,0,1,2,2,api1,520,899
+964066,CIT,20/10/2022,17:00,Sampdoria,Ascoli,2,2,1,1,15,10,5,4,11,1,3,2,0,0,post,,,,,,,second-round,,,,H,Penaltılar 9-8,0,,,,api1,498,507
+964067,CIT,20/10/2022,20:00,Bologna,Cagliari,1,0,0,0,17,6,8,0,8,1,1,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,500,490
+967211,CIT,10/01/2023,20:00,Internazionale,Parma,2,1,0,1,11,9,4,6,,,0,2,0,0,post,,,,,,,round-of-16,,,,H,,0,1,1,1,api1,505,523
+967210,CIT,11/01/2023,20:00,AC Milan,Torino,0,1,0,0,34,11,8,3,12,4,0,3,0,1,post,,,,,,,round-of-16,,,,A,,0,,,,api1,489,503
+971890,CIT,12/01/2023,17:00,Fiorentina,Sampdoria,1,0,1,0,13,4,3,0,3,3,1,4,0,1,post,,,,,,,round-of-16,,,,H,,0,,,,api1,502,498
+967214,CIT,12/01/2023,20:00,AS Roma,Genoa,1,0,0,0,25,7,5,2,16,1,2,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,497,495
+971891,CIT,17/01/2023,20:00,Napoli,Cremonese,2,2,2,1,20,7,6,2,5,2,2,6,0,1,post,,,,,,,round-of-16,,,,A,Penaltılar 4-5,0,,,,api1,492,520
+967212,CIT,19/01/2023,14:00,Atalanta,Spezia,5,2,3,2,18,9,6,4,4,0,1,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,499,515
+971892,CIT,19/01/2023,17:00,Lazio,Bologna,1,0,1,0,14,3,6,0,5,2,2,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,487,500
+967213,CIT,19/01/2023,20:00,Juventus,Monza,2,1,1,1,11,9,6,3,2,9,0,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,496,1579
+992448,CIT,31/01/2023,20:00,Internazionale,Atalanta,1,0,0,0,14,10,3,1,6,3,4,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,505,499
+987697,CIT,01/02/2023,17:00,Fiorentina,Torino,2,1,0,0,22,11,7,7,6,5,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,502,503
+990583,CIT,01/02/2023,20:00,AS Roma,Cremonese,1,2,0,1,18,7,6,4,4,0,2,4,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,497,520
+992449,CIT,02/02/2023,20:00,Juventus,Lazio,1,0,1,0,12,11,5,1,5,1,3,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,496,487
+1004771,CIT,04/04/2023,20:00,Juventus,Internazionale,1,1,0,0,10,12,3,4,4,3,1,2,1,2,post,,,,,,,semifinals,1,,,,,0,,,,api1,496,505
+998275,CIT,05/04/2023,20:00,Cremonese,Fiorentina,0,2,0,1,7,24,3,11,1,4,0,1,1,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,520,502
+1004772,CIT,26/04/2023,20:00,Internazionale,Juventus,1,0,1,0,11,5,4,3,3,3,1,1,0,0,post,,,,,,,semifinals,2,2,1,H,,0,,,,api1,505,496
+998276,CIT,27/04/2023,20:00,Fiorentina,Cremonese,0,0,0,0,13,2,1,2,12,3,2,2,0,0,post,,,,,,,semifinals,2,2,0,H,,0,,,,api1,502,520
+1023806,CIT,24/05/2023,20:00,Fiorentina,Internazionale,1,2,1,2,19,11,6,4,8,4,2,1,0,0,post,,,,,,,final,,,,A,,1,,,,api1,502,505

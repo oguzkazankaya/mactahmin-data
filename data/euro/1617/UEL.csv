@@ -1,0 +1,206 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+350184,UEL,15/09/2016,16:00,FK Qarabag,Slovan Liberec,2,2,1,1,13,7,6,5,7,1,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,556,782
+350185,UEL,15/09/2016,18:00,Rapid Vienna,Racing Genk,3,2,0,1,18,13,7,7,1,4,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,781,742
+350186,UEL,15/09/2016,18:00,Sassuolo,Athletic Club,3,0,0,0,6,13,4,2,1,6,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,488,531
+350187,UEL,15/09/2016,18:00,Viktoria Plzen,AS Roma,1,1,1,1,7,9,5,3,8,7,5,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,567,497
+350188,UEL,15/09/2016,18:00,FC Astra Giurgiu,Austria Vienna,2,3,1,2,18,11,5,5,5,3,3,1,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,636,601
+350189,UEL,15/09/2016,18:00,AZ Alkmaar,Dundalk,1,1,0,0,19,10,4,5,7,2,1,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,201,584
+350190,UEL,15/09/2016,18:00,Maccabi Tel-Aviv,Zenit Saint Petersburg,3,4,1,0,8,16,3,9,3,6,4,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,604,596
+350191,UEL,15/09/2016,18:00,Young Boys,Olympiacos,0,1,0,1,12,7,3,2,8,2,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,565,553
+350192,UEL,15/09/2016,18:00,Apoel Nicosia,FC Astana,2,1,0,1,22,6,8,1,7,0,3,6,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,2247,562
+350193,UEL,15/09/2016,18:00,Feyenoord Rotterdam,Manchester United,1,0,0,0,8,18,3,4,4,4,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,209,33
+350194,UEL,15/09/2016,18:00,FC Zorya Luhansk,Fenerbahce,1,1,0,0,10,11,2,3,4,4,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,599,611
+350195,UEL,15/09/2016,18:00,Mainz,Saint-Étienne,1,1,0,0,8,10,2,3,7,6,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,164,1063
+350196,UEL,15/09/2016,18:00,Anderlecht,Qabala,3,1,2,1,26,8,10,3,4,8,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,554,627
+350197,UEL,15/09/2016,20:05,Standard Liege,Celta Vigo,1,1,1,1,8,6,2,2,4,3,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,733,538
+350198,UEL,15/09/2016,20:05,Panathinaikos,Ajax Amsterdam,1,2,1,1,10,14,2,6,4,2,5,3,2,1,post,,,,,,,group-stage,,,,,,0,,,,api1,617,194
+350199,UEL,15/09/2016,20:05,Ankaraspor,FCSB,2,0,0,0,10,8,4,3,8,2,2,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,780,559
+350200,UEL,15/09/2016,20:05,Villarreal,FC Zurich,2,1,2,1,14,7,6,3,4,3,1,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,533,783
+350201,UEL,15/09/2016,20:05,Internazionale,Hapoel Be'er,0,2,0,0,21,15,3,6,13,5,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,563
+350202,UEL,15/09/2016,20:05,Southampton,Sparta Prague,3,0,2,0,13,6,5,2,3,2,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,41,628
+350203,UEL,15/09/2016,20:05,Konyaspor,Shakhtar Donetsk,0,1,0,0,7,17,0,10,1,8,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,607,550
+350204,UEL,15/09/2016,20:05,Braga,KAA Gent,1,1,1,1,16,13,5,4,6,3,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,217,631
+350205,UEL,15/09/2016,20:05,PAOK,Fiorentina,0,0,0,0,10,10,2,4,3,4,5,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,619,502
+350206,UEL,15/09/2016,20:05,RB Salzburg,Krasnodar,0,1,0,1,8,9,1,3,9,4,2,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,571,621
+350207,UEL,15/09/2016,20:05,Nice,Schalke 04,0,1,0,0,9,21,2,8,4,8,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,84,174
+350208,UEL,29/09/2016,16:00,FC Astana,Young Boys,0,0,0,0,11,8,3,2,3,6,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,562,565
+350209,UEL,29/09/2016,16:00,Qabala,Mainz,2,3,0,1,12,23,3,7,2,9,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,627,164
+350210,UEL,29/09/2016,18:00,Ajax Amsterdam,Standard Liege,1,0,1,0,15,12,5,4,4,6,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,194,733
+350211,UEL,29/09/2016,18:00,Celta Vigo,Panathinaikos,2,0,0,0,10,14,3,6,5,5,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,538,617
+350212,UEL,29/09/2016,18:00,FC Zurich,Ankaraspor,2,1,1,0,14,8,6,2,6,2,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,783,780
+350213,UEL,29/09/2016,18:00,FCSB,Villarreal,1,1,1,1,10,8,5,2,5,6,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,559,533
+350214,UEL,29/09/2016,18:00,Sparta Prague,Internazionale,3,1,2,0,10,11,5,3,5,5,4,1,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,628,505
+350215,UEL,29/09/2016,18:00,Hapoel Be'er,Southampton,0,0,0,0,13,11,3,3,3,1,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,563,41
+350216,UEL,29/09/2016,18:00,KAA Gent,Konyaspor,2,0,2,0,11,6,4,3,7,3,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,631,607
+350217,UEL,29/09/2016,18:00,Shakhtar Donetsk,Braga,2,0,1,0,9,5,3,0,5,3,3,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,217
+350218,UEL,29/09/2016,18:00,Fiorentina,FK Qarabag,5,1,3,0,22,10,12,5,7,3,2,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,502,556
+350219,UEL,29/09/2016,18:00,Slovan Liberec,PAOK,1,2,1,1,11,11,3,5,4,5,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,782,619
+350220,UEL,29/09/2016,18:00,Schalke 04,RB Salzburg,3,1,1,0,21,12,9,3,12,3,0,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,174,571
+350221,UEL,29/09/2016,18:00,Krasnodar,Nice,5,2,2,1,13,12,8,4,3,7,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,621,84
+350222,UEL,29/09/2016,20:05,Athletic Club,Rapid Vienna,1,0,0,0,15,1,7,0,8,2,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,531,781
+350223,UEL,29/09/2016,20:05,Racing Genk,Sassuolo,3,1,2,0,20,13,10,2,10,5,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,742,488
+350224,UEL,29/09/2016,20:05,Austria Vienna,Viktoria Plzen,0,0,0,0,6,9,2,1,5,4,2,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,601,567
+350225,UEL,29/09/2016,20:05,AS Roma,FC Astra Giurgiu,4,0,2,0,19,11,5,4,7,1,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,497,636
+350226,UEL,29/09/2016,20:05,Zenit Saint Petersburg,AZ Alkmaar,5,0,1,0,15,12,6,4,4,3,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,596,201
+350227,UEL,29/09/2016,20:05,Dundalk,Maccabi Tel-Aviv,1,0,0,0,11,11,4,1,3,5,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,584,604
+350228,UEL,29/09/2016,20:05,Olympiacos,Apoel Nicosia,0,1,0,1,18,10,6,4,10,1,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,553,2247
+350229,UEL,29/09/2016,20:05,Fenerbahce,Feyenoord Rotterdam,1,0,1,0,13,8,3,4,6,2,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,611,209
+350230,UEL,29/09/2016,20:05,Manchester United,FC Zorya Luhansk,1,0,0,0,15,8,2,1,9,4,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,599
+350231,UEL,29/09/2016,20:05,Saint-Étienne,Anderlecht,1,1,0,0,11,12,4,2,2,4,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1063,554
+350232,UEL,20/10/2016,18:00,Celta Vigo,Ajax Amsterdam,2,2,1,1,12,8,2,3,5,3,1,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,538,194
+350233,UEL,20/10/2016,18:00,Standard Liege,Panathinaikos,2,2,1,2,10,6,3,3,3,2,1,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,733,617
+350234,UEL,20/10/2016,18:00,FCSB,FC Zurich,1,1,0,0,7,18,3,9,3,9,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,559,783
+350235,UEL,20/10/2016,18:00,Ankaraspor,Villarreal,2,2,2,0,10,13,5,5,3,5,1,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,780,533
+350236,UEL,20/10/2016,18:00,Hapoel Be'er,Sparta Prague,0,1,0,0,19,5,3,1,6,0,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,563,628
+350237,UEL,20/10/2016,18:00,Internazionale,Southampton,1,0,0,0,8,13,1,4,6,7,2,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,41
+350238,UEL,20/10/2016,18:00,Shakhtar Donetsk,KAA Gent,5,0,2,0,15,13,6,1,4,4,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,631
+350239,UEL,20/10/2016,18:00,Konyaspor,Braga,1,1,1,0,9,15,2,1,4,6,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,607,217
+350240,UEL,20/10/2016,18:00,Slovan Liberec,Fiorentina,1,3,0,2,19,10,7,8,10,6,4,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,782,502
+350241,UEL,20/10/2016,18:00,FK Qarabag,PAOK,2,0,0,0,13,5,3,1,0,1,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,556,619
+350242,UEL,20/10/2016,18:00,Krasnodar,Schalke 04,0,1,0,1,10,14,4,4,5,3,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,621,174
+350243,UEL,20/10/2016,18:00,RB Salzburg,Nice,0,1,0,1,12,9,4,4,4,3,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,571,84
+350244,UEL,20/10/2016,20:05,Racing Genk,Athletic Club,2,0,1,0,11,10,7,3,6,8,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,742,531
+350245,UEL,20/10/2016,20:05,Rapid Vienna,Sassuolo,1,1,1,0,25,12,7,4,9,2,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,781,488
+350246,UEL,20/10/2016,20:05,AS Roma,Austria Vienna,3,3,2,1,12,12,6,5,6,2,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,497,601
+350247,UEL,20/10/2016,20:05,Viktoria Plzen,FC Astra Giurgiu,1,2,0,1,16,16,6,9,5,2,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,567,636
+350248,UEL,20/10/2016,20:05,Dundalk,Zenit Saint Petersburg,1,2,0,0,8,8,3,3,2,4,1,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,584,596
+350249,UEL,20/10/2016,20:05,AZ Alkmaar,Maccabi Tel-Aviv,1,2,0,1,17,9,4,3,4,6,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,201,604
+350250,UEL,20/10/2016,20:05,Olympiacos,FC Astana,4,1,3,0,22,9,9,4,7,3,2,6,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,553,562
+350251,UEL,20/10/2016,20:05,Young Boys,Apoel Nicosia,3,1,1,1,19,7,9,1,5,1,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,565,2247
+350252,UEL,20/10/2016,20:05,Manchester United,Fenerbahce,4,1,3,0,11,6,6,3,2,7,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,611
+350253,UEL,20/10/2016,20:05,Feyenoord Rotterdam,FC Zorya Luhansk,1,0,0,0,15,11,4,0,6,6,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,209,599
+350254,UEL,20/10/2016,20:05,Saint-Étienne,Qabala,1,0,0,0,25,5,7,1,6,6,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1063,627
+350255,UEL,20/10/2016,20:05,Mainz,Anderlecht,1,1,1,0,13,6,3,3,3,1,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,164,554
+350256,UEL,03/11/2016,16:00,FC Astana,Olympiacos,1,1,1,1,9,17,3,5,3,7,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,562,553
+350257,UEL,03/11/2016,18:00,Athletic Club,Racing Genk,5,3,3,1,18,8,5,4,4,9,1,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,531,742
+350258,UEL,03/11/2016,18:00,Sassuolo,Rapid Vienna,2,2,2,0,6,8,4,4,4,2,5,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,488,781
+350259,UEL,03/11/2016,18:00,Austria Vienna,AS Roma,2,4,1,2,15,13,4,7,3,3,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,601,497
+350260,UEL,03/11/2016,18:00,FC Astra Giurgiu,Viktoria Plzen,1,1,1,1,11,9,6,2,3,6,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,636,567
+350261,UEL,03/11/2016,18:00,Zenit Saint Petersburg,Dundalk,2,1,1,0,21,6,8,2,5,1,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,596,584
+350262,UEL,03/11/2016,18:00,Maccabi Tel-Aviv,AZ Alkmaar,0,0,0,0,12,9,3,1,7,2,4,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,604,201
+350263,UEL,03/11/2016,18:00,Apoel Nicosia,Young Boys,1,0,0,0,12,7,3,1,3,4,1,4,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,2247,565
+350264,UEL,03/11/2016,18:00,Fenerbahce,Manchester United,2,1,1,0,8,9,4,3,0,9,5,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,611,33
+350265,UEL,03/11/2016,18:00,FC Zorya Luhansk,Feyenoord Rotterdam,1,1,1,1,20,7,3,2,3,2,1,4,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,599,209
+350266,UEL,03/11/2016,18:00,Qabala,Saint-Étienne,1,2,1,1,15,12,4,6,1,3,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,627,1063
+350267,UEL,03/11/2016,18:00,Anderlecht,Mainz,6,1,2,1,13,14,9,3,2,6,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,554,164
+350268,UEL,03/11/2016,20:05,Ajax Amsterdam,Celta Vigo,3,2,1,0,15,8,7,4,6,3,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,194,538
+350269,UEL,03/11/2016,20:05,Panathinaikos,Standard Liege,0,3,0,0,9,14,2,6,3,10,3,2,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,617,733
+350270,UEL,03/11/2016,20:05,FC Zurich,FCSB,0,0,0,0,14,8,5,1,5,5,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,783,559
+350271,UEL,03/11/2016,20:05,Villarreal,Ankaraspor,1,2,0,1,15,10,8,8,6,1,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,533,780
+350272,UEL,03/11/2016,20:05,Sparta Prague,Hapoel Be'er,2,0,2,0,10,8,2,2,4,3,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,628,563
+350273,UEL,03/11/2016,20:05,Southampton,Internazionale,2,1,0,1,23,5,6,3,9,3,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,41,505
+350274,UEL,03/11/2016,20:05,KAA Gent,Shakhtar Donetsk,3,5,1,3,10,11,5,7,9,5,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,631,550
+350275,UEL,03/11/2016,20:05,Braga,Konyaspor,3,1,2,1,19,9,5,2,4,4,2,5,1,1,post,,,,,,,group-stage,,,,,,0,,,,api1,217,607
+350276,UEL,03/11/2016,20:05,Fiorentina,Slovan Liberec,3,0,2,0,11,10,4,1,1,4,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,502,782
+350277,UEL,03/11/2016,20:05,PAOK,FK Qarabag,0,1,0,0,11,6,1,1,6,2,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,619,556
+350278,UEL,03/11/2016,20:05,Schalke 04,Krasnodar,2,0,2,0,9,17,6,2,2,3,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,174,621
+350279,UEL,03/11/2016,20:05,Nice,RB Salzburg,0,2,0,0,14,13,3,5,4,7,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,84,571
+350280,UEL,24/11/2016,16:00,Zenit Saint Petersburg,Maccabi Tel-Aviv,2,0,1,0,4,13,2,3,3,6,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,596,604
+350281,UEL,24/11/2016,16:00,FC Astana,Apoel Nicosia,2,1,0,1,21,6,7,1,3,3,4,1,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,562,2247
+350282,UEL,24/11/2016,16:00,Fenerbahce,FC Zorya Luhansk,2,0,0,0,14,13,4,0,7,7,1,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,611,599
+350283,UEL,24/11/2016,16:00,Qabala,Anderlecht,1,3,1,1,7,29,1,9,2,7,1,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,627,554
+350284,UEL,24/11/2016,18:00,Celta Vigo,Standard Liege,1,1,1,0,13,16,2,5,3,10,1,4,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,538,733
+350285,UEL,24/11/2016,18:00,Ajax Amsterdam,Panathinaikos,2,0,1,0,12,5,2,1,4,0,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,194,617
+350286,UEL,24/11/2016,18:00,FCSB,Ankaraspor,2,1,0,1,19,11,6,5,6,2,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,559,780
+350287,UEL,24/11/2016,18:00,FC Zurich,Villarreal,1,1,0,1,9,14,3,9,3,4,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,783,533
+350288,UEL,24/11/2016,18:00,Hapoel Be'er,Internazionale,3,2,0,2,20,9,9,3,4,3,4,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,563,505
+350289,UEL,24/11/2016,18:00,Sparta Prague,Southampton,1,0,1,0,6,12,4,3,0,5,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,628,41
+350290,UEL,24/11/2016,18:00,Shakhtar Donetsk,Konyaspor,4,0,2,0,10,5,4,2,0,1,4,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,607
+350291,UEL,24/11/2016,18:00,KAA Gent,Braga,2,2,2,2,14,9,3,5,5,1,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,631,217
+350292,UEL,24/11/2016,18:00,Slovan Liberec,FK Qarabag,3,0,1,0,17,11,4,3,5,4,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,782,556
+350293,UEL,24/11/2016,18:00,Fiorentina,PAOK,2,3,1,2,19,10,5,7,5,0,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,502,619
+350294,UEL,24/11/2016,18:00,Krasnodar,RB Salzburg,1,1,0,1,9,18,2,6,2,4,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,621,571
+350295,UEL,24/11/2016,18:00,Schalke 04,Nice,2,0,1,0,17,16,5,5,2,6,2,4,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,174,84
+350296,UEL,24/11/2016,20:05,Racing Genk,Rapid Vienna,1,0,1,0,14,9,4,2,4,7,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,742,781
+350297,UEL,24/11/2016,20:05,Athletic Club,Sassuolo,3,2,1,1,11,9,5,4,16,4,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,531,488
+350298,UEL,24/11/2016,20:05,AS Roma,Viktoria Plzen,4,1,1,1,23,7,12,3,4,4,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,497,567
+350299,UEL,24/11/2016,20:05,Austria Vienna,FC Astra Giurgiu,1,2,0,0,10,18,2,5,5,3,2,7,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,601,636
+350300,UEL,24/11/2016,20:05,Dundalk,AZ Alkmaar,0,1,0,1,7,16,1,8,6,7,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,584,201
+350301,UEL,24/11/2016,20:05,Olympiacos,Young Boys,1,1,0,0,19,6,4,2,5,3,4,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,553,565
+350302,UEL,24/11/2016,20:05,Manchester United,Feyenoord Rotterdam,4,0,1,0,22,5,12,3,6,1,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,209
+350303,UEL,24/11/2016,20:05,Saint-Étienne,Mainz,0,0,0,0,7,17,1,5,4,3,1,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1063,164
+350304,UEL,08/12/2016,16:00,Ankaraspor,FC Zurich,2,0,0,0,15,9,5,1,5,0,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,780,783
+350305,UEL,08/12/2016,16:00,Villarreal,FCSB,2,1,1,0,17,8,9,4,6,2,2,4,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,533,559
+350306,UEL,08/12/2016,16:00,Konyaspor,KAA Gent,0,1,0,0,5,20,1,6,2,7,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,607,631
+350307,UEL,08/12/2016,16:00,Braga,Shakhtar Donetsk,2,4,1,2,15,8,7,5,6,3,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,217,550
+350308,UEL,08/12/2016,16:00,FK Qarabag,Fiorentina,1,2,0,0,7,10,4,3,1,1,2,1,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,556,502
+350309,UEL,08/12/2016,16:00,PAOK,Slovan Liberec,2,0,1,0,19,5,5,1,6,0,4,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,619,782
+350310,UEL,08/12/2016,18:00,Rapid Vienna,Athletic Club,1,1,0,0,9,8,3,4,2,5,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,781,531
+350311,UEL,08/12/2016,18:00,Viktoria Plzen,Austria Vienna,3,2,1,2,10,14,5,5,5,7,3,4,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,567,601
+350312,UEL,08/12/2016,18:00,FC Astra Giurgiu,AS Roma,0,0,0,0,7,8,4,1,2,6,3,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,636,497
+350313,UEL,08/12/2016,18:00,AZ Alkmaar,Zenit Saint Petersburg,3,2,2,0,24,11,9,2,10,7,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,201,596
+350314,UEL,08/12/2016,18:00,Maccabi Tel-Aviv,Dundalk,2,1,2,1,21,6,8,1,10,2,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,604,584
+350315,UEL,08/12/2016,18:00,Young Boys,FC Astana,3,0,0,0,16,11,8,2,3,6,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,565,562
+350316,UEL,08/12/2016,18:00,Apoel Nicosia,Olympiacos,2,0,1,0,6,13,1,5,2,9,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,2247,553
+350317,UEL,08/12/2016,18:00,Feyenoord Rotterdam,Fenerbahce,0,1,0,1,21,7,5,3,12,4,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,209,611
+350318,UEL,08/12/2016,18:00,FC Zorya Luhansk,Manchester United,0,2,0,0,6,19,2,7,2,9,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,599,33
+350319,UEL,08/12/2016,18:00,Mainz,Qabala,2,0,2,0,23,7,8,0,7,3,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,164,627
+350320,UEL,08/12/2016,18:00,Anderlecht,Saint-Étienne,2,3,2,0,7,10,5,3,7,3,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,554,1063
+350321,UEL,08/12/2016,20:05,Standard Liege,Ajax Amsterdam,1,1,0,1,17,14,4,6,6,4,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,733,194
+350322,UEL,08/12/2016,20:05,Panathinaikos,Celta Vigo,0,2,0,1,7,7,1,2,1,3,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,617,538
+350323,UEL,08/12/2016,20:05,Internazionale,Sparta Prague,2,1,1,0,12,6,6,2,0,4,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,628
+350324,UEL,08/12/2016,20:05,Southampton,Hapoel Be'er,1,1,0,0,15,8,5,1,7,1,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,41,563
+350325,UEL,08/12/2016,20:05,RB Salzburg,Schalke 04,2,0,1,0,19,15,5,8,5,12,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,571,174
+350326,UEL,08/12/2016,20:05,Nice,Krasnodar,2,1,0,0,14,8,8,2,4,2,2,1,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,84,621
+350327,UEL,09/12/2016,11:30,Sassuolo,Racing Genk,0,2,0,0,8,19,1,3,6,7,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,488,742
+350152,UEL,16/02/2017,16:00,Krasnodar,Fenerbahce,1,0,1,0,7,2,3,2,2,2,3,2,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,621,611
+350154,UEL,16/02/2017,18:00,Olympiacos,Ankaraspor,0,0,0,0,11,5,5,0,11,3,4,4,1,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,553,780
+350156,UEL,16/02/2017,18:00,FC Astra Giurgiu,Racing Genk,2,2,1,1,9,7,3,5,6,7,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,636,742
+350158,UEL,16/02/2017,18:00,Ludogorets Razgrad,F.C. København,1,2,0,1,16,7,5,2,5,3,2,3,0,1,post,,,,,,,round-of-32,1,,,,,0,,,,api1,566,400
+350160,UEL,16/02/2017,18:00,Celta Vigo,Shakhtar Donetsk,0,1,0,1,9,5,1,2,7,0,3,5,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,538,550
+350162,UEL,16/02/2017,18:00,KAA Gent,Tottenham Hotspur,1,0,0,0,11,13,2,4,5,0,0,2,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,631,47
+350164,UEL,16/02/2017,18:00,FC Rostov,Sparta Prague,4,0,3,0,24,4,9,1,6,3,0,2,0,1,post,,,,,,,round-of-32,1,,,,,0,,,,api1,779,628
+350166,UEL,16/02/2017,18:00,Borussia Mönchengladbach,Fiorentina,0,1,0,1,18,8,3,4,5,3,1,2,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,163,502
+350168,UEL,16/02/2017,18:00,AZ Alkmaar,Lyon,1,4,0,2,13,14,5,7,14,5,1,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,201,80
+350170,UEL,16/02/2017,20:05,Manchester United,Saint-Étienne,3,0,1,0,21,14,8,0,5,1,4,1,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,33,1063
+350172,UEL,16/02/2017,20:05,PAOK,Schalke 04,0,3,0,1,9,11,2,5,4,3,3,4,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,619,174
+350174,UEL,16/02/2017,20:05,Athletic Club,Apoel Nicosia,3,2,1,1,23,3,6,3,15,0,2,4,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,531,2247
+350176,UEL,16/02/2017,20:05,Legia Warsaw,Ajax Amsterdam,0,0,0,0,9,15,2,5,8,9,2,2,0,1,post,,,,,,,round-of-32,1,,,,,0,,,,api1,339,194
+350178,UEL,16/02/2017,20:05,Anderlecht,Zenit Saint Petersburg,2,0,2,0,14,14,6,7,3,8,2,1,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,554,596
+350180,UEL,16/02/2017,20:05,Villarreal,AS Roma,0,4,0,1,15,15,7,7,5,5,1,1,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,533,497
+350182,UEL,16/02/2017,20:05,Hapoel Be'er,Besiktas,1,3,1,1,12,11,5,4,3,2,1,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,563,549
+350153,UEL,22/02/2017,17:00,Fenerbahce,Krasnodar,1,1,1,1,20,9,6,4,8,2,4,4,0,0,post,,,,,,,round-of-32,2,1,2,A,,0,,,,api1,611,621
+350171,UEL,22/02/2017,17:00,Saint-Étienne,Manchester United,0,1,0,1,15,8,3,3,4,5,1,1,0,1,post,,,,,,,round-of-32,2,0,4,A,,0,,,,api1,1063,33
+350173,UEL,22/02/2017,17:00,Schalke 04,PAOK,1,1,1,1,15,13,7,3,5,2,3,2,0,0,post,,,,,,,round-of-32,2,4,1,H,,0,,,,api1,174,619
+350155,UEL,23/02/2017,16:00,Ankaraspor,Olympiacos,0,3,0,0,20,16,4,7,7,6,2,0,0,0,post,,,,,,,round-of-32,2,0,3,A,,0,,,,api1,780,553
+350175,UEL,23/02/2017,18:00,Apoel Nicosia,Athletic Club,2,0,0,0,6,18,3,4,0,10,3,4,1,1,post,,,,,,,round-of-32,2,4,3,H,,0,,,,api1,2247,531
+350177,UEL,23/02/2017,18:00,Ajax Amsterdam,Legia Warsaw,1,0,0,0,18,9,5,3,7,5,4,0,0,0,post,,,,,,,round-of-32,2,1,0,H,,0,,,,api1,194,339
+350179,UEL,23/02/2017,18:00,Zenit Saint Petersburg,Anderlecht,3,1,1,0,13,3,5,1,7,5,3,3,0,0,post,,,,,,,round-of-32,2,3,3,H,,0,,,,api1,596,554
+350181,UEL,23/02/2017,18:00,AS Roma,Villarreal,0,1,0,1,9,14,4,7,6,7,1,1,1,0,post,,,,,,,round-of-32,2,4,1,H,,0,,,,api1,497,533
+350183,UEL,23/02/2017,18:00,Besiktas,Hapoel Be'er,2,1,1,0,24,17,8,5,10,6,1,1,0,0,post,,,,,,,round-of-32,2,5,2,H,,0,,,,api1,549,563
+350157,UEL,23/02/2017,20:05,Racing Genk,FC Astra Giurgiu,1,0,0,0,11,7,4,1,4,6,3,6,0,0,post,,,,,,,round-of-32,2,3,2,H,,0,,,,api1,742,636
+350159,UEL,23/02/2017,20:05,F.C. København,Ludogorets Razgrad,0,0,0,0,11,23,5,3,2,5,2,3,0,0,post,,,,,,,round-of-32,2,2,1,H,,0,,,,api1,400,566
+350161,UEL,23/02/2017,20:05,Shakhtar Donetsk,Celta Vigo,0,2,0,0,15,21,8,11,,,3,3,0,0,post,,,,,,,round-of-32,2,1,2,A,,0,1,0,1,api1,550,538
+350163,UEL,23/02/2017,20:05,Tottenham Hotspur,KAA Gent,2,2,1,1,25,5,3,1,9,2,5,5,1,0,post,,,,,,,round-of-32,2,2,3,A,,0,,,,api1,47,631
+350165,UEL,23/02/2017,20:05,Sparta Prague,FC Rostov,1,1,0,1,10,4,3,2,2,1,2,3,1,0,post,,,,,,,round-of-32,2,1,5,A,,0,,,,api1,628,779
+350167,UEL,23/02/2017,20:05,Fiorentina,Borussia Mönchengladbach,2,4,2,1,13,14,6,8,4,3,2,2,0,0,post,,,,,,,round-of-32,2,3,4,A,,0,,,,api1,502,163
+350169,UEL,23/02/2017,20:05,Lyon,AZ Alkmaar,7,1,4,1,15,11,9,5,5,2,2,2,0,0,post,,,,,,,round-of-32,2,11,2,H,,0,,,,api1,80,201
+350136,UEL,09/03/2017,18:00,Apoel Nicosia,Anderlecht,0,1,0,1,12,13,1,4,9,1,2,4,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,2247,554
+350138,UEL,09/03/2017,18:00,FC Rostov,Manchester United,1,1,0,1,9,9,5,2,2,4,4,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,779,33
+350140,UEL,09/03/2017,18:00,F.C. København,Ajax Amsterdam,2,1,1,1,14,18,5,5,5,8,1,4,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,400,194
+350142,UEL,09/03/2017,20:05,Celta Vigo,Krasnodar,2,1,0,0,16,6,6,2,4,2,0,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,538,621
+350144,UEL,09/03/2017,20:05,Olympiacos,Besiktas,1,1,1,0,8,16,2,5,0,5,0,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,553,549
+350146,UEL,09/03/2017,20:05,KAA Gent,Racing Genk,2,5,1,4,10,13,7,8,7,4,3,0,1,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,631,742
+350148,UEL,09/03/2017,20:05,Schalke 04,Borussia Mönchengladbach,1,1,1,1,23,5,9,3,5,0,2,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,174,163
+350150,UEL,09/03/2017,20:05,Lyon,AS Roma,4,2,1,2,23,16,12,8,8,4,1,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,80,497
+350143,UEL,16/03/2017,18:00,Krasnodar,Celta Vigo,0,2,0,0,12,8,5,4,4,2,4,1,1,0,post,,,,,,,round-of-16,2,1,4,A,,0,,,,api1,621,538
+350145,UEL,16/03/2017,18:00,Besiktas,Olympiacos,4,1,2,1,8,13,5,3,3,7,1,3,1,0,post,,,,,,,round-of-16,2,5,2,H,,0,,,,api1,549,553
+350147,UEL,16/03/2017,18:00,Racing Genk,KAA Gent,1,1,1,0,13,11,3,4,6,4,0,0,0,0,post,,,,,,,round-of-16,2,6,3,H,,0,,,,api1,742,631
+350137,UEL,16/03/2017,20:05,Anderlecht,Apoel Nicosia,1,0,0,0,20,6,7,1,4,2,2,4,0,0,post,,,,,,,round-of-16,2,2,0,H,,0,,,,api1,554,2247
+350139,UEL,16/03/2017,20:05,Manchester United,FC Rostov,1,0,0,0,18,6,4,4,6,2,0,1,0,0,post,,,,,,,round-of-16,2,2,1,H,,0,,,,api1,33,779
+350141,UEL,16/03/2017,20:05,Ajax Amsterdam,F.C. København,2,0,2,0,19,7,10,2,11,4,4,5,0,0,post,,,,,,,round-of-16,2,3,2,H,,0,,,,api1,194,400
+350149,UEL,16/03/2017,20:05,Borussia Mönchengladbach,Schalke 04,2,2,2,0,10,20,2,6,5,9,4,3,0,0,post,,,,,,,round-of-16,2,3,3,A,,0,,,,api1,163,174
+350151,UEL,16/03/2017,20:05,AS Roma,Lyon,2,1,1,1,25,8,9,4,11,4,4,4,0,0,post,,,,,,,round-of-16,2,4,5,A,,0,,,,api1,497,80
+350128,UEL,13/04/2017,20:05,Anderlecht,Manchester United,1,1,0,1,12,15,1,7,6,3,1,3,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,554,33
+350130,UEL,13/04/2017,20:05,Celta Vigo,Racing Genk,3,2,3,1,19,11,12,6,6,3,0,3,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,538,742
+350132,UEL,13/04/2017,20:05,Ajax Amsterdam,Schalke 04,2,0,1,0,19,7,12,2,11,3,2,2,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,194,174
+350134,UEL,13/04/2017,20:05,Lyon,Besiktas,2,1,0,1,21,8,5,3,7,4,5,2,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,80,549
+350129,UEL,20/04/2017,20:05,Manchester United,Anderlecht,2,1,1,1,22,18,10,6,,,0,1,0,0,post,,,,,,,quarterfinals,2,3,2,H,,0,1,1,1,api1,33,554
+350131,UEL,20/04/2017,20:05,Racing Genk,Celta Vigo,1,1,0,0,14,11,2,3,6,0,1,3,0,0,post,,,,,,,quarterfinals,2,3,4,A,,0,,,,api1,742,538
+350133,UEL,20/04/2017,20:05,Schalke 04,Ajax Amsterdam,3,2,0,0,19,22,7,9,,,3,3,0,1,post,,,,,,,quarterfinals,2,3,4,A,,0,1,2,0,api1,174,194
+350135,UEL,20/04/2017,20:05,Besiktas,Lyon,2,1,1,1,25,28,9,9,,,2,1,0,0,post,,,,,,,quarterfinals,2,3,3,A,Penaltılar 6-7,0,1,2,1,api1,549,80
+350124,UEL,03/05/2017,17:45,Ajax Amsterdam,Lyon,4,1,2,0,24,13,16,8,6,8,2,1,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,194,80
+350126,UEL,04/05/2017,20:05,Celta Vigo,Manchester United,0,1,0,0,9,10,2,5,4,4,1,2,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,538,33
+350125,UEL,11/05/2017,20:05,Lyon,Ajax Amsterdam,3,1,2,1,23,17,8,3,3,5,5,3,0,1,post,,,,,,,semifinals,2,4,5,A,,0,,,,api1,80,194
+350127,UEL,11/05/2017,20:05,Manchester United,Celta Vigo,1,1,1,0,11,16,4,6,4,8,2,3,1,1,post,,,,,,,semifinals,2,2,1,H,,0,,,,api1,33,538
+350123,UEL,24/05/2017,19:45,Ajax Amsterdam,Manchester United,0,2,0,1,17,7,3,4,5,2,3,3,0,0,post,,,,,,,final,,,,A,,1,,,,api1,194,33

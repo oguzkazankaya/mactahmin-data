@@ -1,0 +1,94 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+716594,EFL,31/07/2021,15:00,AFC Bournemouth,Milton Keynes Dons,5,0,1,0,22,8,13,3,7,2,2,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,35,1348
+716567,EFL,01/08/2021,13:00,Sheffield Wednesday,Huddersfield Town,0,0,0,0,5,15,3,6,1,9,2,4,0,0,post,,,,,,,first-round,,,,A,Penaltılar 2-4,0,,,,api1,74,37
+716569,EFL,10/08/2021,19:00,Hartlepool,Crewe Alexandra,0,1,0,0,17,6,3,4,10,4,0,2,0,1,post,,,,,,,first-round,,,,A,,0,,,,api1,1366,1363
+716593,EFL,10/08/2021,19:00,Cardiff City,Sutton United,3,2,1,1,11,14,3,6,5,7,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,43,1835
+716587,EFL,10/08/2021,19:30,Crawley Town,Gillingham,2,2,0,1,17,8,6,3,4,1,1,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 9-10,0,,,,api1,1362,1347
+716568,EFL,10/08/2021,19:45,Derby County,Salford City,3,3,1,2,18,11,8,6,10,7,2,1,0,0,post,,,,,,,first-round,,,,H,Penaltılar 5-3,0,,,,api1,69,1844
+716570,EFL,10/08/2021,19:45,Shrewsbury Town,Lincoln City,2,2,0,0,18,15,4,6,7,6,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-2,0,,,,api1,1352,1379
+716571,EFL,10/08/2021,19:45,Mansfield Town,Preston North End,0,3,0,1,13,11,3,8,7,1,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1374,59
+716572,EFL,10/08/2021,19:45,Port Vale,Sunderland,1,2,0,1,15,6,4,3,9,4,3,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1351,746
+716573,EFL,10/08/2021,19:45,Sheffield United,Carlisle United,1,0,1,0,16,8,4,2,5,2,2,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,62,1371
+716575,EFL,10/08/2021,19:45,Harrogate Town,Rochdale,,,,,,,,,,,,,,,postponed,,,,,,,first-round,,,,,,0,,,,api1,1842,1339
+716576,EFL,10/08/2021,19:45,Stoke City,Fleetwood Town,2,1,1,0,10,4,4,2,1,3,0,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,75,1336
+716577,EFL,10/08/2021,19:45,Walsall,Doncaster Rovers,0,0,0,0,9,10,1,4,6,9,1,1,0,1,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,,,,api1,1342,1354
+716578,EFL,10/08/2021,19:45,Oldham Athletic,Tranmere Rovers,2,2,0,1,19,8,4,3,11,4,1,1,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-3,0,,,,api1,1349,1381
+716579,EFL,10/08/2021,19:45,Rotherham United,Accrington Stanley,1,2,0,1,13,14,3,3,3,8,1,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,73,1360
+716580,EFL,10/08/2021,19:45,Barrow,Scunthorpe United,1,0,0,0,13,10,4,3,5,6,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1819,1340
+716581,EFL,10/08/2021,19:45,Hull City,Wigan Athletic,1,1,0,0,12,12,1,5,2,2,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 7-8,0,,,,api1,64,61
+716584,EFL,10/08/2021,19:45,Blackburn Rovers,Morecambe,1,2,1,0,18,8,5,2,5,4,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,67,1375
+716585,EFL,10/08/2021,19:45,Cambridge United,Swindon Town,0,0,0,0,6,9,1,2,4,4,3,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 3-1,0,,,,api1,1370,1353
+716586,EFL,10/08/2021,19:45,Exeter City,Wycombe Wanderers,0,0,0,0,10,7,3,1,6,4,1,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,,,,api1,1364,1358
+716590,EFL,10/08/2021,19:45,Ipswich Town,Newport County,0,1,0,1,25,8,6,3,7,4,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,57,1367
+716591,EFL,10/08/2021,19:45,Forest Green Rovers,Bristol City,2,2,1,1,9,6,3,3,1,2,3,2,0,0,post,,,,,,,first-round,,,,H,Penaltılar 6-5,0,,,,api1,1378,56
+716595,EFL,10/08/2021,19:45,Bristol Rovers,Cheltenham Town,0,2,0,0,5,19,1,7,2,6,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1334,1372
+716596,EFL,10/08/2021,19:45,Peterborough United,Plymouth Argyle,0,4,0,2,16,18,6,10,4,3,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1350,1357
+716598,EFL,10/08/2021,19:45,Stevenage,Luton Town,2,2,2,2,10,10,4,6,3,7,1,3,0,0,post,,,,,,,first-round,,,,H,Penaltılar 3-0,0,,,,api1,1368,1359
+716599,EFL,10/08/2021,19:45,Millwall,Portsmouth,2,1,2,1,21,9,8,3,4,1,1,1,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,58,1355
+716600,EFL,10/08/2021,19:45,Birmingham City,Colchester United,1,0,0,0,8,9,2,0,2,5,0,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,54,1361
+716601,EFL,10/08/2021,19:45,Charlton Athletic,AFC Wimbledon,0,1,0,1,6,12,1,3,7,4,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1335,1333
+716582,EFL,10/08/2021,20:00,Bolton Wanderers,Barnsley,0,0,0,0,7,13,2,3,7,0,1,3,0,0,post,,,,,,,first-round,,,,H,Penaltılar 5-4,0,,,,api1,68,747
+716592,EFL,10/08/2021,20:00,Reading,Swansea City,0,3,0,1,6,17,1,9,3,4,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,53,76
+716574,EFL,11/08/2021,19:45,Blackpool,Middlesbrough,3,0,1,0,21,4,5,0,9,3,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1356,70
+716583,EFL,11/08/2021,19:45,Nottingham Forest,Bradford City,2,1,2,0,14,23,4,10,4,9,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,65,1343
+716588,EFL,11/08/2021,19:45,Burton Albion,Oxford United,1,1,0,0,20,12,3,2,6,4,0,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 2-4,0,,,,api1,748,1338
+716589,EFL,11/08/2021,19:45,Coventry City,Northampton Town,1,2,1,0,7,9,2,4,4,4,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1346,1337
+716597,EFL,11/08/2021,19:45,Leyton Orient,Queens Park Rangers,1,1,0,1,12,7,3,1,3,2,1,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-5,0,,,,api1,1373,72
+766549,EFL,24/08/2021,19:00,Oldham Athletic,Accrington Stanley,0,0,0,0,9,15,1,4,1,2,0,2,0,0,post,,,,,,,second-round,,,,H,Penaltılar 5-4,0,,,,api1,1349,1360
+766564,EFL,24/08/2021,19:00,Norwich City,AFC Bournemouth,6,0,3,0,16,2,12,1,4,2,1,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,71,35
+766569,EFL,24/08/2021,19:00,Swansea City,Plymouth Argyle,4,1,1,0,21,8,7,2,4,3,2,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,76,1357
+766551,EFL,24/08/2021,19:45,Wigan Athletic,Bolton Wanderers,0,0,0,0,15,9,6,3,5,3,5,3,0,0,post,,,,,,,second-round,,,,H,Penaltılar 5-4,0,,,,api1,61,68
+766552,EFL,24/08/2021,19:45,Huddersfield Town,Everton,1,2,1,1,10,8,4,4,3,5,2,1,0,1,post,,,,,,,second-round,,,,A,,0,,,,api1,37,45
+766553,EFL,24/08/2021,19:45,Sheffield United,Derby County,2,1,0,1,13,14,2,4,4,5,4,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,62,69
+766554,EFL,24/08/2021,19:45,Stoke City,Doncaster Rovers,2,0,1,0,15,4,6,2,5,3,2,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,75,1354
+766555,EFL,24/08/2021,19:45,Shrewsbury Town,Rochdale,0,2,0,0,3,18,1,5,1,5,2,1,1,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1352,1339
+766557,EFL,24/08/2021,19:45,Morecambe,Preston North End,2,4,1,2,16,13,5,10,5,4,1,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1375,59
+766558,EFL,24/08/2021,19:45,Blackpool,Sunderland,2,3,1,1,16,7,7,5,5,3,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1356,746
+766559,EFL,24/08/2021,19:45,Leeds United,Crewe Alexandra,3,0,0,0,28,4,9,1,9,1,0,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,63,1363
+766560,EFL,24/08/2021,19:45,Barrow,Aston Villa,0,6,0,3,6,16,2,9,4,0,4,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1819,66
+766561,EFL,24/08/2021,19:45,Brentford,Forest Green Rovers,3,1,0,1,17,9,9,2,2,4,0,0,0,1,post,,,,,,,second-round,,,,H,,0,,,,api1,55,1378
+766562,EFL,24/08/2021,19:45,Millwall,Cambridge United,3,1,2,1,18,8,4,5,6,5,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,58,1370
+766565,EFL,24/08/2021,19:45,Cardiff City,Brighton & Hove Albion,0,2,0,1,13,8,4,4,7,2,3,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,43,51
+766566,EFL,24/08/2021,19:45,Birmingham City,Fulham,0,2,0,1,2,17,0,5,1,3,0,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,54,36
+766567,EFL,24/08/2021,19:45,Gillingham,Cheltenham Town,1,1,1,1,7,9,2,3,4,2,0,0,0,0,post,,,,,,,second-round,,,,A,Penaltılar 4-5,0,,,,api1,1347,1372
+766568,EFL,24/08/2021,19:45,Queens Park Rangers,Oxford United,2,0,2,0,16,9,7,1,8,4,1,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,72,1338
+766570,EFL,24/08/2021,19:45,Stevenage,Wycombe Wanderers,2,2,0,1,19,15,7,8,10,7,1,3,0,0,post,,,,,,,second-round,,,,A,Penaltılar 3-5,0,,,,api1,1368,1358
+766572,EFL,24/08/2021,19:45,Northampton Town,AFC Wimbledon,0,1,0,0,6,8,4,3,4,2,2,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1337,1333
+766573,EFL,24/08/2021,19:45,Watford,Crystal Palace,1,0,0,0,9,11,2,4,2,9,3,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,38,52
+766556,EFL,24/08/2021,20:00,Nottingham Forest,Wolverhampton Wanderers,0,4,0,0,2,28,0,13,2,9,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,65,39
+766550,EFL,25/08/2021,19:45,Newcastle United,Burnley,0,0,0,0,18,6,3,1,9,4,0,2,0,0,post,,,,,,,second-round,,,,A,Penaltılar 3-4,0,,,,api1,34,44
+766571,EFL,25/08/2021,19:45,Newport County,Southampton,0,8,0,3,3,24,0,14,2,6,3,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1367,41
+766563,EFL,25/08/2021,20:00,West Bromwich Albion,Arsenal,0,6,0,3,11,14,4,9,5,3,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,60,42
+787048,EFL,21/09/2021,19:45,Queens Park Rangers,Everton,2,2,2,1,11,17,4,6,3,9,2,0,0,0,post,,,,,,,third-round,,,,H,Penaltılar 8-7,0,,,,api1,72,45
+787049,EFL,21/09/2021,19:45,Preston North End,Cheltenham Town,4,1,2,0,22,9,9,4,6,1,1,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,59,1372
+787051,EFL,21/09/2021,19:45,Fulham,Leeds United,0,0,0,0,15,12,6,3,3,4,0,1,0,0,post,,,,,,,third-round,,,,A,Penaltılar 5-6,0,,,,api1,36,63
+787052,EFL,21/09/2021,19:45,Brentford,Oldham Athletic,7,0,5,0,24,5,9,3,3,1,0,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,55,1349
+787053,EFL,21/09/2021,19:45,Watford,Stoke City,1,3,0,1,26,11,7,6,8,1,0,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,38,75
+787055,EFL,21/09/2021,19:45,Wigan Athletic,Sunderland,0,2,0,1,8,15,2,3,4,7,1,3,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,61,746
+787056,EFL,21/09/2021,19:45,Norwich City,Liverpool,0,3,0,1,12,17,5,3,1,8,2,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,71,40
+787057,EFL,21/09/2021,19:45,Burnley,Rochdale,4,1,0,0,22,6,13,2,7,3,1,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,44,1339
+787059,EFL,21/09/2021,19:45,Sheffield United,Southampton,2,2,1,1,9,17,3,6,1,13,1,1,0,0,post,,,,,,,third-round,,,,A,Penaltılar 2-4,0,,,,api1,62,41
+787060,EFL,21/09/2021,19:45,Manchester City,Wycombe Wanderers,6,1,3,1,26,12,14,4,8,4,1,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,50,1358
+787063,EFL,22/09/2021,19:30,Brighton & Hove Albion,Swansea City,2,0,2,0,7,8,3,3,3,4,0,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,51,76
+787050,EFL,22/09/2021,19:45,Manchester United,West Ham United,0,1,0,1,27,9,6,3,7,5,0,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,33,48
+787054,EFL,22/09/2021,19:45,Chelsea,Aston Villa,1,1,0,0,18,10,7,7,10,2,2,1,0,0,post,,,,,,,third-round,,,,H,Penaltılar 4-3,0,,,,api1,49,66
+787058,EFL,22/09/2021,19:45,Arsenal,AFC Wimbledon,3,0,1,0,19,4,5,0,10,2,0,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,42,1333
+787061,EFL,22/09/2021,19:45,Millwall,Leicester City,0,2,0,0,8,7,1,3,3,1,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,58,46
+787062,EFL,22/09/2021,19:45,Wolverhampton Wanderers,Tottenham Hotspur,2,2,1,2,12,9,4,6,6,3,2,1,0,0,post,,,,,,,third-round,,,,A,Penaltılar 2-3,0,,,,api1,39,47
+800352,EFL,26/10/2021,19:45,Chelsea,Southampton,1,1,1,0,23,15,14,7,10,9,0,3,0,0,post,,,,,,,fourth-round,,,,H,Penaltılar 4-3,0,,,,api1,49,41
+800353,EFL,26/10/2021,19:45,Arsenal,Leeds United,2,0,0,0,14,14,4,5,10,4,1,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,42,63
+800358,EFL,26/10/2021,19:45,Queens Park Rangers,Sunderland,0,0,0,0,13,9,3,3,6,4,1,3,0,0,post,,,,,,,fourth-round,,,,A,Penaltılar 1-3,0,,,,api1,72,746
+800354,EFL,27/10/2021,19:45,Stoke City,Brentford,1,2,0,2,8,17,3,6,5,4,1,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,75,55
+800355,EFL,27/10/2021,19:45,West Ham United,Manchester City,0,0,0,0,7,25,2,7,2,9,0,0,0,0,post,,,,,,,fourth-round,,,,H,Penaltılar 5-3,0,,,,api1,48,50
+800356,EFL,27/10/2021,19:45,Leicester City,Brighton & Hove Albion,2,2,2,1,10,16,5,5,3,8,2,0,0,0,post,,,,,,,fourth-round,,,,H,Penaltılar 4-2,0,,,,api1,46,51
+800357,EFL,27/10/2021,19:45,Burnley,Tottenham Hotspur,0,1,0,0,5,10,1,4,2,3,1,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,44,47
+800359,EFL,27/10/2021,19:45,Preston North End,Liverpool,0,2,0,0,9,9,4,4,4,1,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,59,40
+810061,EFL,21/12/2021,19:45,Arsenal,Sunderland,5,1,2,1,19,12,10,6,2,5,1,4,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,42,746
+810060,EFL,22/12/2021,19:45,Tottenham Hotspur,West Ham United,2,1,2,1,10,17,4,5,1,8,0,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,47,48
+810062,EFL,22/12/2021,19:45,Brentford,Chelsea,0,2,0,0,4,15,3,7,3,2,2,2,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,55,49
+810063,EFL,22/12/2021,19:45,Liverpool,Leicester City,3,3,1,3,22,8,6,7,15,2,1,2,0,0,post,,,,,,,quarterfinals,,,,H,Penaltılar 5-4,0,,,,api1,40,46
+820052,EFL,05/01/2022,19:45,Chelsea,Tottenham Hotspur,2,0,2,0,19,5,6,2,5,1,1,0,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,49,47
+820053,EFL,12/01/2022,19:45,Tottenham Hotspur,Chelsea,0,1,0,1,15,13,3,3,7,6,0,0,0,0,post,,,,,,,semifinals,2,0,3,A,,0,,,,api1,47,49
+820051,EFL,13/01/2022,19:45,Liverpool,Arsenal,0,0,0,0,17,3,1,1,8,1,1,1,0,1,post,,,,,,,semifinals,1,,,,,0,,,,api1,40,42
+820050,EFL,20/01/2022,19:45,Arsenal,Liverpool,0,2,0,1,7,11,2,3,5,2,3,3,1,0,post,,,,,,,semifinals,2,0,2,A,,0,,,,api1,42,40
+827495,EFL,27/02/2022,16:30,Chelsea,Liverpool,0,0,0,0,11,20,4,6,,,1,0,0,0,post,,,,,,,final,,,,A,Penaltılar 10-11,1,1,0,0,api1,49,40

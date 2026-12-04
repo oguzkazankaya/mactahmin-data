@@ -1,0 +1,196 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+121708,CDF,10/11/2017,17:30,Nœux-les-Mines,Lens,0,5,0,3,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3207,116
+121709,CDF,11/11/2017,13:00,Trémery,Biesheim,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3239,3025
+121710,CDF,11/11/2017,13:00,La Tour Saint Clair,Gueugnon,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3192,3056
+121711,CDF,11/11/2017,13:00,FCA Troyes,Valenciennes,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3049,105
+121712,CDF,11/11/2017,13:00,Langon-Castets,Colomiers,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3193,3169
+121713,CDF,11/11/2017,14:00,Tournefeuille,Chamois Niortais FC,1,5,1,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3238,113
+121714,CDF,11/11/2017,14:00,Tefana,Rodez Aveyron,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3237,1301
+121715,CDF,11/11/2017,15:00,Villefranche,Sochaux,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,1302,115
+121716,CDF,11/11/2017,15:00,Amnéville,Schiltigheim,1,3,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,1,1,1,api1,3144,3114
+121717,CDF,11/11/2017,15:00,Feignies,Excelsior St-Joseph,1,3,1,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3176,3174
+121718,CDF,11/11/2017,16:00,Chamalières,AJ Auxerre,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3033,108
+121719,CDF,11/11/2017,16:00,Forbach,AS Nancy Lorraine,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3180,102
+121720,CDF,11/11/2017,16:00,US Feurs,Lyon-Duchère,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3177,1295
+121721,CDF,11/11/2017,16:00,Pontarlier,Mulhouse,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3214,3205
+121722,CDF,11/11/2017,16:00,Hazebrouck,US Quevilly,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3059,431
+121723,CDF,11/11/2017,16:00,Grandvillars,Morteau Montlebon,1,3,1,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3184,3085
+121724,CDF,11/11/2017,16:00,Tarentaise,4 Rivières 70,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3236,3142
+121725,CDF,11/11/2017,16:00,AS Etoile Matoury,Avranches,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,Penaltılar 3-2,0,,,,api1,3048,1303
+121726,CDF,11/11/2017,16:00,Entente SSG,Lössi,7,1,5,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,1294,3198
+121727,CDF,11/11/2017,17:00,Moulins-Yzeure Foot 03,Clermont Foot,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3204,99
+121728,CDF,11/11/2017,17:00,Annecy,Grenoble,1,3,1,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3012,101
+121729,CDF,11/11/2017,17:00,Stade Pontivy,Stade Laval,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3119,433
+121730,CDF,11/11/2017,17:00,Épernay,Raon-l'Etape,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3141,3100
+121731,CDF,11/11/2017,17:00,Valdaine,AS Fabregues,0,4,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3240,3175
+121732,CDF,11/11/2017,17:00,Vire,FC Chambly,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3243,1291
+121733,CDF,11/11/2017,17:00,Aviron Bayonnais,Stade Bordelais,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3150,3228
+121734,CDF,11/11/2017,17:00,Romorantin,Diables Noirs,10,1,5,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3220,3170
+121735,CDF,11/11/2017,17:00,Vitre,Saint-Colomban Locminé,5,1,2,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3138,3224
+121736,CDF,11/11/2017,17:00,Etoile de Morne-à-l'Eau,Saint-Lô Manche,1,4,0,4,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3173,3107
+121737,CDF,11/11/2017,17:00,Montauban TG,La Brède,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Penaltılar 3-4,0,,,,api1,3202,3064
+121738,CDF,11/11/2017,17:00,Stade Briochin,Le Geldar,9,1,8,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3229,3194
+121739,CDF,11/11/2017,17:00,Epinal,CS Moulien,6,2,3,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,1309,3203
+121740,CDF,11/11/2017,17:30,Balma,Les Herbiers,0,3,0,3,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3152,1308
+121741,CDF,11/11/2017,17:30,Caen PTT,Le Mans,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3158,1298
+121742,CDF,11/11/2017,17:30,Cambrai,Dunkerque,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3160,1304
+121743,CDF,11/11/2017,17:30,Ittenheim,FCSR Haguenau,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3190,3058
+121744,CDF,11/11/2017,17:30,Concarneau,Golden Lion,7,0,3,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,1300,3053
+121745,CDF,11/11/2017,18:00,Avoine OCC,Chateauroux,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,1,2,2,api1,3151,107
+121746,CDF,11/11/2017,18:00,Seyssinet-Pariset,Bourg-Peronnas,2,3,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3227,430
+121747,CDF,11/11/2017,18:00,Angoulême,Bressuire,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3011,3155
+121748,CDF,11/11/2017,18:00,Arras,Gallia Lucciana,3,2,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,1,1,1,api1,3147,3182
+121749,CDF,11/11/2017,18:00,Club Colonial,Belfort,2,3,1,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3167,1311
+121750,CDF,11/11/2017,18:00,Canet Roussillon FC,"Olympique d""Alès",3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3030,3093
+121751,CDF,11/11/2017,18:30,Les Sables,Saumur,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,1,1,1,api1,3195,3225
+121752,CDF,11/11/2017,19:00,Stade Ygossais,Paris FC,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3230,114
+121753,CDF,12/11/2017,13:00,Évreux,Le Havre AC,3,2,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3244,111
+121754,CDF,12/11/2017,13:00,Les Ulis,Boulogne,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3196,1299
+121755,CDF,12/11/2017,13:00,Feytiat,Cholet,1,6,1,3,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3178,1292
+121756,CDF,12/11/2017,13:00,Mérignac-Arlac,Tarbes,1,4,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3206,3235
+121757,CDF,12/11/2017,13:00,Granville,Vierzon,3,2,1,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3185,3242
+121758,CDF,12/11/2017,13:00,Chaumont,Le Puy,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3165,3069
+121759,CDF,12/11/2017,13:00,Bellevue Nantes,Limoges,3,3,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Penaltılar 1-2,0,,,,api1,3021,3070
+121760,CDF,12/11/2017,13:00,Olympique Marcquois,FC Fleury 91,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3090,3179
+121761,CDF,12/11/2017,13:00,Hégenheim,Saint-Louis Neuweg,2,3,2,3,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3189,3106
+121762,CDF,12/11/2017,13:00,Alberes Argelès,Marseille Endoume,3,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,1,2,2,api1,3143,3199
+121763,CDF,12/11/2017,13:00,Chantilly,Racing Club de France,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3162,3218
+121764,CDF,12/11/2017,13:00,Avallonnais,Hauts Lyonnais,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,Penaltılar 4-2,0,,,,api1,3149,3187
+121765,CDF,12/11/2017,13:00,Plancoët-Arguenon,Changé,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3211,3161
+121766,CDF,12/11/2017,13:00,Vallée de la Gresse,Cluses-Scionzier,4,4,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Penaltılar 0-3,0,,,,api1,3241,3168
+121767,CDF,12/11/2017,13:00,Rombas,ES Thaon,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3219,3123
+121768,CDF,12/11/2017,13:00,Houilles,Bretteville-sur-Odon,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3188,3156
+121769,CDF,12/11/2017,13:00,Quarouble,Choisy Au Bac,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3216,3166
+121770,CDF,12/11/2017,13:00,Séné,Quimperlé,3,2,1,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,1,2,2,api1,3234,3217
+121771,CDF,12/11/2017,13:00,Bron Grand Lyon,Sud Nivernais,0,3,0,3,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3157,3233
+121772,CDF,12/11/2017,13:00,Saint-Amand,Ajaccio,1,3,1,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3105,98
+121773,CDF,12/11/2017,13:00,Cagnes-Le Cros,Gazelec FC Ajaccio,1,4,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3159,100
+121774,CDF,12/11/2017,13:00,Anduzien,Sud Ardèche,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3146,3232
+121775,CDF,12/11/2017,13:00,OS Fives,Entente Itancourt-Neu.,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,Penaltılar 5-4,0,,,,api1,3208,3171
+121776,CDF,12/11/2017,13:30,Stella Maris Douarnenez,Lorient,0,4,0,4,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3120,97
+121777,CDF,12/11/2017,13:30,Geispolsheim,Stade de Reims,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3183,93
+121778,CDF,12/11/2017,13:30,Pays Argentonnais,Tours,0,8,0,5,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3209,432
+121779,CDF,12/11/2017,13:30,Compiègne,Furiani-Agliani,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3042,3181
+121780,CDF,12/11/2017,13:30,Plomelin,Saint-Malo,0,5,0,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3212,3108
+121781,CDF,12/11/2017,13:30,Mont-Pilat,Andrézieux,0,6,0,3,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3201,3009
+121782,CDF,12/11/2017,13:30,Liffré,Vannes OC,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3197,3129
+121783,CDF,12/11/2017,13:30,Essartais,Ancienne Château-Gontier,3,2,1,2,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,1,2,2,api1,3172,3145
+121784,CDF,12/11/2017,13:30,Rungis,Porto Portugais Amiens,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3222,3215
+121785,CDF,12/11/2017,14:00,Chartres,Orléans,3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3164,103
+121786,CDF,12/11/2017,14:00,Gémenos,Martigues,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,1,1,1,api1,3186,3200
+121787,CDF,12/11/2017,14:00,US Lusitanos Saint-Maur,Aubervilliers,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3115,3148
+121788,CDF,12/11/2017,14:00,Chapelain Foot,Bergerac Périgord FC,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3163,3022
+121789,CDF,12/11/2017,14:00,Petite-Île,Beauvais,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3210,3153
+121790,CDF,12/11/2017,14:30,La Courneuve,Blanc Mesnil,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3191,3154
+121791,CDF,12/11/2017,16:00,Plédran,Brest,0,5,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3213,106
+121792,CDF,12/11/2017,19:45,Nimes,Athletico Marseille,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,92,1306
+121793,CDF,18/11/2017,17:00,Saint-Brice,Rouen,1,4,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3223,3221
+121794,CDF,19/11/2017,13:00,Senlis,Vimy,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3226,3136
+121795,CDF,19/11/2017,13:00,Still,Saint Avold Naborienne,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3231,3104
+121664,CDF,01/12/2017,18:30,Biesheim,Lyon-Duchère,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,1,0,0,api1,3025,1295
+121665,CDF,01/12/2017,19:00,Les Herbiers,Romorantin,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,1308,3220
+121666,CDF,02/12/2017,12:30,Rungis,AS Nancy Lorraine,1,6,0,4,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3222,102
+121667,CDF,02/12/2017,12:30,AS Fabregues,Rodez Aveyron,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,Penaltılar 5-4,0,,,,api1,3175,1301
+121668,CDF,02/12/2017,12:30,Avallonnais,Cluses-Scionzier,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,1,0,0,api1,3149,3168
+121669,CDF,02/12/2017,12:30,Houilles,AS Etoile Matoury,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3188,3048
+121670,CDF,02/12/2017,13:00,Évreux,Valenciennes,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3244,105
+121671,CDF,02/12/2017,14:00,Concarneau,Brest,3,2,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,1,2,2,api1,1300,106
+121672,CDF,02/12/2017,14:00,Grenoble,Tarbes,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,101,3235
+121673,CDF,02/12/2017,14:30,Morteau Montlebon,Pontarlier,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3085,3214
+121674,CDF,02/12/2017,15:00,Chateauroux,Cholet,5,3,2,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,107,1292
+121675,CDF,02/12/2017,15:00,Saint-Louis Neuweg,Sochaux,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,Penaltılar 4-5,0,,,,api1,3106,115
+121676,CDF,02/12/2017,15:00,Tarentaise,Bourg-Peronnas,1,2,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3236,430
+121677,CDF,02/12/2017,17:00,Entente SSG,Paris FC,3,2,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,1294,114
+121678,CDF,02/12/2017,17:00,Stade Bordelais,Chamois Niortais FC,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3228,113
+121679,CDF,02/12/2017,17:00,Andrézieux,AJ Auxerre,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,1,1,1,api1,3009,108
+121680,CDF,02/12/2017,17:00,Limoges,Tours,2,4,2,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3070,432
+121681,CDF,02/12/2017,17:00,Canet Roussillon FC,Ajaccio,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3030,98
+121682,CDF,02/12/2017,17:00,Séné,Lorient,1,6,1,4,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3234,97
+121683,CDF,02/12/2017,17:00,Granville,Vitre,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3185,3138
+121684,CDF,02/12/2017,17:00,FC Fleury 91,Raon-l'Etape,4,0,2,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3179,3100
+121685,CDF,02/12/2017,17:00,Moulins-Yzeure Foot 03,Belfort,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3204,1311
+121686,CDF,02/12/2017,17:00,Colomiers,Furiani-Agliani,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3169,3181
+121687,CDF,02/12/2017,17:00,Gueugnon,Angoulême,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,Penaltılar 0-2,0,,,,api1,3056,3011
+121688,CDF,02/12/2017,17:00,Sud Nivernais,Bergerac Périgord FC,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3233,3022
+121689,CDF,02/12/2017,17:00,Stade Briochin,Stade Laval,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3229,433
+121690,CDF,02/12/2017,17:00,Rouen,Chartres,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3221,3164
+121691,CDF,02/12/2017,17:30,Essartais,Saint-Malo,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,1,0,0,api1,3172,3108
+121692,CDF,02/12/2017,17:30,Saint-Lô Manche,Changé,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,Penaltılar 3-1,0,,,,api1,3107,3161
+121693,CDF,02/12/2017,18:00,Arras,Boulogne,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3147,1299
+121694,CDF,02/12/2017,18:00,Hazebrouck,Beauvais,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3059,3153
+121695,CDF,03/12/2017,12:30,OS Fives,Dunkerque,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3208,1304
+121696,CDF,03/12/2017,12:30,Alberes Argelès,Le Puy,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3143,3069
+121697,CDF,03/12/2017,12:30,Rombas,Still,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,1,1,1,api1,3219,3231
+121698,CDF,03/12/2017,12:45,Lens,Stade de Reims,3,2,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,1,1,1,api1,116,93
+121699,CDF,03/12/2017,13:00,La Brède,Aubervilliers,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,1,0,0,api1,3064,3148
+121700,CDF,03/12/2017,13:30,Anduzien,Nimes,1,3,1,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3146,92
+121701,CDF,03/12/2017,13:30,Saumur,Vannes OC,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,Penaltılar 5-6,0,,,,api1,3225,3129
+121702,CDF,03/12/2017,14:00,FCSR Haguenau,FC Chambly,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3058,1291
+121703,CDF,03/12/2017,14:00,Schiltigheim,Racing Club de France,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3114,3218
+121704,CDF,03/12/2017,14:00,Senlis,Choisy Au Bac,3,1,2,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3226,3166
+121705,CDF,03/12/2017,14:15,Excelsior St-Joseph,Le Mans,2,3,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3174,1298
+121706,CDF,09/12/2017,14:00,Gémenos,Gazelec FC Ajaccio,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3186,100
+121707,CDF,10/12/2017,13:30,Epinal,Blanc Mesnil,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,1309,3154
+121601,CDF,06/01/2018,12:30,Avallonnais,FC Chambly,0,2,0,1,,,,,,,0,2,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3149,1291
+121602,CDF,06/01/2018,12:30,AS Fabregues,Bourg-Peronnas,1,2,0,0,,,,,,,2,2,0,0,post,,,,,,,round-of-64,,,,A,,0,1,0,0,api1,3175,430
+121603,CDF,06/01/2018,14:00,Schiltigheim,AJ Auxerre,1,5,0,0,,,,,,,0,2,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3114,108
+121604,CDF,06/01/2018,14:00,Pontarlier,Montpellier,2,2,0,1,,,,,,,1,1,0,1,post,,,,,,,round-of-64,,,,A,Penaltılar 2-4,0,,,,api1,3214,82
+121605,CDF,06/01/2018,14:00,Toulouse,Nice,1,0,0,0,,,,,,,0,2,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,96,84
+121606,CDF,06/01/2018,14:00,Gazelec FC Ajaccio,Grenoble,1,2,0,0,,,,,,,0,2,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,100,101
+121607,CDF,06/01/2018,14:00,Le Mans,Lille,2,4,2,3,,,,,,,3,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,1298,79
+121608,CDF,06/01/2018,14:00,Chartres,Tours,1,2,1,2,,,,,,,2,4,2,1,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3164,432
+121609,CDF,06/01/2018,14:00,Saint-Lô Manche,Aubervilliers,3,3,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,H,Penaltılar 3-2,0,,,,api1,3107,3148
+121610,CDF,06/01/2018,14:00,Houilles,Concarneau,0,3,0,2,,,,,,,0,1,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3188,1300
+121611,CDF,06/01/2018,14:00,Saint-Malo,Chateauroux,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3108,107
+121612,CDF,06/01/2018,17:00,Canet Roussillon FC,Sud Nivernais,3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,3030,3233
+121613,CDF,06/01/2018,17:00,Moulins-Yzeure Foot 03,AS Monaco,2,5,2,2,,,,,,,2,3,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3204,91
+121614,CDF,06/01/2018,17:00,Colomiers,Le Puy,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,H,Penaltılar 4-2,0,,,,api1,3169,3069
+121615,CDF,06/01/2018,17:00,Hazebrouck,Caen,0,2,0,1,,,,,,,1,1,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3059,88
+121616,CDF,06/01/2018,17:00,Guingamp,Chamois Niortais FC,1,0,1,0,,,,,,,3,0,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,90,113
+121617,CDF,06/01/2018,17:00,Angoulême,Les Herbiers,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,1,1,1,api1,3011,1308
+121618,CDF,06/01/2018,20:00,AS Nancy Lorraine,Lyon,2,3,0,1,,,,,,,3,1,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,102,80
+121619,CDF,07/01/2018,13:15,Strasbourg,Dijon FCO,3,2,0,0,,,,,,,1,0,0,0,post,,,,,,,round-of-64,,,,H,,0,1,1,1,api1,95,89
+121620,CDF,07/01/2018,13:15,Saint-Étienne,Nimes,2,0,0,0,8,4,5,0,3,5,3,1,0,1,post,,,,,,,round-of-64,,,,H,,0,,,,api1,1063,92
+121621,CDF,07/01/2018,13:15,Marseille,Valenciennes,1,0,0,0,20,9,10,5,,,2,1,0,0,post,,,,,,,round-of-64,,,,H,,0,1,0,0,api1,81,105
+121622,CDF,07/01/2018,13:15,Granville,Bordeaux,2,1,0,1,,,,,,,3,4,0,1,post,,,,,,,round-of-64,,,,H,,0,1,1,1,api1,3185,78
+121623,CDF,07/01/2018,13:15,Angers,Lorient,0,2,0,2,,,,,,,1,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,77,97
+121624,CDF,07/01/2018,16:30,Sochaux,SC Amiens,6,0,3,0,,,,,,,1,2,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,115,87
+121625,CDF,07/01/2018,16:30,Still,Troyes,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3231,110
+121626,CDF,07/01/2018,16:30,FC Fleury 91,Biesheim,0,1,0,0,,,,,,,1,2,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3179,3025
+121627,CDF,07/01/2018,16:30,Entente SSG,Epinal,1,2,0,1,,,,,,,1,3,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,1294,1309
+121628,CDF,07/01/2018,16:30,Senlis,Nantes,0,4,0,2,,,,,,,1,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3226,83
+121629,CDF,07/01/2018,16:30,Dunkerque,Metz,2,4,0,1,,,,,,,0,2,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,1304,112
+121630,CDF,07/01/2018,16:30,Vannes OC,Stade Briochin,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,Penaltılar 3-5,0,,,,api1,3129,3229
+121631,CDF,07/01/2018,20:00,Stade Rennais,Paris Saint-Germain,1,6,0,4,8,18,5,12,5,3,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,94,85
+121632,CDF,08/01/2018,20:00,Lens,Boulogne,3,2,0,1,,,,,,,1,2,0,0,post,,,,,,,round-of-64,,,,H,,0,1,2,2,api1,116,1299
+121633,CDF,23/01/2018,17:30,Bourg-Peronnas,Toulouse,2,0,0,0,,,,,,,1,1,0,1,post,,,,,,,round-of-32,,,,H,,0,,,,api1,430,96
+121634,CDF,23/01/2018,17:30,Nantes,AJ Auxerre,3,4,1,3,,,,,,,1,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,83,108
+121635,CDF,23/01/2018,17:30,Canet Roussillon FC,Caen,2,2,1,1,,,,,,,1,2,0,0,post,,,,,,,round-of-32,,,,A,Penaltılar 3-4,0,,,,api1,3030,88
+121636,CDF,23/01/2018,17:30,Chateauroux,FC Chambly,2,2,0,0,,,,,,,1,2,0,0,post,,,,,,,round-of-32,,,,A,Penaltılar 3-4,0,,,,api1,107,1291
+121637,CDF,23/01/2018,17:30,Colomiers,Sochaux,1,2,0,1,,,,,,,2,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,3169,115
+121638,CDF,23/01/2018,17:30,Granville,Concarneau,3,2,1,1,,,,,,,2,2,0,0,post,,,,,,,round-of-32,,,,H,,0,1,1,1,api1,3185,1300
+121639,CDF,23/01/2018,17:30,Stade Briochin,Lens,0,1,0,1,,,,,,,1,3,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,3229,116
+121640,CDF,23/01/2018,20:00,Epinal,Marseille,0,2,0,0,,,,,,,1,1,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,1309,81
+121641,CDF,24/01/2018,17:30,Paris Saint-Germain,Guingamp,4,2,2,1,23,8,15,5,11,4,2,0,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,85,90
+121642,CDF,24/01/2018,17:30,Troyes,Saint-Étienne,2,2,1,0,,,,,,,2,3,0,0,post,,,,,,,round-of-32,,,,H,Penaltılar 4-3,0,,,,api1,110,1063
+121643,CDF,24/01/2018,17:30,Montpellier,Lorient,4,3,1,2,,,,,,,2,1,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,82,97
+121644,CDF,24/01/2018,17:30,Tours,Metz,0,0,0,0,,,,,,,1,1,0,0,post,,,,,,,round-of-32,,,,A,Penaltılar 1-2,0,,,,api1,432,112
+121645,CDF,24/01/2018,17:30,Biesheim,Grenoble,3,3,1,0,,,,,,,3,3,0,0,post,,,,,,,round-of-32,,,,A,Penaltılar 0-3,0,,,,api1,3025,101
+121646,CDF,24/01/2018,17:30,Saint-Lô Manche,Les Herbiers,1,2,0,0,,,,,,,0,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,3107,1308
+121647,CDF,24/01/2018,20:05,AS Monaco,Lyon,2,3,1,2,12,9,4,4,9,5,1,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,91,80
+121648,CDF,25/01/2018,20:00,Strasbourg,Lille,2,1,1,0,,,,,,,1,2,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,95,79
+121649,CDF,06/02/2018,17:30,Bourg-Peronnas,Marseille,0,9,0,5,,,,,,,1,1,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,430,81
+121650,CDF,06/02/2018,17:30,AJ Auxerre,Les Herbiers,0,3,0,1,,,,,,,3,1,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,108,1308
+121651,CDF,06/02/2018,20:05,Sochaux,Paris Saint-Germain,1,4,1,2,11,20,4,11,3,7,0,1,0,1,post,,,,,,,round-of-16,,,,A,,0,,,,api1,115,85
+121652,CDF,07/02/2018,17:30,Metz,Caen,3,3,0,0,22,11,12,7,6,2,0,1,0,1,post,,,,,,,round-of-16,,,,A,Penaltılar 2-3,0,,,,api1,112,88
+121653,CDF,07/02/2018,17:30,Lens,Troyes,1,0,0,0,,,,,,,1,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,116,110
+121654,CDF,07/02/2018,17:30,FC Chambly,Granville,1,0,0,0,,,,,,,2,4,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,1291,3185
+121655,CDF,07/02/2018,20:00,Montpellier,Lyon,1,2,1,2,13,12,6,5,3,3,1,2,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,82,80
+121656,CDF,08/02/2018,20:00,Grenoble,Strasbourg,0,3,0,1,8,9,2,5,6,3,1,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,101,95
+121657,CDF,27/02/2018,20:00,Les Herbiers,Lens,0,0,0,0,9,7,6,5,3,9,0,1,0,0,post,,,,,,,quarterfinals,,,,H,Penaltılar 4-2,0,,,,api1,1308,116
+121658,CDF,28/02/2018,18:00,FC Chambly,Strasbourg,1,0,0,0,5,8,3,2,8,3,0,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,1291,95
+121659,CDF,28/02/2018,20:05,Paris Saint-Germain,Marseille,3,0,1,0,12,5,6,1,1,1,1,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,85,81
+121660,CDF,01/03/2018,20:00,Caen,Lyon,1,0,0,0,6,11,1,4,1,5,3,2,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,88,80
+121661,CDF,17/04/2018,20:00,Les Herbiers,FC Chambly,2,0,1,0,13,10,5,2,4,4,3,1,0,0,post,,,,,,,semifinals,,,,H,,0,,,,api1,1308,1291
+121662,CDF,18/04/2018,20:05,Caen,Paris Saint-Germain,1,3,1,1,6,11,5,9,2,11,1,1,1,0,post,,,,,,,semifinals,,,,A,,0,,,,api1,88,85
+121663,CDF,08/05/2018,20:05,Les Herbiers,Paris Saint-Germain,0,2,0,1,4,16,1,6,3,10,1,1,0,0,post,,,,,,,final,,,,A,,1,,,,api1,1308,85

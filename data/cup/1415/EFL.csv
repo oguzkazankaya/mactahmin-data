@@ -1,0 +1,94 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+455377,EFL,11/08/2014,19:45,Carlisle United,Derby County,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1371,69
+455378,EFL,12/08/2014,19:45,Oldham Athletic,Middlesbrough,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1349,70
+455379,EFL,12/08/2014,19:45,Shrewsbury Town,Blackpool,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1352,1356
+455380,EFL,12/08/2014,19:45,Sheffield Wednesday,Notts County,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,74,1376
+455381,EFL,12/08/2014,19:45,Tranmere Rovers,Nottingham Forest,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1381,65
+455382,EFL,12/08/2014,19:45,Leeds United,Accrington Stanley,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,63,1360
+455383,EFL,12/08/2014,19:45,Rochdale,Preston North End,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1339,59
+455384,EFL,12/08/2014,19:45,Rotherham United,Fleetwood Town,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,0,0,api1,73,1336
+455385,EFL,12/08/2014,19:45,Port Vale,Hartlepool,6,2,3,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1351,1366
+455386,EFL,12/08/2014,19:45,Morecambe,Bradford City,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1375,1343
+455387,EFL,12/08/2014,19:45,Barnsley,Crewe Alexandra,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,747,1363
+455388,EFL,12/08/2014,19:45,Chesterfield,Huddersfield Town,3,5,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,3,3,api1,1345,37
+455389,EFL,12/08/2014,19:45,Blackburn Rovers,Scunthorpe United,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,67,1340
+455390,EFL,12/08/2014,19:45,Burton Albion,Wigan Athletic,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,748,61
+455391,EFL,12/08/2014,19:45,York City,Doncaster Rovers,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1828,1354
+455392,EFL,12/08/2014,19:45,Bristol City,Oxford United,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,56,1338
+455393,EFL,12/08/2014,19:45,Brighton & Hove Albion,Cheltenham Town,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,51,1372
+455394,EFL,12/08/2014,19:45,Luton Town,Swindon Town,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1359,1353
+455395,EFL,12/08/2014,19:45,Dagenham & Redbridge,Brentford,10,10,2,3,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 2-4,0,,,,api1,1821,55
+455396,EFL,12/08/2014,19:45,Charlton Athletic,Colchester United,4,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1335,1361
+455397,EFL,12/08/2014,19:45,Crawley Town,Ipswich Town,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,0,0,api1,1362,57
+455398,EFL,12/08/2014,19:45,Wolverhampton Wanderers,Northampton Town,2,3,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,39,1337
+455399,EFL,12/08/2014,19:45,Yeovil Town,Gillingham,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1377,1347
+455400,EFL,12/08/2014,19:45,Milton Keynes Dons,AFC Wimbledon,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1348,1333
+455401,EFL,12/08/2014,19:45,Exeter City,AFC Bournemouth,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1364,35
+455402,EFL,12/08/2014,19:45,Stevenage,Watford,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1368,38
+455403,EFL,12/08/2014,19:45,Plymouth Argyle,Leyton Orient,5,5,1,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 5-6,0,,,,api1,1357,1373
+455404,EFL,12/08/2014,19:45,Birmingham City,Cambridge United,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,api1,54,1370
+455405,EFL,12/08/2014,19:45,Portsmouth,Peterborough United,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1355,1350
+455406,EFL,12/08/2014,19:45,Millwall,Wycombe Wanderers,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,58,1358
+455407,EFL,12/08/2014,19:45,Southend United,Walsall,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1341,1342
+455408,EFL,12/08/2014,20:00,Bolton Wanderers,Bury,3,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,api1,68,1344
+455409,EFL,12/08/2014,20:00,Reading,Newport County,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,53,1367
+455410,EFL,13/08/2014,19:45,Sheffield United,Mansfield Town,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,62,1374
+455411,EFL,13/08/2014,19:45,Coventry City,Cardiff City,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1346,43
+455352,EFL,26/08/2014,19:45,Port Vale,Cardiff City,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1351,43
+455353,EFL,26/08/2014,19:45,Middlesbrough,Preston North End,3,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,70,59
+455354,EFL,26/08/2014,19:45,Huddersfield Town,Nottingham Forest,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,37,65
+455355,EFL,26/08/2014,19:45,Swansea City,Rotherham United,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,76,73
+455356,EFL,26/08/2014,19:45,Watford,Doncaster Rovers,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,38,1354
+455357,EFL,26/08/2014,19:45,Millwall,Southampton,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,58,41
+455358,EFL,26/08/2014,19:45,AFC Bournemouth,Northampton Town,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,35,1337
+455359,EFL,26/08/2014,19:45,Brentford,Fulham,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,55,36
+455360,EFL,26/08/2014,19:45,Scunthorpe United,Reading,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1340,53
+455361,EFL,26/08/2014,19:45,Derby County,Charlton Athletic,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,69,1335
+455362,EFL,26/08/2014,19:45,West Ham United,Sheffield United,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,Penaltılar 4-5,0,,,,api1,48,62
+455363,EFL,26/08/2014,19:45,Swindon Town,Brighton & Hove Albion,2,4,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,api1,1353,51
+455364,EFL,26/08/2014,19:45,Leicester City,Shrewsbury Town,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,46,1352
+455365,EFL,26/08/2014,19:45,Crewe Alexandra,Bolton Wanderers,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,1,2,2,api1,1363,68
+455366,EFL,26/08/2014,19:45,Gillingham,Newcastle United,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1347,34
+455367,EFL,26/08/2014,19:45,Norwich City,Crawley Town,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,71,1362
+455368,EFL,26/08/2014,19:45,Burnley,Sheffield Wednesday,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,44,74
+455369,EFL,26/08/2014,19:45,Walsall,Crystal Palace,0,3,0,3,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1342,52
+455370,EFL,26/08/2014,20:00,West Bromwich Albion,Oxford United,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 7-6,0,,,,api1,60,1338
+455371,EFL,26/08/2014,20:00,Milton Keynes Dons,Manchester United,4,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1348,33
+455372,EFL,27/08/2014,19:45,Burton Albion,Queens Park Rangers,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,748,72
+455373,EFL,27/08/2014,19:45,Stoke City,Portsmouth,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,75,1355
+455374,EFL,27/08/2014,19:45,Birmingham City,Sunderland,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,54,746
+455375,EFL,27/08/2014,19:45,Bradford City,Leeds United,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1343,63
+455376,EFL,27/08/2014,19:45,Aston Villa,Leyton Orient,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,66,1373
+455336,EFL,23/09/2014,19:45,Arsenal,Southampton,1,2,1,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,42,41
+455337,EFL,23/09/2014,19:45,Leyton Orient,Sheffield United,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1373,62
+455338,EFL,23/09/2014,19:45,Cardiff City,AFC Bournemouth,0,3,0,3,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,43,35
+455339,EFL,23/09/2014,19:45,Sunderland,Stoke City,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,746,75
+455340,EFL,23/09/2014,19:45,Derby County,Reading,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,69,53
+455341,EFL,23/09/2014,19:45,Liverpool,Middlesbrough,3,3,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,Penaltılar 14-13,0,,,,api1,40,70
+455342,EFL,23/09/2014,19:45,Milton Keynes Dons,Bradford City,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1348,1343
+455343,EFL,23/09/2014,19:45,Swansea City,Everton,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,76,45
+455344,EFL,23/09/2014,19:45,Shrewsbury Town,Norwich City,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1352,71
+455345,EFL,23/09/2014,20:00,Fulham,Doncaster Rovers,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,36,1354
+455346,EFL,24/09/2014,19:45,Chelsea,Bolton Wanderers,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,49,68
+455347,EFL,24/09/2014,19:45,Manchester City,Sheffield Wednesday,7,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,50,74
+455348,EFL,24/09/2014,19:45,Burton Albion,Brighton & Hove Albion,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,748,51
+455349,EFL,24/09/2014,19:45,Tottenham Hotspur,Nottingham Forest,3,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,47,65
+455350,EFL,24/09/2014,20:00,West Bromwich Albion,Hull City,3,2,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,60,64
+455351,EFL,24/09/2014,20:00,Crystal Palace,Newcastle United,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,1,2,2,api1,52,34
+455328,EFL,28/10/2014,19:45,AFC Bournemouth,West Bromwich Albion,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,35,60
+455329,EFL,28/10/2014,19:45,Shrewsbury Town,Chelsea,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1352,49
+455330,EFL,28/10/2014,19:45,Milton Keynes Dons,Sheffield United,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1348,62
+455331,EFL,28/10/2014,20:00,Liverpool,Swansea City,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,40,76
+455332,EFL,28/10/2014,20:00,Fulham,Derby County,2,5,2,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,36,69
+455333,EFL,29/10/2014,19:45,Stoke City,Southampton,2,3,0,2,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,75,41
+455334,EFL,29/10/2014,19:45,Manchester City,Newcastle United,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,50,34
+455335,EFL,29/10/2014,19:45,Tottenham Hotspur,Brighton & Hove Albion,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,47,51
+455324,EFL,16/12/2014,19:45,Derby County,Chelsea,1,3,0,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,69,49
+455325,EFL,16/12/2014,19:45,Sheffield United,Southampton,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,62,41
+455326,EFL,17/12/2014,19:45,AFC Bournemouth,Liverpool,1,3,0,2,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,35,40
+455327,EFL,17/12/2014,19:45,Tottenham Hotspur,Newcastle United,4,0,1,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,47,34
+455320,EFL,20/01/2015,19:45,Liverpool,Chelsea,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,40,49
+455322,EFL,21/01/2015,20:00,Tottenham Hotspur,Sheffield United,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,47,62
+455321,EFL,27/01/2015,19:45,Chelsea,Liverpool,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,2,2,1,H,,0,1,0,0,api1,49,40
+455323,EFL,28/01/2015,19:45,Sheffield United,Tottenham Hotspur,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,semifinals,2,2,3,A,,0,,,,api1,62,47
+455319,EFL,01/03/2015,16:00,Chelsea,Tottenham Hotspur,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,final,,,,H,,1,,,,api1,49,47

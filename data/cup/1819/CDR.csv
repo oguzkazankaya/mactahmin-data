@@ -1,0 +1,113 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+219255,CDR,05/09/2018,17:30,Mensajero,SD Compostela,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,,,,api1,5269,5256
+219256,CDR,05/09/2018,18:00,Poblense,Ontinyent,1,4,0,1,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,,,,api1,5273,5272
+219257,CDR,05/09/2018,19:00,Rápido Bouzas,Unionistas de Salamanca,0,4,0,2,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,,,,api1,5276,5281
+219258,CDR,05/09/2018,19:00,Internacional,Fuenlabrada,4,4,1,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,Penaltılar 4-5,0,1,2,2,api1,10143,4906
+219259,CDR,05/09/2018,19:00,CD Artistico Navalcarnero,Cultural Leonesa,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,,,,api1,5271,725
+219260,CDR,05/09/2018,19:00,Langreo,UD Logroñés,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,,,,api1,5265,5280
+219261,CDR,05/09/2018,19:00,Gernika Club,Durango,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,api1,5263,5260
+219262,CDR,05/09/2018,19:00,Castellón,Conquense,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,api1,5254,5257
+219263,CDR,05/09/2018,19:00,Lleida,Teruel,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,api1,5266,5278
+219264,CDR,05/09/2018,19:00,UCAM Murcia,Ceuta,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,api1,800,5255
+219265,CDR,05/09/2018,19:15,Barakaldo,Mutilvera,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,Penaltılar 3-4,0,1,0,0,api1,5251,5270
+219266,CDR,05/09/2018,19:30,Mirandés,Racing Santander,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,,,,api1,799,4665
+219267,CDR,05/09/2018,19:30,CD Calahorra,Gimnástica Torrelavega,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,Penaltılar 4-2,0,1,1,1,api1,5252,5264
+219268,CDR,05/09/2018,19:30,Cornellà,Sant Andreu,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,Penaltılar 2-3,0,1,1,1,api1,5258,5277
+219269,CDR,05/09/2018,19:30,Yeclano Deportivo,Melilla,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,1,1,1,api1,5283,5268
+219270,CDR,05/09/2018,19:30,Marbella FC,CD Ebro,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,,,,api1,5267,5261
+219271,CDR,05/09/2018,19:45,Don Benito,FC Cartagena,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,,,,api1,5259,5262
+219272,CDR,05/09/2018,19:45,Talavera,Real Jaen CF,4,4,0,2,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,Penaltılar 3-4,0,1,2,2,api1,5253,5274
+219233,CDR,11/09/2018,17:45,Málaga,Almería,1,2,1,0,12,13,4,6,5,4,3,6,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,535,723
+219234,CDR,11/09/2018,17:45,Mallorca,Real Oviedo,1,0,0,0,5,8,4,1,2,2,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,798,718
+219235,CDR,12/09/2018,17:00,CD Ebro,Real Murcia,0,0,0,0,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,H,Penaltılar 5-4,0,1,0,0,api1,5261,5275
+219236,CDR,12/09/2018,18:30,Ontinyent,Real Jaen CF,2,2,0,1,,,,,,,4,5,0,0,post,,,,,,,first-round,,,,H,Penaltılar 6-5,0,1,1,1,api1,5272,5274
+219237,CDR,12/09/2018,19:00,Lleida,SD Compostela,1,0,1,0,,,,,,,3,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,5266,5256
+219238,CDR,12/09/2018,19:00,UCAM Murcia,Racing Santander,0,2,0,1,,,,,,,3,7,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,800,4665
+219239,CDR,12/09/2018,19:00,Osasuna,Reus,1,2,0,0,18,7,7,2,9,4,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,727,729
+219240,CDR,12/09/2018,19:00,AD Alcorcón,Extremadura,1,0,0,0,12,10,4,4,0,5,3,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,711,860
+219241,CDR,12/09/2018,19:30,Cultural Leonesa,Fuenlabrada,2,2,0,0,,,,,,,3,1,0,0,post,,,,,,,first-round,,,,H,Penaltılar 5-4,0,1,1,1,api1,725,4906
+219242,CDR,12/09/2018,19:30,Sant Andreu,Gernika Club,1,0,0,0,,,,,,,4,2,0,0,post,,,,,,,first-round,,,,H,,0,1,0,0,api1,5277,5263
+219243,CDR,12/09/2018,19:30,CD Calahorra,Castellón,2,0,1,0,,,,,,,3,5,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,5252,5254
+219244,CDR,12/09/2018,19:45,Villanovense,Badalona,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,5282,5250
+219245,CDR,12/09/2018,19:45,Melilla,CD Tudelano,3,0,1,0,,,,,,,3,2,1,1,post,,,,,,,first-round,,,,H,,0,,,,api1,5268,5279
+219246,CDR,12/09/2018,19:45,Lorca FC,Unionistas de Salamanca,2,1,1,1,,,,,,,2,3,1,0,post,,,,,,,first-round,,,,H,,0,1,1,1,api1,721,5281
+219247,CDR,12/09/2018,20:00,FC Cartagena,UD Logroñés,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 4-5,0,1,1,1,api1,5262,5280
+219248,CDR,12/09/2018,20:00,Real Zaragoza,Deportivo,2,1,1,0,6,14,2,2,2,2,1,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,732,544
+219249,CDR,12/09/2018,21:00,Tenerife,Cádiz,1,2,0,1,12,10,4,3,6,6,4,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,719,724
+219250,CDR,12/09/2018,21:00,Córdoba,Gimnàstic de Tarragona,2,0,1,0,12,9,3,3,7,5,2,6,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,713,714
+219251,CDR,13/09/2018,19:00,Numancia,Sporting Gijón,1,2,0,2,9,6,3,3,4,2,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,717,731
+219252,CDR,13/09/2018,19:00,Albacete,Lugo,2,3,1,2,16,4,7,2,8,2,4,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,722,716
+219253,CDR,13/09/2018,21:00,Las Palmas,Rayo Majadahonda,1,2,1,1,10,11,4,8,8,6,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,534,861
+219254,CDR,13/09/2018,21:00,Elche,Granada,2,1,1,0,9,13,4,4,2,3,1,5,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,797,715
+219222,CDR,16/10/2018,19:00,Elche,Córdoba,1,4,0,2,12,15,4,8,3,5,3,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,797,713
+219223,CDR,17/10/2018,16:00,CD Ebro,Lleida,2,1,0,1,,,,,,,3,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,5261,5266
+219224,CDR,17/10/2018,19:00,Lugo,AD Alcorcón,1,0,0,0,11,13,4,5,6,4,2,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,716,711
+219225,CDR,17/10/2018,19:15,Mutilvera,Villanovense,1,3,1,1,,,,,,,2,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,5270,5282
+219226,CDR,17/10/2018,19:30,Racing Santander,UD Logroñés,1,0,0,0,,,,,,,1,3,0,1,post,,,,,,,second-round,,,,H,,0,,,,api1,4665,5280
+219227,CDR,17/10/2018,19:30,Sant Andreu,CD Calahorra,1,0,0,0,,,,,,,2,2,0,1,post,,,,,,,second-round,,,,H,,0,1,0,0,api1,5277,5252
+219228,CDR,17/10/2018,19:45,Lorca FC,Cultural Leonesa,0,3,0,1,,,,,,,3,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,721,725
+219229,CDR,17/10/2018,19:45,Melilla,Ontinyent,2,0,0,0,,,,,,,1,4,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,5268,5272
+219230,CDR,17/10/2018,20:00,Real Zaragoza,Cádiz,0,1,0,0,9,14,2,3,8,6,1,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,732,724
+219231,CDR,18/10/2018,19:00,Rayo Majadahonda,Sporting Gijón,2,2,0,1,18,14,6,5,,,3,1,0,0,post,,,,,,,second-round,,,,A,Penaltılar 3-4,0,1,1,1,api1,861,731
+219232,CDR,18/10/2018,20:00,Almería,Reus,3,1,1,0,10,14,6,6,1,4,4,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,723,729
+219190,CDR,30/10/2018,18:30,CD Ebro,Valencia,1,2,0,0,5,21,1,7,3,6,1,3,1,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,5261,532
+219192,CDR,30/10/2018,18:30,Lugo,Levante,1,1,1,0,18,14,7,6,3,4,1,2,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,716,539
+219194,CDR,30/10/2018,19:30,Leganés,Rayo Vallecano,2,2,1,2,22,11,9,3,9,7,0,1,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,537,728
+219196,CDR,30/10/2018,20:30,Sant Andreu,Atlético Madrid,0,1,0,1,10,25,2,5,1,8,2,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,5277,530
+219198,CDR,31/10/2018,18:30,Melilla,Real Madrid,0,4,0,2,7,21,2,14,2,7,1,2,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,5268,541
+219200,CDR,31/10/2018,19:30,Córdoba,Getafe,1,2,1,1,5,15,1,7,0,6,5,1,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,713,546
+219202,CDR,31/10/2018,19:30,Alavés,Girona,2,2,0,1,17,10,6,4,6,4,1,1,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,542,547
+219204,CDR,31/10/2018,19:30,Mallorca,Real Valladolid,1,2,0,2,7,13,3,4,4,6,2,2,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,798,720
+219206,CDR,31/10/2018,20:30,Cultural Leonesa,Barcelona,0,1,0,0,10,12,4,2,4,5,7,1,1,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,725,529
+219208,CDR,01/11/2018,11:00,Sporting Gijón,Eibar,2,0,0,0,10,9,4,1,5,5,2,2,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,731,545
+219210,CDR,01/11/2018,15:15,Villanovense,Sevilla,0,0,0,0,9,21,3,3,3,7,3,3,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,5282,536
+219212,CDR,01/11/2018,15:15,Celta Vigo,Real Sociedad,1,1,0,0,9,14,4,6,4,5,2,6,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,538,548
+219214,CDR,01/11/2018,17:30,Cádiz,Espanyol,2,1,2,1,10,17,4,3,6,3,2,2,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,724,540
+219216,CDR,01/11/2018,17:30,Almería,Villarreal,3,3,0,0,16,16,6,8,5,4,2,1,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,723,533
+219218,CDR,01/11/2018,19:45,Racing Santander,Real Betis,0,1,0,1,12,5,3,3,4,1,3,3,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,4665,543
+219220,CDR,28/11/2018,19:45,Athletic Club,Huesca,4,0,3,0,9,10,5,4,8,8,1,3,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,531,726
+219191,CDR,04/12/2018,18:30,Valencia,CD Ebro,1,0,0,0,16,7,3,2,6,2,0,1,0,0,post,,,,,,,round-of-32,2,3,1,H,,0,,,,api1,532,5261
+219201,CDR,04/12/2018,18:30,Getafe,Córdoba,5,1,2,0,15,15,7,4,8,9,1,2,0,0,post,,,,,,,round-of-32,2,7,2,H,,0,,,,api1,546,713
+219195,CDR,04/12/2018,19:30,Rayo Vallecano,Leganés,0,1,0,1,16,9,4,1,8,1,2,4,0,0,post,,,,,,,round-of-32,2,2,3,A,,0,,,,api1,728,537
+219215,CDR,04/12/2018,20:30,Espanyol,Cádiz,1,0,0,0,25,9,10,2,4,2,1,2,0,0,post,,,,,,,round-of-32,2,2,2,H,,0,,,,api1,540,724
+219197,CDR,05/12/2018,18:30,Atlético Madrid,Sant Andreu,4,0,0,0,18,7,8,3,8,3,2,2,0,0,post,,,,,,,round-of-32,2,5,0,H,,0,,,,api1,530,5277
+219203,CDR,05/12/2018,18:30,Girona,Alavés,2,1,0,0,7,18,6,8,4,6,2,3,0,0,post,,,,,,,round-of-32,2,4,3,H,,0,,,,api1,547,542
+219211,CDR,05/12/2018,19:30,Sevilla,Villanovense,1,0,0,0,31,7,8,1,11,6,0,1,0,0,post,,,,,,,round-of-32,2,1,0,H,,0,,,,api1,536,5282
+219213,CDR,05/12/2018,19:30,Real Sociedad,Celta Vigo,2,0,2,0,6,15,4,3,2,4,0,0,0,0,post,,,,,,,round-of-32,2,3,1,H,,0,,,,api1,548,538
+219217,CDR,05/12/2018,19:30,Villarreal,Almería,8,0,4,0,24,4,14,2,3,0,0,2,0,0,post,,,,,,,round-of-32,2,11,3,H,,0,,,,api1,533,723
+219205,CDR,05/12/2018,20:30,Real Valladolid,Mallorca,2,1,0,0,12,11,3,3,9,0,0,1,0,0,post,,,,,,,round-of-32,2,4,2,H,,0,,,,api1,720,798
+219207,CDR,05/12/2018,20:30,Barcelona,Cultural Leonesa,4,1,3,0,17,10,8,4,2,7,1,0,0,0,post,,,,,,,round-of-32,2,5,1,H,,0,,,,api1,529,725
+219193,CDR,06/12/2018,11:00,Levante,Lugo,2,0,0,0,24,14,6,7,8,6,2,1,0,0,post,,,,,,,round-of-32,2,3,1,H,,0,,,,api1,539,716
+219199,CDR,06/12/2018,15:15,Real Madrid,Melilla,6,1,3,0,32,13,11,4,14,4,0,0,0,0,post,,,,,,,round-of-32,2,10,1,H,,0,,,,api1,541,5268
+219209,CDR,06/12/2018,17:30,Eibar,Sporting Gijón,2,2,0,2,27,5,12,2,11,3,2,1,0,0,post,,,,,,,round-of-32,2,2,4,A,,0,,,,api1,545,731
+219221,CDR,06/12/2018,17:30,Huesca,Athletic Club,0,4,0,1,5,10,1,4,3,6,2,0,0,0,post,,,,,,,round-of-32,2,0,8,A,,0,,,,api1,726,531
+219219,CDR,06/12/2018,19:45,Real Betis,Racing Santander,4,0,1,0,20,10,7,3,8,5,0,3,0,0,post,,,,,,,round-of-32,2,5,0,H,,0,,,,api1,543,4665
+219174,CDR,08/01/2019,20:30,Sporting Gijón,Valencia,2,1,1,1,10,17,3,5,4,6,1,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,731,532
+219176,CDR,09/01/2019,18:30,Girona,Atlético Madrid,1,1,1,1,10,13,3,4,5,7,0,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,547,530
+219178,CDR,09/01/2019,19:30,Getafe,Real Valladolid,1,0,0,0,10,3,4,2,6,0,2,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,546,720
+219180,CDR,09/01/2019,19:30,Villarreal,Espanyol,2,2,0,1,18,19,10,6,10,6,3,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,533,540
+219182,CDR,09/01/2019,20:30,Real Madrid,Leganés,3,0,1,0,21,9,9,3,5,5,2,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,541,537
+219184,CDR,10/01/2019,18:30,Athletic Club,Sevilla,1,3,0,1,13,9,2,6,5,1,1,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,531,536
+219186,CDR,10/01/2019,19:30,Real Betis,Real Sociedad,0,0,0,0,15,11,6,3,4,5,1,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,543,548
+219188,CDR,10/01/2019,20:30,Levante,Barcelona,2,1,2,0,12,14,7,7,3,0,3,4,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,539,529
+219179,CDR,15/01/2019,18:30,Real Valladolid,Getafe,1,1,0,1,14,9,4,4,4,1,3,4,0,0,post,,,,,,,round-of-16,2,1,2,A,,0,,,,api1,720,546
+219175,CDR,15/01/2019,20:30,Valencia,Sporting Gijón,3,0,0,0,11,5,4,1,6,4,3,3,0,0,post,,,,,,,round-of-16,2,4,2,H,,0,,,,api1,532,731
+219177,CDR,16/01/2019,18:30,Atlético Madrid,Girona,3,3,1,1,19,6,8,3,8,1,2,2,0,0,post,,,,,,,round-of-16,2,4,4,A,,0,,,,api1,530,547
+219185,CDR,16/01/2019,19:30,Sevilla,Athletic Club,0,1,0,0,16,14,5,4,8,5,1,1,0,0,post,,,,,,,round-of-16,2,3,2,H,,0,,,,api1,536,531
+219183,CDR,16/01/2019,20:30,Leganés,Real Madrid,1,0,1,0,21,12,6,4,8,5,1,3,0,0,post,,,,,,,round-of-16,2,1,3,A,,0,,,,api1,537,541
+219187,CDR,17/01/2019,18:30,Real Sociedad,Real Betis,2,2,1,1,16,11,6,3,8,1,4,3,0,1,post,,,,,,,round-of-16,2,2,2,A,,0,,,,api1,548,543
+219181,CDR,17/01/2019,19:30,Espanyol,Villarreal,3,1,2,1,15,11,5,2,5,6,2,4,0,0,post,,,,,,,round-of-16,2,5,3,H,,0,,,,api1,540,533
+219189,CDR,17/01/2019,20:30,Barcelona,Levante,3,0,2,0,25,9,13,1,5,2,2,4,0,0,post,,,,,,,round-of-16,2,4,2,H,,0,,,,api1,529,539
+219166,CDR,22/01/2019,20:30,Getafe,Valencia,1,0,0,0,15,5,6,2,5,3,3,5,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,546,532
+219168,CDR,23/01/2019,20:30,Sevilla,Barcelona,2,0,0,0,18,10,3,1,6,5,1,1,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,536,529
+219170,CDR,24/01/2019,18:30,Espanyol,Real Betis,1,1,1,0,13,16,4,5,2,8,1,1,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,540,543
+219172,CDR,24/01/2019,20:30,Real Madrid,Girona,4,2,2,1,25,7,10,2,13,1,3,1,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,541,547
+219167,CDR,29/01/2019,20:30,Valencia,Getafe,3,1,0,1,16,14,6,3,12,2,4,7,1,2,post,,,,,,,quarterfinals,2,3,2,H,,0,,,,api1,532,546
+219171,CDR,30/01/2019,18:30,Real Betis,Espanyol,3,1,0,1,23,8,9,4,,,5,5,0,1,post,,,,,,,quarterfinals,2,4,2,H,,0,1,1,1,api1,543,540
+219169,CDR,30/01/2019,20:30,Barcelona,Sevilla,6,1,2,0,20,9,10,4,6,4,1,3,0,0,post,,,,,,,quarterfinals,2,6,3,H,,0,,,,api1,529,536
+219173,CDR,31/01/2019,20:30,Girona,Real Madrid,1,3,0,2,15,19,5,7,2,4,2,1,0,0,post,,,,,,,quarterfinals,2,3,7,A,,0,,,,api1,547,541
+219162,CDR,06/02/2019,20:00,Barcelona,Real Madrid,1,1,0,1,11,11,3,2,3,3,4,2,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,529,541
+219164,CDR,07/02/2019,20:00,Real Betis,Valencia,2,2,1,0,10,14,4,5,5,10,1,3,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,543,532
+219163,CDR,27/02/2019,20:00,Real Madrid,Barcelona,0,3,0,0,14,4,4,2,4,3,2,2,0,0,post,,,,,,,semifinals,2,1,4,A,,0,,,,api1,541,529
+219165,CDR,28/02/2019,20:00,Valencia,Real Betis,1,0,0,0,7,11,1,5,3,4,2,1,0,0,post,,,,,,,semifinals,2,3,2,H,,0,,,,api1,532,543
+219161,CDR,25/05/2019,20:00,Barcelona,Valencia,1,2,0,2,26,8,6,4,9,2,2,2,0,0,post,,,,,,,final,,,,A,,1,,,,api1,529,532

@@ -1,0 +1,94 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+455563,EFL,11/08/2012,15:00,Rochdale,Barnsley,3,4,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,2,2,api1,1339,747
+455564,EFL,11/08/2012,15:00,Notts County,Bradford City,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,0,0,api1,1376,1343
+455565,EFL,11/08/2012,15:00,Hull City,Rotherham United,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 7-6,0,,,,api1,64,73
+455566,EFL,11/08/2012,15:00,Carlisle United,Accrington Stanley,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1371,1360
+455567,EFL,11/08/2012,15:00,Doncaster Rovers,York City,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-2,0,,,,api1,1354,1828
+455568,EFL,11/08/2012,15:00,Crewe Alexandra,Hartlepool,5,0,4,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1363,1366
+455569,EFL,11/08/2012,15:00,Bury,Middlesbrough,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1344,70
+455570,EFL,11/08/2012,15:00,Sheffield United,Burton Albion,3,3,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 4-5,0,,,,api1,62,748
+455571,EFL,11/08/2012,15:00,Leeds United,Shrewsbury Town,4,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,63,1352
+455572,EFL,11/08/2012,15:00,Cheltenham Town,Milton Keynes Dons,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-5,0,,,,api1,1372,1348
+455573,EFL,11/08/2012,15:00,Wolverhampton Wanderers,Aldershot Town,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 7-6,0,,,,api1,39,1818
+455574,EFL,11/08/2012,15:00,Walsall,Brentford,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1342,55
+455575,EFL,11/08/2012,15:00,Watford,Wycombe Wanderers,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,0,0,api1,38,1358
+455576,EFL,12/08/2012,15:00,Blackpool,Morecambe,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1356,1375
+455577,EFL,13/08/2012,19:45,Fleetwood Town,Nottingham Forest,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1336,65
+455578,EFL,13/08/2012,19:45,Preston North End,Huddersfield Town,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,59,37
+455579,EFL,13/08/2012,19:45,Oldham Athletic,Sheffield Wednesday,2,4,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1349,74
+455580,EFL,14/08/2012,19:45,Derby County,Scunthorpe United,10,10,3,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 6-7,0,,,,api1,69,1340
+455581,EFL,14/08/2012,19:45,Port Vale,Burnley,1,3,1,3,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1351,44
+455582,EFL,14/08/2012,19:45,Chesterfield,Tranmere Rovers,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,0,0,api1,1345,1381
+455583,EFL,14/08/2012,19:45,Ipswich Town,Bristol Rovers,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,57,1334
+455584,EFL,14/08/2012,19:45,Stevenage,AFC Wimbledon,3,1,3,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1368,1333
+455585,EFL,14/08/2012,19:45,Exeter City,Crystal Palace,1,2,1,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1364,52
+455586,EFL,14/08/2012,19:45,Yeovil Town,Colchester United,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1377,1361
+455587,EFL,14/08/2012,19:45,Birmingham City,Barnet,5,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,54,1369
+455588,EFL,14/08/2012,19:45,Bristol City,Gillingham,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,56,1347
+455589,EFL,14/08/2012,19:45,Northampton Town,Cardiff City,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1337,43
+455590,EFL,14/08/2012,19:45,Plymouth Argyle,Portsmouth,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1357,1355
+455591,EFL,14/08/2012,19:45,Millwall,Crawley Town,4,4,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 1-4,0,,,,api1,58,1362
+455592,EFL,14/08/2012,19:45,Torquay,Leicester City,0,4,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1827,46
+455593,EFL,14/08/2012,19:45,Peterborough United,Southend United,4,0,3,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1350,1341
+455594,EFL,14/08/2012,19:45,Swindon Town,Brighton & Hove Albion,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1353,51
+455595,EFL,14/08/2012,19:45,Oxford United,AFC Bournemouth,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 5-3,0,,,,api1,1338,35
+455596,EFL,14/08/2012,19:45,Charlton Athletic,Leyton Orient,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,,,,api1,1335,1373
+455597,EFL,14/08/2012,19:45,Dagenham & Redbridge,Coventry City,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1821,1346
+455538,EFL,28/08/2012,19:45,Norwich City,Scunthorpe United,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,71,1340
+455539,EFL,28/08/2012,19:45,Sunderland,Morecambe,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,746,1375
+455540,EFL,28/08/2012,19:45,Milton Keynes Dons,Blackburn Rovers,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1348,67
+455541,EFL,28/08/2012,19:45,Leeds United,Oxford United,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,63,1338
+455542,EFL,28/08/2012,19:45,Gillingham,Middlesbrough,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1347,70
+455543,EFL,28/08/2012,19:45,Crawley Town,Bolton Wanderers,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1362,68
+455544,EFL,28/08/2012,19:45,Aston Villa,Tranmere Rovers,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,66,1381
+455545,EFL,28/08/2012,19:45,Stoke City,Swindon Town,3,4,0,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,1,2,2,api1,75,1353
+455546,EFL,28/08/2012,19:45,Stevenage,Southampton,1,4,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1368,41
+455547,EFL,28/08/2012,19:45,Queens Park Rangers,Walsall,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,72,1342
+455548,EFL,28/08/2012,19:45,Burnley,Plymouth Argyle,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 3-2,0,,,,api1,44,1357
+455549,EFL,28/08/2012,19:45,Leicester City,Burton Albion,2,4,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,46,748
+455550,EFL,28/08/2012,19:45,Sheffield Wednesday,Fulham,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,74,36
+455551,EFL,28/08/2012,19:45,Carlisle United,Ipswich Town,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,1,1,api1,1371,57
+455552,EFL,28/08/2012,19:45,Doncaster Rovers,Hull City,3,2,1,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1354,64
+455553,EFL,28/08/2012,19:45,West Ham United,Crewe Alexandra,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,48,1363
+455554,EFL,28/08/2012,19:45,Coventry City,Birmingham City,3,2,2,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,2,2,api1,1346,54
+455555,EFL,28/08/2012,19:45,Yeovil Town,West Bromwich Albion,2,4,1,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1377,60
+455556,EFL,28/08/2012,19:45,Swansea City,Barnsley,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,76,747
+455557,EFL,28/08/2012,19:45,Watford,Bradford City,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,38,1343
+455558,EFL,28/08/2012,19:45,Preston North End,Crystal Palace,4,1,3,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,59,52
+455559,EFL,28/08/2012,19:45,Nottingham Forest,Wigan Athletic,1,4,0,3,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,65,61
+455560,EFL,28/08/2012,20:00,Reading,Peterborough United,3,2,3,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,53,1350
+455561,EFL,29/08/2012,19:45,Everton,Leyton Orient,5,0,4,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,45,1373
+455562,EFL,30/08/2012,19:45,Northampton Town,Wolverhampton Wanderers,1,3,1,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1337,39
+455522,EFL,25/09/2012,19:45,Swindon Town,Burnley,3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1353,44
+455523,EFL,25/09/2012,19:45,West Ham United,Wigan Athletic,1,4,1,3,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,48,61
+455524,EFL,25/09/2012,19:45,Leeds United,Everton,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,63,45
+455525,EFL,25/09/2012,19:45,Preston North End,Middlesbrough,1,3,1,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,59,70
+455526,EFL,25/09/2012,19:45,Southampton,Sheffield Wednesday,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,41,74
+455527,EFL,25/09/2012,19:45,Chelsea,Wolverhampton Wanderers,6,0,3,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,49,39
+455528,EFL,25/09/2012,19:45,Crawley Town,Swansea City,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1362,76
+455529,EFL,25/09/2012,19:45,Bradford City,Burton Albion,3,2,0,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,1,2,2,api1,1343,748
+455530,EFL,25/09/2012,19:45,Manchester City,Aston Villa,2,4,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,1,2,2,api1,50,66
+455531,EFL,25/09/2012,19:45,Milton Keynes Dons,Sunderland,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1348,746
+455532,EFL,26/09/2012,19:45,Carlisle United,Tottenham Hotspur,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1371,47
+455533,EFL,26/09/2012,19:45,Arsenal,Coventry City,6,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,42,1346
+455534,EFL,26/09/2012,19:45,Queens Park Rangers,Reading,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,72,53
+455535,EFL,26/09/2012,19:45,Norwich City,Doncaster Rovers,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,71,1354
+455536,EFL,26/09/2012,19:45,Manchester United,Newcastle United,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,33,34
+455537,EFL,26/09/2012,20:00,West Bromwich Albion,Liverpool,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,60,40
+455514,EFL,30/10/2012,19:45,Sunderland,Middlesbrough,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,746,70
+455515,EFL,30/10/2012,19:45,Swindon Town,Aston Villa,2,3,0,2,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1353,66
+455516,EFL,30/10/2012,19:45,Wigan Athletic,Bradford City,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,Penaltılar 2-4,0,,,,api1,61,1343
+455517,EFL,30/10/2012,19:45,Leeds United,Southampton,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,63,41
+455518,EFL,30/10/2012,19:45,Reading,Arsenal,5,7,4,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,1,4,4,api1,53,42
+455519,EFL,31/10/2012,19:45,Norwich City,Tottenham Hotspur,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,71,47
+455520,EFL,31/10/2012,19:45,Chelsea,Manchester United,5,4,1,2,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,1,3,3,api1,49,33
+455521,EFL,31/10/2012,20:00,Liverpool,Swansea City,1,3,0,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,40,76
+455510,EFL,11/12/2012,19:45,Norwich City,Aston Villa,1,4,1,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,71,66
+455511,EFL,11/12/2012,19:45,Bradford City,Arsenal,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,H,Penaltılar 3-2,0,,,,api1,1343,42
+455512,EFL,12/12/2012,19:45,Swansea City,Middlesbrough,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,76,70
+455513,EFL,19/12/2012,19:45,Leeds United,Chelsea,1,5,1,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,63,49
+455506,EFL,08/01/2013,19:45,Bradford City,Aston Villa,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,1343,66
+455508,EFL,09/01/2013,19:45,Chelsea,Swansea City,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,49,76
+455507,EFL,22/01/2013,19:45,Aston Villa,Bradford City,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,2,3,4,A,,0,,,,api1,66,1343
+455509,EFL,23/01/2013,19:45,Swansea City,Chelsea,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,2,2,0,H,,0,,,,api1,76,49
+455505,EFL,24/02/2013,16:00,Bradford City,Swansea City,0,5,0,2,,,,,,,0,0,0,0,post,,,,,,,final,,,,A,,1,,,,api1,1343,76

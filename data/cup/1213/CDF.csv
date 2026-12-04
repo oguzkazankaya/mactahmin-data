@@ -1,0 +1,196 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+527159,CDF,16/11/2012,18:00,Colmar,Etoile de Morne-à-l'Eau,5,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13583,3173
+527160,CDF,16/11/2012,18:30,Dijon FCO,Sedan,1,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,1,1,1,api1,89,1310
+527161,CDF,16/11/2012,19:00,Nimes,Luzenac,2,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,Penaltılar 4-2,0,,,,api1,92,3074
+527162,CDF,16/11/2012,19:00,Club Colonial,Vertou,0,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3167,3127
+527163,CDF,17/11/2012,13:00,Roche Novillars,Montceau,0,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9938,3082
+527164,CDF,17/11/2012,13:30,Courseulles,Guingamp,3,4,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,1,2,2,api1,13724,90
+527165,CDF,17/11/2012,13:30,La Vieille Lyre,Vitre,1,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13733,3138
+527166,CDF,17/11/2012,13:30,La Roche sur Yon,Chauray,0,5,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,10684,3037
+527167,CDF,17/11/2012,13:30,Berre,Martigues,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13591,3200
+527168,CDF,17/11/2012,13:30,Roche Saint-Genest,Arles,0,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13709,4652
+527169,CDF,17/11/2012,14:00,Agde,Nord Lozère,3,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,9263,13742
+527170,CDF,17/11/2012,14:00,Lössi,Mulhouse,0,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3198,3205
+527171,CDF,17/11/2012,14:15,Toulon,AS Monaco,1,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,1,1,1,api1,3125,91
+527172,CDF,17/11/2012,14:30,Plouzané,Stade Laval,0,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3287,433
+527173,CDF,17/11/2012,14:30,Le Geldar,Dieppe,1,4,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3194,9274
+527174,CDF,17/11/2012,15:00,Strasbourg,Wittemheim,6,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,95,13755
+527175,CDF,17/11/2012,15:00,Vénissieux,Grenoble,2,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,Penaltılar 8-7,0,,,,api1,13754,101
+527176,CDF,17/11/2012,15:30,Bourg-Peronnas,AJ Auxerre,1,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,430,108
+527177,CDF,17/11/2012,16:00,Val d'Ize,Angers,0,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13751,77
+527178,CDF,17/11/2012,16:00,Dunkerque,Saint-Pauloise,3,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,1,2,2,api1,1304,13748
+527179,CDF,17/11/2012,17:00,Aubervilliers,Le Mans,0,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3148,1298
+527180,CDF,17/11/2012,17:00,Boulogne,Drancy,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,1299,1293
+527181,CDF,17/11/2012,17:00,Breteuil,Caen,1,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13720,88
+527182,CDF,17/11/2012,17:00,Drouais,Viry Châtillon,0,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,Penaltılar 4-3,0,,,,api1,9923,3137
+527183,CDF,17/11/2012,17:00,Guéret,Chamois Niortais FC,0,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13604,113
+527184,CDF,17/11/2012,17:00,Ancenis,Le Poire SV,0,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13717,3068
+527185,CDF,17/11/2012,17:00,Romorantin,Nantes,0,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3220,83
+527186,CDF,17/11/2012,17:00,Saint-Colomban Locminé,Sablé FC,3,4,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3224,9304
+527187,CDF,17/11/2012,17:00,St-Jean-d'Ardière,FC Istres,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3305,3267
+527188,CDF,17/11/2012,17:00,Illzach Modenheim,Epinal,2,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13731,1309
+527189,CDF,17/11/2012,17:00,Biesheim,Metz,2,6,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3025,112
+527190,CDF,17/11/2012,17:00,Amnéville,Épernay,2,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3144,3141
+527191,CDF,17/11/2012,17:00,Thiers,FC Limonest,6,6,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,Penaltılar 0-3,0,,,,api1,3311,3071
+527192,CDF,17/11/2012,17:00,Savigneux Montbrison,Louhans-Cuiseaux,2,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3299,3073
+527193,CDF,17/11/2012,17:00,Avenir Foot Lozere,Uzès Pont du Gard,1,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3016,13586
+527194,CDF,17/11/2012,17:00,Muret,Narbonne,3,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,9947,13740
+527195,CDF,17/11/2012,17:00,Stade Bordelais,Pau,1,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3228,1297
+527196,CDF,17/11/2012,17:30,Arras,Saint-Omer,4,4,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,Penaltılar 6-5,0,,,,api1,3147,3109
+527197,CDF,17/11/2012,17:30,Plabennec,Avranches,2,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,9311,1303
+527198,CDF,17/11/2012,17:30,Moulins-Yzeure Foot 03,Clermont Foot,2,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,Penaltılar 4-3,0,,,,api1,3204,99
+527199,CDF,17/11/2012,18:00,Poitiers,Fontenay Foot,0,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3097,3130
+527200,CDF,17/11/2012,18:00,Montmorillon,Limoges,0,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13739,3070
+527201,CDF,17/11/2012,18:00,Saumur,Luçon,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3225,13584
+527202,CDF,17/11/2012,18:00,Saint-Léonard Kreisker,Monce-en-Belin,2,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,Penaltılar 4-2,0,,,,api1,13747,13738
+527203,CDF,17/11/2012,18:00,Le Rheu,Carquefou,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9286,13585
+527204,CDF,17/11/2012,18:00,Saint-Dizier,Raon-l'Etape,1,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13669,3100
+527205,CDF,17/11/2012,18:00,Neuville,CA Bastia,1,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13741,1312
+527206,CDF,17/11/2012,18:00,Mont-de-Marsan,Tarbes,2,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,Penaltılar 4-5,0,,,,api1,10165,3235
+527207,CDF,17/11/2012,18:00,Aurillac Arpajon,Colomiers,2,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3015,3169
+527208,CDF,17/11/2012,18:00,GSI Pontivy,Tefana,5,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3098,3237
+527209,CDF,17/11/2012,18:30,Hérouville,Saint-Malo,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13651,3108
+527210,CDF,17/11/2012,19:00,Evry,Orléans,2,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,Penaltılar 4-2,0,,,,api1,13729,103
+527211,CDF,18/11/2012,13:00,Quetigny,Belfort,0,7,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13745,1311
+527212,CDF,18/11/2012,13:00,Sainte-Marguerite,Belfort Sud,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13749,9265
+527213,CDF,18/11/2012,13:00,ES Metz,FCSR Haguenau,0,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,Penaltılar 9-10,0,,,,api1,13727,3058
+527214,CDF,18/11/2012,13:00,Bar-le-Duc,Schirrhein,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13719,13628
+527215,CDF,18/11/2012,13:00,Marly,Vitry,2,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,Penaltılar 1-3,0,,,,api1,13735,13753
+527216,CDF,18/11/2012,13:00,Millery Vourles,Vallières,1,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13737,13752
+527217,CDF,18/11/2012,13:30,Camon,Amiens AC,1,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13721,9251
+527218,CDF,18/11/2012,13:30,Enquin les Mines,Le Portel,0,6,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13728,3273
+527219,CDF,18/11/2012,13:30,Lens,Les Lilas,3,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,116,13695
+527220,CDF,18/11/2012,13:30,OS Aire-Sur-La-Lys,Rouen,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13743,3221
+527221,CDF,18/11/2012,13:30,Marck,FC Chambly,0,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,Penaltılar 3-4,0,,,,api1,3077,1291
+527222,CDF,18/11/2012,13:30,Lesquin,Les Mureaux,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13734,9964
+527223,CDF,18/11/2012,13:30,Saint-Amand,Beauvais,3,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3105,3153
+527224,CDF,18/11/2012,13:30,Chantilly,Reims Sainte-Anne,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3162,9303
+527225,CDF,18/11/2012,13:30,FC Fleury 91,Tours,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3179,432
+527226,CDF,18/11/2012,13:30,Brétigny Foot,Le Havre AC,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13592,111
+527227,CDF,18/11/2012,13:30,Aulnay,Mondeville,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13718,3080
+527228,CDF,18/11/2012,13:30,Raismes Vicoigne,Racing Club de France,1,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13746,3218
+527229,CDF,18/11/2012,13:30,Blois Foot 41,FC Périgny,3,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3026,13744
+527230,CDF,18/11/2012,13:30,Saint-Renan,Plobannalec Lesconil,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,1,0,0,api1,13626,13662
+527231,CDF,18/11/2012,13:30,Saint-Saturnin Arche,Montagnarde,3,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,Penaltılar 5-4,0,,,,api1,13627,3081
+527232,CDF,18/11/2012,13:30,ES Thaon,Dijon Parc,2,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,Penaltılar 5-4,0,,,,api1,3123,13725
+527233,CDF,18/11/2012,13:30,Dommartin Tour,Villefranche,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13726,1302
+527234,CDF,18/11/2012,13:30,Feyzin CBE,Pontarlier,2,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,Penaltılar 3-4,0,,,,api1,13730,3214
+527235,CDF,18/11/2012,13:30,Saint-Jean Beaulieu,Corte,3,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13624,13723
+527236,CDF,18/11/2012,13:30,Salinieres Aigues Mortes,Athletico Marseille,1,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3112,1306
+527237,CDF,18/11/2012,13:30,Ytrac,Balma,1,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3315,3152
+527238,CDF,18/11/2012,13:30,La Brède,Marmande,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3064,13736
+527239,CDF,18/11/2012,13:30,Rodéo,Chateauroux,0,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3291,107
+527240,CDF,18/11/2012,14:00,Avion,Meaux Academy,1,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3017,9292
+527241,CDF,18/11/2012,14:00,Cambrai,JA Armentières,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3160,13732
+527242,CDF,18/11/2012,14:00,Stade Pontivy,Changé,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,1,1,1,api1,3119,3161
+527243,CDF,18/11/2012,14:00,Moulins,Lyon-Duchère,2,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13614,1295
+527244,CDF,18/11/2012,14:00,Compiègne,Mtsapere,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3042,3086
+527245,CDF,18/11/2012,14:30,Évreux,Cesson,3,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,Penaltılar 5-4,0,,,,api1,3244,13722
+527246,CDF,18/11/2012,16:00,Saint-Louis Neuweg,Gazelec FC Ajaccio,2,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3106,100
+527115,CDF,07/12/2012,19:00,Stade Laval,Guingamp,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,433,90
+527116,CDF,07/12/2012,19:30,Saint-Renan,Nantes,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13626,83
+527117,CDF,08/12/2012,12:45,Reims Sainte-Anne,Caen,0,5,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,9303,88
+527118,CDF,08/12/2012,13:00,Saint-Amand,Le Havre AC,1,3,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3105,111
+527119,CDF,08/12/2012,14:00,Agde,Chauray,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,9263,3037
+527120,CDF,08/12/2012,14:00,FC Limonest,Arles,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3071,4652
+527121,CDF,08/12/2012,15:00,AS Monaco,Bourg-Peronnas,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,Penaltılar 6-7,0,,,,api1,91,430
+527122,CDF,08/12/2012,16:00,Savigneux Montbrison,Villefranche,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3299,1302
+527123,CDF,08/12/2012,17:00,Stade Bordelais,Chamois Niortais FC,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3228,113
+527124,CDF,08/12/2012,17:00,Avenir Foot Lozere,Limoges,4,2,2,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3016,3070
+527125,CDF,08/12/2012,17:00,Tarbes,Nimes,0,5,0,3,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3235,92
+527126,CDF,08/12/2012,17:00,Amiens AC,Racing Club de France,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,9251,3218
+527127,CDF,08/12/2012,17:00,Amnéville,FC Fleury 91,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3144,3179
+527128,CDF,08/12/2012,17:00,JA Armentières,Lens,0,6,0,3,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13732,116
+527129,CDF,08/12/2012,17:00,Sablé FC,Plabennec,3,3,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,Penaltılar 3-5,0,,,,api1,9304,9311
+527130,CDF,08/12/2012,17:00,Vitre,Fontenay Foot,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3138,3130
+527131,CDF,08/12/2012,17:00,Arras,Angers,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,1,0,0,api1,3147,77
+527132,CDF,08/12/2012,17:00,Stade Pontivy,Luçon,1,4,0,3,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3119,13584
+527133,CDF,08/12/2012,17:30,Aurillac Arpajon,FC Istres,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3015,3267
+527134,CDF,08/12/2012,17:30,Moulins-Yzeure Foot 03,Moulins,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3204,13614
+527135,CDF,08/12/2012,18:00,Drouais,Evry,4,4,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,Penaltılar 4-3,0,,,,api1,9923,13729
+527136,CDF,08/12/2012,18:00,Saint-Léonard Kreisker,Carquefou,0,5,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13747,13585
+527137,CDF,08/12/2012,19:00,Mondeville,Chateauroux,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,1,0,0,api1,3080,107
+527138,CDF,08/12/2012,19:00,Évreux,Le Mans,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3244,1298
+527139,CDF,08/12/2012,19:00,Vertou,Saint-Saturnin Arche,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3127,13627
+527140,CDF,09/12/2012,13:00,La Brède,Muret,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,1,0,0,api1,3064,9947
+527141,CDF,09/12/2012,13:00,Saint-Jean Beaulieu,Vénissieux,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,Penaltılar 1-3,0,,,,api1,13624,13754
+527142,CDF,09/12/2012,13:00,Sainte-Marguerite,Belfort,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13749,1311
+527143,CDF,09/12/2012,13:00,Les Mureaux,Metz,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,9964,112
+527144,CDF,09/12/2012,13:00,Le Portel,Dunkerque,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,Penaltılar 5-3,0,,,,api1,3273,1304
+527145,CDF,09/12/2012,13:30,Ytrac,Le Poire SV,1,6,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3315,3068
+527146,CDF,09/12/2012,13:30,Martigues,Athletico Marseille,1,4,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3200,1306
+527147,CDF,09/12/2012,13:30,Meaux Academy,FC Chambly,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,1,0,0,api1,9292,1291
+527148,CDF,09/12/2012,13:30,Blois Foot 41,Rouen,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,1,0,0,api1,3026,3221
+527149,CDF,09/12/2012,14:00,GSI Pontivy,Saint-Malo,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3098,3108
+527150,CDF,09/12/2012,15:00,FCSR Haguenau,ES Thaon,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3058,3123
+527151,CDF,15/12/2012,15:00,Vallières,CA Bastia,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13752,1312
+527152,CDF,15/12/2012,16:00,Saint-Louis Neuweg,Epinal,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3106,1309
+527153,CDF,15/12/2012,16:00,Pontarlier,Colmar,4,4,2,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,Penaltılar 6-5,0,,,,api1,3214,13583
+527154,CDF,15/12/2012,17:00,Montceau,Mulhouse,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3082,3205
+527155,CDF,15/12/2012,17:00,Compiègne,Dieppe,0,4,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3042,9274
+527156,CDF,15/12/2012,18:00,Vitry,Boulogne,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13753,1299
+527157,CDF,15/12/2012,19:00,Strasbourg,Sedan,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,95,1310
+527158,CDF,16/12/2012,12:45,Bar-le-Duc,Raon-l'Etape,2,3,2,3,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13719,3100
+527052,CDF,05/01/2013,13:30,Athletico Marseille,Moulins,2,2,1,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,Penaltılar 4-5,0,,,,api1,1306,13614
+527053,CDF,05/01/2013,14:00,Belfort,Le Havre AC,1,3,0,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,,,,api1,1311,111
+527054,CDF,05/01/2013,14:00,Le Mans,Le Poire SV,1,2,1,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,,,,api1,1298,3068
+527055,CDF,05/01/2013,16:00,Savigneux Montbrison,Vénissieux,2,2,1,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,Penaltılar 1-3,0,,,,api1,3299,13754
+527056,CDF,05/01/2013,17:00,Amiens AC,Evian TG,2,2,1,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,Penaltılar 3-5,0,,,,api1,9251,3006
+527057,CDF,05/01/2013,17:00,Amnéville,Raon-l'Etape,1,2,0,1,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,1,1,1,api1,3144,3100
+527058,CDF,05/01/2013,17:00,ES Thaon,Sochaux,0,1,0,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3123,115
+527059,CDF,05/01/2013,17:00,Montceau,Troyes,0,1,0,1,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3082,110
+527060,CDF,05/01/2013,17:00,Stade Bordelais,Carquefou,1,0,0,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,H,,0,,,,api1,3228,13585
+527061,CDF,05/01/2013,17:00,Drouais,AS Nancy Lorraine,1,5,0,4,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,,,,api1,9923,102
+527062,CDF,05/01/2013,17:00,Chauray,Lorient,1,5,0,3,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3037,97
+527063,CDF,05/01/2013,17:00,Rouen,Ajaccio,2,2,0,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,H,Penaltılar 3-2,0,,,,api1,3221,98
+527064,CDF,05/01/2013,17:00,Boulogne,Toulouse,0,1,0,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,,,,api1,1299,96
+527065,CDF,05/01/2013,17:00,Saint-Malo,Vertou,2,2,1,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,Penaltılar 2-4,0,,,,api1,3108,3127
+527066,CDF,05/01/2013,18:00,Plabennec,Stade de Reims,1,0,1,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,H,,0,,,,api1,9311,93
+527067,CDF,05/01/2013,19:45,Lille,Nimes,3,2,2,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,H,,0,,,,api1,79,92
+527068,CDF,06/01/2013,11:00,Bourg-Peronnas,Montpellier,1,2,0,2,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,,,,api1,430,82
+527069,CDF,06/01/2013,13:00,Muret,Fontenay Foot,0,2,0,1,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,,,,api1,9947,3130
+527070,CDF,06/01/2013,13:15,Epinal,Lyon,6,6,2,2,,,,,,,,,,,post,,,,,,,round-of-64,,,,H,Penaltılar 4-2,0,,,,api1,1309,80
+527071,CDF,06/01/2013,13:15,Metz,Nice,2,3,0,1,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,1,1,1,api1,112,84
+527072,CDF,06/01/2013,13:15,Caen,Saint-Étienne,2,3,1,2,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,,,,api1,88,1063
+527073,CDF,06/01/2013,13:15,Chateauroux,Bordeaux,2,3,0,1,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,,,,api1,107,78
+527074,CDF,06/01/2013,13:15,Marseille,Guingamp,2,1,1,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,H,,0,1,1,1,api1,81,90
+527075,CDF,06/01/2013,13:15,Lens,Stade Rennais,2,1,1,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,H,,0,,,,api1,116,94
+527076,CDF,06/01/2013,13:30,Meaux Academy,Le Portel,1,0,1,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,H,,0,,,,api1,9292,3273
+527077,CDF,06/01/2013,14:00,Pontarlier,Sedan,1,2,0,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3214,1310
+527078,CDF,06/01/2013,14:00,Avenir Foot Lozere,Arles,2,0,1,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,H,,0,,,,api1,3016,4652
+527079,CDF,06/01/2013,15:00,Luçon,Brest,2,2,1,1,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,Penaltılar 2-4,0,,,,api1,13584,106
+527080,CDF,06/01/2013,16:00,CA Bastia,Bastia,2,0,2,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,H,,0,,,,api1,1312,1305
+527081,CDF,06/01/2013,16:00,Dieppe,Nantes,2,3,0,1,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,,,,api1,9274,83
+527082,CDF,06/01/2013,19:45,Arras,Paris Saint-Germain,3,4,1,3,,,,,,,,,,,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3147,85
+527083,CDF,07/01/2013,19:45,FC Istres,Valenciennes,4,4,0,0,,,,,,,,,,,post,,,,,,,round-of-64,,,,H,Penaltılar 4-3,0,,,,api1,3267,105
+527084,CDF,22/01/2013,15:00,Sedan,Lorient,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,1310,97
+527085,CDF,22/01/2013,17:00,Epinal,Nantes,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,H,Penaltılar 4-3,0,,,,api1,1309,83
+527086,CDF,22/01/2013,17:30,Avenir Foot Lozere,Le Havre AC,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,3016,111
+527087,CDF,22/01/2013,18:30,Fontenay Foot,Troyes,0,5,0,2,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,3130,110
+527088,CDF,22/01/2013,19:00,Vertou,Evian TG,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,3127,3006
+527089,CDF,23/01/2013,13:15,Nice,AS Nancy Lorraine,4,4,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,Penaltılar 3-4,0,,,,api1,84,102
+527090,CDF,23/01/2013,16:00,Montpellier,Sochaux,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,1,2,2,api1,82,115
+527091,CDF,23/01/2013,17:15,Raon-l'Etape,FC Istres,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,3100,3267
+527092,CDF,23/01/2013,18:00,Meaux Academy,Saint-Étienne,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,Penaltılar 3-5,0,,,,api1,9292,1063
+527093,CDF,23/01/2013,18:00,Vénissieux,Le Poire SV,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,H,Penaltılar 4-3,0,,,,api1,13754,3068
+527094,CDF,23/01/2013,18:30,CA Bastia,Brest,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,1312,106
+527095,CDF,23/01/2013,18:30,Moulins,Bordeaux,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,13614,78
+527096,CDF,23/01/2013,18:30,Stade Bordelais,Lens,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,3228,116
+527097,CDF,23/01/2013,19:55,Paris Saint-Germain,Toulouse,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,85,96
+527098,CDF,24/01/2013,19:55,Plabennec,Lille,1,3,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,9311,79
+527099,CDF,30/01/2013,19:50,Rouen,Marseille,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,3221,81
+527100,CDF,26/02/2013,17:00,Sochaux,Troyes,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,115,110
+527101,CDF,26/02/2013,18:00,Evian TG,Le Havre AC,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,3006,111
+527102,CDF,26/02/2013,19:50,Saint-Étienne,Lille,3,2,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,1063,79
+527103,CDF,27/02/2013,16:00,Lorient,Brest,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,97,106
+527104,CDF,27/02/2013,17:45,Raon-l'Etape,Bordeaux,3,3,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,Penaltılar 3-5,0,,,,api1,3100,78
+527105,CDF,27/02/2013,18:00,Vénissieux,AS Nancy Lorraine,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,1,0,0,api1,13754,102
+527106,CDF,27/02/2013,19:55,Paris Saint-Germain,Marseille,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,85,81
+527107,CDF,28/02/2013,19:50,Lens,Epinal,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,116,1309
+527108,CDF,16/04/2013,17:00,Troyes,AS Nancy Lorraine,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,110,102
+527109,CDF,16/04/2013,19:50,Saint-Étienne,Lorient,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,1063,97
+527110,CDF,17/04/2013,18:00,Lens,Bordeaux,2,3,1,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,116,78
+527111,CDF,17/04/2013,19:55,Evian TG,Paris Saint-Germain,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,H,Penaltılar 4-1,0,,,,api1,3006,85
+527112,CDF,08/05/2013,20:00,Evian TG,Lorient,4,0,3,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,,,,H,,0,,,,api1,3006,97
+527113,CDF,14/05/2013,19:55,Troyes,Bordeaux,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,semifinals,,,,A,,0,,,,api1,110,78
+527114,CDF,31/05/2013,20:00,Evian TG,Bordeaux,2,3,0,1,,,,,,,0,0,0,0,post,,,,,,,final,,,,A,,1,,,,api1,3006,78

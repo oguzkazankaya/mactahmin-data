@@ -1,0 +1,157 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+451067,FAC,02/11/2012,19:30,Cambridge City,Milton Keynes Dons,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,7218,1348
+451068,FAC,03/11/2012,13:00,Hereford United,Shrewsbury Town,3,1,2,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,11932,1352
+451069,FAC,03/11/2012,14:00,Boreham Wood,Brentford,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1830,55
+451070,FAC,03/11/2012,15:00,Kidderminster Harriers,Oldham Athletic,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4695,1349
+451071,FAC,03/11/2012,15:00,Chelmsford,Colchester United,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,4689,1361
+451072,FAC,03/11/2012,15:00,Metropolitan Police,Crawley Town,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4683,1362
+451073,FAC,03/11/2012,15:00,Portsmouth,Notts County,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1355,1376
+451074,FAC,03/11/2012,15:00,Bishop's Stortford,Hastings United,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,7701,7231
+451075,FAC,03/11/2012,15:00,Fleetwood Town,Bromley,3,0,3,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1336,1832
+451076,FAC,03/11/2012,15:00,Forest Green Rovers,Port Vale,2,3,1,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1378,1351
+451077,FAC,03/11/2012,15:00,Torquay,Harrogate Town,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1827,1842
+451078,FAC,03/11/2012,15:00,AFC Bournemouth,Dagenham & Redbridge,4,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,35,1821
+451079,FAC,03/11/2012,15:00,Morecambe,Rochdale,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1375,1339
+451080,FAC,03/11/2012,15:00,Swindon Town,Macclesfield FC,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1353,1380
+451081,FAC,03/11/2012,15:00,Cheltenham Town,Yate Town,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1372,7762
+451082,FAC,03/11/2012,15:00,Coventry City,Arlesey Town,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1346,8683
+451083,FAC,03/11/2012,15:00,York City,AFC Wimbledon,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1828,1333
+451084,FAC,03/11/2012,15:00,Bury,Exeter City,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1344,1364
+451085,FAC,03/11/2012,15:00,Chesterfield,Hartlepool,6,1,3,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1345,1366
+451086,FAC,03/11/2012,15:00,Doncaster Rovers,Bradford (Park Avenue),3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1354,8651
+451087,FAC,03/11/2012,15:00,Gillingham,Scunthorpe United,4,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1347,1340
+451088,FAC,03/11/2012,15:00,Aldershot Town,Hendon,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1818,7722
+451089,FAC,03/11/2012,15:00,Lincoln City,Walsall,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1379,1342
+451090,FAC,03/11/2012,15:00,Wrexham,Alfreton Town,2,4,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1837,4677
+451091,FAC,03/11/2012,15:00,Southend United,Stockport County,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1341,4686
+451092,FAC,03/11/2012,15:00,Crewe Alexandra,Wycombe Wanderers,4,1,2,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1363,1358
+451093,FAC,03/11/2012,15:00,Mansfield Town,Slough Town,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1374,4685
+451094,FAC,03/11/2012,15:00,Barnet,Oxford United,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1369,1338
+451095,FAC,03/11/2012,15:00,Rotherham United,Stevenage,3,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,73,1368
+451096,FAC,03/11/2012,15:00,AFC Fylde,Accrington Stanley,1,4,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1839,1360
+451097,FAC,03/11/2012,15:00,Guiseley,Barrow,2,2,2,1,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1824,1819
+451098,FAC,03/11/2012,15:00,Northampton Town,Bradford City,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1337,1343
+451099,FAC,03/11/2012,15:00,Preston North End,Yeovil Town,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,59,1377
+451100,FAC,03/11/2012,15:00,Carlisle United,Ebbsfleet United,4,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1371,1840
+451101,FAC,03/11/2012,15:00,Bristol Rovers,Sheffield United,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1334,62
+451102,FAC,03/11/2012,15:00,Luton Town,Nuneaton Town,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1359,10159
+451103,FAC,04/11/2012,15:00,Burton Albion,Altrincham,3,3,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,748,4700
+451104,FAC,04/11/2012,16:30,Dorchester Town,Plymouth Argyle,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,7712,1357
+451058,FAC,12/11/2012,19:45,AFC Wimbledon,York City,4,3,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,2,5,4,H,,0,1,2,2,api1,1333,1828
+451059,FAC,13/11/2012,19:45,Milton Keynes Dons,Cambridge City,6,1,3,0,,,,,,,0,0,0,0,post,,,,,,,first-round,2,6,1,H,,0,,,,api1,1348,7218
+451060,FAC,13/11/2012,19:45,Rochdale,Morecambe,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,2,1,2,A,,0,,,,api1,1339,1375
+451061,FAC,13/11/2012,19:45,Walsall,Lincoln City,2,3,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,2,3,4,A,,0,1,1,1,api1,1342,1379
+451062,FAC,13/11/2012,19:45,Slough Town,Mansfield Town,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,2,2,2,A,Penaltılar 1-4,0,1,1,1,api1,4685,1374
+451063,FAC,13/11/2012,19:45,Barrow,Guiseley,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,2,3,2,H,,0,,,,api1,1819,1824
+451064,FAC,13/11/2012,19:45,Nuneaton Town,Luton Town,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,2,1,3,A,,0,,,,api1,10159,1359
+451065,FAC,13/11/2012,19:45,Bradford City,Northampton Town,5,5,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,2,6,6,H,Penaltılar 4-2,0,1,2,2,api1,1343,1337
+451105,FAC,13/11/2012,19:45,Braintree Town,Tranmere Rovers,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1831,1381
+451106,FAC,14/11/2012,19:45,Gloucester City,Leyton Orient,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,8653,1373
+451066,FAC,15/11/2012,19:45,Altrincham,Burton Albion,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,2,3,5,A,,0,,,,api1,4700,748
+451038,FAC,30/11/2012,19:45,Bradford City,Brentford,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1343,55
+451039,FAC,01/12/2012,13:00,Lincoln City,Mansfield Town,3,3,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1379,1374
+451040,FAC,01/12/2012,13:00,Harrogate Town,Hastings United,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1842,7231
+451041,FAC,01/12/2012,15:00,Preston North End,Gillingham,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,59,1347
+451042,FAC,01/12/2012,15:00,Bury,Southend United,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1344,1341
+451043,FAC,01/12/2012,15:00,Carlisle United,AFC Bournemouth,1,3,0,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1371,35
+451044,FAC,01/12/2012,15:00,Crewe Alexandra,Burton Albion,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1363,748
+451045,FAC,01/12/2012,15:00,Luton Town,Dorchester Town,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1359,7712
+451046,FAC,01/12/2012,15:00,Oldham Athletic,Doncaster Rovers,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1349,1354
+451047,FAC,01/12/2012,15:00,Tranmere Rovers,Chesterfield,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1381,1345
+451048,FAC,01/12/2012,15:00,Rotherham United,Notts County,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,73,1376
+451049,FAC,01/12/2012,15:00,Accrington Stanley,Oxford United,3,3,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1360,1338
+451050,FAC,01/12/2012,15:00,Coventry City,Morecambe,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1346,1375
+451051,FAC,01/12/2012,15:00,Fleetwood Town,Aldershot Town,2,3,1,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1336,1818
+451052,FAC,01/12/2012,15:00,Crawley Town,Chelmsford,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1362,4689
+451053,FAC,01/12/2012,15:00,Sheffield United,Port Vale,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,62,1351
+451054,FAC,02/12/2012,12:30,Milton Keynes Dons,AFC Wimbledon,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1348,1333
+451055,FAC,02/12/2012,15:15,Alfreton Town,Leyton Orient,2,4,1,3,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,4677,1373
+451056,FAC,03/12/2012,19:45,Cheltenham Town,Hereford United,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1372,11932
+451030,FAC,11/12/2012,19:45,Southend United,Bury,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,2,3,3,H,Penaltılar 3-2,0,1,1,1,api1,1341,1344
+451031,FAC,11/12/2012,19:45,Hereford United,Cheltenham Town,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,2,2,3,A,,0,1,1,1,api1,11932,1372
+451032,FAC,12/12/2012,19:45,Mansfield Town,Lincoln City,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,2,5,4,H,,0,,,,api1,1374,1379
+451033,FAC,13/12/2012,19:45,Hastings United,Harrogate Town,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,2,3,3,H,Penaltılar 5-4,0,1,1,1,api1,7231,1842
+451034,FAC,18/12/2012,19:45,Notts County,Rotherham United,0,3,0,3,,,,,,,0,0,0,0,post,,,,,,,second-round,2,1,4,A,,0,,,,api1,1376,73
+451035,FAC,18/12/2012,19:45,Oxford United,Accrington Stanley,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,2,5,3,H,,0,,,,api1,1338,1360
+451036,FAC,18/12/2012,19:45,Brentford,Bradford City,4,2,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,2,5,3,H,,0,1,1,1,api1,55,1343
+451057,FAC,18/12/2012,19:45,Barrow,Macclesfield FC,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1819,1380
+451037,FAC,29/12/2012,15:00,Macclesfield FC,Barrow,4,1,2,1,,,,,,,0,0,0,0,post,,,,,,,second-round,2,5,2,H,,0,,,,api1,1380,1819
+450998,FAC,05/01/2013,12:30,Brighton & Hove Albion,Newcastle United,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,51,34
+450999,FAC,05/01/2013,15:00,Crystal Palace,Stoke City,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,52,75
+451000,FAC,05/01/2013,15:00,Tottenham Hotspur,Coventry City,3,0,3,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,47,1346
+451001,FAC,05/01/2013,15:00,Wigan Athletic,AFC Bournemouth,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,61,35
+451002,FAC,05/01/2013,15:00,Fulham,Blackpool,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,36,1356
+451003,FAC,05/01/2013,15:00,Aston Villa,Ipswich Town,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,66,57
+451004,FAC,05/01/2013,15:00,Charlton Athletic,Huddersfield Town,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1335,37
+451005,FAC,05/01/2013,15:00,Macclesfield FC,Cardiff City,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1380,43
+451006,FAC,05/01/2013,15:00,Barnsley,Burnley,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,747,44
+451007,FAC,05/01/2013,15:00,Manchester City,Watford,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,50,38
+451008,FAC,05/01/2013,15:00,Leicester City,Burton Albion,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,46,748
+451009,FAC,05/01/2013,15:00,Millwall,Preston North End,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,58,59
+451010,FAC,05/01/2013,15:00,Derby County,Tranmere Rovers,5,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,69,1381
+451011,FAC,05/01/2013,15:00,Crawley Town,Reading,1,3,1,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1362,53
+451012,FAC,05/01/2013,15:00,Aldershot Town,Rotherham United,3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1818,73
+451013,FAC,05/01/2013,15:00,Middlesbrough,Hastings United,4,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,70,7231
+451014,FAC,05/01/2013,15:00,Oxford United,Sheffield United,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1338,62
+451015,FAC,05/01/2013,15:00,Southampton,Chelsea,1,5,1,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,41,49
+451016,FAC,05/01/2013,15:00,Queens Park Rangers,West Bromwich Albion,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,72,60
+451017,FAC,05/01/2013,15:00,Peterborough United,Norwich City,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1350,71
+451018,FAC,05/01/2013,15:00,Bolton Wanderers,Sunderland,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,68,746
+451019,FAC,05/01/2013,15:00,Nottingham Forest,Oldham Athletic,2,3,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,65,1349
+451020,FAC,05/01/2013,15:00,Hull City,Leyton Orient,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,64,1373
+451021,FAC,05/01/2013,15:00,Blackburn Rovers,Bristol City,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,67,56
+451022,FAC,05/01/2013,15:00,Leeds United,Birmingham City,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,63,54
+451023,FAC,05/01/2013,15:00,Southend United,Brentford,2,2,1,2,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,1341,55
+451024,FAC,05/01/2013,15:00,Luton Town,Wolverhampton Wanderers,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1359,39
+451025,FAC,05/01/2013,15:00,Sheffield Wednesday,Milton Keynes Dons,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,74,1348
+451026,FAC,05/01/2013,17:15,West Ham United,Manchester United,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,48,33
+451027,FAC,06/01/2013,13:30,Swansea City,Arsenal,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,76,42
+451028,FAC,06/01/2013,16:00,Mansfield Town,Liverpool,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1374,40
+451029,FAC,07/01/2013,19:45,Cheltenham Town,Everton,1,5,0,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1372,45
+450987,FAC,15/01/2013,19:45,Birmingham City,Leeds United,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,2,3,A,,0,,,,api1,54,63
+450988,FAC,15/01/2013,19:45,AFC Bournemouth,Wigan Athletic,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,2,1,2,A,,0,,,,api1,35,61
+450989,FAC,15/01/2013,19:45,Brentford,Southend United,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,4,3,H,,0,,,,api1,55,1341
+450990,FAC,15/01/2013,19:45,Leyton Orient,Hull City,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,2,2,3,A,,0,1,1,1,api1,1373,64
+450991,FAC,15/01/2013,19:45,Milton Keynes Dons,Sheffield Wednesday,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,2,0,H,,0,,,,api1,1348,74
+450992,FAC,15/01/2013,19:45,Stoke City,Crystal Palace,4,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,4,1,H,,0,1,1,1,api1,75,52
+450993,FAC,15/01/2013,19:45,Sunderland,Bolton Wanderers,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,2,4,A,,0,,,,api1,746,68
+450994,FAC,15/01/2013,20:00,Blackpool,Fulham,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,2,3,A,,0,1,1,1,api1,1356,36
+450995,FAC,15/01/2013,20:00,West Bromwich Albion,Queens Park Rangers,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,1,2,A,,0,,,,api1,60,72
+450996,FAC,16/01/2013,19:30,Arsenal,Swansea City,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,3,2,H,,0,,,,api1,42,76
+450997,FAC,16/01/2013,20:05,Manchester United,West Ham United,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,3,2,H,,0,,,,api1,33,48
+450971,FAC,25/01/2013,19:45,Millwall,Aston Villa,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,58,66
+450972,FAC,26/01/2013,12:45,Stoke City,Manchester City,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,75,50
+450973,FAC,26/01/2013,15:00,Norwich City,Luton Town,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,71,1359
+450974,FAC,26/01/2013,15:00,Macclesfield FC,Wigan Athletic,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1380,61
+450975,FAC,26/01/2013,15:00,Derby County,Blackburn Rovers,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,69,67
+450976,FAC,26/01/2013,15:00,Hull City,Barnsley,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,64,747
+450977,FAC,26/01/2013,15:00,Middlesbrough,Aldershot Town,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,70,1818
+450978,FAC,26/01/2013,15:00,Reading,Sheffield United,4,0,2,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,53,62
+450979,FAC,26/01/2013,15:00,Huddersfield Town,Leicester City,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,1,,,,,0,,,,api1,37,46
+450980,FAC,26/01/2013,15:00,Queens Park Rangers,Milton Keynes Dons,2,4,0,2,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,72,1348
+450981,FAC,26/01/2013,15:00,Bolton Wanderers,Everton,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,68,45
+450982,FAC,26/01/2013,15:00,Brighton & Hove Albion,Arsenal,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,51,42
+450983,FAC,26/01/2013,17:30,Manchester United,Fulham,4,1,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,33,36
+450984,FAC,27/01/2013,12:00,Brentford,Chelsea,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,1,,,,,0,,,,api1,55,49
+450985,FAC,27/01/2013,14:00,Leeds United,Tottenham Hotspur,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,63,47
+450986,FAC,27/01/2013,16:00,Oldham Athletic,Liverpool,3,2,2,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,1349,40
+450969,FAC,12/02/2013,19:30,Leicester City,Huddersfield Town,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,2,2,3,A,,0,,,,api1,46,37
+450961,FAC,16/02/2013,12:45,Luton Town,Millwall,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,1359,58
+450962,FAC,16/02/2013,15:00,Milton Keynes Dons,Barnsley,1,3,0,2,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,1348,747
+450963,FAC,16/02/2013,15:00,Arsenal,Blackburn Rovers,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,42,67
+450964,FAC,16/02/2013,18:00,Oldham Athletic,Everton,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,1349,45
+450970,FAC,17/02/2013,12:00,Chelsea,Brentford,4,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,2,6,2,H,,0,,,,api1,49,55
+450965,FAC,17/02/2013,14:00,Manchester City,Leeds United,4,0,2,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,H,,0,,,,api1,50,63
+450966,FAC,17/02/2013,15:55,Huddersfield Town,Wigan Athletic,1,4,0,2,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,37,61
+450967,FAC,18/02/2013,20:00,Manchester United,Reading,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,H,,0,,,,api1,33,53
+450960,FAC,26/02/2013,19:45,Everton,Oldham Athletic,3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,5,3,H,,0,,,,api1,45,1349
+450968,FAC,27/02/2013,19:45,Middlesbrough,Chelsea,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,70,49
+450956,FAC,09/03/2013,12:45,Everton,Wigan Athletic,0,3,0,3,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,45,61
+450957,FAC,09/03/2013,17:30,Manchester City,Barnsley,5,0,3,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,50,747
+450958,FAC,10/03/2013,14:00,Millwall,Blackburn Rovers,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,58,67
+450959,FAC,10/03/2013,16:30,Manchester United,Chelsea,2,2,2,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,33,49
+450954,FAC,13/03/2013,19:30,Blackburn Rovers,Millwall,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,2,0,1,A,,0,,,,api1,67,58
+450955,FAC,01/04/2013,12:30,Chelsea,Manchester United,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,2,3,2,H,,0,,,,api1,49,33
+450951,FAC,13/04/2013,17:15,Millwall,Wigan Athletic,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,semifinals,,,,A,,1,,,,api1,58,61
+450952,FAC,14/04/2013,16:00,Chelsea,Manchester City,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,semifinals,,,,A,,1,,,,api1,49,50
+450953,FAC,11/05/2013,17:15,Manchester City,Wigan Athletic,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,final,,,,A,,1,,,,api1,50,61

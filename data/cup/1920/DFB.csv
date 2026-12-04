@@ -1,0 +1,64 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+169045,DFB,09/08/2019,19:45,KFC Uerdingen 05,Borussia Dortmund,0,2,0,0,7,27,2,11,1,12,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1322,165
+169046,DFB,09/08/2019,19:45,SV Sandhausen,Borussia Mönchengladbach,0,1,0,1,18,7,8,3,1,4,4,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,189,163
+169062,DFB,09/08/2019,19:45,FC Ingolstadt 04,1. FC Nürnberg,0,1,0,0,15,16,2,6,3,6,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,184,171
+169041,DFB,10/08/2019,14:30,Kaiserslautern,Mainz,2,0,0,0,14,26,3,7,4,7,5,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,745,164
+169049,DFB,10/08/2019,14:30,Alemannia Aachen,Bayer Leverkusen,1,4,0,2,11,10,4,5,5,5,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4259,168
+169050,DFB,10/08/2019,14:30,Tus Dassendorf,Dynamo Dresden,0,3,0,1,11,15,2,6,3,4,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1662,183
+169051,DFB,10/08/2019,14:30,FC 08 Villingen,Fortuna Düsseldorf,1,3,1,0,10,28,5,10,,,1,2,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,1619,158
+169060,DFB,10/08/2019,14:30,SV Drochtersen/assel,Schalke 04,0,5,0,1,2,24,1,10,3,6,3,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1623,174
+169061,DFB,10/08/2019,14:30,FC Viktoria 1889 Berlin,Arminia Bielefeld,0,1,0,1,9,10,3,4,3,6,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4266,188
+169063,DFB,10/08/2019,14:30,SC Verl 1924,FC Augsburg,2,1,2,0,10,13,5,9,4,3,3,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,4265,170
+169066,DFB,10/08/2019,14:30,Wacker Nordhausen,FC Erzgebirge Aue,1,4,1,1,9,27,2,11,2,3,4,2,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4267,190
+169068,DFB,10/08/2019,14:30,1. FC Magdeburg,SC Freiburg,0,1,0,0,13,11,4,2,,,1,1,0,0,post,,,,,,,first-round,,,,A,,0,1,0,0,api1,179,160
+169038,DFB,10/08/2019,17:30,Würzburger Kickers,TSG Hoffenheim,5,5,0,1,23,20,7,7,,,2,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 4-5,0,1,2,2,api1,784,167
+169052,DFB,10/08/2019,17:30,Baunatal,VfL Bochum,2,3,2,1,14,17,3,9,5,7,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4261,176
+169069,DFB,10/08/2019,17:30,SSV Ulm 1846,1. FC Heidenheim 1846,0,2,0,1,11,17,5,8,2,6,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1652,180
+169044,DFB,10/08/2019,19:45,SV Atlas Delmenhorst,Werder Bremen,1,6,1,4,7,29,2,13,4,5,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4260,162
+169039,DFB,11/08/2019,14:30,Salmrohr,Holstein Kiel,0,6,0,1,2,41,0,17,1,19,3,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4264,191
+169040,DFB,11/08/2019,14:30,Germania Halberstadt,1. FC Union Berlin,0,6,0,1,5,24,0,12,1,5,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1643,182
+169042,DFB,11/08/2019,14:30,SV Rodinghausen,SC Paderborn 07,6,6,0,2,17,35,7,10,,,3,2,0,0,post,,,,,,,first-round,,,,A,Penaltılar 2-4,0,1,3,3,api1,1650,185
+169048,DFB,11/08/2019,14:30,SV Waldhof Mannheim,Eintracht Frankfurt,3,5,2,2,12,24,6,11,3,9,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4268,169
+169056,DFB,11/08/2019,14:30,FC Oberneuland,SV Darmstadt 98,1,6,0,3,2,27,1,13,0,16,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4263,181
+169059,DFB,11/08/2019,14:30,Saarbrücken,SSV Jahn Regensburg,3,2,0,0,14,11,6,7,5,1,5,3,0,2,post,,,,,,,first-round,,,,H,,0,,,,api1,1639,177
+169064,DFB,11/08/2019,14:30,VfB Lübeck,St. Pauli,5,5,1,0,15,23,6,7,,,4,3,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,1,2,2,api1,1625,186
+169065,DFB,11/08/2019,14:30,Eichstätt,Hertha Berlin,1,5,0,3,8,12,1,5,2,4,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4262,159
+169067,DFB,11/08/2019,14:30,VfL Osnabruck,RB Leipzig,2,3,1,3,12,12,5,8,6,2,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1324,173
+169047,DFB,11/08/2019,17:30,Chemnitzer FC,Hamburg SV,4,4,0,0,11,24,4,7,,,1,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 5-6,0,1,2,2,api1,1328,175
+169055,DFB,11/08/2019,17:30,MSV Duisburg,SpVgg Greuther Fürth,2,0,2,0,21,20,7,3,11,2,1,6,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,187,178
+169057,DFB,11/08/2019,17:30,SV Wehen Wiesbaden,FC Cologne,5,5,0,2,13,25,8,8,,,3,2,0,0,post,,,,,,,first-round,,,,A,Penaltılar 2-3,0,1,2,2,api1,1319,192
+169043,DFB,12/08/2019,17:30,Hallescher FC,VfL Wolfsburg,3,5,1,1,16,21,5,12,,,1,3,0,1,post,,,,,,,first-round,,,,A,,0,1,3,3,api1,1316,161
+169054,DFB,12/08/2019,17:30,Karlsruher SC,Hannover 96,2,0,0,0,20,16,6,3,7,5,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,785,166
+169058,DFB,12/08/2019,17:30,Hansa Rostock,VfB Stuttgart,0,1,0,1,14,6,2,2,5,2,2,5,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1321,172
+169053,DFB,12/08/2019,19:45,Energie Cottbus,Bayern Munich,1,3,0,1,4,27,3,9,3,8,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1320,157
+238919,DFB,29/10/2019,17:30,MSV Duisburg,TSG Hoffenheim,0,2,0,0,13,15,5,5,4,3,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,187,167
+238920,DFB,29/10/2019,17:30,Saarbrücken,FC Cologne,3,2,0,0,14,20,7,9,2,5,3,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1639,192
+238923,DFB,29/10/2019,17:30,SC Freiburg,1. FC Union Berlin,1,3,1,1,11,16,1,7,5,2,3,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,160,182
+238931,DFB,29/10/2019,17:30,Hamburg SV,VfB Stuttgart,1,2,1,1,13,19,3,7,,,1,4,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,api1,175,172
+238925,DFB,29/10/2019,19:00,VfL Bochum,Bayern Munich,1,2,1,0,6,16,2,7,1,8,2,0,1,0,post,,,,,,,second-round,,,,A,,0,,,,api1,176,157
+238921,DFB,29/10/2019,19:45,SV Darmstadt 98,Karlsruher SC,0,1,0,0,14,13,2,6,7,3,0,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,181,785
+238922,DFB,29/10/2019,19:45,Bayer Leverkusen,SC Paderborn 07,1,0,1,0,15,12,5,4,7,6,1,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,168,185
+238926,DFB,29/10/2019,19:45,Arminia Bielefeld,Schalke 04,2,3,0,3,16,18,5,8,4,6,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,188,174
+238917,DFB,30/10/2019,17:30,Kaiserslautern,1. FC Nürnberg,4,4,1,1,7,32,5,11,,,0,1,0,0,post,,,,,,,second-round,,,,H,Penaltılar 6-5,0,1,2,2,api1,745,171
+238918,DFB,30/10/2019,17:30,SC Verl 1924,Holstein Kiel,2,2,1,1,20,18,8,3,,,1,2,0,0,post,,,,,,,second-round,,,,H,Penaltılar 8-7,0,1,1,1,api1,4265,191
+238929,DFB,30/10/2019,17:30,VfL Wolfsburg,RB Leipzig,1,6,0,1,13,16,2,11,6,5,3,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,161,173
+238930,DFB,30/10/2019,17:30,Werder Bremen,1. FC Heidenheim 1846,4,1,4,1,20,6,7,4,9,4,3,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,162,180
+238924,DFB,30/10/2019,19:45,Fortuna Düsseldorf,FC Erzgebirge Aue,2,1,1,1,18,8,6,4,7,3,2,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,158,190
+238927,DFB,30/10/2019,19:45,Borussia Dortmund,Borussia Mönchengladbach,2,1,0,0,14,6,5,5,7,6,1,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,165,163
+238928,DFB,30/10/2019,19:45,Hertha Berlin,Dynamo Dresden,5,5,0,1,28,13,12,3,,,1,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 5-4,0,1,2,2,api1,159,183
+238932,DFB,30/10/2019,19:45,St. Pauli,Eintracht Frankfurt,1,2,1,2,15,7,2,2,5,2,2,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,186,169
+250165,DFB,04/02/2020,17:30,Eintracht Frankfurt,RB Leipzig,3,1,1,0,9,14,4,6,2,4,2,2,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,169,173
+250170,DFB,04/02/2020,17:30,Kaiserslautern,Fortuna Düsseldorf,2,5,2,1,6,17,4,7,3,5,1,5,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,745,158
+250169,DFB,04/02/2020,19:45,Werder Bremen,Borussia Dortmund,3,2,2,0,9,20,5,7,2,8,2,3,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,162,165
+313878,DFB,04/02/2020,19:45,Schalke 04,Hertha Berlin,3,2,0,2,14,15,8,7,,,2,1,0,0,post,,,,,,,round-of-16,,,,H,,0,1,2,2,api1,174,159
+250166,DFB,05/02/2020,17:30,Bayer Leverkusen,VfB Stuttgart,2,1,0,0,17,12,4,3,7,1,2,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,168,172
+250171,DFB,05/02/2020,17:30,SC Verl 1924,1. FC Union Berlin,0,1,0,0,6,13,1,5,2,6,2,2,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,4265,182
+250167,DFB,05/02/2020,19:45,Bayern Munich,TSG Hoffenheim,4,3,3,1,15,12,9,4,9,4,3,1,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,157,167
+250168,DFB,05/02/2020,19:45,Saarbrücken,Karlsruher SC,0,0,0,0,7,23,2,3,,,2,3,0,0,post,,,,,,,round-of-16,,,,H,Penaltılar 5-3,0,1,0,0,api1,1639,785
+324067,DFB,03/03/2020,17:30,Saarbrücken,Fortuna Düsseldorf,2,2,1,0,9,36,6,16,,,1,2,0,0,post,,,,,,,quarterfinals,,,,H,Penaltılar 7-6,0,1,1,1,api1,1639,158
+324068,DFB,03/03/2020,19:45,Schalke 04,Bayern Munich,0,1,0,1,6,20,1,3,1,14,4,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,174,157
+324069,DFB,04/03/2020,17:30,Bayer Leverkusen,1. FC Union Berlin,3,1,0,1,17,6,9,3,5,1,4,3,0,1,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,168,182
+324070,DFB,04/03/2020,19:45,Eintracht Frankfurt,Werder Bremen,2,0,1,0,13,14,2,3,6,6,2,2,1,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,169,162
+354883,DFB,09/06/2020,19:45,Saarbrücken,Bayer Leverkusen,0,3,0,2,8,23,3,8,2,6,0,1,0,0,post,,,,,,,semifinals,,,,A,,0,,,,api1,1639,168
+354884,DFB,10/06/2020,19:45,Bayern Munich,Eintracht Frankfurt,2,1,1,0,13,10,6,1,5,3,2,2,0,0,post,,,,,,,semifinals,,,,H,,0,,,,api1,157,169
+564163,DFB,04/07/2020,19:00,Bayer Leverkusen,Bayern Munich,2,4,0,2,7,17,3,7,3,5,1,1,0,0,post,,,,,,,final,,,,A,,1,,,,api1,168,157

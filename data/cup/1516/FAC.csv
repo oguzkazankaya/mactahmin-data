@@ -1,0 +1,150 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+448383,FAC,06/11/2015,19:55,Salford City,Notts County,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1844,1376
+448384,FAC,07/11/2015,15:00,Burton Albion,Peterborough United,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,748,1350
+448385,FAC,07/11/2015,15:00,Barnet,Blackpool,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1369,1356
+448386,FAC,07/11/2015,15:00,Cambridge United,Basingstoke Town,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1370,7615
+448387,FAC,07/11/2015,15:00,Mansfield Town,Oldham Athletic,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1374,1349
+448388,FAC,07/11/2015,15:00,Altrincham,Barnsley,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,4700,747
+448389,FAC,07/11/2015,15:00,Crewe Alexandra,Eastleigh,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1363,1822
+448390,FAC,07/11/2015,15:00,Northwich Victoria,Boreham Wood,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,8885,1830
+448391,FAC,07/11/2015,15:00,Coventry City,Northampton Town,1,2,1,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1346,1337
+448392,FAC,07/11/2015,15:00,Grimsby Town,St Albans City,5,1,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1365,4708
+448393,FAC,07/11/2015,15:00,Hartlepool,Cheltenham Town,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1366,1372
+448394,FAC,07/11/2015,15:00,Dover Athletic,Stourbridge,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1829,4710
+448395,FAC,07/11/2015,15:00,Stevenage,Gillingham,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1368,1347
+448396,FAC,07/11/2015,15:00,Millwall,AFC Fylde,3,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,58,1839
+448397,FAC,07/11/2015,15:00,Walsall,Fleetwood Town,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1342,1336
+448398,FAC,07/11/2015,15:00,Bury,Wigan Athletic,4,0,3,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1344,61
+448399,FAC,07/11/2015,15:00,Portsmouth,Macclesfield FC,2,1,2,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1355,1380
+448400,FAC,07/11/2015,15:00,Sheffield United,Worcester City,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,62,9010
+448401,FAC,07/11/2015,15:00,Barwell,Welling United,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,7697,8664
+448402,FAC,07/11/2015,15:00,Crawley Town,Luton Town,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1362,1359
+448403,FAC,07/11/2015,15:00,Doncaster Rovers,Stalybridge Celtic,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1354,7749
+448404,FAC,07/11/2015,15:00,Dagenham & Redbridge,Morecambe,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1821,1375
+448405,FAC,07/11/2015,15:00,Leyton Orient,Staines Town,6,1,4,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1373,7673
+448406,FAC,07/11/2015,15:00,Accrington Stanley,York City,3,2,2,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1360,1828
+448407,FAC,07/11/2015,15:00,Scunthorpe United,Southend United,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1340,1341
+448408,FAC,07/11/2015,15:00,AFC Wimbledon,Forest Green Rovers,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1333,1378
+448409,FAC,07/11/2015,15:00,Plymouth Argyle,Carlisle United,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1357,1371
+448410,FAC,07/11/2015,15:00,Rochdale,Swindon Town,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1339,1353
+448411,FAC,07/11/2015,15:00,Wealdstone,Colchester United,2,6,2,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,8663,1361
+448412,FAC,08/11/2015,12:00,Didcot Town,Exeter City,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,7222,1364
+448413,FAC,08/11/2015,14:00,Bristol Rovers,Chesham United,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1334,4702
+448414,FAC,08/11/2015,14:00,Brackley Town,Newport County,2,2,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,4701,1367
+448415,FAC,08/11/2015,14:00,Aldershot Town,Bradford City,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1818,1343
+448416,FAC,08/11/2015,14:00,FC Halifax Town,Wycombe Wanderers,0,4,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1841,1358
+448417,FAC,08/11/2015,14:00,Gainsborough Trinity,Shrewsbury Town,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4691,1352
+448418,FAC,08/11/2015,14:00,Maidstone United,Yeovil Town,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1825,1377
+448419,FAC,08/11/2015,14:00,Braintree Town,Oxford United,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1831,1338
+448420,FAC,08/11/2015,14:00,Whitehawk,Lincoln City,5,3,2,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,4713,1379
+448421,FAC,08/11/2015,15:00,Port Vale,Maidenhead United,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1351,1838
+448422,FAC,09/11/2015,19:45,United of Manchester,Chesterfield,1,4,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,7754,1345
+448376,FAC,16/11/2015,19:45,Boreham Wood,Northwich Victoria,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,2,2,3,A,,0,,,,api1,1830,8885
+448377,FAC,17/11/2015,19:45,Oldham Athletic,Mansfield Town,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,2,2,0,H,,0,,,,api1,1349,1374
+448378,FAC,17/11/2015,19:45,Newport County,Brackley Town,4,1,2,1,,,,,,,0,0,0,0,post,,,,,,,first-round,2,6,3,H,,0,,,,api1,1367,4701
+448379,FAC,17/11/2015,19:45,Morecambe,Dagenham & Redbridge,2,4,2,2,,,,,,,0,0,0,0,post,,,,,,,first-round,2,2,4,A,,0,,,,api1,1375,1821
+448380,FAC,17/11/2015,19:45,Oxford United,Braintree Town,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,2,4,2,H,,0,,,,api1,1338,1831
+448381,FAC,18/11/2015,19:45,Bradford City,Aldershot Town,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,2,2,0,H,,0,,,,api1,1343,1818
+448382,FAC,19/11/2015,19:45,Maidenhead United,Port Vale,1,3,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,2,2,4,A,,0,,,,api1,1838,1351
+448356,FAC,04/12/2015,19:55,Salford City,Hartlepool,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1844,1366
+448357,FAC,05/12/2015,15:00,Leyton Orient,Scunthorpe United,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1373,1340
+448358,FAC,05/12/2015,15:00,Millwall,Wycombe Wanderers,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,58,1358
+448359,FAC,05/12/2015,15:00,Sheffield United,Oldham Athletic,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,62,1349
+448360,FAC,05/12/2015,15:00,Chesterfield,Walsall,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1345,1342
+448361,FAC,05/12/2015,15:00,Portsmouth,Accrington Stanley,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1355,1360
+448362,FAC,05/12/2015,15:00,Stourbridge,Eastleigh,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,4710,1822
+448363,FAC,05/12/2015,15:00,Northampton Town,Northwich Victoria,3,2,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1337,8885
+448364,FAC,05/12/2015,15:00,Yeovil Town,Stevenage,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1377,1368
+448365,FAC,05/12/2015,15:00,Barnet,Newport County,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1369,1367
+448366,FAC,06/12/2015,12:00,Rochdale,Bury,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1339,1344
+448367,FAC,06/12/2015,14:00,Welling United,Carlisle United,0,5,0,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,8664,1371
+448368,FAC,06/12/2015,14:00,Colchester United,Altrincham,3,2,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1361,4700
+448369,FAC,06/12/2015,14:00,Dagenham & Redbridge,Whitehawk,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1821,4713
+448370,FAC,06/12/2015,14:00,Oxford United,Forest Green Rovers,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1338,1378
+448371,FAC,06/12/2015,14:00,Bradford City,Chesham United,4,0,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1343,4702
+448372,FAC,06/12/2015,14:00,Peterborough United,Luton Town,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1350,1359
+448373,FAC,06/12/2015,14:00,Exeter City,Port Vale,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1364,1351
+448374,FAC,06/12/2015,14:00,Cambridge United,Doncaster Rovers,1,3,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1370,1354
+448375,FAC,07/12/2015,19:45,Grimsby Town,Shrewsbury Town,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1365,1352
+448351,FAC,15/12/2015,19:45,Scunthorpe United,Leyton Orient,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,2,3,0,H,,0,,,,api1,1340,1373
+448352,FAC,15/12/2015,19:45,Walsall,Chesterfield,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,2,1,1,H,Penaltılar 5-3,0,1,0,0,api1,1342,1345
+448353,FAC,15/12/2015,19:45,Hartlepool,Salford City,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,2,3,1,H,,0,1,0,0,api1,1366,1844
+448354,FAC,15/12/2015,19:45,Shrewsbury Town,Grimsby Town,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,2,1,0,H,,0,,,,api1,1352,1365
+448355,FAC,16/12/2015,19:45,Whitehawk,Dagenham & Redbridge,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,2,3,4,A,,0,1,2,2,api1,4713,1821
+448319,FAC,08/01/2016,19:55,Exeter City,Liverpool,2,2,2,1,9,7,2,5,5,5,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,1364,40
+448320,FAC,09/01/2016,12:45,Wycombe Wanderers,Aston Villa,1,1,0,1,6,10,2,5,6,7,2,1,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,1358,66
+448321,FAC,09/01/2016,15:00,Watford,Newcastle United,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,38,34
+448322,FAC,09/01/2016,15:00,West Bromwich Albion,Bristol City,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,60,56
+448323,FAC,09/01/2016,15:00,West Ham United,Wolverhampton Wanderers,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,48,39
+448324,FAC,09/01/2016,15:00,Hartlepool,Derby County,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1366,69
+448325,FAC,09/01/2016,15:00,Colchester United,Charlton Athletic,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1361,1335
+448326,FAC,09/01/2016,15:00,Peterborough United,Preston North End,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1350,59
+448327,FAC,09/01/2016,15:00,Arsenal,Sunderland,3,1,1,1,17,12,13,6,11,6,1,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,42,746
+448328,FAC,09/01/2016,15:00,Birmingham City,AFC Bournemouth,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,54,35
+448329,FAC,09/01/2016,15:00,Ipswich Town,Portsmouth,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,57,1355
+448330,FAC,09/01/2016,15:00,Sheffield Wednesday,Fulham,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,74,36
+448331,FAC,09/01/2016,15:00,Brentford,Walsall,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,55,1342
+448332,FAC,09/01/2016,15:00,Bury,Bradford City,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,1344,1343
+448333,FAC,09/01/2016,15:00,Southampton,Crystal Palace,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,41,52
+448334,FAC,09/01/2016,15:00,Everton,Dagenham & Redbridge,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,45,1821
+448335,FAC,09/01/2016,15:00,Nottingham Forest,Queens Park Rangers,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,65,72
+448336,FAC,09/01/2016,15:00,Eastleigh,Bolton Wanderers,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,1822,68
+448337,FAC,09/01/2016,15:00,Huddersfield Town,Reading,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,37,53
+448338,FAC,09/01/2016,15:00,Hull City,Brighton & Hove Albion,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,64,51
+448339,FAC,09/01/2016,15:00,Norwich City,Manchester City,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,71,50
+448340,FAC,09/01/2016,15:00,Middlesbrough,Burnley,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,70,44
+448341,FAC,09/01/2016,15:00,Doncaster Rovers,Stoke City,1,2,1,1,17,13,10,5,8,6,2,3,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1354,75
+448342,FAC,09/01/2016,15:00,Leeds United,Rotherham United,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,63,73
+448343,FAC,09/01/2016,15:00,Northampton Town,Milton Keynes Dons,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,1337,1348
+448344,FAC,09/01/2016,17:30,Manchester United,Sheffield United,1,0,0,0,8,1,2,1,5,1,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,33,62
+448345,FAC,10/01/2016,12:00,Oxford United,Swansea City,3,2,1,1,10,10,6,4,9,5,0,4,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1338,76
+448346,FAC,10/01/2016,14:00,Chelsea,Scunthorpe United,2,0,1,0,8,5,5,2,4,7,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,49,1340
+448347,FAC,10/01/2016,14:00,Carlisle United,Yeovil Town,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,1371,1377
+448348,FAC,10/01/2016,16:00,Tottenham Hotspur,Leicester City,2,2,1,1,15,7,9,4,9,5,1,2,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,47,46
+448349,FAC,10/01/2016,18:00,Cardiff City,Shrewsbury Town,0,1,0,0,18,6,8,3,11,4,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,43,1352
+448350,FAC,18/01/2016,19:15,Newport County,Blackburn Rovers,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1367,67
+448309,FAC,19/01/2016,19:45,Bristol City,West Bromwich Albion,0,1,0,0,9,13,3,2,3,1,0,1,0,0,post,,,,,,,third-round,2,2,3,A,,0,,,,api1,56,60
+448310,FAC,19/01/2016,19:45,Milton Keynes Dons,Northampton Town,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,5,2,H,,0,,,,api1,1348,1337
+448311,FAC,19/01/2016,19:45,Portsmouth,Ipswich Town,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,4,3,H,,0,,,,api1,1355,57
+448312,FAC,19/01/2016,19:45,Aston Villa,Wycombe Wanderers,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,3,1,H,,0,,,,api1,66,1358
+448313,FAC,19/01/2016,19:45,Bradford City,Bury,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,0,0,A,Penaltılar 2-4,0,1,0,0,api1,1343,1344
+448314,FAC,19/01/2016,19:45,Yeovil Town,Carlisle United,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,4,4,A,Penaltılar 4-5,0,1,1,1,api1,1377,1371
+448315,FAC,19/01/2016,20:00,Bolton Wanderers,Eastleigh,3,2,2,2,,,,,,,0,0,0,0,post,,,,,,,third-round,2,4,3,H,,0,,,,api1,68,1822
+448316,FAC,19/01/2016,20:00,Reading,Huddersfield Town,5,2,1,2,,,,,,,0,0,0,0,post,,,,,,,third-round,2,7,4,H,,0,,,,api1,53,37
+448317,FAC,20/01/2016,19:45,Leicester City,Tottenham Hotspur,0,2,0,1,7,10,4,5,3,8,1,1,0,0,post,,,,,,,third-round,2,2,4,A,,0,,,,api1,46,47
+448318,FAC,20/01/2016,20:00,Liverpool,Exeter City,3,0,1,0,19,2,12,1,10,1,0,0,0,0,post,,,,,,,third-round,2,5,2,H,,0,,,,api1,40,1364
+448293,FAC,29/01/2016,19:55,Derby County,Manchester United,1,3,1,1,5,8,3,5,6,5,1,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,69,33
+448294,FAC,30/01/2016,12:45,Colchester United,Tottenham Hotspur,1,4,0,1,4,20,2,9,4,3,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1361,47
+448295,FAC,30/01/2016,15:00,West Bromwich Albion,Peterborough United,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,1,,,,,0,,,,api1,60,1350
+448296,FAC,30/01/2016,15:00,Bolton Wanderers,Leeds United,1,2,0,2,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,68,63
+448297,FAC,30/01/2016,15:00,Arsenal,Burnley,2,1,1,1,12,6,6,2,11,5,1,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,42,44
+448298,FAC,30/01/2016,15:00,Reading,Walsall,4,0,2,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,53,1342
+448299,FAC,30/01/2016,15:00,Shrewsbury Town,Sheffield Wednesday,3,2,0,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,1352,74
+448300,FAC,30/01/2016,15:00,Nottingham Forest,Watford,0,1,0,0,8,11,3,6,2,1,2,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,65,38
+448301,FAC,30/01/2016,15:00,Crystal Palace,Stoke City,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,52,75
+448302,FAC,30/01/2016,15:00,Oxford United,Blackburn Rovers,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1338,67
+448303,FAC,30/01/2016,15:00,Portsmouth,AFC Bournemouth,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1355,35
+448304,FAC,30/01/2016,15:00,Bury,Hull City,1,3,0,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1344,64
+448305,FAC,30/01/2016,15:00,Aston Villa,Manchester City,0,4,0,2,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,66,50
+448306,FAC,30/01/2016,17:30,Liverpool,West Ham United,0,0,0,0,16,5,8,1,6,2,1,0,0,0,post,,,,,,,fourth-round,1,,,,,0,,,,api1,40,48
+448307,FAC,31/01/2016,13:30,Carlisle United,Everton,0,3,0,2,6,12,2,6,4,3,1,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1371,45
+448308,FAC,31/01/2016,16:00,Milton Keynes Dons,Chelsea,1,5,1,3,8,16,5,10,3,4,2,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1348,49
+448291,FAC,09/02/2016,19:45,West Ham United,Liverpool,2,1,1,0,12,14,9,7,,,1,1,0,0,post,,,,,,,fourth-round,2,2,1,H,,0,1,1,1,api1,48,40
+448292,FAC,10/02/2016,19:45,Peterborough United,West Bromwich Albion,2,2,0,0,18,16,9,2,,,0,1,0,0,post,,,,,,,fourth-round,2,4,4,A,Penaltılar 3-4,0,1,1,1,api1,1350,60
+448283,FAC,20/02/2016,12:45,Arsenal,Hull City,0,0,0,0,19,4,11,0,12,1,2,3,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,42,64
+448284,FAC,20/02/2016,15:00,Reading,West Bromwich Albion,3,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,H,,0,,,,api1,53,60
+448285,FAC,20/02/2016,15:00,Watford,Leeds United,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,H,,0,,,,api1,38,63
+448286,FAC,20/02/2016,17:15,AFC Bournemouth,Everton,0,2,0,0,9,11,1,5,6,6,3,1,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,35,45
+448287,FAC,21/02/2016,14:00,Blackburn Rovers,West Ham United,1,5,1,2,6,21,4,14,3,5,2,0,1,1,post,,,,,,,fifth-round,,,,A,,0,,,,api1,67,48
+448288,FAC,21/02/2016,15:00,Tottenham Hotspur,Crystal Palace,0,1,0,1,8,4,3,3,13,9,1,2,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,47,52
+448289,FAC,21/02/2016,16:00,Chelsea,Manchester City,5,1,1,1,16,4,12,3,8,3,0,1,0,0,post,,,,,,,fifth-round,,,,H,,0,,,,api1,49,50
+448290,FAC,22/02/2016,19:45,Shrewsbury Town,Manchester United,0,3,0,2,2,17,0,7,0,8,2,0,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,1352,33
+448282,FAC,08/03/2016,19:00,Hull City,Arsenal,0,4,0,1,4,11,2,8,3,4,2,2,0,0,post,,,,,,,fifth-round,2,0,4,A,,0,,,,api1,64,42
+448278,FAC,11/03/2016,19:55,Reading,Crystal Palace,0,2,0,0,6,14,3,9,3,15,3,3,1,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,53,52
+448279,FAC,12/03/2016,17:30,Everton,Chelsea,2,0,0,0,8,3,4,1,5,2,2,2,1,1,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,45,49
+448280,FAC,13/03/2016,13:30,Arsenal,Watford,1,2,0,0,13,6,5,3,7,1,1,1,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,42,38
+448281,FAC,13/03/2016,16:00,Manchester United,West Ham United,1,1,0,0,13,9,3,4,7,4,2,4,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,33,48
+448277,FAC,13/04/2016,19:00,West Ham United,Manchester United,1,2,0,0,19,7,10,5,5,7,1,3,0,0,post,,,,,,,quarterfinals,2,2,3,A,,0,,,,api1,48,33
+448274,FAC,23/04/2016,17:15,Everton,Manchester United,1,2,0,1,11,13,6,8,2,7,1,3,0,0,post,,,,,,,semifinals,,,,A,,1,,,,api1,45,33
+448275,FAC,24/04/2016,16:00,Crystal Palace,Watford,2,1,1,0,7,8,5,4,7,7,1,3,0,0,post,,,,,,,semifinals,,,,H,,1,,,,api1,52,38
+448276,FAC,21/05/2016,17:30,Crystal Palace,Manchester United,1,2,0,0,14,24,6,3,,,2,4,0,0,post,,,,,,,final,,,,A,,1,1,1,1,api1,52,33

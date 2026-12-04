@@ -1,0 +1,64 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+864320,DFB,29/07/2022,17:00,Kaan-Marienborn,1. FC Nürnberg,0,2,0,1,9,22,3,7,2,12,4,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,12799,171
+864322,DFB,29/07/2022,17:00,Neustrelitz,Karlsruher SC,0,8,0,3,7,22,0,14,5,9,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,12820,785
+864324,DFB,29/07/2022,17:00,Dynamo Dresden,VfB Stuttgart,0,1,0,1,11,21,3,7,5,5,1,3,0,1,post,,,,,,,first-round,,,,A,,0,,,,api1,183,172
+864334,DFB,29/07/2022,19:45,TSV 1860 Munich,Borussia Dortmund,0,3,0,3,1,25,0,11,2,15,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,786,165
+864325,DFB,30/07/2022,12:01,FC Viktoria 1889 Berlin,VfL Bochum,0,3,0,2,8,21,2,7,2,7,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4266,176
+864340,DFB,30/07/2022,12:01,Straelen,St. Pauli,3,4,2,2,9,28,4,10,3,13,3,0,0,1,post,,,,,,,first-round,,,,A,,0,,,,api1,12862,186
+864317,DFB,30/07/2022,14:31,SSV Jahn Regensburg,FC Cologne,2,2,2,1,11,25,2,4,,,3,2,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-3,0,1,2,2,api1,177,192
+864319,DFB,30/07/2022,14:31,VfB Lübeck,Hansa Rostock,1,0,0,0,15,14,3,2,4,4,1,6,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1625,1321
+864327,DFB,30/07/2022,14:31,SV Elversberg,Bayer Leverkusen,4,3,3,2,17,19,10,11,4,8,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1660,168
+864329,DFB,30/07/2022,14:31,Einheit Wernigerode,SC Paderborn 07,0,10,0,3,2,36,0,16,0,9,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,17035,185
+864331,DFB,30/07/2022,14:31,FV Illertissen,1. FC Heidenheim 1846,0,2,0,0,9,17,2,11,2,9,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9330,180
+864341,DFB,30/07/2022,14:31,Bayreuth,Hamburg SV,1,3,1,0,16,32,3,13,,,3,1,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,9325,175
+864332,DFB,30/07/2022,17:01,Kickers Offenbach,Fortuna Düsseldorf,1,4,0,1,19,9,2,7,2,6,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1628,158
+864345,DFB,30/07/2022,17:01,FC Carl Zeiss Jena,VfL Wolfsburg,0,1,0,0,10,21,5,4,3,9,4,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1325,161
+864346,DFB,30/07/2022,17:01,Stuttgarter Kickers,SpVgg Greuther Fürth,2,0,1,0,17,18,6,2,6,7,4,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,12868,178
+864328,DFB,31/07/2022,12:01,Schwarz-Weiß Rehden,SV Sandhausen,0,4,0,3,6,26,2,10,1,8,5,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9345,189
+864344,DFB,31/07/2022,12:01,Bremer SV,Schalke 04,0,5,0,4,8,29,2,12,4,10,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1630,174
+864318,DFB,31/07/2022,14:31,FV Engers 07,Arminia Bielefeld,1,7,0,2,9,23,3,14,5,7,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,12767,188
+864321,DFB,31/07/2022,14:31,Schott,Hannover 96,0,3,0,2,7,10,3,4,4,5,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,14524,166
+864330,DFB,31/07/2022,14:31,SV Rodinghausen,TSG Hoffenheim,0,2,0,0,10,28,4,7,1,12,5,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1650,167
+864335,DFB,31/07/2022,14:31,Kaiserslautern,SC Freiburg,1,2,1,0,16,23,3,6,,,3,1,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,745,160
+864336,DFB,31/07/2022,14:31,Oberachern,Borussia Mönchengladbach,1,9,0,6,8,25,3,12,2,5,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,12822,163
+864339,DFB,31/07/2022,14:31,Lohne,FC Augsburg,0,4,0,0,3,19,2,7,0,6,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,14629,170
+864333,DFB,31/07/2022,17:01,TSV Eintracht Braunschweig,Hertha Berlin,4,4,0,2,22,27,8,12,,,2,2,0,0,post,,,,,,,first-round,,,,H,Penaltılar 6-5,0,1,2,2,api1,744,159
+864338,DFB,31/07/2022,17:01,SV Waldhof Mannheim,Holstein Kiel,0,0,0,0,17,17,4,6,,,1,3,0,0,post,,,,,,,first-round,,,,H,Penaltılar 5-3,0,1,0,0,api1,4268,191
+864342,DFB,31/07/2022,17:01,FC Erzgebirge Aue,Mainz,0,3,0,1,5,26,0,9,1,3,2,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,190,164
+864326,DFB,01/08/2022,17:01,Chemnitzer FC,1. FC Union Berlin,1,2,0,0,7,27,2,8,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,1328,182
+864337,DFB,01/08/2022,17:01,FC Ingolstadt 04,SV Darmstadt 98,0,3,0,2,8,26,3,13,4,6,3,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,184,181
+864343,DFB,01/08/2022,17:01,Energie Cottbus,Werder Bremen,1,2,0,1,9,12,3,5,7,1,0,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1320,162
+864348,DFB,01/08/2022,19:46,1. FC Magdeburg,Eintracht Frankfurt,0,4,0,2,8,20,3,8,1,6,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,179,169
+864323,DFB,30/08/2022,19:46,Teutonia Ottensen,RB Leipzig,0,8,0,4,7,41,0,19,3,15,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,12878,173
+864347,DFB,31/08/2022,19:46,Viktoria Köln,Bayern Munich,0,5,0,2,3,28,1,18,1,4,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1620,157
+958518,DFB,18/10/2022,17:00,VfB Lübeck,Mainz,0,3,0,2,12,25,3,10,4,9,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1625,164
+958519,DFB,18/10/2022,17:00,Stuttgarter Kickers,Eintracht Frankfurt,0,2,0,2,6,9,1,4,1,2,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,12868,169
+958521,DFB,18/10/2022,17:00,SV Waldhof Mannheim,1. FC Nürnberg,0,1,0,0,9,11,1,3,5,2,3,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,4268,171
+958525,DFB,18/10/2022,17:00,RB Leipzig,Hamburg SV,4,0,2,0,13,7,7,1,3,7,3,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,173,175
+958520,DFB,18/10/2022,19:45,SV Elversberg,VfL Bochum,0,1,0,0,10,14,1,4,6,5,3,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1660,176
+958522,DFB,18/10/2022,19:45,TSV Eintracht Braunschweig,VfL Wolfsburg,1,2,1,1,22,19,5,4,11,6,4,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,744,161
+958528,DFB,18/10/2022,19:45,TSG Hoffenheim,Schalke 04,5,1,3,0,26,11,11,4,10,4,0,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,167,174
+958533,DFB,18/10/2022,19:45,SV Darmstadt 98,Borussia Mönchengladbach,2,1,1,0,15,9,4,5,8,6,4,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,181,163
+958523,DFB,19/10/2022,17:00,Hannover 96,Borussia Dortmund,0,2,0,1,14,18,7,6,7,5,2,2,0,1,post,,,,,,,second-round,,,,A,,0,,,,api1,166,165
+958524,DFB,19/10/2022,17:00,SC Freiburg,St. Pauli,2,1,0,1,23,13,6,5,,,1,4,0,0,post,,,,,,,second-round,,,,H,,0,1,1,1,api1,160,186
+958527,DFB,19/10/2022,17:00,SV Sandhausen,Karlsruher SC,2,2,2,0,15,17,4,7,,,3,4,0,0,post,,,,,,,second-round,,,,H,Penaltılar 8-7,0,1,2,2,api1,189,785
+958530,DFB,19/10/2022,17:00,SC Paderborn 07,Werder Bremen,2,2,2,0,19,21,9,9,,,2,1,0,0,post,,,,,,,second-round,,,,H,Penaltılar 5-4,0,1,2,2,api1,185,162
+958526,DFB,19/10/2022,19:45,FC Augsburg,Bayern Munich,2,5,1,1,8,28,3,15,2,4,1,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,170,157
+958529,DFB,19/10/2022,19:45,VfB Stuttgart,Arminia Bielefeld,6,0,4,0,16,6,12,3,7,2,1,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,172,188
+958531,DFB,19/10/2022,19:45,1. FC Union Berlin,1. FC Heidenheim 1846,2,0,1,0,19,7,8,1,8,5,1,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,182,180
+958532,DFB,19/10/2022,19:45,SSV Jahn Regensburg,Fortuna Düsseldorf,0,3,0,3,18,10,4,8,5,2,1,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,177,158
+968255,DFB,31/01/2023,17:00,SC Paderborn 07,VfB Stuttgart,1,2,1,0,1,22,0,5,0,17,2,4,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,185,172
+968256,DFB,31/01/2023,19:45,1. FC Union Berlin,VfL Wolfsburg,2,1,1,1,10,7,6,3,3,6,2,3,1,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,182,161
+968260,DFB,01/02/2023,17:00,RB Leipzig,TSG Hoffenheim,3,1,2,0,11,3,6,1,5,0,0,3,0,1,post,,,,,,,round-of-16,,,,H,,0,,,,api1,173,167
+968259,DFB,01/02/2023,19:45,Mainz,Bayern Munich,0,4,0,3,11,21,1,9,2,6,2,1,1,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,164,157
+968254,DFB,07/02/2023,17:00,SV Sandhausen,SC Freiburg,0,2,0,0,9,16,2,3,3,6,0,1,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,189,160
+968257,DFB,07/02/2023,19:45,Eintracht Frankfurt,SV Darmstadt 98,4,2,2,2,13,13,5,4,4,4,4,5,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,169,181
+968261,DFB,08/02/2023,17:00,1. FC Nürnberg,Fortuna Düsseldorf,1,1,0,1,17,15,7,4,,,1,0,0,0,post,,,,,,,round-of-16,,,,H,Penaltılar 5-3,0,1,1,1,api1,171,158
+968258,DFB,08/02/2023,19:45,VfL Bochum,Borussia Dortmund,1,2,0,1,15,18,5,8,3,5,4,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,176,165
+1008960,DFB,04/04/2023,17:00,Eintracht Frankfurt,1. FC Union Berlin,2,0,2,0,9,12,3,2,6,6,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,169,182
+1008961,DFB,04/04/2023,19:45,Bayern Munich,SC Freiburg,1,2,1,1,16,10,4,4,9,1,4,2,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,157,160
+1008959,DFB,05/04/2023,17:00,1. FC Nürnberg,VfB Stuttgart,0,1,0,0,6,17,1,9,2,5,3,3,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,171,172
+1008958,DFB,05/04/2023,19:45,RB Leipzig,Borussia Dortmund,2,0,1,0,20,2,11,1,9,1,2,4,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,173,165
+1021522,DFB,02/05/2023,19:45,SC Freiburg,RB Leipzig,1,5,0,4,10,12,2,6,3,3,2,3,0,1,post,,,,,,,semifinals,,,,A,,0,,,,api1,160,173
+1021523,DFB,03/05/2023,19:45,VfB Stuttgart,Eintracht Frankfurt,2,3,1,0,13,11,7,4,3,6,5,4,1,0,post,,,,,,,semifinals,,,,A,,0,,,,api1,172,169
+1025223,DFB,03/06/2023,19:00,RB Leipzig,Eintracht Frankfurt,2,0,0,0,12,6,3,2,6,3,2,2,0,0,post,,,,,,,final,,,,H,,1,,,,api1,173,169

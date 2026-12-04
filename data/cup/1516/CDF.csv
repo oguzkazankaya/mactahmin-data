@@ -1,0 +1,196 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+526574,CDF,13/11/2015,18:00,Montceau,Metz,1,3,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3082,112
+526575,CDF,13/11/2015,18:00,Creteil,Valenciennes,0,1,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,1307,105
+526576,CDF,14/11/2015,13:30,La Gacilly,Les Herbiers,0,4,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13605,1308
+526577,CDF,14/11/2015,13:30,GOAL FC,Grenoble,1,3,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9254,101
+526578,CDF,14/11/2015,13:30,Chateaubriant,Les Jumeaux M'Zouasia,3,0,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,9272,13608
+526579,CDF,14/11/2015,13:30,FC Chambly,Golden Star,1,0,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,1291,9277
+526580,CDF,14/11/2015,14:00,Mulhouse,CS Moulien,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3205,3203
+526581,CDF,14/11/2015,14:30,Athletico Marseille,Evian TG,0,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,1306,3006
+526582,CDF,14/11/2015,15:00,Muret,Colomiers,3,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,9947,3169
+526583,CDF,14/11/2015,15:00,Berre,Bourg-Peronnas,1,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13591,430
+526584,CDF,14/11/2015,16:00,Dinsheim,AS Nancy Lorraine,2,4,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13597,102
+526585,CDF,14/11/2015,16:00,Stade Bordelais,Thiers,2,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3228,3311
+526586,CDF,14/11/2015,17:00,Chassieu Declines FC,Besançon,0,4,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3036,3023
+526587,CDF,14/11/2015,17:00,Racing Besancon,Jura Sud Foot,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,9974,9255
+526588,CDF,14/11/2015,17:00,Selongey,Colmar,1,4,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3300,13583
+526589,CDF,14/11/2015,17:00,Magny Renaissance,Sarre Union,0,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13611,3297
+526590,CDF,14/11/2015,17:00,Montélimar,Échirolles,0,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,Penaltılar 8-7,0,,,,api1,3084,13637
+526591,CDF,14/11/2015,17:00,Gieres,Annecy,0,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,1,0,0,api1,13603,3012
+526592,CDF,14/11/2015,17:00,Espaly,Fréjus St-Raphaël,1,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13601,3051
+526593,CDF,14/11/2015,17:00,Louhans-Cuiseaux,Villefranche,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3073,1302
+526594,CDF,14/11/2015,17:00,Lyon-Duchère,Andrézieux,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,1295,3009
+526595,CDF,14/11/2015,17:00,La Suze,Stade Laval,1,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13607,433
+526596,CDF,14/11/2015,17:00,St Malo US,Red Star,3,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13629,104
+526597,CDF,14/11/2015,17:00,Granville,SU Dives-Cabourg,2,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3185,3261
+526598,CDF,14/11/2015,17:00,Changé,Rennes TA,4,4,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,Penaltılar 3-4,0,,,,api1,3161,3310
+526599,CDF,14/11/2015,17:00,Toulouse Saint Jo,Montauban TG,2,4,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,1,2,2,api1,13632,3202
+526600,CDF,14/11/2015,17:00,La Rochelle,Chamois Niortais FC,1,5,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13606,113
+526601,CDF,14/11/2015,17:00,Béthune,Amiens AC,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13593,9251
+526602,CDF,14/11/2015,17:00,Montagnarde,Brest,0,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3081,106
+526603,CDF,14/11/2015,17:00,Saint-Omer,Le Havre AC,2,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3109,111
+526604,CDF,14/11/2015,17:00,Hazebrouck,Aubervilliers,4,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3059,3148
+526605,CDF,14/11/2015,17:00,Saint-Lô Manche,Sainte-Marienne,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3107,9377
+526606,CDF,14/11/2015,17:00,Limoges,AJ Auxerre,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3070,108
+526607,CDF,14/11/2015,17:30,US Saint-Sauveur,Orléans,1,7,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13633,103
+526608,CDF,14/11/2015,17:30,Saint-Nazaire AF,Viry Châtillon,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13625,3137
+526609,CDF,14/11/2015,17:30,Blagnac,Clermont Foot,1,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3251,99
+526610,CDF,14/11/2015,17:30,ASPTT Cholet,Vertou,0,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13588,3127
+526611,CDF,14/11/2015,17:30,Luçon,Moulins,2,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,1,2,2,api1,13584,13614
+526612,CDF,14/11/2015,18:00,Veyle Saone,Dijon FCO,0,9,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13634,89
+526613,CDF,14/11/2015,18:00,Saumur,Tours,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3225,432
+526614,CDF,14/11/2015,18:00,Libourne,Bourges 18,2,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,Penaltılar 5-4,0,,,,api1,13609,9919
+526615,CDF,14/11/2015,18:00,FC Nord 17,Volvic,0,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13602,3139
+526616,CDF,14/11/2015,18:30,Bourges Foot,Guéret,3,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,Penaltılar 3-4,0,,,,api1,3028,13604
+526617,CDF,14/11/2015,19:00,Etoile de Morne-à-l'Eau,Maccabi Paris UJA,1,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3173,13610
+526618,CDF,14/11/2015,19:00,Rostrenen,CPBB Rennes,0,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13622,13594
+526619,CDF,14/11/2015,19:00,Creil,Sedan,1,4,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13596,1310
+526620,CDF,14/11/2015,19:30,Épernay,Hienghène Sport,3,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3141,8002
+526621,CDF,14/11/2015,20:00,Agouado,Lège-Cap-Ferret,0,4,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13589,3075
+526622,CDF,14/11/2015,23:30,Golden Lion,Noisy-le-Sec,2,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,Penaltılar 12-11,0,,,,api1,3053,13615
+526623,CDF,15/11/2015,00:00,Pirae,GSI Pontivy,5,6,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,1,5,5,api1,8143,3098
+526624,CDF,15/11/2015,13:00,Sarreguemines,Schiltigheim,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,1,1,1,api1,3113,3114
+526625,CDF,15/11/2015,13:00,Clouange,Raon-l'Etape,0,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13595,3100
+526626,CDF,15/11/2015,13:00,Reding,Schirrhein,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13621,13628
+526627,CDF,15/11/2015,13:00,Saint-Jean Beaulieu,FC Istres,3,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13624,3267
+526628,CDF,15/11/2015,13:00,Rodéo,Perpignan,2,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3291,13619
+526629,CDF,15/11/2015,13:00,Hauts Lyonnais,Saint-Dié,2,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3187,13623
+526630,CDF,15/11/2015,13:00,Vic le Comte,Anglet Genets,0,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13635,3010
+526631,CDF,15/11/2015,13:00,Stade Balaruc,Stade Montois,1,7,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13631,3306
+526632,CDF,15/11/2015,13:00,Marck,SC Amiens,2,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,3077,87
+526633,CDF,15/11/2015,13:00,Mons en Baroeul,US Maubeuge,3,4,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,1,3,3,api1,13613,3312
+526634,CDF,15/11/2015,13:00,Prix-lès-Mézières,Wasquehal,0,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,Penaltılar 2-4,0,,,,api1,3099,3140
+526635,CDF,15/11/2015,13:00,Borgo,Beauvais,0,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3254,3153
+526636,CDF,15/11/2015,13:00,Vimy,Ailly,1,3,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3136,13590
+526637,CDF,15/11/2015,13:00,Saint-Amand,IC Croix,0,2,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3105,3043
+526638,CDF,15/11/2015,13:00,Excelsior St-Joseph,Poissy,1,0,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,1,0,0,api1,3174,9242
+526639,CDF,15/11/2015,13:30,Orvault SF,Saint-Saturnin Arche,3,1,,,,,,,,,,,,,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13616,13627
+526640,CDF,15/11/2015,13:30,Liffré,Saint-Renan,3,3,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Penaltılar 2-4,0,,,,api1,3197,13626
+526641,CDF,15/11/2015,13:30,Panazol,Trelissac FC,0,10,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13618,9246
+526642,CDF,15/11/2015,13:30,Yvetot,Douai,2,0,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13636,13598
+526643,CDF,15/11/2015,13:30,La Chapelle,Concarneau,0,4,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3065,1300
+526644,CDF,15/11/2015,13:30,Mantes 78,EF Iracoubo,4,0,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,9241,13599
+526645,CDF,15/11/2015,13:30,Sens,Chantilly,0,3,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9939,3162
+526646,CDF,15/11/2015,14:00,Ebersheim,Pagny Sur Moselle,1,2,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13600,13617
+526647,CDF,15/11/2015,14:00,Am. du Personnel Municipal Metz,Saint-Louis Neuweg,0,3,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3245,3106
+526648,CDF,15/11/2015,16:00,Sète,Beziers,0,1,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3121,109
+526649,CDF,20/11/2015,19:00,US Quevilly,Lens,2,1,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,431,116
+526650,CDF,20/11/2015,19:45,Sochaux,Strasbourg,2,1,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,1,1,1,api1,115,95
+526651,CDF,21/11/2015,13:00,Reims Sainte-Anne,Dunkerque,0,3,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9303,1304
+526652,CDF,21/11/2015,13:00,AS Frontignan AC,Nimes,0,0,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Penaltılar 4-5,0,,,,api1,13587,92
+526653,CDF,21/11/2015,13:00,Versailles 78,Blanc Mesnil,0,0,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Penaltılar 4-5,0,,,,api1,3131,3154
+526654,CDF,21/11/2015,13:00,Oissel,Paris FC,0,0,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,Penaltılar 4-5,0,,,,api1,3089,114
+526655,CDF,21/11/2015,13:00,Brétigny Foot,Ajaccio,1,2,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,13592,98
+526656,CDF,21/11/2015,13:30,Paimpol,Avranches,0,2,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9301,1303
+526657,CDF,21/11/2015,16:00,Entente SSG,St-Ouen L'Aumone,3,2,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,1294,13630
+526658,CDF,21/11/2015,17:00,Gonfreville,Boulogne,0,6,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,9278,1299
+526659,CDF,21/11/2015,17:30,Stade Briochin,Drapeau Fougères,1,0,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,1,0,0,api1,3229,9959
+526660,CDF,21/11/2015,19:00,Mainvilliers,Balagne,5,3,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,H,,0,,,,api1,13612,9931
+526661,CDF,22/11/2015,13:30,FC Limonest,Pontcharra-St Loup,1,2,,,,,,,,,0,0,0,0,post,,,,,,,seventh-round,,,,A,,0,,,,api1,3071,13620
+526530,CDF,05/12/2015,12:00,Sainte-Marienne,Vertou,4,4,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,Penaltılar 3-0,0,,,,api1,9377,3127
+526531,CDF,05/12/2015,12:30,Ajaccio,Excelsior St-Joseph,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,Penaltılar 3-2,0,,,,api1,98,3174
+526532,CDF,05/12/2015,14:30,Racing Besancon,Golden Lion,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,1,1,1,api1,9974,3053
+526533,CDF,05/12/2015,15:00,Montélimar,Bourg-Peronnas,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3084,430
+526534,CDF,05/12/2015,15:00,Pontcharra-St Loup,Annecy,0,5,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13620,3012
+526535,CDF,05/12/2015,15:00,Sarreguemines,Dijon FCO,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3113,89
+526536,CDF,05/12/2015,16:00,Beziers,Fréjus St-Raphaël,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,109,3051
+526537,CDF,05/12/2015,16:00,Limoges,Lège-Cap-Ferret,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3070,3075
+526538,CDF,05/12/2015,16:00,Saint-Louis Neuweg,Mulhouse,2,3,1,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3106,3205
+526539,CDF,05/12/2015,16:00,Blanc Mesnil,Mainvilliers,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3154,13612
+526540,CDF,05/12/2015,17:00,Lyon-Duchère,Evian TG,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,1295,3006
+526541,CDF,05/12/2015,17:00,Villefranche,Grenoble,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,1302,101
+526542,CDF,05/12/2015,17:00,Chamois Niortais FC,Les Herbiers,3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,113,1308
+526543,CDF,05/12/2015,17:00,Volvic,Guéret,4,2,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3139,13604
+526544,CDF,05/12/2015,17:00,Muret,Montauban TG,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,9947,3202
+526545,CDF,05/12/2015,17:00,St Malo US,GSI Pontivy,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,13629,3098
+526546,CDF,05/12/2015,17:00,Épernay,Besançon,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,Penaltılar 6-5,0,,,,api1,3141,3023
+526547,CDF,05/12/2015,17:00,Raon-l'Etape,Colmar,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,Penaltılar 5-4,0,,,,api1,3100,13583
+526548,CDF,05/12/2015,17:00,US Maubeuge,Amiens AC,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3312,9251
+526549,CDF,05/12/2015,17:00,Sedan,IC Croix,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,1310,3043
+526550,CDF,05/12/2015,17:00,Mantes 78,Marck,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,9241,3077
+526551,CDF,05/12/2015,17:00,Paris FC,Boulogne,1,3,0,3,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,114,1299
+526552,CDF,05/12/2015,17:00,Entente SSG,US Quevilly,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,1,1,1,api1,1294,431
+526553,CDF,05/12/2015,17:30,Moulins,Nimes,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,13614,92
+526554,CDF,05/12/2015,17:30,Trelissac FC,Clermont Foot,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,9246,99
+526555,CDF,05/12/2015,17:30,Concarneau,Chateaubriant,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,1300,9272
+526556,CDF,05/12/2015,17:30,Stade Briochin,Brest,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3229,106
+526557,CDF,05/12/2015,17:30,Hazebrouck,Dunkerque,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3059,1304
+526558,CDF,05/12/2015,18:00,Libourne,Tours,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,1,0,0,api1,13609,432
+526559,CDF,05/12/2015,18:00,Stade Montois,Anglet Genets,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3306,3010
+526560,CDF,05/12/2015,18:00,Rodéo,Stade Bordelais,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3291,3228
+526561,CDF,05/12/2015,18:00,CPBB Rennes,Stade Laval,1,4,1,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13594,433
+526562,CDF,05/12/2015,18:00,Beauvais,Valenciennes,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,1,1,1,api1,3153,105
+526563,CDF,05/12/2015,18:00,FC Chambly,Orléans,4,3,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,1291,103
+526564,CDF,06/12/2015,12:30,Chantilly,Ailly,3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3162,13590
+526565,CDF,06/12/2015,12:45,Pagny Sur Moselle,Maccabi Paris UJA,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,13617,13610
+526566,CDF,06/12/2015,13:00,Hauts Lyonnais,Saint-Jean Beaulieu,1,3,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,3187,13624
+526567,CDF,06/12/2015,13:00,Orvault SF,Avranches,1,5,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13616,1303
+526568,CDF,06/12/2015,13:00,Saint-Renan,Rennes TA,0,4,0,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13626,3310
+526569,CDF,06/12/2015,13:15,Sochaux,AS Nancy Lorraine,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,1,0,0,api1,115,102
+526570,CDF,06/12/2015,13:30,Schirrhein,Sarre Union,1,6,1,2,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13628,3297
+526571,CDF,06/12/2015,13:30,Yvetot,Saint-Omer,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13636,3109
+526572,CDF,06/12/2015,14:00,Wasquehal,Metz,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,H,,0,,,,api1,3140,112
+526573,CDF,06/12/2015,15:00,Saint-Nazaire AF,Granville,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,eighth-round,,,,A,,0,,,,api1,13625,3185
+526467,CDF,02/01/2016,12:30,Gazelec FC Ajaccio,Sainte-Marienne,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,100,9377
+526468,CDF,02/01/2016,14:00,Avranches,St Malo US,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,Penaltılar 1-3,0,,,,api1,1303,13629
+526469,CDF,02/01/2016,14:30,Blanc Mesnil,Nantes,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3154,83
+526470,CDF,02/01/2016,15:00,Concarneau,Rennes TA,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,1300,3310
+526471,CDF,02/01/2016,16:00,Villefranche,Sarre Union,1,2,0,2,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,1302,3297
+526472,CDF,02/01/2016,17:00,Racing Besancon,Angers,1,3,0,2,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,9974,77
+526473,CDF,02/01/2016,17:00,Entente SSG,Toulouse,0,5,0,3,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,1294,96
+526474,CDF,02/01/2016,17:00,FC Chambly,Stade de Reims,4,1,3,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,1291,93
+526475,CDF,02/01/2016,17:00,Granville,Stade Laval,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,3185,433
+526476,CDF,02/01/2016,17:00,Mantes 78,Stade Briochin,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,9241,3229
+526477,CDF,02/01/2016,17:00,Dunkerque,Troyes,3,4,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,1,2,2,api1,1304,110
+526478,CDF,02/01/2016,17:00,Pagny Sur Moselle,Sochaux,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,13617,115
+526479,CDF,02/01/2016,17:30,Moulins,Chamois Niortais FC,1,2,1,2,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,13614,113
+526480,CDF,02/01/2016,18:00,Rodéo,Stade Montois,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3291,3306
+526481,CDF,02/01/2016,19:45,Sedan,Bastia,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,1310,1305
+526482,CDF,03/01/2016,13:15,Raon-l'Etape,Saint-Étienne,2,2,0,1,,,,,,,0,2,0,0,post,,,,,,,round-of-64,,,,A,Penaltılar 3-4,0,,,,api1,3100,1063
+526483,CDF,03/01/2016,13:15,Limoges,Lyon,0,7,0,2,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3070,80
+526484,CDF,03/01/2016,13:15,Fréjus St-Raphaël,Bordeaux,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3051,78
+526485,CDF,03/01/2016,13:15,Lorient,Tours,3,2,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,H,,0,1,2,2,api1,97,432
+526486,CDF,03/01/2016,13:15,Wasquehal,Paris Saint-Germain,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3140,85
+526487,CDF,03/01/2016,13:15,Épernay,Montpellier,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3141,82
+526488,CDF,03/01/2016,13:30,Annecy,Evian TG,1,4,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,1,1,1,api1,3012,3006
+526489,CDF,03/01/2016,13:30,Muret,Trelissac FC,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,9947,9246
+526490,CDF,03/01/2016,13:30,Sarreguemines,Valenciennes,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,3113,105
+526491,CDF,03/01/2016,14:00,Mulhouse,Bourg-Peronnas,1,3,0,2,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3205,430
+526492,CDF,03/01/2016,14:00,Volvic,Ajaccio,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3139,98
+526493,CDF,03/01/2016,15:00,Chantilly,Guingamp,0,4,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,3162,90
+526494,CDF,03/01/2016,16:00,Amiens AC,Lille,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,,0,,,,api1,9251,79
+526495,CDF,03/01/2016,16:00,Saint-Omer,Boulogne,4,4,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,Penaltılar 3-4,0,,,,api1,3109,1299
+526496,CDF,03/01/2016,17:00,AS Monaco,Saint-Jean Beaulieu,10,2,5,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,H,,0,,,,api1,91,13624
+526497,CDF,03/01/2016,19:45,Caen,Marseille,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-64,,,,A,Penaltılar 1-3,0,,,,api1,88,81
+526498,CDF,04/01/2016,19:45,Nice,Stade Rennais,3,3,1,0,11,17,7,8,10,8,1,4,1,1,post,,,,,,,round-of-64,,,,A,Penaltılar 6-7,0,,,,api1,84,94
+526499,CDF,16/01/2016,18:00,St Malo US,Stade Montois,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,13629,3306
+526500,CDF,19/01/2016,17:00,Gazelec FC Ajaccio,Guingamp,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,100,90
+526501,CDF,19/01/2016,17:00,Stade Rennais,Bourg-Peronnas,1,3,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,94,430
+526502,CDF,19/01/2016,17:30,Angers,Bordeaux,1,2,0,1,12,9,8,7,1,2,3,1,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,77,78
+526503,CDF,19/01/2016,18:00,Bastia,Sochaux,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,1305,115
+526504,CDF,19/01/2016,18:00,Sarre Union,Chamois Niortais FC,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,3297,113
+526505,CDF,19/01/2016,20:00,Paris Saint-Germain,Toulouse,2,1,0,1,8,8,7,4,10,3,2,2,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,85,96
+526506,CDF,20/01/2016,17:30,Trelissac FC,Lille,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,H,Penaltılar 4-2,0,,,,api1,9246,79
+526507,CDF,20/01/2016,17:30,Concarneau,Troyes,1,3,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,1300,110
+526508,CDF,20/01/2016,17:30,FC Chambly,Lyon,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,1291,80
+526509,CDF,20/01/2016,17:30,Evian TG,AS Monaco,1,3,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,1,1,1,api1,3006,91
+526510,CDF,20/01/2016,17:30,Mantes 78,Nantes,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,1,0,0,api1,9241,83
+526511,CDF,20/01/2016,18:30,Boulogne,Lorient,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,1,1,1,api1,1299,97
+526512,CDF,20/01/2016,20:00,Marseille,Montpellier,2,0,1,0,10,6,3,3,3,9,3,0,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,81,82
+526513,CDF,21/01/2016,20:00,Saint-Étienne,Ajaccio,2,1,1,0,16,9,6,6,,,0,0,0,0,post,,,,,,,round-of-32,,,,H,,0,1,1,1,api1,1063,98
+526514,CDF,23/01/2016,17:00,Granville,Sarreguemines,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,3185,3113
+526515,CDF,09/02/2016,20:00,St Malo US,Gazelec FC Ajaccio,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,13629,100
+526516,CDF,09/02/2016,20:00,Granville,Bourg-Peronnas,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,1,0,0,api1,3185,430
+526517,CDF,09/02/2016,20:00,Sochaux,AS Monaco,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,115,91
+526518,CDF,10/02/2016,18:00,Sarre Union,Lorient,0,4,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,3297,97
+526519,CDF,10/02/2016,18:00,Troyes,Saint-Étienne,1,2,0,0,8,17,2,9,,,2,2,0,0,post,,,,,,,round-of-16,,,,A,,0,1,1,1,api1,110,1063
+526520,CDF,10/02/2016,18:00,Bordeaux,Nantes,3,4,1,1,14,12,8,8,,,1,1,0,0,post,,,,,,,round-of-16,,,,A,,0,1,2,2,api1,78,83
+526521,CDF,10/02/2016,20:05,Paris Saint-Germain,Lyon,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,85,80
+526522,CDF,11/02/2016,20:00,Trelissac FC,Marseille,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,9246,81
+526523,CDF,02/03/2016,18:00,Sochaux,Nantes,3,2,0,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,1,1,1,api1,115,83
+526524,CDF,02/03/2016,18:00,Lorient,Gazelec FC Ajaccio,3,0,2,0,14,3,10,0,9,2,1,2,0,1,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,97,100
+526525,CDF,02/03/2016,20:05,Saint-Étienne,Paris Saint-Germain,1,3,1,2,6,7,3,5,6,1,1,2,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,1063,85
+526526,CDF,03/03/2016,20:00,Granville,Marseille,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,3185,81
+526527,CDF,19/04/2016,20:00,Lorient,Paris Saint-Germain,0,1,0,0,8,9,3,5,4,5,2,2,0,0,post,,,,,,,semifinals,,,,A,,0,,,,api1,97,85
+526528,CDF,20/04/2016,20:00,Sochaux,Marseille,0,1,0,0,7,8,3,4,5,2,2,3,0,0,post,,,,,,,semifinals,,,,A,,0,,,,api1,115,81
+526529,CDF,21/05/2016,20:00,Marseille,Paris Saint-Germain,2,4,1,1,12,10,4,6,3,1,1,0,0,0,post,,,,,,,final,,,,A,,1,,,,api1,81,85

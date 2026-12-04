@@ -1,0 +1,128 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+809923,CDR,17/11/2021,14:00,Nalón,Solares,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,1,1,1,api1,18097,9647
+809924,CDR,17/11/2021,18:00,Utrillas,Injerto,2,0,,,,,,,,,0,0,1,0,post,,,,,,,qualifying-round,,,,H,,0,,,,api1,18101,18093
+809921,CDR,17/11/2021,18:30,Aldeano,Unami,1,3,,,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,A,,0,,,,api1,18087,18100
+809922,CDR,17/11/2021,18:30,Victoria CF,Hernani,1,0,,,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,api1,18102,18091
+809930,CDR,17/11/2021,19:00,San Agustín,Mora,6,2,,,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,api1,18099,6688
+809925,CDR,17/11/2021,19:30,Mollerussa,Penya Independent,1,0,,,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,api1,18096,18098
+809926,CDR,17/11/2021,19:30,CFI Alicante,CD 6 de Junio,7,1,,,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,api1,18089,18090
+809927,CDR,17/11/2021,19:30,Villa de Fortuna,Atlético Espeleño,1,0,,,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,api1,18103,18088
+809929,CDR,17/11/2021,19:30,Laguna,Jaraíz,4,1,,,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,api1,18095,18094
+809928,CDR,17/11/2021,20:00,Huracán Melilla,Atarfe Industrial,2,1,,,,,,,,,0,0,0,0,post,,,,,,,qualifying-round,,,,H,,0,,,,api1,18092,17499
+812861,CDR,30/11/2021,15:00,Cayón,Huesca,0,2,0,0,,,,,,,3,0,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,15339,726
+812869,CDR,30/11/2021,15:00,Marchamalo,Real Valladolid,0,1,0,0,,,,,,,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,15332,720
+812879,CDR,30/11/2021,17:30,Naxara,FC Andorra,0,1,0,1,,,,,,,4,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9868,8157
+812843,CDR,30/11/2021,18:00,Victoria CF,Villarreal,0,8,0,4,0,29,0,16,1,14,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,18102,533
+812846,CDR,30/11/2021,18:00,Laguna,Granada,0,7,0,4,5,31,1,17,3,9,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,18095,715
+812847,CDR,30/11/2021,18:00,Unami,Alavés,0,3,0,0,1,15,0,7,1,9,4,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,18100,542
+812856,CDR,30/11/2021,19:00,Teruel,AD Alcorcón,0,1,0,1,,,,,,,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,5278,711
+812857,CDR,30/11/2021,19:00,Ceares,Sporting Gijón,0,1,0,1,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9620,731
+812867,CDR,30/11/2021,19:00,Racing Rioja,FC Cartagena,0,2,0,0,,,,,,,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,15324,5262
+812888,CDR,30/11/2021,19:30,Atlético Sanluqueño CF,CD Sabadell,2,0,0,0,,,,,,,4,6,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,9601,9593
+812845,CDR,30/11/2021,20:00,Mollerussa,Getafe,1,5,1,1,4,22,2,7,1,6,5,1,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,18096,546
+812850,CDR,30/11/2021,20:00,CD Ebro,Celta Vigo,0,5,0,2,5,16,0,7,3,4,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,5261,538
+812860,CDR,30/11/2021,20:00,Montijo,Burgos,0,1,0,0,,,,,,,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9835,9580
+812866,CDR,30/11/2021,20:00,Aguilas,Almería,1,1,0,1,,,,,,,1,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-5,0,1,1,1,api1,9823,723
+812886,CDR,30/11/2021,20:00,Albacete,Racing Ferrol,2,1,0,1,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,api1,722,9409
+812889,CDR,30/11/2021,20:00,Badajoz,Alcoyano,0,3,0,1,,,,,,,3,3,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9382,9686
+812855,CDR,01/12/2021,15:30,Mensajero,Real Zaragoza,0,1,0,0,,,,,,,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,5269,732
+812877,CDR,01/12/2021,17:30,Bergantiños,CD Tudelano,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,9383,5279
+812844,CDR,01/12/2021,18:00,Solares,Espanyol,2,3,0,2,10,21,5,10,4,5,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9647,540
+812848,CDR,01/12/2021,18:00,Córdoba,Sevilla,0,1,0,0,12,26,4,9,2,12,3,5,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,713,536
+812853,CDR,01/12/2021,18:00,Gimnastica Segoviana,Mallorca,0,2,0,0,14,17,3,6,4,6,4,3,1,1,post,,,,,,,first-round,,,,A,,0,,,,api1,9387,798
+812874,CDR,01/12/2021,18:00,Brea,UD Ibiza,0,2,0,1,,,,,,,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9883,9390
+812893,CDR,01/12/2021,18:00,Algeciras,Unionistas de Salamanca,1,2,0,2,,,,,,,4,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9597,5281
+812863,CDR,01/12/2021,19:00,Alzira,Fuenlabrada,0,1,0,0,,,,,,,2,6,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9687,4906
+812872,CDR,01/12/2021,19:00,Andratx,Real Oviedo,2,1,2,1,,,,,,,1,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,8151,718
+812880,CDR,01/12/2021,19:00,San Juan,San Sebastián de los Reyes,1,2,1,1,,,,,,,3,5,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9855,9412
+812882,CDR,01/12/2021,19:00,Mancha Real,Internacional de Madrid,2,1,0,0,,,,,,,0,3,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,9749,9573
+812887,CDR,01/12/2021,19:00,UCAM Murcia,Deportivo,3,4,1,1,,,,,,,1,1,0,0,post,,,,,,,first-round,,,,A,,0,1,2,2,api1,800,544
+812892,CDR,01/12/2021,19:15,Talavera,Cornellà,2,0,2,0,,,,,,,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,5253,5258
+812859,CDR,01/12/2021,19:30,CE Europa,Amorebieta,0,1,0,1,,,,,,,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,593,9380
+812870,CDR,01/12/2021,19:30,Cacereno,Ponferradina,1,2,0,0,,,,,,,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9384,4907
+812883,CDR,01/12/2021,19:30,Arenteiro,SD Logroñés,2,1,2,0,,,,,,,5,3,1,1,post,,,,,,,first-round,,,,H,,0,,,,api1,9604,9411
+812884,CDR,01/12/2021,19:30,Calahorra,Atlético Baleares,1,1,1,0,,,,,,,2,1,1,0,post,,,,,,,first-round,,,,A,Penaltılar 4-5,0,1,1,1,api1,9581,9381
+812885,CDR,01/12/2021,19:30,Extremadura,Zamora CF,1,4,0,2,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,860,9418
+812890,CDR,01/12/2021,19:30,Linares Deportivo,Gimnàstic de Tarragona,0,0,0,0,,,,,,,1,4,0,0,post,,,,,,,first-round,,,,H,Penaltılar 6-5,0,1,0,0,api1,9398,714
+812891,CDR,01/12/2021,19:30,UD San Fernando,Cultural Leonesa,2,3,1,2,,,,,,,2,6,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9600,725
+812840,CDR,01/12/2021,20:00,CFI Alicante,Real Betis,0,4,0,2,5,19,0,9,3,6,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,18089,543
+812852,CDR,01/12/2021,20:00,Panadería Pulido,Real Sociedad,0,4,0,2,5,31,2,14,3,9,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9800,548
+812858,CDR,01/12/2021,20:00,San Roque de Lepe,Mirandés,0,3,0,1,,,,,,,3,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9767,799
+812873,CDR,02/12/2021,15:00,Vélez,Las Palmas,2,3,2,2,,,,,,,4,4,0,1,post,,,,,,,first-round,,,,A,,0,,,,api1,9739,534
+812838,CDR,02/12/2021,18:00,Huracán Melilla,Levante,0,8,0,4,0,26,0,13,0,6,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,18092,539
+812841,CDR,02/12/2021,18:00,San Agustín,Osasuna,0,4,0,0,3,20,2,9,0,9,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,18099,727
+812849,CDR,02/12/2021,18:00,Guijuelo,Rayo Vallecano,1,1,1,1,9,18,1,9,,,1,2,0,1,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,1,1,1,api1,9388,728
+812854,CDR,02/12/2021,18:00,Gernika Club,Eibar,1,2,0,1,,,,,,,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,5263,545
+812839,CDR,02/12/2021,18:30,Utrillas,Valencia,0,3,0,1,4,18,0,7,2,7,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,18101,532
+812864,CDR,02/12/2021,18:30,Peña Sport,Málaga,0,3,0,2,,,,,,,3,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9406,535
+812851,CDR,02/12/2021,19:00,Leioa,Elche,0,2,0,1,14,10,7,8,7,3,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9397,797
+812862,CDR,02/12/2021,19:00,CS Puertollano,Girona,1,5,1,2,,,,,,,2,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9899,547
+812875,CDR,02/12/2021,19:00,Cristo Atlético,Real Unión Irun,2,0,2,0,,,,,,,2,5,1,0,post,,,,,,,first-round,,,,H,,0,,,,api1,9728,9586
+812876,CDR,02/12/2021,19:00,Atlético Pulpileño,Castellón,0,1,0,1,,,,,,,4,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9808,5254
+812881,CDR,02/12/2021,19:00,Llanera,UD Logroñés,2,1,1,0,,,,,,,4,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,9627,5280
+812868,CDR,02/12/2021,19:15,Unión Adarve,Lugo,2,2,1,2,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,1,2,2,api1,9719,716
+812878,CDR,02/12/2021,19:30,Eldense,Rayo Majadahonda,0,1,0,1,,,,,,,4,3,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9692,861
+812871,CDR,02/12/2021,19:45,Xerez Deportivo,Leganés,1,2,0,1,,,,,,,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9771,537
+812842,CDR,02/12/2021,20:00,Villa de Fortuna,Cádiz,0,7,0,2,4,28,0,11,0,13,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,18103,724
+812865,CDR,02/12/2021,20:00,Ibiza Islas Pitiusas,Tenerife,1,2,0,0,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,9781,719
+814988,CDR,14/12/2021,18:00,FC Andorra,Celta Vigo,1,2,1,1,10,21,3,8,,,1,2,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,api1,8157,538
+814989,CDR,14/12/2021,18:00,San Sebastián de los Reyes,Fuenlabrada,0,0,0,0,13,12,5,6,,,3,1,1,0,post,,,,,,,second-round,,,,A,Penaltılar 4-5,0,1,0,0,api1,9412,4906
+814990,CDR,14/12/2021,19:00,Rayo Majadahonda,Málaga,1,0,0,0,12,10,4,1,7,3,1,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,861,535
+814991,CDR,14/12/2021,19:00,Huesca,Girona,0,1,0,1,12,13,2,2,6,8,2,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,726,547
+814992,CDR,14/12/2021,19:00,Real Zaragoza,Burgos,2,0,1,0,12,8,4,3,5,2,0,4,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,732,9580
+814993,CDR,14/12/2021,20:00,Cristo Atlético,Espanyol,1,2,1,0,3,27,2,6,2,10,2,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,9728,540
+814994,CDR,14/12/2021,20:00,Alcoyano,Levante,3,3,2,1,17,20,8,5,,,2,1,1,0,post,,,,,,,second-round,,,,H,Penaltılar 3-1,0,1,3,3,api1,9686,539
+814995,CDR,14/12/2021,20:00,Linares Deportivo,Alavés,2,1,1,0,14,14,9,4,3,6,3,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,9398,542
+814996,CDR,15/12/2021,18:00,Bergantiños,Rayo Vallecano,1,3,0,1,12,15,4,8,4,5,1,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,9383,728
+814997,CDR,15/12/2021,18:00,Andratx,Sevilla,1,1,0,0,8,14,3,4,,,0,0,0,0,post,,,,,,,second-round,,,,A,Penaltılar 5-6,0,1,1,1,api1,8151,536
+814998,CDR,15/12/2021,18:00,Zamora CF,Real Sociedad,0,3,0,0,3,13,0,5,2,7,1,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,9418,548
+814999,CDR,15/12/2021,18:30,Cultural Leonesa,Leganés,2,3,1,0,13,19,7,9,,,0,1,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,api1,725,537
+815000,CDR,15/12/2021,19:00,Castellón,FC Cartagena,1,2,0,1,13,15,4,5,4,4,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,5254,5262
+815001,CDR,15/12/2021,19:00,Sporting Gijón,AD Alcorcón,2,1,1,0,19,9,9,2,,,2,2,0,0,post,,,,,,,second-round,,,,H,,0,1,1,1,api1,731,711
+815002,CDR,15/12/2021,19:00,Ponferradina,UD Ibiza,2,1,0,0,19,11,4,5,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,1,1,api1,4907,9390
+815003,CDR,15/12/2021,19:00,Real Valladolid,Las Palmas,3,1,1,1,25,5,15,1,7,0,2,2,0,1,post,,,,,,,second-round,,,,H,,0,,,,api1,720,534
+815004,CDR,15/12/2021,20:00,Unionistas de Salamanca,Elche,0,1,0,0,14,3,5,1,4,0,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,5281,797
+815005,CDR,15/12/2021,20:00,Atlético Sanluqueño CF,Villarreal,1,7,0,5,9,32,3,18,5,5,0,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,9601,533
+815006,CDR,15/12/2021,20:00,Tenerife,Eibar,1,2,0,1,9,7,5,5,2,0,3,5,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,719,545
+815007,CDR,16/12/2021,18:00,Llanera,Mallorca,0,6,0,0,10,24,2,13,1,7,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,9627,798
+815008,CDR,16/12/2021,18:00,Arenteiro,Valencia,1,3,1,1,7,23,1,7,,,2,4,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,api1,9604,532
+815009,CDR,16/12/2021,18:00,Talavera,Real Betis,2,4,1,1,16,22,5,8,,,2,0,0,0,post,,,,,,,second-round,,,,A,,0,1,2,2,api1,5253,543
+815010,CDR,16/12/2021,18:00,Amorebieta,Almería,1,2,0,1,13,14,5,5,6,4,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,9380,723
+815011,CDR,16/12/2021,19:00,Lugo,Mirandés,1,2,0,1,22,12,6,8,10,2,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,716,799
+815012,CDR,16/12/2021,20:00,Mancha Real,Granada,1,0,1,0,5,24,3,9,1,9,4,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,9749,715
+815013,CDR,16/12/2021,20:00,Albacete,Cádiz,0,1,0,1,6,10,0,5,5,3,4,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,722,724
+815014,CDR,16/12/2021,20:00,Atlético Baleares,Getafe,5,0,2,0,16,3,9,0,3,1,2,2,0,1,post,,,,,,,second-round,,,,H,,0,,,,api1,9381,546
+815015,CDR,16/12/2021,20:00,Deportivo,Osasuna,1,2,1,1,10,16,3,5,3,11,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,544,727
+817946,CDR,04/01/2022,20:00,Ponferradina,Espanyol,1,1,0,1,16,16,4,6,,,1,0,0,0,post,,,,,,,round-of-32,,,,A,Penaltılar 1-3,0,1,1,1,api1,4907,540
+817947,CDR,05/01/2022,15:00,Eibar,Mallorca,1,2,1,0,8,9,1,2,2,4,3,1,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,545,798
+817948,CDR,05/01/2022,15:00,Leganés,Real Sociedad,2,3,0,2,12,13,7,5,5,6,5,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,537,548
+817949,CDR,05/01/2022,15:00,FC Cartagena,Valencia,1,2,0,1,11,10,6,6,3,3,5,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,5262,532
+817950,CDR,05/01/2022,18:30,Linares Deportivo,Barcelona,1,2,1,0,8,24,2,7,1,5,1,1,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,9398,529
+817951,CDR,05/01/2022,19:00,Atlético Baleares,Celta Vigo,2,1,1,0,8,7,6,2,2,2,1,0,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,9381,538
+817952,CDR,05/01/2022,19:00,Real Valladolid,Real Betis,0,3,0,2,9,19,5,9,3,10,1,1,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,720,543
+817953,CDR,05/01/2022,19:00,Mirandés,Rayo Vallecano,0,1,0,0,9,16,2,3,3,6,2,1,1,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,799,728
+817954,CDR,05/01/2022,20:30,Alcoyano,Real Madrid,1,3,0,1,9,13,5,3,7,3,3,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,9686,541
+817955,CDR,06/01/2022,15:00,Fuenlabrada,Cádiz,0,1,0,0,9,10,4,1,4,6,1,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,4906,724
+817956,CDR,06/01/2022,15:00,Girona,Osasuna,1,0,1,0,6,16,2,3,4,2,0,2,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,547,727
+817957,CDR,06/01/2022,17:00,Sporting Gijón,Villarreal,2,1,0,0,11,11,3,4,2,5,0,0,0,0,post,,,,,,,round-of-32,,,,H,,0,,,,api1,731,533
+817958,CDR,06/01/2022,17:00,Real Zaragoza,Sevilla,0,2,0,1,9,11,0,6,4,3,2,2,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,732,536
+817959,CDR,06/01/2022,19:00,Mancha Real,Athletic Club,0,2,0,2,6,16,3,5,0,3,0,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,9749,531
+817960,CDR,06/01/2022,19:00,Almería,Elche,1,2,1,0,16,9,3,3,7,3,5,5,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,723,797
+817961,CDR,06/01/2022,20:30,Rayo Majadahonda,Atlético Madrid,0,5,0,3,7,20,3,10,0,6,1,0,0,0,post,,,,,,,round-of-32,,,,A,,0,,,,api1,861,530
+824056,CDR,15/01/2022,15:00,Mallorca,Espanyol,2,1,1,0,9,10,4,5,8,0,4,4,0,1,post,,,,,,,round-of-16,,,,H,,0,,,,api1,798,540
+824057,CDR,15/01/2022,17:30,Girona,Rayo Vallecano,1,2,1,1,7,14,5,7,4,4,4,6,1,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,547,728
+824058,CDR,15/01/2022,17:30,Sporting Gijón,Cádiz,0,0,0,0,14,8,8,1,,,0,1,0,0,post,,,,,,,round-of-16,,,,A,Penaltılar 2-4,0,1,0,0,api1,731,724
+824060,CDR,16/01/2022,11:00,Atlético Baleares,Valencia,0,1,0,1,6,9,0,3,1,4,2,3,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,9381,532
+824059,CDR,16/01/2022,20:30,Real Betis,Sevilla,2,1,1,1,16,8,4,3,6,6,3,4,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,543,536
+824062,CDR,19/01/2022,20:00,Real Sociedad,Atlético Madrid,2,0,1,0,16,10,6,1,3,5,2,3,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,548,530
+824061,CDR,20/01/2022,18:00,Elche,Real Madrid,1,2,0,0,10,20,3,8,,,1,2,0,0,post,,,,,,,round-of-16,,,,A,,0,1,0,0,api1,797,541
+824063,CDR,20/01/2022,20:30,Athletic Club,Barcelona,3,2,1,1,19,7,7,3,,,1,1,0,0,post,,,,,,,round-of-16,,,,H,,0,1,2,2,api1,531,529
+827615,CDR,02/02/2022,19:00,Rayo Vallecano,Mallorca,1,0,1,0,18,9,3,2,6,1,7,5,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,728,798
+827616,CDR,02/02/2022,20:00,Valencia,Cádiz,2,1,1,0,7,10,2,2,6,6,3,5,0,1,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,532,724
+827617,CDR,03/02/2022,19:00,Real Sociedad,Real Betis,0,4,0,1,10,11,2,8,9,4,1,1,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,548,543
+827618,CDR,03/02/2022,20:30,Athletic Club,Real Madrid,1,0,0,0,15,7,3,2,8,3,3,2,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,531,541
+838380,CDR,09/02/2022,20:00,Rayo Vallecano,Real Betis,1,2,1,1,12,15,6,5,7,1,1,1,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,728,543
+838382,CDR,10/02/2022,20:30,Athletic Club,Valencia,1,1,1,0,10,9,2,3,5,8,1,3,0,1,post,,,,,,,semifinals,1,,,,,0,,,,api1,531,532
+838383,CDR,02/03/2022,20:30,Valencia,Athletic Club,1,0,1,0,9,10,3,1,3,4,3,2,0,0,post,,,,,,,semifinals,2,2,1,H,,0,,,,api1,532,531
+838381,CDR,03/03/2022,20:00,Real Betis,Rayo Vallecano,1,1,0,0,11,7,4,1,2,7,1,1,0,0,post,,,,,,,semifinals,2,3,2,H,,0,,,,api1,543,728
+846622,CDR,23/04/2022,21:00,Real Betis,Valencia,1,1,1,1,14,15,4,4,,,2,4,0,0,post,,,,,,,final,,,,H,Penaltılar 5-4,1,1,1,1,api1,543,532

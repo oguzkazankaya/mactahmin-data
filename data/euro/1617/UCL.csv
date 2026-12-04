@@ -1,0 +1,126 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+152868,UCL,13/09/2016,19:45,Paris Saint-Germain,Arsenal,1,1,1,0,11,10,4,3,11,7,2,2,1,1,post,,,,,,,group-stage,,,,,,0,,,,api1,85,42
+152869,UCL,13/09/2016,19:45,FC Basel,Ludogorets Razgrad,1,1,0,1,12,4,3,2,1,0,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,551,566
+152870,UCL,13/09/2016,19:45,Dynamo Kyiv,Napoli,1,2,1,2,9,14,2,3,8,6,2,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,492
+152871,UCL,13/09/2016,19:45,Benfica,Besiktas,1,1,1,0,14,10,5,5,6,5,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,549
+152872,UCL,13/09/2016,19:45,Barcelona,Celtic,7,0,2,0,15,3,10,2,9,2,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,247
+152873,UCL,13/09/2016,19:45,Bayern Munich,FC Rostov,5,0,2,0,18,5,9,2,8,2,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,779
+152874,UCL,13/09/2016,19:45,PSV Eindhoven,Atlético Madrid,0,1,0,1,12,16,4,3,2,4,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,530
+152875,UCL,14/09/2016,19:45,Manchester City,Borussia Mönchengladbach,4,0,2,0,23,3,11,1,6,6,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,163
+152876,UCL,14/09/2016,19:45,Bayer Leverkusen,CSKA Moscow,2,2,2,2,16,8,8,4,4,5,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,555
+152877,UCL,14/09/2016,19:45,Tottenham Hotspur,AS Monaco,1,2,1,2,15,7,6,2,11,0,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,91
+152878,UCL,14/09/2016,19:45,Real Madrid,Sporting CP,2,1,0,0,15,7,3,4,5,2,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,228
+152879,UCL,14/09/2016,19:45,Legia Warsaw,Borussia Dortmund,0,6,0,3,10,31,3,15,8,7,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,339,165
+152880,UCL,14/09/2016,19:45,Club Brugge,Leicester City,0,3,0,2,11,13,2,7,5,4,4,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,46
+152881,UCL,14/09/2016,19:45,FC Porto,F.C. København,1,1,1,0,10,6,2,2,6,3,1,1,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,212,400
+152882,UCL,14/09/2016,19:45,Lyon,Dinamo Zagreb,3,0,1,0,22,13,9,2,7,6,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,80,620
+152883,UCL,14/09/2016,19:45,Juventus,Sevilla,0,0,0,0,16,3,4,1,4,2,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,536
+152884,UCL,27/09/2016,19:45,AS Monaco,Bayer Leverkusen,1,1,0,0,6,9,1,3,6,7,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,91,168
+152885,UCL,27/09/2016,19:45,CSKA Moscow,Tottenham Hotspur,0,1,0,0,9,22,2,2,4,8,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,555,47
+152886,UCL,27/09/2016,19:45,Borussia Dortmund,Real Madrid,2,2,1,1,20,13,10,4,6,6,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,165,541
+152887,UCL,27/09/2016,19:45,Sporting CP,Legia Warsaw,2,0,2,0,16,5,5,0,8,3,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,228,339
+152888,UCL,27/09/2016,19:45,F.C. København,Club Brugge,4,0,0,0,17,6,11,2,7,1,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,400,569
+152889,UCL,27/09/2016,19:45,Leicester City,FC Porto,1,0,1,0,6,12,3,3,2,6,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,46,212
+152890,UCL,27/09/2016,19:45,Sevilla,Lyon,1,0,0,0,17,15,7,4,3,6,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,536,80
+152891,UCL,27/09/2016,19:45,Dinamo Zagreb,Juventus,0,4,0,2,4,17,0,7,0,6,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,496
+152892,UCL,28/09/2016,19:45,Ludogorets Razgrad,Paris Saint-Germain,1,3,1,1,8,17,4,7,0,4,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,566,85
+152893,UCL,28/09/2016,19:45,Arsenal,FC Basel,2,0,2,0,19,6,7,2,8,7,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,551
+152894,UCL,28/09/2016,19:45,Besiktas,Dynamo Kyiv,1,1,1,0,13,12,5,5,10,4,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,549,572
+152895,UCL,28/09/2016,19:45,Napoli,Benfica,4,2,1,0,11,7,6,3,6,0,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,211
+152896,UCL,28/09/2016,19:45,Borussia Mönchengladbach,Barcelona,1,2,1,0,8,11,1,8,2,5,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,163,529
+152897,UCL,28/09/2016,19:45,Celtic,Manchester City,3,3,2,2,9,24,3,9,4,9,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,50
+152898,UCL,28/09/2016,19:45,Atlético Madrid,Bayern Munich,1,0,1,0,16,15,5,4,4,6,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,530,157
+152899,UCL,28/09/2016,19:45,FC Rostov,PSV Eindhoven,2,2,2,2,8,10,3,4,4,3,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,779,197
+152900,UCL,18/10/2016,19:45,CSKA Moscow,AS Monaco,1,1,1,0,8,15,2,6,2,8,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,555,91
+152901,UCL,18/10/2016,19:45,Bayer Leverkusen,Tottenham Hotspur,0,0,0,0,16,6,6,1,5,5,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,47
+152902,UCL,18/10/2016,19:45,Sporting CP,Borussia Dortmund,1,2,0,2,10,10,5,3,2,4,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,228,165
+152903,UCL,18/10/2016,19:45,Real Madrid,Legia Warsaw,5,1,3,1,32,13,11,5,9,3,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,339
+152904,UCL,18/10/2016,19:45,Leicester City,F.C. København,1,0,1,0,9,9,2,4,3,7,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,46,400
+152905,UCL,18/10/2016,19:45,Club Brugge,FC Porto,1,2,1,0,7,20,5,8,3,8,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,212
+152906,UCL,18/10/2016,19:45,Dinamo Zagreb,Sevilla,0,1,0,1,5,13,0,5,3,5,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,536
+152907,UCL,18/10/2016,19:45,Lyon,Juventus,0,1,0,0,14,14,4,4,10,4,5,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,80,496
+152908,UCL,19/10/2016,19:45,Arsenal,Ludogorets Razgrad,6,0,2,0,19,10,12,2,6,1,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,566
+152909,UCL,19/10/2016,19:45,Paris Saint-Germain,FC Basel,3,0,1,0,13,10,6,1,3,5,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,551
+152910,UCL,19/10/2016,19:45,Napoli,Besiktas,2,3,1,2,17,9,8,3,17,1,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,549
+152911,UCL,19/10/2016,19:45,Dynamo Kyiv,Benfica,0,2,0,1,15,12,5,5,9,1,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,211
+152912,UCL,19/10/2016,19:45,Celtic,Borussia Mönchengladbach,0,2,0,0,10,13,1,6,4,5,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,163
+152913,UCL,19/10/2016,19:45,Barcelona,Manchester City,4,0,1,0,12,8,7,4,3,4,1,3,1,1,post,,,,,,,group-stage,,,,,,0,,,,api1,529,50
+152914,UCL,19/10/2016,19:45,FC Rostov,Atlético Madrid,0,1,0,0,2,14,2,6,0,5,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,779,530
+152915,UCL,19/10/2016,19:45,Bayern Munich,PSV Eindhoven,4,1,2,1,26,8,13,5,6,0,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,197
+152916,UCL,01/11/2016,17:45,Besiktas,Napoli,1,1,0,0,8,14,2,5,3,8,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,549,492
+152917,UCL,01/11/2016,19:45,Ludogorets Razgrad,Arsenal,2,3,2,2,7,12,4,4,4,5,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,566,42
+152918,UCL,01/11/2016,19:45,FC Basel,Paris Saint-Germain,1,2,0,1,9,19,2,8,3,10,2,2,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,551,85
+152919,UCL,01/11/2016,19:45,Benfica,Dynamo Kyiv,1,0,1,0,16,9,4,2,5,6,1,6,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,572
+152920,UCL,01/11/2016,19:45,Borussia Mönchengladbach,Celtic,1,1,1,0,20,10,6,2,9,1,2,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,163,247
+152921,UCL,01/11/2016,19:45,Manchester City,Barcelona,3,1,1,1,13,8,4,2,5,7,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,529
+152922,UCL,01/11/2016,19:45,Atlético Madrid,FC Rostov,2,1,1,1,31,6,8,3,11,1,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,530,779
+152923,UCL,01/11/2016,19:45,PSV Eindhoven,Bayern Munich,1,2,1,1,5,25,2,10,0,7,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,157
+152924,UCL,02/11/2016,19:45,AS Monaco,CSKA Moscow,3,0,3,0,20,6,7,3,6,6,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,91,555
+152925,UCL,02/11/2016,19:45,Tottenham Hotspur,Bayer Leverkusen,0,1,0,0,9,11,2,2,4,5,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,168
+152926,UCL,02/11/2016,19:45,Borussia Dortmund,Sporting CP,1,0,1,0,10,11,5,2,3,2,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,165,228
+152927,UCL,02/11/2016,19:45,Legia Warsaw,Real Madrid,3,3,1,2,10,27,4,11,2,7,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,339,541
+152928,UCL,02/11/2016,19:45,F.C. København,Leicester City,0,0,0,0,19,11,2,1,4,4,0,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,400,46
+152929,UCL,02/11/2016,19:45,FC Porto,Club Brugge,1,0,1,0,19,11,5,3,10,4,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,212,569
+152930,UCL,02/11/2016,19:45,Sevilla,Dinamo Zagreb,4,0,1,0,31,3,12,1,10,0,0,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,536,620
+152931,UCL,02/11/2016,19:45,Juventus,Lyon,1,1,1,0,10,12,2,3,2,4,4,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,80
+152932,UCL,22/11/2016,17:00,CSKA Moscow,Bayer Leverkusen,1,1,0,1,13,10,5,5,5,4,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,555,168
+152933,UCL,22/11/2016,19:45,AS Monaco,Tottenham Hotspur,2,1,0,0,16,6,11,2,5,7,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,91,47
+152934,UCL,22/11/2016,19:45,Sporting CP,Real Madrid,1,2,0,1,10,10,2,2,2,8,3,2,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,228,541
+152935,UCL,22/11/2016,19:45,Borussia Dortmund,Legia Warsaw,8,4,5,2,16,11,9,7,1,1,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,165,339
+152936,UCL,22/11/2016,19:45,Leicester City,Club Brugge,2,1,2,0,12,8,8,3,11,7,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,46,569
+152937,UCL,22/11/2016,19:45,F.C. København,FC Porto,0,0,0,0,8,16,1,4,3,5,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,400,212
+152938,UCL,22/11/2016,19:45,Dinamo Zagreb,Lyon,0,1,0,0,8,18,2,8,1,5,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,80
+152939,UCL,22/11/2016,19:45,Sevilla,Juventus,1,3,1,1,5,11,1,4,5,5,3,4,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,536,496
+152940,UCL,23/11/2016,17:00,FC Rostov,Bayern Munich,3,2,1,1,6,21,5,9,3,7,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,779,157
+152941,UCL,23/11/2016,17:45,Besiktas,Benfica,3,3,0,3,10,15,5,4,5,2,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,549,211
+152942,UCL,23/11/2016,19:45,Arsenal,Paris Saint-Germain,2,2,1,1,5,14,1,1,3,6,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,85
+152943,UCL,23/11/2016,19:45,Ludogorets Razgrad,FC Basel,0,0,0,0,4,10,0,5,3,5,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,566,551
+152944,UCL,23/11/2016,19:45,Napoli,Dynamo Kyiv,0,0,0,0,17,6,5,0,17,2,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,572
+152945,UCL,23/11/2016,19:45,Celtic,Barcelona,0,2,0,1,6,10,3,4,1,5,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,529
+152946,UCL,23/11/2016,19:45,Borussia Mönchengladbach,Manchester City,1,1,1,1,12,11,5,5,2,9,4,1,1,1,post,,,,,,,group-stage,,,,,,0,,,,api1,163,50
+152947,UCL,23/11/2016,19:45,Atlético Madrid,PSV Eindhoven,2,0,0,0,11,4,5,2,9,2,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,530,197
+152948,UCL,06/12/2016,19:45,Paris Saint-Germain,Ludogorets Razgrad,2,2,0,1,25,6,4,2,19,3,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,566
+152949,UCL,06/12/2016,19:45,FC Basel,Arsenal,1,4,0,2,15,12,5,7,7,2,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,551,42
+152950,UCL,06/12/2016,19:45,Dynamo Kyiv,Besiktas,6,0,4,0,16,6,12,0,1,3,1,3,0,2,post,,,,,,,group-stage,,,,,,0,,,,api1,572,549
+152951,UCL,06/12/2016,19:45,Benfica,Napoli,1,2,0,0,14,14,3,6,7,2,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,492
+152952,UCL,06/12/2016,19:45,Barcelona,Borussia Mönchengladbach,4,0,1,0,13,1,8,0,5,2,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,163
+152953,UCL,06/12/2016,19:45,Manchester City,Celtic,1,1,1,1,10,16,2,6,8,6,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,247
+152954,UCL,06/12/2016,19:45,Bayern Munich,Atlético Madrid,1,0,1,0,14,5,4,3,6,1,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,530
+152955,UCL,06/12/2016,19:45,PSV Eindhoven,FC Rostov,0,0,0,0,17,6,5,3,6,1,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,779
+152956,UCL,07/12/2016,19:45,Bayer Leverkusen,AS Monaco,3,0,1,0,12,11,6,0,7,5,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,91
+152957,UCL,07/12/2016,19:45,Tottenham Hotspur,CSKA Moscow,3,1,2,1,25,6,11,3,11,1,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,555
+152958,UCL,07/12/2016,19:45,Real Madrid,Borussia Dortmund,2,2,1,0,15,12,9,7,6,5,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,165
+152959,UCL,07/12/2016,19:45,Legia Warsaw,Sporting CP,1,0,1,0,10,18,4,5,2,7,5,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,339,228
+152960,UCL,07/12/2016,19:45,Club Brugge,F.C. København,0,2,0,2,8,8,4,5,6,4,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,400
+152961,UCL,07/12/2016,19:45,FC Porto,Leicester City,5,0,3,0,17,6,7,0,4,1,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,212,46
+152962,UCL,07/12/2016,19:45,Lyon,Sevilla,0,0,0,0,24,2,5,0,8,3,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,80,536
+152963,UCL,07/12/2016,19:45,Juventus,Dinamo Zagreb,2,0,0,0,18,3,8,2,7,3,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,620
+152852,UCL,14/02/2017,19:45,Benfica,Borussia Dortmund,1,0,0,0,5,14,1,5,3,10,1,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,211,165
+152854,UCL,14/02/2017,19:45,Paris Saint-Germain,Barcelona,4,0,2,0,16,7,10,1,2,4,1,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,85,529
+152856,UCL,15/02/2017,19:45,Real Madrid,Napoli,3,1,1,1,20,8,6,2,5,1,2,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,541,492
+152858,UCL,15/02/2017,19:45,Bayern Munich,Arsenal,5,1,1,1,24,7,12,5,9,2,2,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,157,42
+152860,UCL,21/02/2017,19:45,Manchester City,AS Monaco,5,3,1,2,10,15,6,6,5,6,4,6,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,50,91
+152862,UCL,21/02/2017,19:45,Bayer Leverkusen,Atlético Madrid,2,4,0,2,14,11,4,7,6,4,4,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,168,530
+152864,UCL,22/02/2017,19:45,FC Porto,Juventus,0,2,0,0,3,19,0,4,1,8,4,1,1,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,212,496
+152866,UCL,22/02/2017,19:45,Sevilla,Leicester City,2,1,1,0,22,7,7,2,8,1,2,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,536,46
+152857,UCL,07/03/2017,19:45,Napoli,Real Madrid,1,3,1,0,13,13,3,5,9,4,2,0,0,0,post,,,,,,,round-of-16,2,2,6,A,,0,,,,api1,492,541
+152859,UCL,07/03/2017,19:45,Arsenal,Bayern Munich,1,5,1,0,10,16,3,7,5,8,3,2,1,0,post,,,,,,,round-of-16,2,2,10,A,,0,,,,api1,42,157
+152853,UCL,08/03/2017,19:45,Borussia Dortmund,Benfica,4,0,1,0,13,6,6,2,5,5,3,1,0,0,post,,,,,,,round-of-16,2,4,1,H,,0,,,,api1,165,211
+152855,UCL,08/03/2017,19:45,Barcelona,Paris Saint-Germain,6,1,2,0,20,8,10,3,6,4,5,5,0,0,post,,,,,,,round-of-16,2,6,5,H,,0,,,,api1,529,85
+152865,UCL,14/03/2017,19:45,Juventus,FC Porto,1,0,1,0,15,9,3,2,4,1,1,2,0,1,post,,,,,,,round-of-16,2,3,0,H,,0,,,,api1,496,212
+152867,UCL,14/03/2017,19:45,Leicester City,Sevilla,2,0,1,0,13,11,4,3,2,10,4,2,0,1,post,,,,,,,round-of-16,2,3,2,H,,0,,,,api1,46,536
+152861,UCL,15/03/2017,19:45,AS Monaco,Manchester City,3,1,2,0,8,6,4,3,3,6,3,3,0,0,post,,,,,,,round-of-16,2,6,6,H,,0,,,,api1,91,50
+152863,UCL,15/03/2017,19:45,Atlético Madrid,Bayer Leverkusen,0,0,0,0,13,18,4,6,7,4,2,2,0,0,post,,,,,,,round-of-16,2,4,2,H,,0,,,,api1,530,168
+152844,UCL,11/04/2017,19:45,Juventus,Barcelona,3,0,2,0,14,16,8,4,5,8,4,3,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,496,529
+152846,UCL,12/04/2017,17:45,Borussia Dortmund,AS Monaco,2,3,0,2,16,7,4,2,7,1,2,5,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,165,91
+152848,UCL,12/04/2017,19:45,Atlético Madrid,Leicester City,1,0,1,0,14,7,3,0,8,1,0,3,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,530,46
+152850,UCL,12/04/2017,19:45,Bayern Munich,Real Madrid,1,2,1,0,13,23,3,12,8,4,3,2,1,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,157,541
+152849,UCL,18/04/2017,19:45,Leicester City,Atlético Madrid,1,1,0,1,23,6,6,3,7,1,0,0,0,0,post,,,,,,,quarterfinals,2,1,2,A,,0,,,,api1,46,530
+152851,UCL,18/04/2017,19:45,Real Madrid,Bayern Munich,4,2,0,0,30,20,11,2,,,1,3,0,1,post,,,,,,,quarterfinals,2,6,3,H,,0,1,1,2,api1,541,157
+152845,UCL,19/04/2017,19:45,Barcelona,Juventus,0,0,0,0,19,12,1,4,13,4,2,2,0,0,post,,,,,,,quarterfinals,2,0,3,A,,0,,,,api1,529,496
+152847,UCL,19/04/2017,19:45,AS Monaco,Borussia Dortmund,3,1,2,0,16,12,8,7,5,3,0,0,0,0,post,,,,,,,quarterfinals,2,6,3,H,,0,,,,api1,91,165
+152840,UCL,02/05/2017,19:45,Real Madrid,Atlético Madrid,3,0,1,0,17,4,7,1,9,3,1,3,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,541,530
+152842,UCL,03/05/2017,19:45,AS Monaco,Juventus,0,2,0,1,14,10,5,4,7,3,1,3,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,91,496
+152843,UCL,09/05/2017,19:45,Juventus,AS Monaco,2,1,2,0,15,11,6,2,6,8,2,2,0,0,post,,,,,,,semifinals,2,4,1,H,,0,,,,api1,496,91
+152841,UCL,10/05/2017,19:45,Atlético Madrid,Real Madrid,2,1,2,1,18,20,7,6,7,8,4,2,0,0,post,,,,,,,semifinals,2,2,4,A,,0,,,,api1,530,541
+152839,UCL,03/06/2017,19:45,Juventus,Real Madrid,1,4,1,1,9,18,4,5,1,1,4,4,1,0,post,,,,,,,final,,,,A,,1,,,,api1,496,541

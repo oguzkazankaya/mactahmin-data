@@ -1,0 +1,64 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+559903,DFB,02/08/2013,18:00,VfL Osnabruck,FC Erzgebirge Aue,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1324,190
+559904,DFB,02/08/2013,18:00,1. FC Heidenheim 1846,TSV 1860 Munich,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,1,1,1,api1,180,786
+559905,DFB,02/08/2013,19:00,RB Leipzig,FC Augsburg,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,173,170
+559906,DFB,03/08/2013,14:30,SF Baumberg,FC Ingolstadt 04,1,4,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,12844,184
+559907,DFB,03/08/2013,14:30,Aumund-Vegesack,TSG Hoffenheim,0,9,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,13937,167
+559908,DFB,03/08/2013,14:30,Neckarsulmer SU,Kaiserslautern,0,7,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,12819,745
+559909,DFB,03/08/2013,14:30,Lippstadt 08,Bayer Leverkusen,1,6,1,3,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9372,168
+559910,DFB,03/08/2013,14:30,Fortuna Koln,Mainz,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1326,164
+559911,DFB,03/08/2013,14:30,Neustrelitz,SC Freiburg,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,0,0,api1,12820,160
+559912,DFB,03/08/2013,14:30,1. FC Magdeburg,Energie Cottbus,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,179,1320
+559913,DFB,03/08/2013,14:30,Wilhelmshaven,Borussia Dortmund,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,13941,165
+559914,DFB,03/08/2013,14:30,Bahlinger SC 1929,VfL Bochum,1,3,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9359,176
+559915,DFB,03/08/2013,17:00,1860 Rosenheim,VfR Aalen,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9322,1327
+559916,DFB,03/08/2013,19:30,Eintracht Trier,FC Cologne,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1627,192
+559917,DFB,03/08/2013,19:30,Karlsruher SC,VfL Wolfsburg,1,3,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,785,161
+559918,DFB,04/08/2013,13:30,Pfeddersheim,SpVgg Greuther Fürth,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,13938,178
+559919,DFB,04/08/2013,13:30,Saarbrücken,Werder Bremen,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,api1,1639,162
+559920,DFB,04/08/2013,13:30,SV Darmstadt 98,Borussia Mönchengladbach,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 5-4,0,1,0,0,api1,181,163
+559921,DFB,04/08/2013,13:30,Arminia Bielefeld,TSV Eintracht Braunschweig,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,188,744
+559922,DFB,04/08/2013,13:30,Victoria Hamburg,Hannover 96,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,12890,166
+559923,DFB,04/08/2013,15:00,Schott Jena,Hamburg SV,0,4,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,13939,175
+559924,DFB,04/08/2013,15:00,Wiedenbrück,Fortuna Düsseldorf,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,12897,158
+559925,DFB,04/08/2013,15:00,Optik Rathenow,FSV Frankfurt,1,3,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,9356,1332
+559926,DFB,04/08/2013,15:00,BFC Dynamo Berlin,VfB Stuttgart,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1636,172
+559927,DFB,04/08/2013,15:00,VfR Neumünster,Hertha Berlin,2,3,1,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,2,2,api1,13940,159
+559928,DFB,04/08/2013,17:30,FV Illertissen,Eintracht Frankfurt,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9330,169
+559929,DFB,04/08/2013,17:30,Preußen Münster,St. Pauli,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1313,186
+559930,DFB,04/08/2013,19:30,SV Sandhausen,1. FC Nürnberg,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-3,0,1,1,1,api1,189,171
+559931,DFB,05/08/2013,17:30,MSV Duisburg,SC Paderborn 07,2,3,1,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,187,185
+559932,DFB,05/08/2013,17:30,SSV Jahn Regensburg,1. FC Union Berlin,1,2,1,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,177,182
+559933,DFB,05/08/2013,17:30,FC Nottingen,Schalke 04,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1638,174
+559934,DFB,05/08/2013,19:30,Schwarz-Weiß Rehden,Bayern Munich,0,5,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9345,157
+559887,DFB,24/09/2013,18:00,Preußen Münster,FC Augsburg,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1313,170
+559888,DFB,24/09/2013,18:00,Wiedenbrück,SV Sandhausen,1,3,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,12897,189
+559889,DFB,24/09/2013,18:00,TSV 1860 Munich,Borussia Dortmund,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,1,0,0,api1,786,165
+559890,DFB,24/09/2013,18:00,VfL Wolfsburg,VfR Aalen,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,161,1327
+559891,DFB,24/09/2013,19:30,Arminia Bielefeld,Bayer Leverkusen,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,188,168
+559892,DFB,24/09/2013,19:30,Hamburg SV,SpVgg Greuther Fürth,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,175,178
+559893,DFB,24/09/2013,19:30,Mainz,FC Cologne,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,164,192
+559894,DFB,24/09/2013,19:30,TSG Hoffenheim,Energie Cottbus,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,0,0,api1,167,1320
+559895,DFB,25/09/2013,18:00,Saarbrücken,SC Paderborn 07,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1639,185
+559896,DFB,25/09/2013,18:00,Eintracht Frankfurt,VfL Bochum,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,169,176
+559897,DFB,25/09/2013,18:00,FSV Frankfurt,FC Ingolstadt 04,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1332,184
+559898,DFB,25/09/2013,18:00,Kaiserslautern,Hertha Berlin,3,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,745,159
+559899,DFB,25/09/2013,19:30,VfL Osnabruck,1. FC Union Berlin,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1324,182
+559900,DFB,25/09/2013,19:30,SV Darmstadt 98,Schalke 04,1,3,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,181,174
+559901,DFB,25/09/2013,19:30,Bayern Munich,Hannover 96,4,1,2,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,157,166
+559902,DFB,25/09/2013,19:30,SC Freiburg,VfB Stuttgart,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,160,172
+559872,DFB,03/12/2013,18:00,1. FC Union Berlin,Kaiserslautern,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,182,745
+559873,DFB,03/12/2013,18:00,Hamburg SV,FC Cologne,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,175,192
+559874,DFB,03/12/2013,19:30,Schalke 04,TSG Hoffenheim,1,3,0,3,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,174,167
+559875,DFB,03/12/2013,19:30,Saarbrücken,Borussia Dortmund,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,1639,165
+559876,DFB,04/12/2013,18:00,SC Freiburg,Bayer Leverkusen,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,160,168
+559877,DFB,04/12/2013,18:00,VfL Wolfsburg,FC Ingolstadt 04,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,161,184
+559878,DFB,04/12/2013,19:30,Eintracht Frankfurt,SV Sandhausen,4,2,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,169,189
+559879,DFB,04/12/2013,19:30,FC Augsburg,Bayern Munich,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,170,157
+559880,DFB,11/02/2014,19:45,Eintracht Frankfurt,Borussia Dortmund,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,169,165
+559881,DFB,12/02/2014,18:00,TSG Hoffenheim,VfL Wolfsburg,2,3,1,2,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,167,161
+559882,DFB,12/02/2014,18:00,Bayer Leverkusen,Kaiserslautern,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,1,0,0,api1,168,745
+559883,DFB,12/02/2014,19:30,Hamburg SV,Bayern Munich,0,5,0,2,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,175,157
+559884,DFB,15/04/2014,19:30,Borussia Dortmund,VfL Wolfsburg,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,,,,H,,0,,,,api1,165,161
+559885,DFB,16/04/2014,19:30,Bayern Munich,Kaiserslautern,5,1,2,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,,,,H,,0,,,,api1,157,745
+559886,DFB,17/05/2014,19:00,Borussia Dortmund,Bayern Munich,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,final,,,,A,,1,1,0,0,api1,165,157

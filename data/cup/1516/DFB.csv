@@ -1,0 +1,64 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+559776,DFB,07/08/2015,18:00,BFC Dynamo Berlin,FSV Frankfurt,0,2,0,2,10,10,4,7,6,4,3,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1636,1332
+559777,DFB,07/08/2015,18:00,TuS Erndtebruck,SV Darmstadt 98,0,5,0,2,6,8,1,7,5,5,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1647,181
+559778,DFB,07/08/2015,19:00,SV Elversberg,FC Augsburg,1,3,0,0,8,20,4,4,,,2,3,1,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,1660,170
+559779,DFB,08/08/2015,14:30,Viktoria Köln,1. FC Union Berlin,2,1,0,1,11,7,2,3,7,3,4,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1620,182
+559780,DFB,08/08/2015,14:30,SV Meppen,FC Cologne,0,4,0,2,3,21,0,9,1,8,0,1,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1318,192
+559781,DFB,08/08/2015,14:30,Hallescher FC,TSV Eintracht Braunschweig,0,1,0,0,13,7,6,6,8,3,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1316,744
+559782,DFB,08/08/2015,14:30,Stuttgarter Kickers,VfL Wolfsburg,1,4,0,2,11,14,4,7,6,4,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,12868,161
+559783,DFB,08/08/2015,14:30,Sportfreunde Lotte,Bayer Leverkusen,0,3,0,1,6,12,3,10,3,5,4,2,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1323,168
+559784,DFB,08/08/2015,14:30,MSV Duisburg,Schalke 04,0,5,0,3,5,14,2,10,3,6,3,0,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,187,174
+559785,DFB,08/08/2015,14:30,Würzburger Kickers,Werder Bremen,0,2,0,0,11,13,5,5,,,1,2,0,0,post,,,,,,,first-round,,,,A,,0,1,0,0,api1,784,162
+559786,DFB,08/08/2015,14:30,FC Erzgebirge Aue,SpVgg Greuther Fürth,1,0,0,0,8,5,2,4,6,4,2,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,190,178
+559787,DFB,08/08/2015,14:30,Bremer SV,Eintracht Frankfurt,0,3,0,1,4,18,1,10,0,8,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1630,169
+559788,DFB,08/08/2015,17:00,TSV 1860 Munich,TSG Hoffenheim,2,0,0,0,11,4,5,3,10,5,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,786,167
+559789,DFB,08/08/2015,19:30,Holstein Kiel,VfB Stuttgart,1,2,1,1,7,7,4,5,4,8,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,191,172
+559808,DFB,08/08/2015,19:30,Reutlingen,Karlsruher SC,3,1,2,0,6,6,4,3,2,7,3,4,0,3,post,,,,,,,first-round,,,,H,,0,,,,api1,13932,785
+559790,DFB,09/08/2015,13:30,FC Carl Zeiss Jena,Hamburg SV,3,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,2,2,api1,1325,175
+559791,DFB,09/08/2015,13:30,Bahlinger SC 1929,SV Sandhausen,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-5,0,1,0,0,api1,9359,189
+559792,DFB,09/08/2015,13:30,Barmbek-Uhlenhorst,SC Freiburg,0,5,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,12734,160
+559793,DFB,09/08/2015,13:30,Chemnitzer FC,Borussia Dortmund,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1328,165
+559794,DFB,09/08/2015,13:30,Salmrohr,VfL Bochum,0,5,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4264,176
+559795,DFB,09/08/2015,15:00,VfB Lübeck,SC Paderborn 07,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1625,185
+559796,DFB,09/08/2015,15:00,Rot-Weiss Essen,Fortuna Düsseldorf,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 1-3,0,1,0,0,api1,1621,158
+559797,DFB,09/08/2015,15:00,FK Pirmasens,1. FC Heidenheim 1846,1,4,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,9365,180
+559798,DFB,09/08/2015,15:00,SpVgg Unterhaching,FC Ingolstadt 04,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1314,184
+559799,DFB,09/08/2015,15:00,FC Nottingen,Bayern Munich,1,3,1,3,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1638,157
+559800,DFB,09/08/2015,17:30,Hansa Rostock,Kaiserslautern,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 4-5,0,1,0,0,api1,1321,745
+559801,DFB,09/08/2015,17:30,Hessen Kassel,Hannover 96,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,12788,166
+559802,DFB,09/08/2015,19:30,Energie Cottbus,Mainz,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1320,164
+559803,DFB,10/08/2015,17:30,Arminia Bielefeld,Hertha Berlin,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,188,159
+559804,DFB,10/08/2015,17:30,VfL Osnabruck,RB Leipzig,0,2,,,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1324,173
+559805,DFB,10/08/2015,17:30,VfR Aalen,1. FC Nürnberg,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 1-2,0,1,0,0,api1,1327,171
+559806,DFB,10/08/2015,19:30,St. Pauli,Borussia Mönchengladbach,1,4,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,186,163
+559761,DFB,27/10/2015,18:00,FC Erzgebirge Aue,Eintracht Frankfurt,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,190,169
+559762,DFB,27/10/2015,18:00,FSV Frankfurt,Hertha Berlin,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,api1,1332,159
+559763,DFB,27/10/2015,18:00,Mainz,TSV 1860 Munich,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,164,786
+559764,DFB,27/10/2015,18:00,1. FC Nürnberg,Fortuna Düsseldorf,5,1,4,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,171,158
+559765,DFB,27/10/2015,19:30,SpVgg Unterhaching,RB Leipzig,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1314,173
+559766,DFB,27/10/2015,19:30,SV Darmstadt 98,Hannover 96,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,181,166
+559767,DFB,27/10/2015,19:30,VfL Bochum,Kaiserslautern,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,176,745
+559768,DFB,27/10/2015,19:30,VfL Wolfsburg,Bayern Munich,1,3,0,3,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,161,157
+559769,DFB,28/10/2015,18:00,Viktoria Köln,Bayer Leverkusen,0,6,0,3,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1620,168
+559770,DFB,28/10/2015,18:00,SV Sandhausen,1. FC Heidenheim 1846,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,Penaltılar 3-4,0,1,0,0,api1,189,180
+559771,DFB,28/10/2015,18:00,Borussia Dortmund,SC Paderborn 07,7,1,3,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,165,185
+559772,DFB,28/10/2015,18:00,SC Freiburg,FC Augsburg,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,160,170
+559773,DFB,28/10/2015,19:30,FC Carl Zeiss Jena,VfB Stuttgart,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1325,172
+559774,DFB,28/10/2015,19:30,Schalke 04,Borussia Mönchengladbach,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,174,163
+559775,DFB,28/10/2015,19:30,Werder Bremen,FC Cologne,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,162,192
+559807,DFB,28/10/2015,19:30,Reutlingen,TSV Eintracht Braunschweig,0,4,0,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,13932,744
+559753,DFB,15/12/2015,18:00,SpVgg Unterhaching,Bayer Leverkusen,1,3,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,1314,168
+559754,DFB,15/12/2015,18:15,Borussia Mönchengladbach,Werder Bremen,3,4,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,163,162
+559755,DFB,15/12/2015,19:30,FC Erzgebirge Aue,1. FC Heidenheim 1846,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,190,180
+559756,DFB,15/12/2015,19:30,Bayern Munich,SV Darmstadt 98,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,,,,api1,157,181
+559757,DFB,16/12/2015,18:00,1. FC Nürnberg,Hertha Berlin,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,171,159
+559758,DFB,16/12/2015,18:00,VfB Stuttgart,TSV Eintracht Braunschweig,3,2,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,H,,0,1,1,1,api1,172,744
+559759,DFB,16/12/2015,19:30,FC Augsburg,Borussia Dortmund,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,170,165
+559760,DFB,16/12/2015,19:30,TSV 1860 Munich,VfL Bochum,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,round-of-16,,,,A,,0,,,,api1,786,176
+559746,DFB,09/02/2016,18:00,Bayer Leverkusen,Werder Bremen,1,3,1,2,12,10,6,6,7,2,1,2,1,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,168,162
+559747,DFB,09/02/2016,19:30,VfB Stuttgart,Borussia Dortmund,1,3,1,2,11,11,6,5,8,7,3,1,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,172,165
+559748,DFB,10/02/2016,18:00,1. FC Heidenheim 1846,Hertha Berlin,2,3,1,2,8,8,4,5,5,1,2,2,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,180,159
+559749,DFB,10/02/2016,19:30,VfL Bochum,Bayern Munich,0,3,0,1,2,15,0,9,1,11,1,0,1,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,176,157
+559750,DFB,19/04/2016,19:30,Bayern Munich,Werder Bremen,2,0,1,0,8,5,3,1,7,2,0,1,0,0,post,,,,,,,semifinals,,,,H,,0,,,,api1,157,162
+559751,DFB,20/04/2016,19:30,Hertha Berlin,Borussia Dortmund,0,3,0,1,4,15,1,10,4,3,1,1,0,0,post,,,,,,,semifinals,,,,A,,0,,,,api1,159,165
+559752,DFB,21/05/2016,19:00,Bayern Munich,Borussia Dortmund,0,0,0,0,13,6,4,1,,,3,2,0,0,post,,,,,,,final,,,,H,Penaltılar 4-3,1,1,0,0,api1,157,165

@@ -1,0 +1,94 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+455283,EFL,11/08/2015,19:45,Carlisle United,Chesterfield,3,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,api1,1371,1345
+455284,EFL,11/08/2015,19:45,Nottingham Forest,Walsall,3,4,1,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,65,1342
+455285,EFL,11/08/2015,19:45,Fleetwood Town,Hartlepool,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1336,1366
+455286,EFL,11/08/2015,19:45,Scunthorpe United,Barnsley,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 6-7,0,,,,api1,1340,747
+455287,EFL,11/08/2015,19:45,Accrington Stanley,Hull City,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,,,,api1,1360,64
+455288,EFL,11/08/2015,19:45,Rochdale,Coventry City,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 5-3,0,,,,api1,1339,1346
+455289,EFL,11/08/2015,19:45,Huddersfield Town,Notts County,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,37,1376
+455290,EFL,11/08/2015,19:45,Blackburn Rovers,Shrewsbury Town,1,2,1,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,67,1352
+455291,EFL,11/08/2015,19:45,Morecambe,Sheffield United,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1375,62
+455292,EFL,11/08/2015,19:45,Wigan Athletic,Bury,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,61,1344
+455293,EFL,11/08/2015,19:45,Northampton Town,Blackpool,3,0,3,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1337,1356
+455294,EFL,11/08/2015,19:45,Sheffield Wednesday,Mansfield Town,4,1,2,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,74,1374
+455295,EFL,11/08/2015,19:45,Rotherham United,Cambridge United,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,73,1370
+455296,EFL,11/08/2015,19:45,York City,Bradford City,4,4,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-2,0,,,,api1,1828,1343
+455297,EFL,11/08/2015,19:45,Port Vale,Burnley,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1351,44
+455298,EFL,11/08/2015,19:45,Peterborough United,Crawley Town,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1350,1362
+455299,EFL,11/08/2015,19:45,Yeovil Town,Queens Park Rangers,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1377,72
+455300,EFL,11/08/2015,19:45,Plymouth Argyle,Gillingham,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1357,1347
+455301,EFL,11/08/2015,19:45,Swindon Town,Exeter City,1,2,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1353,1364
+455302,EFL,11/08/2015,19:45,Bristol Rovers,Birmingham City,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1334,54
+455303,EFL,11/08/2015,19:45,Ipswich Town,Stevenage,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,57,1368
+455304,EFL,11/08/2015,19:45,Luton Town,Bristol City,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1359,56
+455305,EFL,11/08/2015,19:45,Charlton Athletic,Dagenham & Redbridge,4,1,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1335,1821
+455306,EFL,11/08/2015,19:45,Wolverhampton Wanderers,Newport County,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,39,1367
+455307,EFL,11/08/2015,19:45,Brentford,Oxford United,0,4,0,3,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,55,1338
+455308,EFL,11/08/2015,19:45,Southend United,Brighton & Hove Albion,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1341,51
+455309,EFL,11/08/2015,19:45,Milton Keynes Dons,Leyton Orient,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1348,1373
+455310,EFL,11/08/2015,19:45,Cardiff City,AFC Wimbledon,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,43,1333
+455311,EFL,11/08/2015,19:45,Millwall,Barnet,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,58,1369
+455312,EFL,11/08/2015,19:45,Wycombe Wanderers,Fulham,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1358,36
+455313,EFL,11/08/2015,19:45,Colchester United,Reading,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,0,0,api1,1361,53
+455314,EFL,11/08/2015,20:00,Bolton Wanderers,Burton Albion,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,68,748
+455315,EFL,12/08/2015,19:45,Oldham Athletic,Middlesbrough,1,3,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1349,70
+455316,EFL,12/08/2015,19:45,Crewe Alexandra,Preston North End,1,3,1,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1363,59
+455317,EFL,12/08/2015,19:45,Portsmouth,Derby County,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1355,69
+455318,EFL,13/08/2015,19:45,Doncaster Rovers,Leeds United,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-2,0,,,,api1,1354,63
+455259,EFL,25/08/2015,19:45,Aston Villa,Notts County,5,3,1,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,3,3,api1,66,1376
+455260,EFL,25/08/2015,19:45,Walsall,Brighton & Hove Albion,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1342,51
+455261,EFL,25/08/2015,19:45,Crystal Palace,Shrewsbury Town,4,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,1,1,api1,52,1352
+455262,EFL,25/08/2015,19:45,Portsmouth,Reading,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1355,53
+455263,EFL,25/08/2015,19:45,Hartlepool,AFC Bournemouth,0,4,0,3,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1366,35
+455264,EFL,25/08/2015,19:45,Fulham,Sheffield United,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,36,62
+455265,EFL,25/08/2015,19:45,Milton Keynes Dons,Cardiff City,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,1,1,api1,1348,43
+455266,EFL,25/08/2015,19:45,Hull City,Rochdale,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,64,1339
+455267,EFL,25/08/2015,19:45,Sunderland,Exeter City,6,3,3,3,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,746,1364
+455268,EFL,25/08/2015,19:45,Bury,Leicester City,1,4,0,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1344,46
+455269,EFL,25/08/2015,19:45,Rotherham United,Norwich City,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,73,71
+455270,EFL,25/08/2015,19:45,Swansea City,York City,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,76,1828
+455271,EFL,25/08/2015,19:45,Queens Park Rangers,Carlisle United,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,72,1371
+455272,EFL,25/08/2015,19:45,Peterborough United,Charlton Athletic,1,4,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1350,1335
+455273,EFL,25/08/2015,19:45,Birmingham City,Gillingham,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,54,1347
+455274,EFL,25/08/2015,19:45,Newcastle United,Northampton Town,4,1,2,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,34,1337
+455275,EFL,25/08/2015,19:45,Wolverhampton Wanderers,Barnet,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,39,1369
+455276,EFL,25/08/2015,19:45,Burton Albion,Middlesbrough,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,api1,748,70
+455277,EFL,25/08/2015,19:45,Luton Town,Stoke City,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,Penaltılar 7-8,0,,,,api1,1359,75
+455278,EFL,25/08/2015,19:45,Preston North End,Watford,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,59,38
+455279,EFL,25/08/2015,19:45,Doncaster Rovers,Ipswich Town,1,4,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,api1,1354,57
+455280,EFL,25/08/2015,19:45,Sheffield Wednesday,Oxford United,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,74,1338
+455281,EFL,25/08/2015,20:00,West Bromwich Albion,Port Vale,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 5-3,0,,,,api1,60,1351
+455282,EFL,26/08/2015,19:45,Barnsley,Everton,3,5,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,1,3,3,api1,747,45
+455243,EFL,22/09/2015,19:45,Aston Villa,Birmingham City,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,66,54
+455244,EFL,22/09/2015,19:45,Fulham,Stoke City,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,36,75
+455245,EFL,22/09/2015,19:45,Hull City,Swansea City,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,64,76
+455246,EFL,22/09/2015,19:45,Leicester City,West Ham United,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,1,1,1,api1,46,48
+455247,EFL,22/09/2015,19:45,Middlesbrough,Wolverhampton Wanderers,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,70,39
+455248,EFL,22/09/2015,19:45,Preston North End,AFC Bournemouth,3,3,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,Penaltılar 2-3,0,,,,api1,59,35
+455249,EFL,22/09/2015,19:45,Sunderland,Manchester City,1,4,0,4,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,746,50
+455250,EFL,22/09/2015,20:00,Reading,Everton,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,53,45
+455251,EFL,23/09/2015,19:45,Crystal Palace,Charlton Athletic,4,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,52,1335
+455252,EFL,23/09/2015,19:45,Milton Keynes Dons,Southampton,0,6,0,3,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1348,41
+455253,EFL,23/09/2015,19:45,Newcastle United,Sheffield Wednesday,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,34,74
+455254,EFL,23/09/2015,19:45,Norwich City,West Bromwich Albion,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,71,60
+455255,EFL,23/09/2015,19:45,Tottenham Hotspur,Arsenal,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,47,42
+455256,EFL,23/09/2015,19:45,Walsall,Chelsea,1,4,1,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1342,49
+455257,EFL,23/09/2015,20:00,Liverpool,Carlisle United,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,Penaltılar 3-2,0,,,,api1,40,1371
+455258,EFL,23/09/2015,20:00,Manchester United,Ipswich Town,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,33,57
+455235,EFL,27/10/2015,19:45,Everton,Norwich City,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,Penaltılar 4-3,0,,,,api1,45,71
+455236,EFL,27/10/2015,19:45,Sheffield Wednesday,Arsenal,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,74,42
+455237,EFL,27/10/2015,19:45,Hull City,Leicester City,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,Penaltılar 5-4,0,,,,api1,64,46
+455238,EFL,27/10/2015,19:45,Stoke City,Chelsea,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,Penaltılar 5-4,0,,,,api1,75,49
+455239,EFL,28/10/2015,19:45,Manchester City,Crystal Palace,5,1,2,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,50,52
+455240,EFL,28/10/2015,19:45,Liverpool,AFC Bournemouth,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,40,35
+455241,EFL,28/10/2015,19:45,Southampton,Aston Villa,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,41,66
+455242,EFL,28/10/2015,20:00,Manchester United,Middlesbrough,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,Penaltılar 1-3,0,,,,api1,33,70
+455231,EFL,01/12/2015,19:45,Middlesbrough,Everton,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,70,45
+455232,EFL,01/12/2015,19:45,Stoke City,Sheffield Wednesday,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,75,74
+455233,EFL,01/12/2015,19:45,Manchester City,Hull City,4,1,1,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,50,64
+455234,EFL,02/12/2015,19:45,Southampton,Liverpool,1,6,1,3,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,41,40
+455227,EFL,05/01/2016,20:00,Stoke City,Liverpool,0,1,0,1,8,11,1,4,6,5,0,1,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,75,40
+455229,EFL,06/01/2016,20:00,Everton,Manchester City,2,1,1,0,9,12,9,4,6,6,0,1,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,45,50
+455228,EFL,26/01/2016,19:45,Liverpool,Stoke City,0,2,0,1,9,10,2,3,8,6,2,1,0,0,post,,,,,,,semifinals,2,1,2,A,Penaltılar 6-5,0,,,,api1,40,75
+455230,EFL,27/01/2016,19:45,Manchester City,Everton,3,1,1,1,11,3,7,2,9,2,1,2,0,0,post,,,,,,,semifinals,2,4,3,H,,0,,,,api1,50,45
+455226,EFL,28/02/2016,16:30,Liverpool,Manchester City,2,2,0,0,10,17,6,8,,,4,2,0,0,post,,,,,,,final,,,,A,Penaltılar 1-3,1,1,1,1,api1,40,50

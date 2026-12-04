@@ -1,0 +1,151 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+209926,FAC,09/11/2018,19:55,Haringey Borough,AFC Wimbledon,0,1,0,0,4,20,0,5,5,6,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4681,1333
+209927,FAC,10/11/2018,12:30,Maidenhead United,Portsmouth,0,4,0,1,6,25,0,12,1,7,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1838,1355
+209928,FAC,10/11/2018,15:00,Accrington Stanley,Colchester United,1,0,1,0,,,,,,,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1360,1361
+209929,FAC,10/11/2018,15:00,Sutton United,Slough Town,0,0,0,0,,,,,,,2,1,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1835,4685
+209930,FAC,10/11/2018,15:00,Torquay,Woking,0,1,0,0,,,,,,,2,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1827,1836
+209931,FAC,10/11/2018,15:00,Bromley,Peterborough United,1,3,1,1,,,,,,,1,0,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1832,1350
+209932,FAC,10/11/2018,15:00,Bury,Dover Athletic,5,0,3,0,,,,,,,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1344,1829
+209933,FAC,10/11/2018,15:00,Metropolitan Police,Newport County,0,2,0,1,12,21,6,9,9,5,2,2,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4683,1367
+209934,FAC,10/11/2018,15:00,Ebbsfleet United,Cheltenham Town,0,0,0,0,,,,,,,1,2,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1840,1372
+209935,FAC,10/11/2018,15:00,Aldershot Town,Bradford City,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1818,1343
+209936,FAC,10/11/2018,15:00,Luton Town,Wycombe Wanderers,2,0,1,0,,,,,,,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1359,1358
+209937,FAC,10/11/2018,15:00,Scunthorpe United,Burton Albion,2,1,2,0,,,,,,,1,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1340,748
+209938,FAC,10/11/2018,15:00,Gillingham,Hartlepool,0,0,0,0,,,,,,,1,1,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1347,1366
+209939,FAC,10/11/2018,15:00,Walsall,Coventry City,3,2,2,1,,,,,,,2,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1342,1346
+209940,FAC,10/11/2018,15:00,Grimsby Town,Milton Keynes Dons,3,1,0,1,,,,,,,1,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1365,1348
+209941,FAC,10/11/2018,15:00,Lincoln City,Northampton Town,3,2,1,0,,,,,,,4,4,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,1379,1337
+209942,FAC,10/11/2018,15:00,Yeovil Town,Stockport County,1,3,1,2,,,,,,,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1377,4686
+209943,FAC,10/11/2018,15:00,Southend United,Crawley Town,1,1,1,0,,,,,,,3,1,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1341,1362
+209944,FAC,10/11/2018,15:00,Exeter City,Blackpool,2,3,0,3,,,,,,,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1364,1356
+209945,FAC,10/11/2018,15:00,Maidstone United,Macclesfield FC,2,1,0,1,,,,,,,3,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1825,1380
+209946,FAC,10/11/2018,15:00,Plymouth Argyle,Stevenage,1,0,0,0,,,,,,,2,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1357,1368
+209947,FAC,10/11/2018,15:00,Oxford United,Forest Green Rovers,0,0,0,0,,,,,,,2,1,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1338,1378
+209948,FAC,10/11/2018,15:00,Rochdale,Gateshead,2,1,2,0,,,,,,,2,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1339,1823
+209949,FAC,10/11/2018,15:00,Swindon Town,York City,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1353,1828
+209950,FAC,10/11/2018,15:00,Crewe Alexandra,Carlisle United,0,1,0,0,,,,,,,2,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1363,1371
+209951,FAC,10/11/2018,15:00,Barnsley,Notts County,4,0,0,0,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,747,1376
+209952,FAC,10/11/2018,15:00,Southport,Boreham Wood,2,0,1,0,,,,,,,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1826,1830
+209953,FAC,10/11/2018,15:00,Chesterfield,Billericay Town,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1345,4678
+209954,FAC,10/11/2018,15:00,Tranmere Rovers,Oxford City,3,3,1,1,,,,,,,1,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1381,4684
+209955,FAC,10/11/2018,15:00,Morecambe,FC Halifax Town,0,0,0,0,,,,,,,0,3,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1375,1841
+209956,FAC,11/11/2018,12:45,Mansfield Town,Charlton Athletic,1,1,1,0,18,13,3,4,10,5,0,4,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1374,1335
+209957,FAC,11/11/2018,12:45,Guiseley,Cambridge United,4,3,2,0,11,15,6,5,4,8,3,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1824,1370
+209958,FAC,11/11/2018,12:45,Alfreton Town,Fleetwood Town,1,4,0,2,,,,,,,2,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4677,1336
+209959,FAC,11/11/2018,12:45,Shrewsbury Town,Salford City,1,1,1,1,,,,,,,1,1,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1352,1844
+209960,FAC,11/11/2018,12:45,Chorley,Doncaster Rovers,2,2,2,1,12,20,5,9,5,9,4,3,1,0,post,,,,,,,first-round,1,,,,,0,,,,api1,4679,1354
+209961,FAC,11/11/2018,12:45,Barnet,Bristol Rovers,1,1,1,0,,,,,,,0,3,0,1,post,,,,,,,first-round,1,,,,,0,,,,api1,1369,1334
+209962,FAC,11/11/2018,12:45,Weston-super-Mare,Wrexham,0,2,0,0,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4687,1837
+209963,FAC,11/11/2018,12:45,Hitchin Town,Solihull Moors,0,2,0,0,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4682,1834
+209964,FAC,11/11/2018,14:30,Port Vale,Sunderland,1,2,1,2,11,13,2,5,3,6,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1351,746
+209965,FAC,12/11/2018,19:45,Hampton & Richmond,Oldham Athletic,1,2,1,0,11,24,3,9,1,14,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4680,1349
+209913,FAC,20/11/2018,19:45,Cheltenham Town,Ebbsfleet United,2,0,0,0,,,,,,,1,3,0,1,post,,,,,,,first-round,2,2,0,H,,0,,,,api1,1372,1840
+209914,FAC,20/11/2018,19:45,Bradford City,Aldershot Town,1,1,0,0,,,,,,,1,4,0,0,post,,,,,,,first-round,2,2,2,H,Penaltılar 4-1,0,1,0,0,api1,1343,1818
+209915,FAC,20/11/2018,19:45,Billericay Town,Chesterfield,1,3,0,1,,,,,,,1,1,0,0,post,,,,,,,first-round,2,2,4,A,,0,,,,api1,4678,1345
+209916,FAC,20/11/2018,19:45,Forest Green Rovers,Oxford United,0,3,0,1,,,,,,,1,1,0,0,post,,,,,,,first-round,2,0,3,A,,0,,,,api1,1378,1338
+209917,FAC,20/11/2018,19:45,Oxford City,Tranmere Rovers,0,2,0,2,9,12,1,7,7,5,1,1,0,0,post,,,,,,,first-round,2,3,5,A,,0,,,,api1,4684,1381
+209918,FAC,20/11/2018,19:45,Slough Town,Sutton United,2,2,0,1,,,,,,,2,3,0,0,post,,,,,,,first-round,2,2,2,H,Penaltılar 8-7,0,1,1,1,api1,4685,1835
+209919,FAC,20/11/2018,19:45,FC Halifax Town,Morecambe,1,0,1,0,,,,,,,2,2,0,0,post,,,,,,,first-round,2,1,0,H,,0,,,,api1,1841,1375
+209920,FAC,20/11/2018,19:45,Crawley Town,Southend United,2,6,0,2,,,,,,,2,2,0,0,post,,,,,,,first-round,2,3,7,A,,0,1,2,2,api1,1362,1341
+209921,FAC,20/11/2018,19:45,Doncaster Rovers,Chorley,7,0,5,0,,,,,,,2,0,1,0,post,,,,,,,first-round,2,9,2,H,,0,,,,api1,1354,4679
+209922,FAC,20/11/2018,19:45,Charlton Athletic,Mansfield Town,5,0,1,0,,,,,,,1,4,0,0,post,,,,,,,first-round,2,6,1,H,,0,,,,api1,1335,1374
+209923,FAC,21/11/2018,19:45,Hartlepool,Gillingham,3,4,2,0,,,,,,,2,2,0,0,post,,,,,,,first-round,2,3,4,A,,0,1,2,2,api1,1366,1347
+209924,FAC,21/11/2018,19:45,Salford City,Shrewsbury Town,1,3,0,1,11,20,3,11,1,5,2,3,0,0,post,,,,,,,first-round,2,2,4,A,,0,,,,api1,1844,1352
+209925,FAC,21/11/2018,19:45,Bristol Rovers,Barnet,1,2,0,0,,,,,,,0,2,0,0,post,,,,,,,first-round,2,2,3,A,,0,,,,api1,1334,1369
+209893,FAC,30/11/2018,19:55,Solihull Moors,Blackpool,0,0,0,0,13,15,3,4,4,5,0,2,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1834,1356
+209894,FAC,01/12/2018,12:30,FC Halifax Town,AFC Wimbledon,1,3,0,1,13,17,2,5,5,3,3,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1841,1333
+209895,FAC,01/12/2018,15:00,Southend United,Barnsley,2,4,1,1,,,,,,,0,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1341,747
+209896,FAC,01/12/2018,15:00,Peterborough United,Bradford City,2,2,2,0,,,,,,,2,3,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1350,1343
+209897,FAC,01/12/2018,15:00,Lincoln City,Carlisle United,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1379,1371
+209898,FAC,01/12/2018,15:00,Plymouth Argyle,Oxford United,1,2,0,0,,,,,,,3,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1357,1338
+209899,FAC,01/12/2018,15:00,Walsall,Sunderland,1,1,0,1,,,,,,,1,1,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1342,746
+209900,FAC,01/12/2018,15:00,Accrington Stanley,Cheltenham Town,3,1,0,0,,,,,,,0,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1360,1372
+209901,FAC,01/12/2018,15:00,Charlton Athletic,Doncaster Rovers,0,2,0,0,,,,,,,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1335,1354
+209902,FAC,01/12/2018,15:00,Maidstone United,Oldham Athletic,0,2,0,1,6,13,2,4,4,5,4,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1825,1349
+209903,FAC,01/12/2018,20:00,Wrexham,Newport County,0,0,0,0,16,11,3,1,5,2,1,2,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1837,1367
+209904,FAC,02/12/2018,14:00,Bury,Luton Town,0,1,0,1,,,,,,,0,4,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1344,1359
+209905,FAC,02/12/2018,14:00,Tranmere Rovers,Southport,1,1,1,0,,,,,,,2,2,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1381,1826
+209906,FAC,02/12/2018,14:00,Shrewsbury Town,Scunthorpe United,1,0,1,0,,,,,,,4,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1352,1340
+209907,FAC,02/12/2018,14:00,Chesterfield,Grimsby Town,0,2,0,1,10,17,3,6,10,6,0,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1345,1365
+209908,FAC,02/12/2018,14:00,Swindon Town,Woking,0,1,0,0,,,,,,,0,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1353,1836
+209909,FAC,02/12/2018,14:00,Barnet,Stockport County,1,0,1,0,,,,,,,2,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1369,4686
+209910,FAC,02/12/2018,14:00,Rochdale,Portsmouth,0,1,0,0,14,18,3,5,4,5,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1339,1355
+209911,FAC,02/12/2018,14:00,Slough Town,Gillingham,0,1,0,0,21,10,4,4,5,8,1,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,4685,1347
+209912,FAC,03/12/2018,20:00,Guiseley,Fleetwood Town,1,2,1,2,18,11,5,3,5,4,1,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1824,1336
+209888,FAC,11/12/2018,19:45,Bradford City,Peterborough United,8,8,1,3,,,,,,,2,3,0,0,post,,,,,,,second-round,2,10,10,A,Penaltılar 2-3,0,1,4,4,api1,1343,1350
+209889,FAC,11/12/2018,19:45,Sunderland,Walsall,0,1,0,0,,,,,,,3,1,0,0,post,,,,,,,second-round,2,1,2,A,,0,,,,api1,746,1342
+209890,FAC,11/12/2018,19:45,Newport County,Wrexham,4,0,0,0,,,,,,,2,3,0,1,post,,,,,,,second-round,2,4,0,H,,0,,,,api1,1367,1837
+209891,FAC,17/12/2018,19:45,Southport,Tranmere Rovers,0,2,0,2,13,12,3,4,7,1,0,1,0,0,post,,,,,,,second-round,2,1,3,A,,0,,,,api1,1826,1381
+209892,FAC,18/12/2018,19:45,Blackpool,Solihull Moors,3,2,2,1,14,25,6,4,,,1,2,0,0,post,,,,,,,second-round,2,3,2,H,,0,1,2,2,api1,1356,1834
+209856,FAC,04/01/2019,19:45,Tranmere Rovers,Tottenham Hotspur,0,7,0,1,8,17,2,12,5,5,1,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1381,47
+209857,FAC,05/01/2019,12:30,Sheffield Wednesday,Luton Town,0,0,0,0,,,,,,,1,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,74,1359
+209858,FAC,05/01/2019,12:30,Manchester United,Reading,2,0,2,0,8,13,5,5,1,4,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,33,53
+209859,FAC,05/01/2019,12:30,West Bromwich Albion,Wigan Athletic,1,0,1,0,12,9,6,2,3,7,2,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,60,61
+209860,FAC,05/01/2019,12:30,Shrewsbury Town,Stoke City,1,1,1,0,,,,,,,1,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,1352,75
+209861,FAC,05/01/2019,12:30,AFC Bournemouth,Brighton & Hove Albion,1,3,0,2,14,10,3,3,8,1,2,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,35,51
+209862,FAC,05/01/2019,12:30,West Ham United,Birmingham City,2,0,1,0,11,13,5,4,6,10,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,48,54
+209863,FAC,05/01/2019,12:30,Burnley,Barnsley,1,0,0,0,8,6,3,0,4,4,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,44,747
+209864,FAC,05/01/2019,15:00,Bolton Wanderers,Walsall,5,2,0,1,,,,,,,2,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,68,1342
+209865,FAC,05/01/2019,15:00,Brentford,Oxford United,1,0,0,0,,,,,,,0,4,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,55,1338
+209866,FAC,05/01/2019,15:00,Chelsea,Nottingham Forest,2,0,0,0,23,12,9,2,10,5,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,49,65
+209867,FAC,05/01/2019,15:00,Fleetwood Town,AFC Wimbledon,2,3,0,1,,,,,,,1,4,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1336,1333
+209868,FAC,05/01/2019,15:00,Middlesbrough,Peterborough United,5,0,0,0,,,,,,,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,70,1350
+209869,FAC,05/01/2019,15:00,Aston Villa,Swansea City,0,3,0,1,9,13,2,8,9,5,2,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,66,76
+209870,FAC,05/01/2019,15:00,Gillingham,Cardiff City,1,0,0,0,,,,,,,3,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1347,43
+209871,FAC,05/01/2019,15:00,Everton,Lincoln City,2,1,2,1,18,8,5,2,5,6,1,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,45,1379
+209872,FAC,05/01/2019,15:00,Derby County,Southampton,2,2,0,1,10,12,4,6,1,4,2,1,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,69,41
+209873,FAC,05/01/2019,15:00,Accrington Stanley,Ipswich Town,1,0,0,0,,,,,,,0,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1360,57
+209874,FAC,05/01/2019,17:30,Newcastle United,Blackburn Rovers,1,1,0,0,19,7,9,3,7,8,1,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,34,67
+209875,FAC,05/01/2019,17:30,Crystal Palace,Grimsby Town,1,0,0,0,34,4,7,2,7,2,0,2,0,1,post,,,,,,,third-round,,,,H,,0,,,,api1,52,1365
+209876,FAC,05/01/2019,17:30,Bristol City,Huddersfield Town,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,56,37
+209877,FAC,05/01/2019,17:30,Blackpool,Arsenal,0,3,0,2,11,15,4,6,5,6,0,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1356,42
+209878,FAC,05/01/2019,17:30,Norwich City,Portsmouth,0,1,0,0,,,,,,,0,2,1,0,post,,,,,,,third-round,,,,A,,0,,,,api1,71,1355
+209879,FAC,06/01/2019,14:00,Millwall,Hull City,2,1,0,0,19,6,6,1,8,5,0,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,58,64
+209880,FAC,06/01/2019,14:00,Preston North End,Doncaster Rovers,1,3,0,1,,,,,,,2,3,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,59,1354
+209881,FAC,06/01/2019,14:00,Fulham,Oldham Athletic,1,2,0,0,22,6,2,4,11,6,3,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,36,1349
+209882,FAC,06/01/2019,14:00,Manchester City,Rotherham United,7,0,3,0,23,7,9,1,8,1,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,50,73
+209883,FAC,06/01/2019,14:00,Woking,Watford,0,2,0,1,4,20,2,5,1,9,1,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1836,38
+209884,FAC,06/01/2019,14:00,Queens Park Rangers,Leeds United,2,1,1,1,,,,,,,2,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,72,63
+209885,FAC,06/01/2019,14:00,Sheffield United,Barnet,0,1,0,1,,,,,,,2,2,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,62,1369
+209886,FAC,06/01/2019,16:30,Newport County,Leicester City,2,1,1,0,9,24,5,8,3,8,0,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1367,46
+209887,FAC,07/01/2019,19:45,Wolverhampton Wanderers,Liverpool,2,1,1,0,8,8,3,2,3,3,0,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,39,40
+209852,FAC,15/01/2019,19:45,Luton Town,Sheffield Wednesday,0,1,0,0,,,,,,,1,3,0,0,post,,,,,,,third-round,2,0,1,A,,0,,,,api1,1359,74
+209853,FAC,15/01/2019,19:45,Blackburn Rovers,Newcastle United,2,4,2,2,13,22,4,10,,,0,1,0,0,post,,,,,,,third-round,2,3,5,A,,0,1,2,2,api1,67,34
+209854,FAC,15/01/2019,20:00,Stoke City,Shrewsbury Town,2,3,2,0,,,,,,,2,2,0,0,post,,,,,,,third-round,2,3,4,A,,0,,,,api1,75,1352
+209855,FAC,16/01/2019,19:45,Southampton,Derby County,4,4,0,0,17,16,7,7,,,2,0,0,0,post,,,,,,,third-round,2,6,6,A,Penaltılar 3-5,0,1,2,2,api1,41,69
+209836,FAC,25/01/2019,19:45,Bristol City,Bolton Wanderers,2,1,2,1,,,,,,,1,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,56,68
+209837,FAC,25/01/2019,19:55,Arsenal,Manchester United,1,3,1,2,13,8,5,4,5,3,3,3,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,42,33
+209838,FAC,26/01/2019,12:30,Accrington Stanley,Derby County,0,1,0,0,11,12,1,5,4,7,1,2,1,1,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1360,69
+209839,FAC,26/01/2019,15:00,Swansea City,Gillingham,4,1,2,0,11,8,7,5,7,6,1,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,76,1347
+209840,FAC,26/01/2019,15:00,Shrewsbury Town,Wolverhampton Wanderers,2,2,0,0,7,16,3,5,5,10,3,0,0,0,post,,,,,,,fourth-round,1,,,,,0,,,,api1,1352,39
+209841,FAC,26/01/2019,15:00,Brighton & Hove Albion,West Bromwich Albion,0,0,0,0,24,6,7,2,8,3,1,0,0,0,post,,,,,,,fourth-round,1,,,,,0,,,,api1,51,60
+209842,FAC,26/01/2019,15:00,Doncaster Rovers,Oldham Athletic,2,1,0,0,11,9,5,3,10,1,2,3,0,1,post,,,,,,,fourth-round,,,,H,,0,,,,api1,1354,1349
+209843,FAC,26/01/2019,15:00,Middlesbrough,Newport County,1,1,0,0,19,17,4,5,6,5,1,0,0,0,post,,,,,,,fourth-round,1,,,,,0,,,,api1,70,1367
+209844,FAC,26/01/2019,15:00,Manchester City,Burnley,5,0,1,0,21,4,10,0,12,3,1,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,50,44
+209845,FAC,26/01/2019,15:00,Portsmouth,Queens Park Rangers,1,1,0,0,,,,,,,3,2,0,0,post,,,,,,,fourth-round,1,,,,,0,,,,api1,1355,72
+209846,FAC,26/01/2019,15:00,Newcastle United,Watford,0,2,0,0,5,7,1,3,5,2,1,3,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,34,38
+209847,FAC,26/01/2019,17:30,Millwall,Everton,3,2,1,1,6,7,4,3,1,3,1,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,58,45
+209848,FAC,26/01/2019,19:45,AFC Wimbledon,West Ham United,4,2,2,0,14,18,6,4,4,7,0,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,1333,48
+209849,FAC,27/01/2019,16:00,Crystal Palace,Tottenham Hotspur,2,0,2,0,8,19,6,4,2,12,2,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,52,47
+209850,FAC,27/01/2019,18:00,Chelsea,Sheffield Wednesday,3,0,1,0,12,3,3,1,5,1,0,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,49,74
+209851,FAC,28/01/2019,19:45,Barnet,Brentford,3,3,0,1,10,27,6,10,4,6,0,1,0,0,post,,,,,,,fourth-round,1,,,,,0,,,,api1,1369,55
+209831,FAC,05/02/2019,19:45,Newport County,Middlesbrough,2,0,0,0,16,13,4,1,6,5,0,0,0,0,post,,,,,,,fourth-round,2,3,1,H,,0,,,,api1,1367,70
+209832,FAC,05/02/2019,19:45,Wolverhampton Wanderers,Shrewsbury Town,3,2,2,2,11,9,4,2,12,2,0,1,0,0,post,,,,,,,fourth-round,2,5,4,H,,0,,,,api1,39,1352
+209833,FAC,05/02/2019,19:45,Queens Park Rangers,Portsmouth,2,0,0,0,3,0,2,0,4,6,1,1,0,0,post,,,,,,,fourth-round,2,3,1,H,,0,,,,api1,72,1355
+209834,FAC,05/02/2019,19:45,Brentford,Barnet,3,1,2,0,,,,,,,3,3,0,0,post,,,,,,,fourth-round,2,6,4,H,,0,,,,api1,55,1369
+209835,FAC,06/02/2019,20:05,West Bromwich Albion,Brighton & Hove Albion,1,3,0,0,17,27,7,7,,,0,1,0,0,post,,,,,,,fourth-round,2,1,3,A,,0,1,1,1,api1,60,51
+209823,FAC,15/02/2019,19:45,Queens Park Rangers,Watford,0,1,0,1,12,7,1,1,5,4,1,3,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,72,38
+209824,FAC,16/02/2019,12:30,Brighton & Hove Albion,Derby County,2,1,2,0,18,11,8,3,8,5,2,3,0,0,post,,,,,,,fifth-round,,,,H,,0,,,,api1,51,69
+209825,FAC,16/02/2019,15:00,AFC Wimbledon,Millwall,0,1,0,1,11,12,1,4,5,4,1,1,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,1333,58
+209826,FAC,16/02/2019,17:30,Newport County,Manchester City,1,4,0,0,8,23,3,10,2,8,0,0,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,1367,50
+209827,FAC,17/02/2019,13:00,Bristol City,Wolverhampton Wanderers,0,1,0,1,18,11,5,4,8,5,2,2,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,56,39
+209828,FAC,17/02/2019,16:00,Doncaster Rovers,Crystal Palace,0,2,0,2,19,12,5,4,11,7,1,0,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,1354,52
+209829,FAC,17/02/2019,16:00,Swansea City,Brentford,4,1,0,1,11,19,6,3,2,5,2,2,0,1,post,,,,,,,fifth-round,,,,H,,0,,,,api1,76,55
+209830,FAC,18/02/2019,19:30,Chelsea,Manchester United,0,2,0,2,11,7,2,5,9,2,2,2,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,49,33
+209816,FAC,16/03/2019,12:15,Watford,Crystal Palace,2,1,1,0,11,13,8,5,8,4,1,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,38,52
+209817,FAC,16/03/2019,17:20,Swansea City,Manchester City,2,3,2,0,5,22,2,9,1,13,0,1,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,76,50
+209818,FAC,16/03/2019,19:55,Wolverhampton Wanderers,Manchester United,2,1,0,0,17,11,7,2,10,6,3,5,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,39,33
+209819,FAC,17/03/2019,14:00,Millwall,Brighton & Hove Albion,4,4,0,0,15,21,7,9,,,0,2,0,0,post,,,,,,,quarterfinals,,,,A,Penaltılar 4-5,0,1,2,2,api1,58,51
+209820,FAC,06/04/2019,17:30,Manchester City,Brighton & Hove Albion,1,0,1,0,13,5,4,2,9,4,2,2,0,0,post,,,,,,,semifinals,,,,H,,1,,,,api1,50,51
+209821,FAC,07/04/2019,16:00,Watford,Wolverhampton Wanderers,3,2,0,1,15,11,3,6,,,2,2,0,0,post,,,,,,,semifinals,,,,H,,1,1,2,2,api1,38,39
+209822,FAC,18/05/2019,17:00,Manchester City,Watford,6,0,2,0,23,11,11,2,13,1,1,2,0,0,post,,,,,,,final,,,,H,,1,,,,api1,50,38

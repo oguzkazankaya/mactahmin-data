@@ -1,0 +1,189 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+514433,TKF,22/08/2017,12:00,Sinopspor,Yeni Amasyaspor,4,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,13374,13375
+514434,TKF,22/08/2017,13:30,Iğdır Es,Kars 36 Spor,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 1-4,0,1,1,1,api1,6524,6527
+514435,TKF,22/08/2017,13:30,Artvin Hopaspor,Serhat Ardahan Spor,3,1,3,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,7394,13373
+514436,TKF,22/08/2017,13:30,Mardin 47 Spor,Siirt İl Özel İdaresi Spor,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,13393,6537
+514437,TKF,22/08/2017,13:30,Yüksekova Belediyespor,Tatvan Gençlerbirliği,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,6543,13395
+514438,TKF,22/08/2017,13:30,Muşspor,Dersim Spor,3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,13394,6518
+514439,TKF,22/08/2017,13:30,Ağrı 1970,Pertekspor,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,6509,28696
+514440,TKF,22/08/2017,13:30,Arsinspor,52 Orduspor FK,3,3,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 3-1,0,1,1,1,api1,11106,7426
+514441,TKF,22/08/2017,14:00,Modafen,Edirnespor,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,6535,6519
+514442,TKF,22/08/2017,14:00,Ergene Velimeşe Spor,Esenler Erokspor,3,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,api1,6339,7402
+514443,TKF,22/08/2017,14:00,Altınova Belediyespor,Bozüyük Vitraspor,4,1,2,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,13365,6515
+514444,TKF,22/08/2017,14:00,Tavşanlı Linyitspor,Kütahyaspor,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,6539,11092
+514445,TKF,22/08/2017,14:00,Turgutlu 1984,Uşak Spor,3,2,2,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,7425,3610
+514446,TKF,22/08/2017,14:00,Isparta 32,Bucak Oğuzhanspor,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 6-7,0,1,1,1,api1,6523,6516
+514447,TKF,22/08/2017,14:00,Bartınspor,Kırıkkale FK,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,6510,6531
+514448,TKF,22/08/2017,14:00,MKE Kırıkkalespor,Yozgatspor 1959,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,13392,6542
+514449,TKF,22/08/2017,14:00,Hacettepe 1945,Çankırı,3,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,api1,7393,6503
+514450,TKF,22/08/2017,14:00,Kırşehirspor,68 Aksaray Belediyespor,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,0,0,api1,6341,6507
+514451,TKF,22/08/2017,14:00,Karaman,Nevşehir Belediyespor,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,1,0,0,api1,6526,7416
+514452,TKF,22/08/2017,14:00,Karaköprü Belediyespor,Kilis 1984,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,0,0,api1,7408,6530
+514453,TKF,22/08/2017,14:00,Osmaniyespor,Adıyaman,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,7418,11095
+514400,TKF,29/08/2017,11:30,Kars 36 Spor,Muşspor,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,6527,13394
+514401,TKF,29/08/2017,12:30,Ağrı 1970,Vanspor,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,6509,6342
+514402,TKF,29/08/2017,13:30,23 Elazığ,Diyarbekir Spor,2,5,0,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,7400,7398
+514403,TKF,29/08/2017,14:30,Edirnespor,Çanakkale Dardanel,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,6519,11089
+514404,TKF,30/08/2017,11:30,Sinopspor,Erbaaspor,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 5-4,0,1,0,0,api1,13374,7401
+514405,TKF,30/08/2017,11:30,1461 Trabzon,Arsinspor,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,Penaltılar 4-5,0,1,0,0,api1,11097,11106
+514406,TKF,30/08/2017,13:00,Ofspor,Yomraspor,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,7417,7427
+514407,TKF,30/08/2017,13:00,Bayburt Özel İdare Spor,Pazarspor,1,2,0,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,6338,7420
+514408,TKF,30/08/2017,13:00,12 Bingöl Spor,Erzincanspor,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,Penaltılar 2-3,0,1,1,1,api1,6504,7392
+514409,TKF,30/08/2017,13:00,Siirt İl Özel İdaresi Spor,Batman Petrolspor,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,6537,7395
+514410,TKF,30/08/2017,13:00,Cizrespor,Yüksekova Belediyespor,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,7397,6543
+514411,TKF,30/08/2017,13:30,Hacettepe 1945,Bartınspor,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,0,0,api1,7393,6510
+514412,TKF,30/08/2017,13:30,Ankara Demirspor,Çankaya FK,4,4,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 3-1,0,1,2,2,api1,3581,7428
+514413,TKF,30/08/2017,13:30,Yozgatspor 1959,Corum,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,6542,6343
+514414,TKF,30/08/2017,13:30,Kayseri Erciyesspor,Nevşehir Belediyespor,0,4,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,11099,7416
+514415,TKF,30/08/2017,13:30,68 Aksaray Belediyespor,Kozan Spor FK,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,6507,7412
+514416,TKF,30/08/2017,13:30,Payasspor,Kırıkhanspor,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,7419,11100
+514417,TKF,30/08/2017,13:30,Osmaniyespor,İskenderunspor,2,3,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,1,2,2,api1,7418,7403
+514418,TKF,30/08/2017,13:30,Düzcespor,Kocaelispor,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,7399,7411
+514419,TKF,30/08/2017,14:00,Bayrampaşaspor,Beyoğlu Yeni Çarşı,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,0,0,api1,3585,7406
+514420,TKF,30/08/2017,14:00,Anadolu Bağcılar,Çatalcaspor,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,11098,7429
+514421,TKF,30/08/2017,14:00,Sultanbeyli Belediye Spor,Büyükçekmece Tepecik,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,7423,7424
+514422,TKF,30/08/2017,14:00,Darıca Gençlerbirliği,Gölcükspor,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,1,1,api1,3586,7405
+514423,TKF,30/08/2017,14:00,Tekirdağspor,Ergene Velimeşe Spor,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,11094,6339
+514424,TKF,30/08/2017,14:00,Orhangazispor,Altınova Belediyespor,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,0,0,api1,11088,13365
+514425,TKF,30/08/2017,14:00,Bucaspor 1928,Turgutlu 1984,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,7396,7425
+514426,TKF,30/08/2017,14:00,Manisa FK,İzmir Çoruhlu,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,3597,11087
+514427,TKF,30/08/2017,14:00,Bucak Oğuzhanspor,Kemerspor 2003,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,6516,7410
+514428,TKF,30/08/2017,14:00,Tavşanlı Linyitspor,Kızılcabölükspor,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,6539,7413
+514429,TKF,30/08/2017,14:30,Muğlaspor,Aydınspor 1923,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,7414,11108
+514430,TKF,30/08/2017,16:30,Tarsus İdman Yurdu,Karaköprü Belediyespor,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,3607,7408
+514431,TKF,30/08/2017,17:00,Karacabey Belediyespor,Yeşil Bursa,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,7407,11101
+514432,TKF,31/08/2017,12:00,1461 Trabzon FK,Artvin Hopaspor,4,3,2,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,6340,7394
+514354,TKF,19/09/2017,11:00,Anadolu Bağcılar,1922 Konyaspor,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,11098,3580
+514355,TKF,19/09/2017,11:00,Tokatspor,Kahramanmaraşspor,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,1,0,0,api1,3608,3593
+514356,TKF,19/09/2017,11:45,Şanlıurfaspor,Pazarspor,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,Penaltılar 4-2,0,1,1,1,api1,3613,7420
+514357,TKF,19/09/2017,12:30,Diyarbekir Spor,Istanbulspor,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,7398,3578
+514358,TKF,19/09/2017,13:00,Payasspor,Amedspor,1,3,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,1,1,1,api1,7419,3579
+514359,TKF,19/09/2017,13:30,Muğlaspor,Etimesgut,2,2,0,1,,,,,,,2,2,0,0,post,,,,,,,third-round,,,,A,Penaltılar 2-3,0,1,1,1,api1,7414,3587
+514360,TKF,19/09/2017,13:30,Kırklarelispor,Niğde Anadolu,1,3,1,1,,,,,,,6,4,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,3596,3600
+514361,TKF,19/09/2017,13:30,Bodrumspor,Gaziantep,2,3,0,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,1,2,2,api1,3583,3573
+514362,TKF,19/09/2017,13:30,Bandırmaspor,Corum,0,1,0,0,,,,,,,4,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,3584,6343
+514363,TKF,19/09/2017,13:30,Menemen,Darıca Gençlerbirliği,4,2,1,1,,,,,,,2,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3599,3586
+514364,TKF,19/09/2017,14:00,Vanspor,Kayserispor,0,1,0,1,,,,,,,1,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,6342,1001
+514365,TKF,19/09/2017,15:00,Balıkesirspor,Kars 36 Spor,2,2,1,0,,,,,,,2,3,1,0,post,,,,,,,third-round,,,,A,Penaltılar 5-6,0,1,1,1,api1,3568,6527
+514366,TKF,19/09/2017,17:00,Kemerspor 2003,Sivas Dört Eylül Futbol A.Ş,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,1,0,0,api1,7410,3606
+514367,TKF,19/09/2017,17:00,Boluspor,Sinopspor,3,0,1,0,,,,,,,2,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3569,13374
+514368,TKF,19/09/2017,17:00,Mersin Talimyurdu SK,Orhangazispor,3,5,2,2,,,,,,,4,4,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,13382,11088
+514369,TKF,20/09/2017,11:00,İnegölspor,Yeni Malatyaspor,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,3612,999
+514370,TKF,20/09/2017,12:00,1461 Trabzon FK,Gümüşhane,7,7,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,Penaltılar 3-4,0,1,3,3,api1,6340,3591
+514371,TKF,20/09/2017,12:30,Batman Petrolspor,Goztep,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,7395,994
+514372,TKF,20/09/2017,13:00,İskenderunspor,Karagumruk,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,7403,3589
+514373,TKF,20/09/2017,13:00,Kozan Spor FK,Adanaspor,1,3,0,1,,,,,,,0,0,1,1,post,,,,,,,third-round,,,,A,,0,,,,api1,7412,3564
+514374,TKF,20/09/2017,13:00,Denizlispor,Düzcespor,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3570,7399
+514375,TKF,20/09/2017,13:00,Hacettepe Spor,Hacettepe 1945,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,3592,7393
+514376,TKF,20/09/2017,13:00,Keçiörengücü,Silivrispor,3,1,2,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3595,7422
+514377,TKF,20/09/2017,13:00,Kastamonuspor,Ofspor,1,3,1,1,,,,,,,0,0,0,1,post,,,,,,,third-round,,,,A,,0,,,,api1,3594,7417
+514378,TKF,20/09/2017,13:00,Hatayspor,Ergene Velimeşe Spor,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3575,6339
+514379,TKF,20/09/2017,13:00,Sancaktepe Belediyespor,Elazığspor,2,4,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,1,2,2,api1,3604,3571
+514380,TKF,20/09/2017,13:30,Körfez Spor,Edirnespor,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,Penaltılar 3-4,0,1,0,0,api1,11086,6519
+514381,TKF,20/09/2017,13:30,İzmir Çoruhlu,Sarıyer,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,11087,3605
+514382,TKF,20/09/2017,13:30,Tuzlaspor,Zonguldak Spor,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3609,3611
+514383,TKF,20/09/2017,13:30,Yeşil Bursa,Karşıyaka,3,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,11101,7409
+514384,TKF,20/09/2017,14:00,Giresunspor,Cizrespor,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3574,7397
+514385,TKF,20/09/2017,15:00,Altay,Erzurumspor,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,Penaltılar 6-7,0,1,0,0,api1,3566,1009
+514386,TKF,20/09/2017,16:00,Bucaspor,Pendikspor,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,11105,3601
+514387,TKF,20/09/2017,16:00,Altınordu,Sultanbeyli Belediye Spor,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3567,7423
+514388,TKF,20/09/2017,17:00,Gaziantepspor,Bucaspor 1928,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1008,7396
+514389,TKF,20/09/2017,17:00,Ad. Demirspor,Bayrampaşaspor,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3563,3585
+514390,TKF,20/09/2017,17:00,Manisaspor,Arsinspor,4,1,3,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3598,11106
+514391,TKF,20/09/2017,17:00,Samsunspor,Ankara Demirspor,6,6,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,Penaltılar 1-3,0,1,3,3,api1,3603,3581
+514392,TKF,20/09/2017,18:30,Fethiyespor,Nazillispor,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3590,7415
+514393,TKF,20/09/2017,18:30,Bursaspor,Tarsus İdman Yurdu,4,0,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1003,3607
+514394,TKF,21/09/2017,11:00,Erzincanspor,Eskişehirspor,4,2,1,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,1,2,2,api1,7392,3572
+514395,TKF,21/09/2017,13:00,Kızılcabölükspor,Ümraniyespor,2,1,1,1,,,,,,,0,0,0,1,post,,,,,,,third-round,,,,H,,0,,,,api1,7413,3577
+514396,TKF,21/09/2017,13:00,Eyupspor,Sakaryaspor,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3588,3602
+514397,TKF,21/09/2017,14:00,Sivasspor,BAK,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1002,3582
+514398,TKF,21/09/2017,15:30,Afyonspor,Ankaragucu,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3565,1010
+514399,TKF,21/09/2017,17:30,Rizespor,Nevşehir Belediyespor,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1007,7416
+514327,TKF,24/10/2017,11:00,Sarıyer,Ad. Demirspor,4,4,0,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,Penaltılar 1-3,0,1,2,2,api1,3605,3563
+514328,TKF,24/10/2017,12:30,Etimesgut,Antalyaspor,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,3587,1005
+514329,TKF,24/10/2017,14:00,Altınordu,Kars 36 Spor,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,3567,6527
+514330,TKF,24/10/2017,15:00,Kasimpasa,Niğde Anadolu,5,1,0,1,,,,,,,0,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,1004,3600
+514331,TKF,24/10/2017,16:30,Alanyaspor,Edirnespor,2,0,0,0,,,,,,,1,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,996,6519
+514332,TKF,24/10/2017,17:00,Fethiyespor,Adanaspor,1,2,1,0,,,,,,,3,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,3590,3564
+514333,TKF,24/10/2017,17:00,Kahramanmaraşspor,Rizespor,1,0,1,0,,,,,,,4,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,3593,1007
+514334,TKF,24/10/2017,18:30,Akhisarspor,Erzincanspor,6,0,3,0,,,,,,,1,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,995,7392
+514335,TKF,25/10/2017,11:00,Eyupspor,Gümüşhane,4,2,0,1,,,,,,,1,1,0,0,post,,,,,,,fourth-round,,,,H,,0,1,1,1,api1,3588,3591
+514336,TKF,25/10/2017,11:00,Batman Petrolspor,Denizlispor,2,1,1,1,,,,,,,1,3,0,0,post,,,,,,,fourth-round,,,,H,,0,1,1,1,api1,7395,3570
+514337,TKF,25/10/2017,11:00,Ofspor,Yeni Malatyaspor,1,3,0,0,,,,,,,1,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,7417,999
+514338,TKF,25/10/2017,11:00,Istanbulspor,Afyonspor,4,3,1,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,1,3,3,api1,3578,3565
+514339,TKF,25/10/2017,11:00,Orhangazispor,Şanlıurfaspor,0,0,0,0,,,,,,,2,0,0,0,post,,,,,,,fourth-round,,,,H,Penaltılar 3-0,0,1,0,0,api1,11088,3613
+514340,TKF,25/10/2017,12:30,Corum,Trabzonspor,0,6,0,2,,,,,,,2,0,0,1,post,,,,,,,fourth-round,,,,A,,0,,,,api1,6343,998
+514341,TKF,25/10/2017,14:30,Elazığspor,Sivas Dört Eylül Futbol A.Ş,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,3571,3606
+514342,TKF,25/10/2017,15:00,Genclerbirligi,Tuzlaspor,3,0,0,0,,,,,,,2,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,997,3609
+514343,TKF,25/10/2017,16:30,Sivasspor,Kızılcabölükspor,3,1,1,0,,,,,,,1,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,1002,7413
+514344,TKF,25/10/2017,17:00,Bucaspor,Amedspor,2,1,0,1,,,,,,,5,3,1,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,11105,3579
+514345,TKF,25/10/2017,17:00,Gaziantep,Ankara Demirspor,1,2,1,0,,,,,,,3,3,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,3573,3581
+514346,TKF,25/10/2017,17:00,Erzurumspor,Bucaspor 1928,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,1009,7396
+514347,TKF,25/10/2017,18:30,Ankaraspor,Karagumruk,5,0,2,0,,,,,,,1,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,780,3589
+514348,TKF,26/10/2017,11:00,Hacettepe 1945,Bursaspor,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,Penaltılar 2-4,0,1,0,0,api1,7393,1003
+514349,TKF,26/10/2017,12:30,Yeşil Bursa,Kayserispor,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,11101,1001
+514350,TKF,26/10/2017,14:30,1922 Konyaspor,Boluspor,0,1,0,1,,,,,,,5,3,0,1,post,,,,,,,fourth-round,,,,A,,0,,,,api1,3580,3569
+514351,TKF,26/10/2017,15:00,Giresunspor,Menemen,2,1,1,0,,,,,,,2,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,3574,3599
+514352,TKF,26/10/2017,16:30,Manisaspor,Hatayspor,1,0,0,0,,,,,,,0,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,3598,3575
+514353,TKF,26/10/2017,18:30,Kardemir Karabukspor,Keçiörengücü,3,1,1,0,,,,,,,1,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,1000,3595
+514295,TKF,28/11/2017,10:00,Kars 36 Spor,Genclerbirligi,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,6527,997
+514297,TKF,28/11/2017,11:30,Besiktas,Manisaspor,9,0,4,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,549,3598
+514299,TKF,28/11/2017,11:45,Ankara Demirspor,Akhisarspor,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,3581,995
+514301,TKF,28/11/2017,15:00,Ankaraspor,Yeni Malatyaspor,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,780,999
+514303,TKF,28/11/2017,17:30,Galatasaray,Sivas Dört Eylül Futbol A.Ş,5,1,1,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,645,3606
+514305,TKF,29/11/2017,10:00,Batman Petrolspor,Konyaspor,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,7395,607
+514307,TKF,29/11/2017,11:30,Kasimpasa,Boluspor,1,3,0,1,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,1004,3569
+514309,TKF,29/11/2017,13:00,Sivasspor,Bucaspor,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,1002,11105
+514311,TKF,29/11/2017,13:30,Kardemir Karabukspor,Istanbulspor,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,1000,3578
+514313,TKF,29/11/2017,15:45,Adanaspor,Bursaspor,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,3564,1003
+514315,TKF,29/11/2017,17:30,Fenerbahce,Ad. Demirspor,6,0,3,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,611,3563
+514317,TKF,30/11/2017,10:30,Orhangazispor,Antalyaspor,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,11088,1005
+514319,TKF,30/11/2017,12:30,Giresunspor,Alanyaspor,4,2,3,2,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,3574,996
+514321,TKF,30/11/2017,13:30,Kahramanmaraşspor,Buyuksehyr,1,3,1,2,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,3593,564
+514323,TKF,30/11/2017,14:30,Erzurumspor,Trabzonspor,0,4,0,2,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,1009,998
+514325,TKF,30/11/2017,17:30,Kayserispor,Eyupspor,3,2,1,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,1001,3588
+514318,TKF,12/12/2017,10:30,Antalyaspor,Orhangazispor,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,5,3,H,,0,,,,api1,1005,11088
+514314,TKF,12/12/2017,12:30,Bursaspor,Adanaspor,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,4,0,H,,0,,,,api1,1003,3564
+514308,TKF,12/12/2017,13:30,Boluspor,Kasimpasa,4,1,2,1,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,7,2,H,,0,,,,api1,3569,1004
+514324,TKF,12/12/2017,14:30,Trabzonspor,Erzurumspor,5,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,9,1,H,,0,,,,api1,998,1009
+514304,TKF,12/12/2017,16:30,Sivas Dört Eylül Futbol A.Ş,Galatasaray,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,3,6,A,,0,,,,api1,3606,645
+514298,TKF,12/12/2017,18:00,Manisaspor,Besiktas,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,1,10,A,,0,,,,api1,3598,549
+514296,TKF,13/12/2017,10:30,Genclerbirligi,Kars 36 Spor,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,4,2,H,,0,,,,api1,997,6527
+514300,TKF,13/12/2017,11:30,Akhisarspor,Ankara Demirspor,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,4,1,H,,0,,,,api1,995,3581
+514310,TKF,13/12/2017,13:30,Bucaspor,Sivasspor,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,2,2,H,,0,,,,api1,11105,1002
+514302,TKF,13/12/2017,14:00,Yeni Malatyaspor,Ankaraspor,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,2,4,A,,0,,,,api1,999,780
+514320,TKF,13/12/2017,15:45,Alanyaspor,Giresunspor,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,4,6,A,,0,,,,api1,996,3574
+514316,TKF,13/12/2017,17:30,Ad. Demirspor,Fenerbahce,1,4,1,2,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,1,10,A,,0,,,,api1,3563,611
+514326,TKF,14/12/2017,10:30,Eyupspor,Kayserispor,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,2,5,A,,0,,,,api1,3588,1001
+514312,TKF,14/12/2017,11:00,Istanbulspor,Kardemir Karabukspor,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,2,2,H,,0,,,,api1,3578,1000
+514306,TKF,14/12/2017,13:00,Konyaspor,Batman Petrolspor,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,5,0,H,,0,,,,api1,607,7395
+514322,TKF,14/12/2017,17:00,Buyuksehyr,Kahramanmaraşspor,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,4,1,H,,0,,,,api1,564,3593
+514279,TKF,26/12/2017,15:30,Genclerbirligi,Bursaspor,1,0,1,0,,,,,4,4,0,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,997,1003
+514281,TKF,26/12/2017,17:30,Galatasaray,Bucaspor,3,0,3,0,,,,,11,1,1,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,645,11105
+514283,TKF,27/12/2017,12:00,Giresunspor,Buyuksehyr,3,1,1,0,,,,,1,6,2,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,3574,564
+514285,TKF,27/12/2017,13:30,Kayserispor,Antalyaspor,3,1,0,1,11,5,5,2,5,4,3,6,0,2,post,,,,,,,round-of-16,1,,,,,0,,,,api1,1001,1005
+514287,TKF,27/12/2017,15:30,Konyaspor,Trabzonspor,1,0,1,0,5,11,1,4,3,7,4,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,607,998
+514289,TKF,27/12/2017,17:30,Fenerbahce,Istanbulspor,2,0,0,0,,,,,5,3,1,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,611,3578
+514291,TKF,28/12/2017,13:30,Boluspor,Akhisarspor,2,1,0,0,8,6,2,4,4,4,2,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,3569,995
+514293,TKF,28/12/2017,17:30,Besiktas,Ankaraspor,4,1,2,0,,,,,3,4,2,1,0,1,post,,,,,,,round-of-16,1,,,,,0,,,,api1,549,780
+514280,TKF,16/01/2018,13:00,Bursaspor,Genclerbirligi,2,1,1,1,,,,,8,2,3,2,0,0,post,,,,,,,round-of-16,2,2,2,H,,0,,,,api1,1003,997
+514288,TKF,16/01/2018,15:00,Trabzonspor,Konyaspor,1,1,0,1,,,,,6,2,1,4,0,0,post,,,,,,,round-of-16,2,1,2,A,,0,,,,api1,998,607
+514290,TKF,16/01/2018,17:30,Istanbulspor,Fenerbahce,0,1,0,0,,,,,5,0,1,0,0,0,post,,,,,,,round-of-16,2,0,3,A,,0,,,,api1,3578,611
+514292,TKF,17/01/2018,11:30,Akhisarspor,Boluspor,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,2,2,H,,0,,,,api1,995,3569
+514284,TKF,17/01/2018,15:00,Buyuksehyr,Giresunspor,2,1,1,1,,,,,8,4,4,3,1,0,post,,,,,,,round-of-16,2,3,4,A,,0,,,,api1,564,3574
+514294,TKF,17/01/2018,17:30,Ankaraspor,Besiktas,2,1,0,0,,,,,7,2,0,0,0,0,post,,,,,,,round-of-16,2,3,5,A,,0,,,,api1,780,549
+514286,TKF,18/01/2018,15:00,Antalyaspor,Kayserispor,0,2,0,1,8,5,4,2,8,0,4,2,0,0,post,,,,,,,round-of-16,2,1,5,A,,0,,,,api1,1005,1001
+514282,TKF,18/01/2018,17:30,Bucaspor,Galatasaray,0,3,0,2,,,,,3,4,1,0,0,0,post,,,,,,,round-of-16,2,0,6,A,,0,,,,api1,11105,645
+514271,TKF,30/01/2018,17:30,Besiktas,Genclerbirligi,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,549,997
+514273,TKF,31/01/2018,15:30,Akhisarspor,Kayserispor,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,995,1001
+514275,TKF,31/01/2018,17:30,Giresunspor,Fenerbahce,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,3574,611
+514277,TKF,01/02/2018,17:30,Konyaspor,Galatasaray,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,607,645
+514272,TKF,06/02/2018,17:30,Genclerbirligi,Besiktas,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,2,1,4,A,,0,,,,api1,997,549
+514274,TKF,07/02/2018,15:00,Kayserispor,Akhisarspor,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,2,2,3,A,,0,,,,api1,1001,995
+514276,TKF,07/02/2018,17:30,Fenerbahce,Giresunspor,2,1,2,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,2,4,2,H,,0,,,,api1,611,3574
+514278,TKF,08/02/2018,17:30,Galatasaray,Konyaspor,4,1,1,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,2,6,3,H,,0,,,,api1,645,607
+514267,TKF,27/02/2018,17:30,Akhisarspor,Galatasaray,1,2,1,1,7,7,3,5,7,5,2,1,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,995,645
+514269,TKF,01/03/2018,17:30,Besiktas,Fenerbahce,2,2,1,2,13,5,6,2,10,3,3,3,1,2,post,,,,,,,semifinals,1,,,,,0,,,,api1,549,611
+514268,TKF,18/04/2018,18:30,Galatasaray,Akhisarspor,0,2,0,2,15,8,8,4,9,4,3,3,1,0,post,,,,,,,semifinals,2,2,3,A,,0,,,,api1,645,995
+514270,TKF,03/05/2018,18:30,Fenerbahce,Besiktas,3,0,,,7,4,2,0,2,6,1,2,0,1,post,,,,,,,semifinals,2,5,2,H,,0,,,,api1,611,549
+514266,TKF,10/05/2018,18:30,Akhisarspor,Fenerbahce,3,2,1,0,8,14,4,6,2,8,1,1,0,0,post,,,,,,,final,,,,H,,1,,,,api1,995,611

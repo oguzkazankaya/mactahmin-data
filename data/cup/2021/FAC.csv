@@ -1,0 +1,124 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+644668,FAC,06/11/2020,19:45,Harrogate Town,Skelmersdale United,4,1,2,0,22,16,10,2,6,3,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1842,8937
+644654,FAC,07/11/2020,12:30,Tonbridge Angels,Bradford City,0,7,0,3,,,,,,,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,8662,1343
+644653,FAC,07/11/2020,13:00,Exeter City,AFC Fylde,2,1,2,1,,,,,,,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1364,1839
+644648,FAC,07/11/2020,15:00,Leyton Orient,Newport County,1,2,1,1,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1373,1367
+644650,FAC,07/11/2020,15:00,Sunderland,Mansfield Town,0,1,0,0,,,,,,,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,746,1374
+644651,FAC,07/11/2020,15:00,Bolton Wanderers,Crewe Alexandra,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,68,1363
+644652,FAC,07/11/2020,15:00,Oxford United,Peterborough United,1,2,1,1,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1338,1350
+644655,FAC,07/11/2020,15:00,Walsall,Bristol Rovers,1,2,0,2,,,,,,,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1342,1334
+644656,FAC,07/11/2020,15:00,Rochdale,Chesterfield,1,2,1,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1339,1345
+644657,FAC,07/11/2020,15:00,Swindon Town,Darlington 1883,1,2,1,1,,,,,,,2,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1353,10157
+644660,FAC,07/11/2020,15:00,Tranmere Rovers,Accrington Stanley,2,1,1,1,,,,,,,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1381,1360
+644663,FAC,07/11/2020,15:00,Bromley,Yeovil Town,0,1,0,0,,,,,,,0,4,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1832,1377
+644666,FAC,07/11/2020,15:00,Cheltenham Town,South Shields,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1372,7746
+644667,FAC,07/11/2020,15:00,Stevenage,Concord Rangers,2,2,1,1,,,,,,,0,1,0,0,post,,,,,,,first-round,,,,H,Penaltılar 5-4,0,1,1,1,api1,1368,8658
+644669,FAC,07/11/2020,15:00,Gillingham,Woking,3,2,0,1,,,,,,,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1347,1836
+644670,FAC,07/11/2020,15:00,Charlton Athletic,Plymouth Argyle,0,1,0,0,,,,,,,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1335,1357
+644673,FAC,07/11/2020,15:00,Salford City,Hartlepool,2,0,0,0,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,H,,0,1,0,0,api1,1844,1366
+644675,FAC,07/11/2020,15:00,Hull City,Fleetwood Town,2,0,1,0,,,,,,,1,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,64,1336
+644676,FAC,07/11/2020,15:00,Colchester United,Marine,1,1,0,1,,,,,,,1,2,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-5,0,1,1,1,api1,1361,7656
+644678,FAC,07/11/2020,15:00,Dagenham & Redbridge,Grimsby Town,3,1,1,0,,,,,,,1,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1821,1365
+644679,FAC,07/11/2020,15:00,Cambridge United,Shrewsbury Town,0,2,0,0,,,,,,,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1370,1352
+644682,FAC,07/11/2020,15:00,Boreham Wood,Southend United,3,3,1,0,,,,,,,3,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-3,0,1,2,2,api1,1830,1341
+644683,FAC,07/11/2020,15:00,Ipswich Town,Portsmouth,2,3,1,2,,,,,,,1,1,0,0,post,,,,,,,first-round,,,,A,,0,1,2,2,api1,57,1355
+644684,FAC,07/11/2020,15:00,Lincoln City,Forest Green Rovers,6,2,2,0,,,,,,,3,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1379,1378
+644685,FAC,07/11/2020,15:00,Banbury United,Canvey Island,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,7696,7623
+644686,FAC,07/11/2020,15:00,Port Vale,King's Lynn Town,0,1,0,0,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1351,8655
+644687,FAC,07/11/2020,15:00,Brackley Town,Bishop's Stortford,3,3,2,0,,,,,,,2,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 3-2,0,1,3,3,api1,4701,7701
+644672,FAC,07/11/2020,17:30,United of Manchester,Doncaster Rovers,1,5,1,4,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,7754,1354
+644674,FAC,08/11/2020,12:00,Scunthorpe United,Solihull Moors,2,3,1,1,,,,,,,1,1,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1340,1834
+644649,FAC,08/11/2020,12:45,Havant & Wville,Cray Valley Paper Mills,1,0,1,0,,,,,,,2,3,1,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1843,7636
+644658,FAC,08/11/2020,12:45,Barnet,Burton Albion,1,0,1,0,,,,,,,1,2,1,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1369,748
+644659,FAC,08/11/2020,12:45,Wigan Athletic,Chorley,2,3,2,0,,,,,,,1,1,1,0,post,,,,,,,first-round,,,,A,,0,1,2,2,api1,61,4679
+644662,FAC,08/11/2020,12:45,Maldon & Tiptree,Morecambe,0,1,0,1,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,7654,1375
+644664,FAC,08/11/2020,12:45,Torquay,Crawley Town,5,6,2,0,,,,,,,2,2,0,0,post,,,,,,,first-round,,,,A,,0,1,3,3,api1,1827,1362
+644671,FAC,08/11/2020,12:45,Hayes & Yeading United,Carlisle United,2,2,0,0,,,,,,,4,2,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,1,0,0,api1,7720,1371
+644680,FAC,08/11/2020,12:45,Eastleigh,Milton Keynes Dons,0,0,0,0,,,,,,,2,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,1,0,0,api1,1822,1348
+644681,FAC,08/11/2020,12:45,Hampton & Richmond,Oldham Athletic,2,3,1,2,,,,,,,2,1,1,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4680,1349
+644665,FAC,08/11/2020,14:30,Eastbourne Borough,Blackpool,0,3,0,0,,,,,,,3,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4704,1356
+644661,FAC,09/11/2020,19:45,Oxford City,Northampton Town,2,1,1,1,20,11,6,4,9,4,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,4684,1337
+644677,FAC,26/11/2020,19:45,Barrow,AFC Wimbledon,0,0,0,0,,,,,,,3,3,0,0,post,,,,,,,first-round,,,,A,Penaltılar 2-4,0,1,0,0,api1,1819,1333
+646253,FAC,27/11/2020,19:55,Tranmere Rovers,Brackley Town,1,0,0,0,14,9,2,0,4,3,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1381,4701
+646259,FAC,28/11/2020,12:30,Morecambe,Solihull Moors,4,2,0,1,15,19,9,6,,,3,4,0,0,post,,,,,,,second-round,,,,H,,0,1,2,2,api1,1375,1834
+646262,FAC,28/11/2020,13:00,Newport County,Salford City,3,0,0,0,,,,,,,1,2,0,1,post,,,,,,,second-round,,,,H,,0,,,,api1,1367,1844
+646264,FAC,28/11/2020,13:00,Gillingham,Exeter City,2,3,1,3,,,,,,,0,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1347,1364
+646252,FAC,28/11/2020,15:00,Harrogate Town,Blackpool,0,4,0,0,,,,,,,4,0,1,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1842,1356
+646255,FAC,28/11/2020,15:00,Plymouth Argyle,Lincoln City,2,0,1,0,,,,,,,2,5,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1357,1379
+646256,FAC,28/11/2020,15:00,Portsmouth,King's Lynn Town,6,1,2,0,20,9,9,3,9,4,1,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1355,8655
+646257,FAC,28/11/2020,15:00,Cheltenham Town,Crewe Alexandra,2,1,1,0,,,,,,,2,0,0,0,post,,,,,,,second-round,,,,H,,0,1,1,1,api1,1372,1363
+646269,FAC,28/11/2020,15:00,Bradford City,Oldham Athletic,1,2,1,1,,,,,,,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1343,1349
+646258,FAC,28/11/2020,17:30,Peterborough United,Chorley,1,2,1,0,11,14,5,4,4,5,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1350,4679
+646251,FAC,29/11/2020,13:30,Stevenage,Hull City,1,1,0,0,,,,,,,1,1,0,0,post,,,,,,,second-round,,,,H,Penaltılar 6-5,0,1,1,1,api1,1368,64
+646254,FAC,29/11/2020,13:30,Stockport County,Yeovil Town,3,2,1,1,,,,,,,0,1,0,0,post,,,,,,,second-round,,,,H,,0,1,2,2,api1,4686,1377
+646260,FAC,29/11/2020,13:30,Shrewsbury Town,Oxford City,1,0,0,0,19,7,5,3,,,1,2,1,1,post,,,,,,,second-round,,,,H,,0,1,0,0,api1,1352,4684
+646261,FAC,29/11/2020,13:30,Mansfield Town,Dagenham & Redbridge,2,1,1,1,,,,,,,0,1,0,0,post,,,,,,,second-round,,,,H,,0,1,1,1,api1,1374,1821
+646266,FAC,29/11/2020,13:30,Carlisle United,Doncaster Rovers,1,2,0,2,,,,,,,1,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1371,1354
+646267,FAC,29/11/2020,13:30,Barnet,Milton Keynes Dons,0,1,0,0,,,,,,,0,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1369,1348
+646268,FAC,29/11/2020,13:30,Bristol Rovers,Darlington 1883,6,0,4,0,15,11,10,3,1,3,0,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1334,10157
+648794,FAC,29/11/2020,13:30,AFC Wimbledon,Crawley Town,1,2,1,1,13,7,2,2,6,1,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1333,1362
+646263,FAC,29/11/2020,14:45,Marine,Havant & Wville,1,0,0,0,20,15,8,1,,,2,5,0,1,post,,,,,,,second-round,,,,H,,0,1,0,0,api1,7656,1843
+646265,FAC,30/11/2020,19:45,Canvey Island,Boreham Wood,0,3,0,2,4,21,2,14,3,8,1,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,7623,1830
+648868,FAC,08/01/2021,19:45,Wolverhampton Wanderers,Crystal Palace,1,0,1,0,13,5,5,0,4,5,2,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,39,52
+648884,FAC,08/01/2021,19:45,Aston Villa,Liverpool,1,4,1,1,2,29,1,13,2,18,0,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,66,40
+648873,FAC,09/01/2021,12:00,Everton,Rotherham United,2,1,1,0,16,16,4,4,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,1,1,1,api1,45,73
+648874,FAC,09/01/2021,12:00,Nottingham Forest,Cardiff City,1,0,1,0,6,15,3,3,3,3,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,65,43
+648887,FAC,09/01/2021,12:00,Luton Town,Reading,1,0,1,0,8,18,4,7,4,4,1,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1359,53
+648890,FAC,09/01/2021,12:00,Norwich City,Coventry City,2,0,2,0,7,16,4,7,1,5,3,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,71,1346
+649345,FAC,09/01/2021,12:00,Boreham Wood,Millwall,0,2,0,1,4,28,0,8,1,12,3,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1830,58
+648866,FAC,09/01/2021,12:15,Chorley,Derby County,2,0,1,0,19,2,6,1,7,2,0,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,4679,69
+648870,FAC,09/01/2021,15:00,AFC Bournemouth,Oldham Athletic,4,1,1,1,13,19,4,6,3,4,1,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,35,1349
+648872,FAC,09/01/2021,15:00,Stevenage,Swansea City,0,2,0,1,13,10,3,6,9,1,1,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1368,76
+648877,FAC,09/01/2021,15:00,Bristol Rovers,Sheffield United,2,3,1,1,9,22,4,8,2,7,1,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1334,62
+648878,FAC,09/01/2021,15:00,Blackburn Rovers,Doncaster Rovers,0,1,0,1,20,5,2,3,4,1,3,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,67,1354
+648879,FAC,09/01/2021,15:00,Stoke City,Leicester City,0,4,0,1,7,12,2,7,2,4,1,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,75,46
+648880,FAC,09/01/2021,15:00,Wycombe Wanderers,Preston North End,4,1,3,1,22,12,6,4,6,5,3,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1358,59
+648883,FAC,09/01/2021,15:00,Queens Park Rangers,Fulham,0,2,0,0,13,16,5,6,9,4,3,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,72,36
+648889,FAC,09/01/2021,15:00,Exeter City,Sheffield Wednesday,0,2,0,1,7,11,2,5,2,4,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1364,74
+648891,FAC,09/01/2021,15:00,Blackpool,West Bromwich Albion,2,2,1,0,17,15,3,6,,,2,2,0,0,post,,,,,,,third-round,,,,H,Penaltılar 3-2,0,1,2,2,api1,1356,60
+649346,FAC,09/01/2021,15:00,Burnley,Milton Keynes Dons,1,1,0,1,22,7,10,2,,,0,1,0,0,post,,,,,,,third-round,,,,H,Penaltılar 4-3,0,1,1,1,api1,44,1348
+648875,FAC,09/01/2021,17:30,Arsenal,Newcastle United,2,0,0,0,25,12,9,2,,,2,4,0,0,post,,,,,,,third-round,,,,H,,0,1,0,0,api1,42,34
+648864,FAC,09/01/2021,18:00,Huddersfield Town,Plymouth Argyle,2,3,2,2,10,10,3,4,4,7,2,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,37,1357
+648885,FAC,09/01/2021,18:00,Brentford,Middlesbrough,2,1,1,0,9,23,3,9,3,4,1,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,55,70
+648871,FAC,09/01/2021,20:00,Manchester United,Watford,1,0,1,0,19,18,7,3,4,8,2,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,33,38
+648876,FAC,10/01/2021,13:30,Barnsley,Tranmere Rovers,2,0,0,0,20,5,6,2,6,3,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,747,1381
+648881,FAC,10/01/2021,13:30,Crawley Town,Leeds United,3,0,0,0,15,14,6,2,6,3,1,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1362,63
+648882,FAC,10/01/2021,13:30,Bristol City,Portsmouth,2,1,1,1,15,17,4,6,4,2,1,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,56,1355
+648886,FAC,10/01/2021,13:30,Manchester City,Birmingham City,3,0,3,0,16,8,6,2,5,3,1,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,50,54
+648888,FAC,10/01/2021,13:30,Chelsea,Morecambe,4,0,2,0,25,3,8,3,8,0,0,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,49,1375
+648893,FAC,10/01/2021,13:30,Cheltenham Town,Mansfield Town,2,1,0,1,23,7,6,2,,,0,1,0,0,post,,,,,,,third-round,,,,H,,0,1,1,1,api1,1372,1374
+648867,FAC,10/01/2021,17:00,Marine,Tottenham Hotspur,0,5,0,4,5,19,2,8,1,2,1,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,7656,47
+648892,FAC,10/01/2021,19:45,Newport County,Brighton & Hove Albion,1,1,0,0,9,20,2,7,,,0,0,0,0,post,,,,,,,third-round,,,,A,Penaltılar 3-4,0,1,1,1,api1,1367,51
+648869,FAC,11/01/2021,20:00,Stockport County,West Ham United,0,1,0,0,5,12,1,2,5,6,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,4686,48
+648865,FAC,19/01/2021,20:00,Southampton,Shrewsbury Town,2,0,1,0,18,6,6,1,10,3,1,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,41,1352
+656825,FAC,22/01/2021,19:45,Chorley,Wolverhampton Wanderers,0,1,0,1,10,9,5,1,4,4,3,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,4679,39
+658588,FAC,23/01/2021,12:15,Southampton,Arsenal,1,0,1,0,11,11,2,2,7,5,2,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,41,42
+656812,FAC,23/01/2021,15:00,Brighton & Hove Albion,Blackpool,2,1,1,1,21,5,4,2,6,1,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,51,1356
+656815,FAC,23/01/2021,15:00,Sheffield United,Plymouth Argyle,2,1,1,0,16,7,6,2,5,2,1,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,62,1357
+656817,FAC,23/01/2021,15:00,West Ham United,Doncaster Rovers,4,0,2,0,20,4,11,2,4,3,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,48,1354
+656822,FAC,23/01/2021,15:00,Swansea City,Nottingham Forest,5,1,2,0,17,15,9,2,4,11,1,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,76,65
+656824,FAC,23/01/2021,15:00,Barnsley,Norwich City,1,0,0,0,16,6,10,1,9,7,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,747,71
+656826,FAC,23/01/2021,15:00,Millwall,Bristol City,0,3,0,1,15,13,8,4,9,7,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,58,56
+656820,FAC,23/01/2021,17:30,Cheltenham Town,Manchester City,1,3,0,0,6,20,2,9,5,5,3,1,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1372,50
+656816,FAC,24/01/2021,12:00,Chelsea,Luton Town,3,1,2,1,21,8,7,3,7,3,0,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,49,1359
+656814,FAC,24/01/2021,14:30,Fulham,Burnley,0,3,0,1,9,16,3,6,5,2,2,2,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,36,44
+656818,FAC,24/01/2021,14:30,Brentford,Leicester City,1,3,1,0,10,16,4,6,6,7,1,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,55,46
+656823,FAC,24/01/2021,17:00,Manchester United,Liverpool,3,2,1,1,14,14,6,6,4,5,2,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,33,40
+656819,FAC,24/01/2021,20:00,Everton,Sheffield Wednesday,3,0,1,0,21,4,8,3,8,5,1,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,45,74
+656813,FAC,25/01/2021,19:45,Wycombe Wanderers,Tottenham Hotspur,1,4,1,1,6,28,2,10,4,9,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1358,47
+656821,FAC,26/01/2021,19:00,AFC Bournemouth,Crawley Town,2,1,1,0,29,6,10,4,9,2,3,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,35,1362
+673263,FAC,09/02/2021,17:30,Burnley,AFC Bournemouth,0,2,0,1,11,9,2,2,5,7,2,1,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,44,35
+659112,FAC,09/02/2021,19:30,Manchester United,West Ham United,1,0,0,0,17,3,5,1,,,0,0,0,0,post,,,,,,,fifth-round,,,,H,,0,1,0,0,api1,33,48
+659116,FAC,10/02/2021,17:30,Swansea City,Manchester City,1,3,0,1,6,17,1,7,1,4,2,0,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,76,50
+659113,FAC,10/02/2021,19:30,Sheffield United,Bristol City,1,0,0,0,13,7,4,2,6,1,0,0,0,1,post,,,,,,,fifth-round,,,,H,,0,,,,api1,62,56
+659117,FAC,10/02/2021,19:30,Leicester City,Brighton & Hove Albion,1,0,0,0,10,7,3,1,7,3,2,1,0,0,post,,,,,,,fifth-round,,,,H,,0,,,,api1,46,51
+663683,FAC,10/02/2021,20:15,Everton,Tottenham Hotspur,5,4,3,2,17,29,10,12,,,4,2,0,0,post,,,,,,,fifth-round,,,,H,,0,1,4,4,api1,45,47
+659114,FAC,11/02/2021,17:30,Wolverhampton Wanderers,Southampton,0,2,0,0,5,18,1,8,3,8,2,2,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,39,41
+659115,FAC,11/02/2021,20:00,Barnsley,Chelsea,0,1,0,0,14,6,4,1,7,2,0,0,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,747,49
+676089,FAC,20/03/2021,12:15,AFC Bournemouth,Southampton,0,3,0,2,7,16,5,5,2,5,2,2,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,35,41
+676088,FAC,20/03/2021,17:30,Everton,Manchester City,0,2,0,0,10,15,2,6,4,6,2,1,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,45,50
+676091,FAC,21/03/2021,13:30,Chelsea,Sheffield United,2,0,1,0,8,7,3,4,2,4,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,49,62
+676090,FAC,21/03/2021,17:00,Leicester City,Manchester United,3,1,1,1,11,9,5,5,2,7,2,2,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,46,33
+686168,FAC,17/04/2021,17:30,Chelsea,Manchester City,1,0,0,0,5,11,3,3,3,6,2,3,0,0,post,,,,,,,semifinals,,,,H,,1,,,,api1,49,50
+686167,FAC,18/04/2021,18:30,Leicester City,Southampton,1,0,0,0,10,6,1,0,3,2,1,2,0,0,post,,,,,,,semifinals,,,,H,,1,,,,api1,46,41
+699191,FAC,15/05/2021,17:15,Chelsea,Leicester City,0,1,0,0,13,6,3,1,10,4,1,1,0,0,post,,,,,,,final,,,,A,,1,,,,api1,49,46

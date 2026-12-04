@@ -1,0 +1,150 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+210075,FAC,03/11/2017,19:45,Port Vale,Oxford United,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1351,1338
+210076,FAC,03/11/2017,19:45,Notts County,Bristol Rovers,4,2,2,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1376,1334
+210077,FAC,03/11/2017,19:55,Hyde United,Milton Keynes Dons,0,4,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4694,1348
+210078,FAC,04/11/2017,12:30,SL Aquaforce,Mansfield Town,1,3,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4698,1374
+210079,FAC,04/11/2017,15:00,Bradford City,Chesterfield,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1343,1345
+210080,FAC,04/11/2017,15:00,Morecambe,Hartlepool,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1375,1366
+210081,FAC,04/11/2017,15:00,Yeovil Town,Southend United,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1377,1341
+210082,FAC,04/11/2017,15:00,Peterborough United,Tranmere Rovers,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1350,1381
+210083,FAC,04/11/2017,15:00,Forest Green Rovers,Macclesfield FC,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1378,1380
+210084,FAC,04/11/2017,15:00,AFC Fylde,Kidderminster Harriers,4,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1839,4695
+210085,FAC,04/11/2017,15:00,Luton Town,Portsmouth,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1359,1355
+210086,FAC,04/11/2017,15:00,Shrewsbury Town,Aldershot Town,5,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1352,1818
+210087,FAC,04/11/2017,15:00,Hereford F.C.,AFC Telford United,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,4692,4688
+210088,FAC,04/11/2017,15:00,Blackburn Rovers,Barnet,3,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,67,1369
+210089,FAC,04/11/2017,15:00,Ebbsfleet United,Doncaster Rovers,2,6,2,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1840,1354
+210090,FAC,04/11/2017,15:00,Boreham Wood,Blackpool,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1830,1356
+210091,FAC,04/11/2017,15:00,Colchester United,Oxford City,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1361,4684
+210092,FAC,04/11/2017,15:00,Plymouth Argyle,Grimsby Town,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1357,1365
+210093,FAC,04/11/2017,15:00,AFC Wimbledon,Lincoln City,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1333,1379
+210094,FAC,04/11/2017,15:00,Rochdale,Bromley,4,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1339,1832
+210095,FAC,04/11/2017,15:00,Carlisle United,Oldham Athletic,3,2,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1371,1349
+210096,FAC,04/11/2017,15:00,Cheltenham Town,Maidstone United,2,4,0,3,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1372,1825
+210097,FAC,04/11/2017,15:00,Crewe Alexandra,Rotherham United,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1363,73
+210098,FAC,04/11/2017,15:00,Gillingham,Leyton Orient,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1347,1373
+210099,FAC,04/11/2017,15:00,Gainsborough Trinity,Slough Town,0,6,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4691,4685
+210100,FAC,04/11/2017,15:00,Stevenage,Nantwich Town,5,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1368,4697
+210101,FAC,04/11/2017,15:00,Northampton Town,Scunthorpe United,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1337,1340
+210102,FAC,04/11/2017,15:00,Gateshead,Chelmsford,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1823,4689
+210103,FAC,04/11/2017,15:00,Wigan Athletic,Crawley Town,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,61,1362
+210104,FAC,04/11/2017,17:15,Newport County,Walsall,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1367,1342
+210105,FAC,05/11/2017,14:00,Cambridge United,Sutton United,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1370,1835
+210106,FAC,05/11/2017,14:00,Guiseley,Accrington Stanley,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1824,1360
+210107,FAC,05/11/2017,14:00,Leatherhead,Billericay Town,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,4696,4678
+210108,FAC,05/11/2017,14:00,Coventry City,Maidenhead United,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1346,1838
+210109,FAC,05/11/2017,14:00,Solihull Moors,Wycombe Wanderers,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1834,1358
+210110,FAC,05/11/2017,14:00,Dartford,Swindon Town,1,5,0,3,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4690,1353
+210111,FAC,05/11/2017,14:00,Woking,Bury,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,1,,,,,0,,,,api1,1836,1344
+210112,FAC,05/11/2017,14:00,Charlton Athletic,Truro City,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1335,4699
+210113,FAC,05/11/2017,14:00,Exeter City,Heybridge Swifts,3,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1364,4693
+210114,FAC,06/11/2017,19:45,Chorley,Fleetwood Town,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,4679,1336
+210070,FAC,14/11/2017,19:45,Accrington Stanley,Guiseley,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,2,2,2,A,Penaltılar 3-4,0,1,1,1,api1,1360,1824
+210071,FAC,14/11/2017,19:45,Bury,Woking,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,2,1,4,A,,0,,,,api1,1344,1836
+210072,FAC,14/11/2017,19:45,Scunthorpe United,Northampton Town,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,2,1,0,H,,0,,,,api1,1340,1337
+210073,FAC,15/11/2017,19:45,Tranmere Rovers,Peterborough United,0,5,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,2,1,6,A,,0,,,,api1,1381,1350
+210074,FAC,16/11/2017,19:45,Billericay Town,Leatherhead,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,2,2,4,A,,0,,,,api1,4678,4696
+210050,FAC,01/12/2017,19:55,AFC Fylde,Wigan Athletic,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1839,61
+210051,FAC,02/12/2017,12:30,Notts County,Oxford City,3,2,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1376,4684
+210052,FAC,02/12/2017,15:00,Milton Keynes Dons,Maidstone United,4,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1348,1825
+210053,FAC,02/12/2017,15:00,Port Vale,Yeovil Town,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1351,1377
+210054,FAC,02/12/2017,15:00,Shrewsbury Town,Morecambe,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1352,1375
+210055,FAC,02/12/2017,15:00,Stevenage,Swindon Town,5,2,3,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1368,1353
+210056,FAC,02/12/2017,15:00,Bradford City,Plymouth Argyle,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1343,1357
+210057,FAC,02/12/2017,15:00,Gillingham,Carlisle United,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1347,1371
+210058,FAC,02/12/2017,15:00,Forest Green Rovers,Exeter City,3,3,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1378,1364
+210059,FAC,02/12/2017,15:00,Fleetwood Town,Hereford F.C.,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1336,4692
+210060,FAC,03/12/2017,14:00,Woking,Peterborough United,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,1836,1350
+210061,FAC,03/12/2017,14:00,Newport County,Cambridge United,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1367,1370
+210062,FAC,03/12/2017,14:00,Wycombe Wanderers,Leatherhead,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1358,4696
+210063,FAC,03/12/2017,14:00,Doncaster Rovers,Scunthorpe United,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1354,1340
+210064,FAC,03/12/2017,14:00,AFC Wimbledon,Charlton Athletic,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1333,1335
+210065,FAC,03/12/2017,14:00,Mansfield Town,Guiseley,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1374,1824
+210066,FAC,03/12/2017,14:00,Gateshead,Luton Town,0,5,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1823,1359
+210067,FAC,03/12/2017,14:00,Blackburn Rovers,Crewe Alexandra,3,3,3,1,,,,,,,0,0,0,0,post,,,,,,,second-round,1,,,,,0,,,,api1,67,1363
+210068,FAC,03/12/2017,14:00,Coventry City,Boreham Wood,3,0,2,0,12,15,8,3,4,6,2,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1346,1830
+210069,FAC,04/12/2017,19:45,Slough Town,Rochdale,0,4,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,4685,1339
+210043,FAC,12/12/2017,19:45,Peterborough United,Woking,5,2,2,1,,,,,,,0,0,0,0,post,,,,,,,second-round,2,6,3,H,,0,,,,api1,1350,1836
+210044,FAC,12/12/2017,19:45,Yeovil Town,Port Vale,3,2,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,2,4,3,H,,0,1,1,1,api1,1377,1351
+210045,FAC,12/12/2017,19:45,Wigan Athletic,AFC Fylde,3,2,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,2,4,3,H,,0,,,,api1,61,1839
+210046,FAC,12/12/2017,19:45,Exeter City,Forest Green Rovers,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,2,5,4,H,,0,1,1,1,api1,1364,1378
+210047,FAC,13/12/2017,19:45,Crewe Alexandra,Blackburn Rovers,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,2,3,4,A,,0,,,,api1,1363,67
+210048,FAC,14/12/2017,19:45,Hereford F.C.,Fleetwood Town,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,2,1,3,A,,0,,,,api1,4692,1336
+210049,FAC,19/12/2017,19:45,Carlisle United,Gillingham,3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,2,4,2,H,,0,,,,api1,1371,1347
+210011,FAC,05/01/2018,19:55,Liverpool,Everton,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,40,45
+210012,FAC,05/01/2018,20:00,Manchester United,Derby County,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,33,69
+210013,FAC,06/01/2018,12:45,Fleetwood Town,Leicester City,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,1336,46
+210014,FAC,06/01/2018,13:00,Middlesbrough,Sunderland,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,70,746
+210015,FAC,06/01/2018,15:00,Ipswich Town,Sheffield United,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,57,62
+210016,FAC,06/01/2018,15:00,Watford,Bristol City,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,38,56
+210017,FAC,06/01/2018,15:00,Birmingham City,Burton Albion,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,54,748
+210018,FAC,06/01/2018,15:00,Aston Villa,Peterborough United,1,3,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,66,1350
+210019,FAC,06/01/2018,15:00,AFC Bournemouth,Wigan Athletic,2,2,0,2,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,35,61
+210020,FAC,06/01/2018,15:00,Coventry City,Stoke City,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1346,75
+210021,FAC,06/01/2018,15:00,Bolton Wanderers,Huddersfield Town,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,68,37
+210022,FAC,06/01/2018,15:00,Yeovil Town,Bradford City,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1377,1343
+210023,FAC,06/01/2018,15:00,Brentford,Notts County,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,55,1376
+210024,FAC,06/01/2018,15:00,Queens Park Rangers,Milton Keynes Dons,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,72,1348
+210025,FAC,06/01/2018,15:00,Exeter City,West Bromwich Albion,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1364,60
+210026,FAC,06/01/2018,15:00,Doncaster Rovers,Rochdale,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1354,1339
+210027,FAC,06/01/2018,15:00,Blackburn Rovers,Hull City,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,67,64
+210028,FAC,06/01/2018,15:00,Cardiff City,Mansfield Town,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,43,1374
+210029,FAC,06/01/2018,15:00,Manchester City,Burnley,4,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,50,44
+210030,FAC,06/01/2018,15:00,Wolverhampton Wanderers,Swansea City,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,39,76
+210031,FAC,06/01/2018,15:00,Stevenage,Reading,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,1368,53
+210032,FAC,06/01/2018,15:00,Newcastle United,Luton Town,3,1,3,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,34,1359
+210033,FAC,06/01/2018,15:00,Millwall,Barnsley,4,1,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,58,747
+210034,FAC,06/01/2018,15:00,Fulham,Southampton,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,36,41
+210035,FAC,06/01/2018,15:00,Wycombe Wanderers,Preston North End,1,5,1,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1358,59
+210036,FAC,06/01/2018,15:00,Carlisle United,Sheffield Wednesday,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,1371,74
+210037,FAC,06/01/2018,17:30,Norwich City,Chelsea,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,71,49
+210038,FAC,07/01/2018,12:00,Newport County,Leeds United,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1367,63
+210039,FAC,07/01/2018,14:00,Shrewsbury Town,West Ham United,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,1,,,,,0,,,,api1,1352,48
+210040,FAC,07/01/2018,15:00,Tottenham Hotspur,AFC Wimbledon,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,47,1333
+210041,FAC,07/01/2018,16:00,Nottingham Forest,Arsenal,4,2,2,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,65,42
+210042,FAC,08/01/2018,19:45,Brighton & Hove Albion,Crystal Palace,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,51,52
+210003,FAC,16/01/2018,19:45,Leicester City,Fleetwood Town,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,2,0,H,,0,,,,api1,46,1336
+210004,FAC,16/01/2018,19:45,Mansfield Town,Cardiff City,1,4,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,2,1,4,A,,0,,,,api1,1374,43
+210005,FAC,16/01/2018,19:45,West Ham United,Shrewsbury Town,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,1,0,H,,0,1,0,0,api1,48,1352
+210006,FAC,16/01/2018,19:45,Sheffield Wednesday,Carlisle United,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,2,0,H,,0,,,,api1,74,1371
+210007,FAC,16/01/2018,20:00,Reading,Stevenage,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,3,0,H,,0,,,,api1,53,1368
+210008,FAC,17/01/2018,19:45,Swansea City,Wolverhampton Wanderers,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,2,1,H,,0,,,,api1,76,39
+210009,FAC,17/01/2018,19:45,Wigan Athletic,AFC Bournemouth,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,5,2,H,,0,,,,api1,61,35
+210010,FAC,17/01/2018,20:00,Chelsea,Norwich City,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,2,2,2,H,Penaltılar 5-3,0,1,1,1,api1,49,71
+209987,FAC,26/01/2018,19:45,Sheffield Wednesday,Reading,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,74,53
+209988,FAC,26/01/2018,19:55,Yeovil Town,Manchester United,0,4,0,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1377,33
+209989,FAC,27/01/2018,12:30,Peterborough United,Leicester City,1,5,0,3,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1350,46
+209990,FAC,27/01/2018,15:00,Huddersfield Town,Birmingham City,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,1,,,,,0,,,,api1,37,54
+209991,FAC,27/01/2018,15:00,Notts County,Swansea City,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,1,,,,,0,,,,api1,1376,76
+209992,FAC,27/01/2018,15:00,Milton Keynes Dons,Coventry City,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1348,1346
+209993,FAC,27/01/2018,15:00,Millwall,Rochdale,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,1,,,,,0,,,,api1,58,1339
+209994,FAC,27/01/2018,15:00,Southampton,Watford,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,41,38
+209995,FAC,27/01/2018,15:00,Middlesbrough,Brighton & Hove Albion,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,70,51
+209996,FAC,27/01/2018,15:00,Wigan Athletic,West Ham United,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,61,48
+209997,FAC,27/01/2018,15:00,Hull City,Nottingham Forest,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,64,65
+209998,FAC,27/01/2018,15:00,Sheffield United,Preston North End,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,62,59
+209999,FAC,27/01/2018,17:30,Newport County,Tottenham Hotspur,1,1,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,1,,,,,0,,,,api1,1367,47
+210000,FAC,27/01/2018,19:45,Liverpool,West Bromwich Albion,2,3,1,3,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,40,60
+210001,FAC,28/01/2018,13:30,Chelsea,Newcastle United,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,49,34
+210002,FAC,28/01/2018,16:00,Cardiff City,Manchester City,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,43,50
+209983,FAC,06/02/2018,19:45,Birmingham City,Huddersfield Town,1,4,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,2,2,5,A,,0,1,1,1,api1,54,37
+209984,FAC,06/02/2018,19:45,Rochdale,Millwall,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,2,3,2,H,,0,,,,api1,1339,58
+209985,FAC,06/02/2018,20:05,Swansea City,Notts County,8,1,4,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,2,9,2,H,,0,,,,api1,76,1376
+209986,FAC,07/02/2018,19:45,Tottenham Hotspur,Newport County,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,2,3,1,H,,0,,,,api1,47,1367
+209975,FAC,16/02/2018,19:45,Leicester City,Sheffield United,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,H,,0,,,,api1,46,62
+209976,FAC,16/02/2018,20:00,Chelsea,Hull City,4,0,4,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,H,,0,,,,api1,49,64
+209977,FAC,17/02/2018,12:30,Sheffield Wednesday,Swansea City,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,74,76
+209978,FAC,17/02/2018,15:00,West Bromwich Albion,Southampton,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,60,41
+209979,FAC,17/02/2018,15:15,Brighton & Hove Albion,Coventry City,3,1,2,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,H,,0,,,,api1,51,1346
+209980,FAC,17/02/2018,17:30,Huddersfield Town,Manchester United,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,A,,0,,,,api1,37,33
+209981,FAC,18/02/2018,16:00,Rochdale,Tottenham Hotspur,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,1,,,,,0,,,,api1,1339,47
+209982,FAC,19/02/2018,19:55,Wigan Athletic,Manchester City,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,,,,H,,0,,,,api1,61,50
+209973,FAC,27/02/2018,20:05,Swansea City,Sheffield Wednesday,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,2,0,H,,0,,,,api1,76,74
+209974,FAC,28/02/2018,19:45,Tottenham Hotspur,Rochdale,6,1,1,1,,,,,,,0,0,0,0,post,,,,,,,fifth-round,2,8,3,H,,0,,,,api1,47,1339
+209966,FAC,17/03/2018,12:15,Swansea City,Tottenham Hotspur,0,3,0,2,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,76,47
+209967,FAC,17/03/2018,19:45,Manchester United,Brighton & Hove Albion,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,33,51
+209968,FAC,18/03/2018,13:30,Wigan Athletic,Southampton,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,61,41
+209969,FAC,18/03/2018,16:30,Leicester City,Chelsea,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,1,1,1,api1,46,49
+209970,FAC,21/04/2018,17:15,Manchester United,Tottenham Hotspur,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,semifinals,,,,H,,1,,,,api1,33,47
+209971,FAC,22/04/2018,15:00,Chelsea,Southampton,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,,,,H,,1,,,,api1,49,41
+209972,FAC,19/05/2018,17:15,Chelsea,Manchester United,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,final,,,,H,,1,,,,api1,49,33

@@ -1,0 +1,53 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+515552,TKF,07/12/2011,11:00,Kırklarelispor,Eyupspor,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,3596,3588
+515553,TKF,07/12/2011,11:00,Bandırmaspor,Turgutlu 1984,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,3584,7425
+515554,TKF,07/12/2011,11:00,Ünyespor,Sakaryaspor,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,13441,3602
+515555,TKF,07/12/2011,11:00,Denizli BB,Goztep,1,3,1,3,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,11102,994
+515556,TKF,07/12/2011,11:00,Körfez İskenderunspor,1922 Konyaspor,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,13386,3580
+515557,TKF,07/12/2011,11:00,Şanlıurfaspor,Yeni Malatyaspor,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,3613,999
+515558,TKF,07/12/2011,16:00,Ad. Demirspor,Elazığspor,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,3563,3571
+515538,TKF,20/12/2011,11:00,Adanaspor,Kartalspor,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,3564,11091
+515539,TKF,21/12/2011,11:00,Tavşanlı Linyitspor,BAK,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,6539,3582
+515540,TKF,21/12/2011,11:00,Eyupspor,Bucaspor,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,3588,11105
+515541,TKF,21/12/2011,11:00,Gaziosmanpaşaspor,Giresunspor,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,13367,3574
+515542,TKF,21/12/2011,11:00,Karşıyaka,Ünyespor,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,7409,13441
+515543,TKF,21/12/2011,11:00,Şanlıurfaspor,Denizlispor,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,0,0,api1,3613,3570
+515544,TKF,21/12/2011,11:00,Gaziantep,Goztep,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,3573,994
+515545,TKF,21/12/2011,11:00,Akhisarspor,Altay,3,1,2,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,995,3566
+515546,TKF,21/12/2011,11:00,Kasimpasa,Bandırmaspor,4,2,2,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1004,3584
+515547,TKF,21/12/2011,16:00,Ad. Demirspor,Kayseri Erciyesspor,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,3563,11099
+515548,TKF,22/12/2011,11:00,Rizespor,Çorumspor,6,0,4,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1007,13391
+515549,TKF,22/12/2011,11:00,1922 Konyaspor,Konyaspor,5,1,2,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,3580,607
+515550,TKF,22/12/2011,11:00,Diyarbakirspor,İstanbul Güngörenspor,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,13390,13383
+515551,TKF,22/12/2011,11:00,Boluspor,Fethiyespor,5,1,4,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,3569,3590
+515522,TKF,10/01/2012,16:00,Bursaspor,Şanlıurfaspor,4,1,4,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1003,3613
+515523,TKF,10/01/2012,18:30,Galatasaray,Ad. Demirspor,4,1,3,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,645,3563
+515524,TKF,11/01/2012,11:00,BAK,Manisaspor,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,3582,3598
+515525,TKF,11/01/2012,11:00,Boluspor,Genclerbirligi,3,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,1,1,1,api1,3569,997
+515526,TKF,11/01/2012,11:00,Akhisarspor,Kayserispor,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,995,1001
+515527,TKF,11/01/2012,11:00,Eyupspor,Eskişehirspor,2,3,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,3588,3572
+515528,TKF,11/01/2012,11:00,Gaziosmanpaşaspor,Antalyaspor,1,3,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,13367,1005
+515529,TKF,11/01/2012,13:00,Kardemir Karabukspor,Ünyespor,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1000,13441
+515530,TKF,11/01/2012,15:30,Trabzonspor,İstanbul Güngörenspor,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,998,13383
+515531,TKF,11/01/2012,16:00,Ankaragucu,Kasimpasa,2,6,2,2,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1010,1004
+515532,TKF,11/01/2012,16:00,Mersin Talimyurdu SK,Sivasspor,1,3,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,1,1,1,api1,13382,1002
+515533,TKF,11/01/2012,16:00,Adanaspor,Buyuksehyr,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,1,1,1,api1,3564,564
+515534,TKF,11/01/2012,18:00,Besiktas,Gaziantep,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,549,3573
+515535,TKF,11/01/2012,18:30,Samsunspor,Orduspor,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,Penaltılar 4-2,0,1,0,0,api1,3603,11104
+515536,TKF,12/01/2012,11:00,Rizespor,Gaziantepspor,3,2,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1007,1008
+515537,TKF,12/01/2012,18:30,Fenerbahce,1922 Konyaspor,4,1,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,611,3580
+515514,TKF,20/03/2012,11:00,BAK,Bursaspor,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,1,0,0,api1,3582,1003
+515515,TKF,20/03/2012,18:30,Galatasaray,Sivasspor,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,645,1002
+515516,TKF,21/03/2012,16:00,Rizespor,Kardemir Karabukspor,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,1007,1000
+515517,TKF,21/03/2012,16:00,Antalyaspor,Trabzonspor,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,1,1,1,api1,1005,998
+515518,TKF,21/03/2012,19:00,Fenerbahce,Samsunspor,3,0,3,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,611,3603
+515519,TKF,21/03/2012,19:00,Eskişehirspor,Kasimpasa,3,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,3572,1004
+515520,TKF,22/03/2012,11:00,Boluspor,Besiktas,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,3569,549
+515521,TKF,22/03/2012,18:00,Kayserispor,Buyuksehyr,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,1001,564
+515507,TKF,10/04/2012,18:30,Eskişehirspor,Antalyaspor,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,3572,1005
+515508,TKF,11/04/2012,18:30,Fenerbahce,Kayserispor,4,4,0,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,H,Penaltılar 5-4,0,1,2,2,api1,611,1001
+515509,TKF,12/04/2012,16:30,Kardemir Karabukspor,Boluspor,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,1000,3569
+515510,TKF,12/04/2012,18:30,Sivasspor,Bursaspor,1,4,0,3,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,1002,1003
+515511,TKF,25/04/2012,17:00,Bursaspor,Eskişehirspor,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,,,,H,,0,,,,api1,1003,3572
+515512,TKF,26/04/2012,17:00,Kardemir Karabukspor,Fenerbahce,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,semifinals,,,,A,,0,,,,api1,1000,611
+515513,TKF,16/05/2012,18:30,Bursaspor,Fenerbahce,0,4,0,2,,,,,,,0,0,0,0,post,,,,,,,final,,,,A,,1,,,,api1,1003,611

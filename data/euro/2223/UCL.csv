@@ -1,0 +1,126 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+946849,UCL,06/09/2022,17:45,Dinamo Zagreb,Chelsea,1,0,1,0,6,15,3,3,1,4,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,49
+946850,UCL,06/09/2022,17:45,Borussia Dortmund,F.C. København,3,0,2,0,15,7,4,2,4,5,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,165,400
+946851,UCL,06/09/2022,20:00,RB Salzburg,AC Milan,1,1,1,1,16,14,4,3,3,5,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,571,489
+946852,UCL,06/09/2022,20:00,Celtic,Real Madrid,0,3,0,0,10,12,4,6,5,3,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,541
+946853,UCL,06/09/2022,20:00,RB Leipzig,Shakhtar Donetsk,1,4,0,1,13,5,2,4,9,1,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,173,550
+946854,UCL,06/09/2022,20:00,Sevilla,Manchester City,0,4,0,1,6,24,1,10,1,7,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,536,50
+946855,UCL,06/09/2022,20:00,Paris Saint-Germain,Juventus,2,1,2,0,15,13,6,4,1,1,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,496
+946856,UCL,06/09/2022,20:00,Benfica,Maccabi Haifa,2,0,0,0,14,7,5,2,2,4,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,4195
+946857,UCL,07/09/2022,17:45,Ajax Amsterdam,Rangers,4,0,3,0,17,4,9,1,7,2,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,194,257
+946858,UCL,07/09/2022,17:45,Eintracht Frankfurt,Sporting CP,0,3,0,0,11,8,2,5,1,1,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,169,228
+946859,UCL,07/09/2022,20:00,Napoli,Liverpool,4,1,3,0,18,15,9,7,3,12,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,40
+946860,UCL,07/09/2022,20:00,Atlético Madrid,FC Porto,2,1,0,0,10,17,3,3,2,6,2,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,530,212
+946861,UCL,07/09/2022,20:00,Club Brugge,Bayer Leverkusen,1,0,1,0,9,14,3,3,6,4,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,168
+946862,UCL,07/09/2022,20:00,Barcelona,Viktoria Plzen,5,1,3,1,20,8,11,1,10,1,0,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,567
+946863,UCL,07/09/2022,20:00,Internazionale,Bayern Munich,0,2,0,1,9,21,2,11,5,3,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,157
+946864,UCL,07/09/2022,20:00,Tottenham Hotspur,Marseille,2,0,0,0,18,9,2,1,5,3,2,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,47,81
+946865,UCL,13/09/2022,17:45,Viktoria Plzen,Internazionale,0,2,0,1,8,19,1,8,3,6,3,2,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,567,505
+946866,UCL,13/09/2022,17:45,Sporting CP,Tottenham Hotspur,2,0,0,0,12,12,6,5,5,5,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,228,47
+946867,UCL,13/09/2022,20:00,Liverpool,Ajax Amsterdam,2,1,1,1,24,3,10,1,10,0,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,40,194
+946869,UCL,13/09/2022,20:00,FC Porto,Club Brugge,0,4,0,1,15,13,4,7,7,0,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,212,569
+946870,UCL,13/09/2022,20:00,Bayer Leverkusen,Atlético Madrid,2,0,0,0,18,12,5,3,7,4,3,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,530
+946871,UCL,13/09/2022,20:00,Bayern Munich,Barcelona,2,0,0,0,13,18,4,4,4,4,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,529
+946872,UCL,13/09/2022,20:00,Marseille,Eintracht Frankfurt,0,1,0,1,8,14,4,7,0,2,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,81,169
+946873,UCL,14/09/2022,17:45,AC Milan,Dinamo Zagreb,3,1,1,0,17,7,7,3,3,1,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,489,620
+946874,UCL,14/09/2022,17:45,Shakhtar Donetsk,Celtic,1,1,1,1,5,16,2,6,2,5,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,247
+946868,UCL,14/09/2022,20:00,Rangers,Napoli,0,3,0,0,10,25,3,10,5,5,5,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,257,492
+946875,UCL,14/09/2022,20:00,Chelsea,RB Salzburg,1,1,0,0,17,4,4,3,3,2,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,49,571
+946876,UCL,14/09/2022,20:00,Real Madrid,RB Leipzig,2,0,0,0,12,9,3,3,3,5,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,173
+946877,UCL,14/09/2022,20:00,Manchester City,Borussia Dortmund,2,1,0,0,12,5,3,2,6,2,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,165
+946878,UCL,14/09/2022,20:00,F.C. København,Sevilla,0,0,0,0,7,11,2,2,3,5,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,400,536
+946879,UCL,14/09/2022,20:00,Juventus,Benfica,1,2,1,1,11,19,3,7,4,11,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,211
+946880,UCL,14/09/2022,20:00,Maccabi Haifa,Paris Saint-Germain,1,3,1,1,13,16,5,6,4,11,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,4195,85
+946881,UCL,04/10/2022,17:45,Bayern Munich,Viktoria Plzen,5,0,3,0,21,10,13,3,3,1,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,567
+946882,UCL,04/10/2022,17:45,Marseille,Sporting CP,4,1,3,1,20,6,7,2,6,2,1,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,81,228
+946883,UCL,04/10/2022,20:00,Liverpool,Rangers,2,0,1,0,23,6,10,2,13,1,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,40,257
+946884,UCL,04/10/2022,20:00,Ajax Amsterdam,Napoli,1,6,1,3,8,26,2,13,4,4,3,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,194,492
+946885,UCL,04/10/2022,20:00,FC Porto,Bayer Leverkusen,2,0,0,0,12,8,4,6,4,2,3,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,212,168
+946886,UCL,04/10/2022,20:00,Club Brugge,Atlético Madrid,2,0,1,0,7,20,3,5,2,5,5,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,530
+946887,UCL,04/10/2022,20:00,Internazionale,Barcelona,1,0,1,0,5,7,2,2,3,13,5,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,529
+946888,UCL,04/10/2022,20:00,Eintracht Frankfurt,Tottenham Hotspur,0,0,0,0,12,11,2,2,6,4,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,169,47
+946889,UCL,05/10/2022,17:45,RB Salzburg,Dinamo Zagreb,1,0,0,0,18,10,6,3,5,3,0,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,571,620
+946890,UCL,05/10/2022,17:45,RB Leipzig,Celtic,3,1,1,0,16,12,6,5,3,5,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,173,247
+946891,UCL,05/10/2022,20:00,Chelsea,AC Milan,3,0,1,0,10,4,6,1,4,3,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,49,489
+946892,UCL,05/10/2022,20:00,Real Madrid,Shakhtar Donetsk,2,1,2,1,36,11,14,3,10,1,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,550
+946893,UCL,05/10/2022,20:00,Manchester City,F.C. København,5,0,3,0,30,2,16,0,7,1,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,400
+946894,UCL,05/10/2022,20:00,Sevilla,Borussia Dortmund,1,4,0,3,20,19,6,7,5,4,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,536,165
+946895,UCL,05/10/2022,20:00,Juventus,Maccabi Haifa,3,1,1,0,16,20,7,4,6,5,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,4195
+946896,UCL,05/10/2022,20:00,Benfica,Paris Saint-Germain,1,1,1,1,8,15,6,7,5,6,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,85
+946897,UCL,11/10/2022,17:45,F.C. København,Manchester City,0,0,0,0,6,14,1,4,4,8,2,1,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,400,50
+946898,UCL,11/10/2022,17:45,Maccabi Haifa,Juventus,2,0,2,0,14,10,4,5,6,9,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,4195,496
+946899,UCL,11/10/2022,20:00,Dinamo Zagreb,RB Salzburg,1,1,1,1,14,15,3,3,7,3,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,571
+946900,UCL,11/10/2022,20:00,AC Milan,Chelsea,0,2,0,2,7,15,1,4,2,5,6,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,489,49
+946901,UCL,11/10/2022,20:00,Shakhtar Donetsk,Real Madrid,1,1,0,0,11,17,2,5,6,11,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,541
+946902,UCL,11/10/2022,20:00,Celtic,RB Leipzig,0,2,0,0,16,13,2,5,5,5,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,173
+946903,UCL,11/10/2022,20:00,Borussia Dortmund,Sevilla,1,1,1,1,7,9,3,2,3,2,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,165,536
+946904,UCL,11/10/2022,20:00,Paris Saint-Germain,Benfica,1,1,1,0,7,7,3,1,6,2,2,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,211
+946905,UCL,12/10/2022,17:45,Napoli,Ajax Amsterdam,4,2,2,0,13,13,5,3,2,6,3,6,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,194
+946906,UCL,12/10/2022,17:45,Atlético Madrid,Club Brugge,0,0,0,0,21,5,9,1,12,1,2,4,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,530,569
+946907,UCL,12/10/2022,20:00,Rangers,Liverpool,1,7,1,1,7,20,2,9,3,3,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,257,40
+946908,UCL,12/10/2022,20:00,Bayer Leverkusen,FC Porto,0,3,0,1,17,5,4,3,8,1,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,212
+946909,UCL,12/10/2022,20:00,Barcelona,Internazionale,3,3,1,0,25,11,11,8,10,8,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,505
+946910,UCL,12/10/2022,20:00,Viktoria Plzen,Bayern Munich,2,4,0,4,15,15,6,8,3,1,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,567,157
+946911,UCL,12/10/2022,20:00,Tottenham Hotspur,Eintracht Frankfurt,3,2,3,1,11,11,8,6,4,4,3,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,47,169
+946912,UCL,12/10/2022,20:00,Sporting CP,Marseille,0,2,0,2,4,16,2,5,3,7,4,2,2,0,post,,,,,,,group-stage,,,,,,0,,,,api1,228,81
+946913,UCL,25/10/2022,17:45,RB Salzburg,Chelsea,1,2,0,1,16,15,7,11,9,2,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,571,49
+946914,UCL,25/10/2022,17:45,Sevilla,F.C. København,3,0,0,0,15,10,11,2,3,5,2,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,536,400
+946915,UCL,25/10/2022,20:00,Dinamo Zagreb,AC Milan,0,4,0,1,11,22,6,10,0,8,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,489
+946916,UCL,25/10/2022,20:00,Celtic,Shakhtar Donetsk,1,1,1,0,15,8,5,3,8,3,0,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,550
+946917,UCL,25/10/2022,20:00,RB Leipzig,Real Madrid,3,2,2,1,14,12,6,6,5,8,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,173,541
+946918,UCL,25/10/2022,20:00,Borussia Dortmund,Manchester City,0,0,0,0,11,8,4,3,0,3,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,165,50
+946919,UCL,25/10/2022,20:00,Paris Saint-Germain,Maccabi Haifa,7,2,4,1,21,13,9,5,3,8,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,4195
+946920,UCL,25/10/2022,20:00,Benfica,Juventus,4,3,3,1,15,13,6,6,8,7,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,496
+946921,UCL,26/10/2022,17:45,Club Brugge,FC Porto,0,4,0,1,10,18,4,9,8,3,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,569,212
+946922,UCL,26/10/2022,17:45,Internazionale,Viktoria Plzen,4,0,2,0,22,5,9,1,8,7,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,505,567
+946923,UCL,26/10/2022,20:00,Napoli,Rangers,3,0,2,0,14,9,6,1,2,4,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,257
+946924,UCL,26/10/2022,20:00,Ajax Amsterdam,Liverpool,0,3,0,1,11,13,2,5,3,4,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,194,40
+946925,UCL,26/10/2022,20:00,Atlético Madrid,Bayer Leverkusen,2,2,1,2,23,13,10,7,11,3,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,530,168
+946926,UCL,26/10/2022,20:00,Barcelona,Bayern Munich,0,3,0,2,9,14,0,8,2,4,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,157
+946927,UCL,26/10/2022,20:00,Tottenham Hotspur,Sporting CP,1,1,0,1,18,10,7,4,10,6,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,228
+946928,UCL,26/10/2022,20:00,Eintracht Frankfurt,Marseille,2,1,2,1,9,11,4,3,0,5,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,169,81
+946929,UCL,01/11/2022,17:45,FC Porto,Atlético Madrid,2,1,2,0,16,11,8,5,8,5,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,212,530
+946930,UCL,01/11/2022,17:45,Bayer Leverkusen,Club Brugge,0,0,0,0,13,8,4,1,7,3,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,569
+946931,UCL,01/11/2022,20:00,Liverpool,Napoli,2,0,0,0,14,10,6,2,4,3,3,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,40,492
+946932,UCL,01/11/2022,20:00,Rangers,Ajax Amsterdam,1,3,0,2,8,13,3,7,5,6,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,257,194
+946933,UCL,01/11/2022,20:00,Bayern Munich,Internazionale,2,0,1,0,23,7,8,4,4,4,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,505
+946934,UCL,01/11/2022,20:00,Viktoria Plzen,Barcelona,2,4,0,2,22,11,8,7,7,1,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,567,529
+946935,UCL,01/11/2022,20:00,Sporting CP,Eintracht Frankfurt,1,2,1,0,5,6,2,4,3,6,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,228,169
+946936,UCL,01/11/2022,20:00,Marseille,Tottenham Hotspur,1,2,1,0,16,7,4,3,9,3,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,81,47
+946937,UCL,02/11/2022,17:45,Real Madrid,Celtic,5,1,2,0,25,14,10,8,5,4,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,247
+946938,UCL,02/11/2022,17:45,Shakhtar Donetsk,RB Leipzig,0,4,0,1,5,12,1,7,2,3,3,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,173
+946939,UCL,02/11/2022,20:00,Chelsea,Dinamo Zagreb,2,1,2,1,22,7,6,2,9,3,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,49,620
+946940,UCL,02/11/2022,20:00,AC Milan,RB Salzburg,4,0,1,0,15,16,7,6,3,2,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,489,571
+946941,UCL,02/11/2022,20:00,Manchester City,Sevilla,3,1,0,1,21,7,7,2,7,1,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,536
+946942,UCL,02/11/2022,20:00,F.C. København,Borussia Dortmund,1,1,1,1,22,13,9,1,3,6,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,400,165
+946943,UCL,02/11/2022,20:00,Juventus,Paris Saint-Germain,1,2,1,1,15,7,2,5,0,2,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,85
+946944,UCL,02/11/2022,20:00,Maccabi Haifa,Benfica,1,6,1,1,10,17,2,10,3,2,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,4195,211
+971793,UCL,14/02/2023,20:00,AC Milan,Tottenham Hotspur,1,0,1,0,9,12,4,3,3,8,2,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,489,47
+971795,UCL,14/02/2023,20:00,Paris Saint-Germain,Bayern Munich,0,1,0,0,9,18,4,7,4,5,2,1,0,1,post,,,,,,,round-of-16,1,,,,,0,,,,api1,85,157
+971797,UCL,15/02/2023,20:00,Club Brugge,Benfica,0,2,0,0,4,14,1,4,3,7,2,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,569,211
+971799,UCL,15/02/2023,20:00,Borussia Dortmund,Chelsea,1,0,0,0,14,21,2,8,5,10,6,4,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,165,49
+971801,UCL,21/02/2023,20:00,Liverpool,Real Madrid,2,5,2,2,9,9,5,6,4,3,1,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,40,541
+971803,UCL,21/02/2023,20:00,Eintracht Frankfurt,Napoli,0,2,0,1,5,18,1,10,4,9,1,2,1,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,169,492
+971805,UCL,22/02/2023,20:00,RB Leipzig,Manchester City,1,1,0,1,7,12,4,3,2,4,1,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,173,50
+971807,UCL,22/02/2023,20:00,Internazionale,FC Porto,1,0,0,0,18,10,4,4,6,0,1,2,0,1,post,,,,,,,round-of-16,1,,,,,0,,,,api1,505,212
+971798,UCL,07/03/2023,20:00,Benfica,Club Brugge,5,1,2,0,20,13,8,2,2,5,1,4,0,0,post,,,,,,,round-of-16,2,7,1,H,,0,,,,api1,211,569
+971800,UCL,07/03/2023,20:00,Chelsea,Borussia Dortmund,2,0,1,0,13,13,4,4,5,3,4,3,0,0,post,,,,,,,round-of-16,2,2,1,H,,0,,,,api1,49,165
+971794,UCL,08/03/2023,20:00,Tottenham Hotspur,AC Milan,0,0,0,0,9,14,2,3,6,0,3,1,1,0,post,,,,,,,round-of-16,2,0,1,A,,0,,,,api1,47,489
+971796,UCL,08/03/2023,20:00,Bayern Munich,Paris Saint-Germain,2,0,0,0,12,10,5,4,4,6,0,1,0,0,post,,,,,,,round-of-16,2,3,0,H,,0,,,,api1,157,85
+971806,UCL,14/03/2023,20:00,Manchester City,RB Leipzig,7,0,3,0,23,4,16,1,10,0,2,2,0,0,post,,,,,,,round-of-16,2,8,1,H,,0,,,,api1,50,173
+971808,UCL,14/03/2023,20:00,FC Porto,Internazionale,0,0,0,0,21,11,7,5,6,3,1,3,1,0,post,,,,,,,round-of-16,2,0,1,A,,0,,,,api1,212,505
+971802,UCL,15/03/2023,20:00,Real Madrid,Liverpool,1,0,0,0,17,9,8,5,5,9,0,1,0,0,post,,,,,,,round-of-16,2,6,2,H,,0,,,,api1,541,40
+971804,UCL,15/03/2023,20:00,Napoli,Eintracht Frankfurt,3,0,1,0,12,8,8,1,4,3,1,3,0,0,post,,,,,,,round-of-16,2,5,0,H,,0,,,,api1,492,169
+1016055,UCL,11/04/2023,20:00,Benfica,Internazionale,0,2,0,0,12,9,2,4,4,6,1,2,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,211,505
+1016057,UCL,11/04/2023,20:00,Manchester City,Bayern Munich,3,0,1,0,17,12,9,4,8,5,1,2,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,50,157
+1016059,UCL,12/04/2023,20:00,Real Madrid,Chelsea,2,0,1,0,18,7,10,3,3,3,3,2,0,1,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,541,49
+1016061,UCL,12/04/2023,20:00,AC Milan,Napoli,1,0,1,0,12,16,2,6,3,10,3,5,0,1,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,489,492
+1016060,UCL,18/04/2023,20:00,Chelsea,Real Madrid,0,2,0,0,19,9,6,6,8,2,3,1,0,0,post,,,,,,,quarterfinals,2,0,4,A,,0,,,,api1,49,541
+1016062,UCL,18/04/2023,20:00,Napoli,AC Milan,1,1,0,1,23,6,4,4,16,1,2,2,0,0,post,,,,,,,quarterfinals,2,1,2,A,,0,,,,api1,492,489
+1016056,UCL,19/04/2023,20:00,Internazionale,Benfica,3,3,1,1,11,12,3,5,4,6,0,3,0,0,post,,,,,,,quarterfinals,2,5,3,H,,0,,,,api1,505,211
+1016058,UCL,19/04/2023,20:00,Bayern Munich,Manchester City,1,1,0,0,19,7,7,2,5,2,6,4,0,0,post,,,,,,,quarterfinals,2,1,4,A,,0,,,,api1,157,50
+1022981,UCL,09/05/2023,20:00,Real Madrid,Manchester City,1,1,1,0,13,10,4,6,8,7,2,2,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,541,50
+1022983,UCL,10/05/2023,20:00,AC Milan,Internazionale,0,2,0,2,13,16,2,5,2,3,2,1,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,489,505
+1022984,UCL,16/05/2023,20:00,Internazionale,AC Milan,1,0,0,0,15,5,4,1,5,3,2,4,0,0,post,,,,,,,semifinals,2,3,0,H,,0,,,,api1,505,489
+1022982,UCL,17/05/2023,20:00,Manchester City,Real Madrid,4,0,2,0,16,7,8,3,7,3,3,2,0,0,post,,,,,,,semifinals,2,5,1,H,,0,,,,api1,50,541
+1027909,UCL,10/06/2023,20:00,Manchester City,Internazionale,1,0,0,0,7,14,4,6,2,4,2,3,0,0,post,,,,,,,final,,,,H,,1,,,,api1,50,505

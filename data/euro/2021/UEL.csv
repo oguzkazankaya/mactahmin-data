@@ -1,0 +1,206 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+635675,UEL,22/10/2020,17:55,Rijeka,Real Sociedad,0,1,0,0,5,18,2,6,0,13,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,561,548
+635676,UEL,22/10/2020,17:55,Napoli,AZ Alkmaar,0,1,0,0,20,5,6,2,7,2,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,201
+635689,UEL,22/10/2020,17:55,Young Boys,AS Roma,1,2,1,0,11,6,4,2,5,4,3,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,565,497
+635690,UEL,22/10/2020,17:55,CSKA Sofia,CFR 1907 Cluj,0,2,0,0,14,10,4,3,7,5,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,853,2246
+635691,UEL,22/10/2020,17:55,Dundalk,Molde,1,2,1,0,6,11,1,2,1,10,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,584,329
+635692,UEL,22/10/2020,17:55,Rapid Vienna,Arsenal,1,2,0,0,12,11,4,4,4,4,4,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,781,42
+635693,UEL,22/10/2020,17:55,Bayer Leverkusen,Nice,6,2,2,1,10,10,9,3,5,2,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,84
+635694,UEL,22/10/2020,17:55,Hapoel Be'er,Slavia Prague,3,1,1,0,4,18,3,7,1,9,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,563,560
+635695,UEL,22/10/2020,17:55,Standard Liege,Rangers,0,2,0,1,4,12,0,4,6,5,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,733,257
+635696,UEL,22/10/2020,17:55,Lech Poznan,Benfica,2,4,1,2,19,16,9,7,5,10,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,347,211
+635697,UEL,22/10/2020,17:55,PSV Eindhoven,Granada,1,2,1,0,12,17,4,4,1,2,1,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,715
+635698,UEL,22/10/2020,17:55,PAOK,Omonia Nicosia,1,1,0,1,19,7,7,2,8,2,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,619,3402
+635677,UEL,22/10/2020,20:00,Slovan Liberec,KAA Gent,1,0,1,0,10,14,2,4,6,10,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,782,631
+635678,UEL,22/10/2020,20:00,TSG Hoffenheim,Red Star Belgrade,2,0,0,0,16,8,6,0,6,5,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,167,598
+635679,UEL,22/10/2020,20:00,Wolfsberger AC,CSKA Moscow,1,1,1,1,9,10,3,4,1,3,1,6,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1025,555
+635680,UEL,22/10/2020,20:00,Dinamo Zagreb,Feyenoord Rotterdam,0,0,0,0,13,12,3,5,8,3,2,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,620,209
+635681,UEL,22/10/2020,20:00,Ludogorets Razgrad,Antwerp,1,2,0,0,14,18,4,5,2,8,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,566,740
+635682,UEL,22/10/2020,20:00,Tottenham Hotspur,LASK Linz,3,0,2,0,13,11,5,4,6,6,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,1026
+635683,UEL,22/10/2020,20:00,Villarreal,Sivasspor,5,3,2,2,21,10,11,6,9,6,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,533,1002
+635684,UEL,22/10/2020,20:00,Maccabi Tel-Aviv,FK Qarabag,1,0,1,0,8,5,3,3,4,4,4,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,604,556
+635685,UEL,22/10/2020,20:00,Celtic,AC Milan,1,3,0,2,13,6,2,3,3,0,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,489
+635686,UEL,22/10/2020,20:00,Sparta Prague,Lille,1,4,0,1,4,16,2,5,1,5,3,4,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,628,79
+635687,UEL,22/10/2020,20:00,Leicester City,FC Zorya Luhansk,3,0,2,0,18,7,5,2,6,2,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,46,599
+635688,UEL,22/10/2020,20:00,Braga,AEK Athens,3,0,1,0,22,12,8,3,4,5,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,217,575
+635699,UEL,29/10/2020,17:55,AEK Athens,Leicester City,1,2,0,2,7,11,3,6,4,4,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,575,46
+635700,UEL,29/10/2020,17:55,FC Zorya Luhansk,Braga,1,2,0,2,20,7,4,5,10,1,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,599,217
+635701,UEL,29/10/2020,17:55,AC Milan,Sparta Prague,3,0,1,0,15,5,6,0,3,1,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,489,628
+635702,UEL,29/10/2020,17:55,Lille,Celtic,2,2,0,2,21,9,6,3,12,0,1,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,79,247
+635703,UEL,29/10/2020,17:55,FK Qarabag,Villarreal,1,3,0,0,5,19,1,10,3,10,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,556,533
+635704,UEL,29/10/2020,17:55,Sivasspor,Maccabi Tel-Aviv,1,2,0,0,10,8,2,3,3,1,5,2,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1002,604
+635705,UEL,29/10/2020,17:55,LASK Linz,Ludogorets Razgrad,4,3,3,1,22,8,7,4,5,0,3,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1026,566
+635706,UEL,29/10/2020,17:55,Antwerp,Tottenham Hotspur,1,0,1,0,12,15,3,2,6,3,4,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,740,47
+635707,UEL,29/10/2020,17:55,CSKA Moscow,Dinamo Zagreb,0,0,0,0,25,7,7,1,6,4,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,555,620
+635708,UEL,29/10/2020,17:55,Feyenoord Rotterdam,Wolfsberger AC,1,4,0,2,19,10,4,5,7,1,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,209,1025
+635709,UEL,29/10/2020,17:55,Red Star Belgrade,Slovan Liberec,5,1,2,1,20,13,9,2,4,5,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,598,782
+635710,UEL,29/10/2020,17:55,KAA Gent,TSG Hoffenheim,1,4,0,1,8,33,4,15,4,10,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,631,167
+635711,UEL,29/10/2020,20:00,AS Roma,CSKA Sofia,0,0,0,0,21,11,6,4,11,3,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,497,853
+635712,UEL,29/10/2020,20:00,CFR 1907 Cluj,Young Boys,1,1,0,0,8,13,3,4,5,5,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,2246,565
+635713,UEL,29/10/2020,20:00,Arsenal,Dundalk,3,0,2,0,25,4,6,1,15,2,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,584
+635714,UEL,29/10/2020,20:00,Molde,Rapid Vienna,1,0,0,0,20,7,7,2,7,1,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,329,781
+635715,UEL,29/10/2020,20:00,Slavia Prague,Bayer Leverkusen,1,0,0,0,13,10,8,1,1,3,5,0,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,560,168
+635716,UEL,29/10/2020,20:00,Nice,Hapoel Be'er,1,0,1,0,11,7,4,2,6,4,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,84,563
+635717,UEL,29/10/2020,20:00,Benfica,Standard Liege,3,0,0,0,16,6,5,1,7,3,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,733
+635718,UEL,29/10/2020,20:00,Rangers,Lech Poznan,1,0,0,0,13,10,3,0,9,5,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,257,347
+635719,UEL,29/10/2020,20:00,Granada,PAOK,0,0,0,0,10,8,4,2,4,3,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,715,619
+635720,UEL,29/10/2020,20:00,Omonia Nicosia,PSV Eindhoven,1,2,1,1,7,16,2,4,4,6,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,3402,197
+635721,UEL,29/10/2020,20:00,AZ Alkmaar,Rijeka,4,1,2,0,11,9,6,2,0,2,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,201,561
+635722,UEL,29/10/2020,20:00,Real Sociedad,Napoli,0,1,0,0,14,6,3,1,2,2,1,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,548,492
+635723,UEL,05/11/2020,17:55,AS Roma,CFR 1907 Cluj,5,0,3,0,18,9,8,4,5,3,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,497,2246
+635724,UEL,05/11/2020,17:55,Rapid Vienna,Dundalk,4,3,1,1,22,10,11,3,8,5,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,781,584
+635725,UEL,05/11/2020,17:55,Slavia Prague,Nice,3,2,2,1,14,6,5,4,2,0,5,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,560,84
+635726,UEL,05/11/2020,17:55,Hapoel Be'er,Bayer Leverkusen,2,4,2,2,8,18,2,8,3,3,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,563,168
+635727,UEL,05/11/2020,17:55,Benfica,Rangers,3,3,1,2,6,13,2,4,2,4,0,0,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,257
+635728,UEL,05/11/2020,17:55,Lech Poznan,Standard Liege,3,1,2,1,15,11,5,2,1,4,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,347,733
+635729,UEL,05/11/2020,17:55,PAOK,PSV Eindhoven,4,1,0,1,11,5,5,2,1,5,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,619,197
+635730,UEL,05/11/2020,17:55,Omonia Nicosia,Granada,0,2,0,1,4,17,2,6,3,3,2,1,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,3402,715
+635731,UEL,05/11/2020,17:55,Rijeka,Napoli,1,2,1,1,7,20,3,5,3,8,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,561,492
+635732,UEL,05/11/2020,17:55,Real Sociedad,AZ Alkmaar,1,0,0,0,28,4,9,1,16,2,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,548,201
+635733,UEL,05/11/2020,17:55,Sivasspor,FK Qarabag,2,0,1,0,12,5,5,3,6,3,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1002,556
+635734,UEL,05/11/2020,17:55,Ludogorets Razgrad,Tottenham Hotspur,1,3,0,2,12,22,4,9,2,5,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,566,47
+635735,UEL,05/11/2020,20:00,Young Boys,CSKA Sofia,3,0,3,0,16,10,7,2,4,2,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,565,853
+635736,UEL,05/11/2020,20:00,Arsenal,Molde,4,1,1,1,17,6,5,4,7,3,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,329
+635737,UEL,05/11/2020,20:00,Leicester City,Braga,4,0,1,0,15,8,6,1,10,2,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,46,217
+635738,UEL,05/11/2020,20:00,FC Zorya Luhansk,AEK Athens,1,4,0,2,16,9,4,7,5,1,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,599,575
+635739,UEL,05/11/2020,20:00,Celtic,Sparta Prague,1,4,0,2,10,15,4,8,4,5,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,628
+635740,UEL,05/11/2020,20:00,AC Milan,Lille,0,3,0,1,12,14,4,6,5,7,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,489,79
+635742,UEL,05/11/2020,20:00,Antwerp,LASK Linz,0,1,0,0,7,14,1,2,5,5,3,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,740,1026
+635743,UEL,05/11/2020,20:00,Dinamo Zagreb,Wolfsberger AC,1,0,0,0,8,1,2,0,5,1,3,6,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,620,1025
+635744,UEL,05/11/2020,20:00,Feyenoord Rotterdam,CSKA Moscow,3,1,0,0,20,10,9,4,1,3,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,209,555
+635745,UEL,05/11/2020,20:00,Red Star Belgrade,KAA Gent,2,1,1,1,14,18,5,7,2,4,4,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,598,631
+635746,UEL,05/11/2020,20:00,TSG Hoffenheim,Slovan Liberec,5,0,2,0,24,3,11,1,4,1,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,167,782
+635741,UEL,05/11/2020,21:10,Villarreal,Maccabi Tel-Aviv,4,0,1,0,10,4,6,2,1,1,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,533,604
+635747,UEL,26/11/2020,17:55,CSKA Sofia,Young Boys,0,1,0,1,2,10,1,3,5,3,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,853,565
+635748,UEL,26/11/2020,17:55,Molde,Arsenal,0,3,0,0,11,19,1,8,7,8,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,329,42
+635749,UEL,26/11/2020,17:55,Braga,Leicester City,3,3,2,1,11,13,7,7,5,8,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,217,46
+635750,UEL,26/11/2020,17:55,AEK Athens,FC Zorya Luhansk,0,3,0,0,14,10,1,4,7,2,4,2,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,575,599
+635751,UEL,26/11/2020,17:55,Sparta Prague,Celtic,4,1,2,1,13,8,7,4,5,6,3,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,628,247
+635752,UEL,26/11/2020,17:55,Lille,AC Milan,1,1,0,0,13,4,3,1,6,3,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,79,489
+635753,UEL,26/11/2020,17:55,Maccabi Tel-Aviv,Villarreal,1,1,0,1,8,10,1,3,4,9,2,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,604,533
+635754,UEL,26/11/2020,17:55,FK Qarabag,Sivasspor,2,3,1,1,11,10,3,6,4,6,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,556,1002
+635755,UEL,26/11/2020,17:55,LASK Linz,Antwerp,0,2,0,0,12,8,2,3,4,3,2,2,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1026,740
+635756,UEL,26/11/2020,17:55,CSKA Moscow,Feyenoord Rotterdam,0,0,0,0,22,8,4,3,9,3,2,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,555,209
+635757,UEL,26/11/2020,17:55,Wolfsberger AC,Dinamo Zagreb,0,3,0,0,11,11,4,6,2,2,3,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1025,620
+635758,UEL,26/11/2020,17:55,KAA Gent,Red Star Belgrade,0,2,0,1,27,4,5,3,12,3,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,631,598
+648104,UEL,26/11/2020,17:55,Slovan Liberec,TSG Hoffenheim,0,2,0,0,9,13,2,3,3,8,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,782,167
+635760,UEL,26/11/2020,20:00,CFR 1907 Cluj,AS Roma,0,2,0,0,12,7,3,4,1,1,5,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,2246,497
+635761,UEL,26/11/2020,20:00,Dundalk,Rapid Vienna,1,3,0,2,12,13,3,7,2,3,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,584,781
+635762,UEL,26/11/2020,20:00,Bayer Leverkusen,Hapoel Be'er,4,1,1,0,22,4,8,1,8,3,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,563
+635763,UEL,26/11/2020,20:00,Nice,Slavia Prague,1,3,0,1,10,15,3,5,8,6,5,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,84,560
+635764,UEL,26/11/2020,20:00,Standard Liege,Lech Poznan,2,1,0,0,18,11,9,2,6,1,4,3,1,1,post,,,,,,,group-stage,,,,,,0,,,,api1,733,347
+635765,UEL,26/11/2020,20:00,Rangers,Benfica,2,2,1,0,8,11,6,2,0,4,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,257,211
+635766,UEL,26/11/2020,20:00,PSV Eindhoven,PAOK,3,2,1,2,16,7,7,2,3,4,1,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,619
+635767,UEL,26/11/2020,20:00,Granada,Omonia Nicosia,2,1,1,0,15,4,5,1,6,4,4,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,715,3402
+635768,UEL,26/11/2020,20:00,Napoli,Rijeka,2,0,1,0,24,12,10,3,4,5,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,561
+635769,UEL,26/11/2020,20:00,AZ Alkmaar,Real Sociedad,0,0,0,0,10,11,3,1,6,7,5,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,201,548
+635770,UEL,26/11/2020,20:00,Tottenham Hotspur,Ludogorets Razgrad,4,0,2,0,24,0,8,0,6,1,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,566
+635771,UEL,03/12/2020,17:55,AEK Athens,Braga,2,4,1,3,11,13,4,8,5,4,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,575,217
+635772,UEL,03/12/2020,17:55,FC Zorya Luhansk,Leicester City,1,0,0,0,13,15,3,4,7,1,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,599,46
+635773,UEL,03/12/2020,17:55,AC Milan,Celtic,4,2,2,2,14,14,6,6,6,2,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,489,247
+635774,UEL,03/12/2020,17:55,Lille,Sparta Prague,2,1,0,0,21,4,10,1,6,2,3,4,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,79,628
+635775,UEL,03/12/2020,17:55,FK Qarabag,Maccabi Tel-Aviv,1,1,1,1,9,15,3,8,5,8,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,556,604
+635776,UEL,03/12/2020,17:55,Sivasspor,Villarreal,0,1,0,0,7,10,2,1,1,7,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1002,533
+635777,UEL,03/12/2020,17:55,LASK Linz,Tottenham Hotspur,3,3,1,1,14,8,5,3,3,3,4,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1026,47
+635778,UEL,03/12/2020,17:55,Antwerp,Ludogorets Razgrad,3,1,1,0,17,9,5,2,9,4,0,4,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,740,566
+635779,UEL,03/12/2020,17:55,CSKA Moscow,Wolfsberger AC,0,1,0,1,15,13,4,5,7,6,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,555,1025
+635780,UEL,03/12/2020,17:55,Feyenoord Rotterdam,Dinamo Zagreb,0,2,0,1,12,4,1,3,5,1,6,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,209,620
+635781,UEL,03/12/2020,17:55,Red Star Belgrade,TSG Hoffenheim,0,0,0,0,5,16,1,5,3,8,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,598,167
+635782,UEL,03/12/2020,17:55,KAA Gent,Slovan Liberec,1,2,0,1,8,13,5,7,9,5,5,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,631,782
+635783,UEL,03/12/2020,20:00,AS Roma,Young Boys,3,1,1,1,19,7,11,1,7,3,2,1,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,497,565
+635784,UEL,03/12/2020,20:00,CFR 1907 Cluj,CSKA Sofia,0,0,0,0,7,16,2,3,0,6,2,2,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,2246,853
+635785,UEL,03/12/2020,20:00,Arsenal,Rapid Vienna,4,1,3,0,22,8,11,4,13,2,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,781
+635786,UEL,03/12/2020,20:00,Molde,Dundalk,3,1,2,0,26,8,12,2,12,2,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,329,584
+635787,UEL,03/12/2020,20:00,Slavia Prague,Hapoel Be'er,3,0,2,0,17,3,7,0,2,4,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,560,563
+635788,UEL,03/12/2020,20:00,Nice,Bayer Leverkusen,2,3,1,2,8,18,4,9,2,6,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,84,168
+635789,UEL,03/12/2020,20:00,Benfica,Lech Poznan,4,0,1,0,18,5,6,1,4,3,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,347
+635790,UEL,03/12/2020,20:00,Rangers,Standard Liege,3,2,2,2,16,10,8,3,3,7,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,257,733
+635791,UEL,03/12/2020,20:00,Omonia Nicosia,PAOK,2,1,1,1,8,22,6,3,1,15,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,3402,619
+635792,UEL,03/12/2020,20:00,Granada,PSV Eindhoven,0,1,0,1,11,7,2,5,3,4,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,715,197
+635793,UEL,03/12/2020,20:00,AZ Alkmaar,Napoli,1,1,0,1,16,7,6,3,10,2,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,201,492
+635794,UEL,03/12/2020,20:00,Real Sociedad,Rijeka,2,2,0,1,27,5,7,3,12,5,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,548,561
+635795,UEL,10/12/2020,17:55,Young Boys,CFR 1907 Cluj,2,1,0,0,15,14,5,5,7,4,2,5,1,2,post,,,,,,,group-stage,,,,,,0,,,,api1,565,2246
+635796,UEL,10/12/2020,17:55,CSKA Sofia,AS Roma,3,1,2,1,8,17,3,5,2,10,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,853,497
+635797,UEL,10/12/2020,17:55,Dundalk,Arsenal,2,4,1,2,5,17,2,8,2,4,5,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,584,42
+635798,UEL,10/12/2020,17:55,Rapid Vienna,Molde,2,2,1,1,23,11,7,3,9,2,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,781,329
+635799,UEL,10/12/2020,17:55,Bayer Leverkusen,Slavia Prague,4,0,2,0,18,7,7,3,8,1,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,168,560
+635800,UEL,10/12/2020,17:55,Hapoel Be'er,Nice,1,0,0,0,7,13,3,1,3,4,4,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,563,84
+635801,UEL,10/12/2020,17:55,Standard Liege,Benfica,2,2,1,1,11,18,4,9,1,6,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,733,211
+635802,UEL,10/12/2020,17:55,Lech Poznan,Rangers,0,2,0,1,9,14,2,4,3,5,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,347,257
+635803,UEL,10/12/2020,17:55,PSV Eindhoven,Omonia Nicosia,4,0,1,0,23,8,10,3,8,1,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,197,3402
+635804,UEL,10/12/2020,17:55,PAOK,Granada,0,0,0,0,7,11,1,2,6,5,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,619,715
+635805,UEL,10/12/2020,17:55,Napoli,Real Sociedad,1,1,1,0,8,16,2,4,3,7,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,492,548
+635806,UEL,10/12/2020,17:55,Rijeka,AZ Alkmaar,2,1,0,0,6,10,2,5,6,5,3,3,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,561,201
+635807,UEL,10/12/2020,20:00,Braga,FC Zorya Luhansk,2,0,0,0,19,13,6,2,3,3,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,217,599
+635808,UEL,10/12/2020,20:00,Leicester City,AEK Athens,2,0,2,0,16,3,6,0,8,2,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,46,575
+635809,UEL,10/12/2020,20:00,Celtic,Lille,3,2,2,1,11,14,4,3,6,3,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,79
+635810,UEL,10/12/2020,20:00,Sparta Prague,AC Milan,0,1,0,1,8,8,4,6,6,5,3,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,628,489
+635811,UEL,10/12/2020,20:00,Maccabi Tel-Aviv,Sivasspor,1,0,0,0,4,10,2,1,1,3,3,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,604,1002
+635812,UEL,10/12/2020,20:00,Villarreal,FK Qarabag,3,0,,,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,533,556
+635813,UEL,10/12/2020,20:00,Tottenham Hotspur,Antwerp,2,0,0,0,21,2,10,0,5,2,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,740
+635814,UEL,10/12/2020,20:00,Ludogorets Razgrad,LASK Linz,1,3,0,0,3,25,2,8,1,10,1,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,566,1026
+635815,UEL,10/12/2020,20:00,Dinamo Zagreb,CSKA Moscow,3,1,2,0,15,16,5,5,6,5,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,555
+635816,UEL,10/12/2020,20:00,Wolfsberger AC,Feyenoord Rotterdam,1,0,1,0,12,6,4,3,4,4,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1025,209
+635817,UEL,10/12/2020,20:00,TSG Hoffenheim,KAA Gent,4,1,2,0,14,9,6,4,10,5,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,167,631
+635818,UEL,10/12/2020,20:00,Slovan Liberec,Red Star Belgrade,0,0,0,0,11,7,2,1,6,4,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,782,598
+652248,UEL,18/02/2021,15:00,Dynamo Kyiv,Club Brugge,1,1,0,0,4,7,1,1,3,4,2,1,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,572,569
+652246,UEL,18/02/2021,17:55,Wolfsberger AC,Tottenham Hotspur,1,4,0,3,9,20,4,9,2,3,1,3,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,1025,47
+652250,UEL,18/02/2021,17:55,Real Sociedad,Manchester United,0,4,0,1,8,13,2,10,4,5,1,1,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,548,33
+652252,UEL,18/02/2021,17:55,Red Star Belgrade,AC Milan,2,2,0,1,20,13,7,5,9,4,2,3,1,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,598,489
+652254,UEL,18/02/2021,17:55,Slavia Prague,Leicester City,0,0,0,0,14,8,3,1,8,3,1,3,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,560,46
+652256,UEL,18/02/2021,17:55,Braga,AS Roma,0,2,0,1,9,8,1,3,2,3,2,1,1,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,217,497
+652258,UEL,18/02/2021,17:55,Krasnodar,Dinamo Zagreb,2,3,1,1,11,17,4,9,7,8,0,1,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,621,620
+652260,UEL,18/02/2021,17:55,Young Boys,Bayer Leverkusen,4,3,3,0,16,17,8,9,8,6,1,1,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,565,168
+652262,UEL,18/02/2021,17:55,Olympiacos,PSV Eindhoven,4,2,3,2,10,14,6,5,1,5,3,2,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,553,197
+652264,UEL,18/02/2021,20:00,Benfica,Arsenal,1,1,0,0,6,7,4,2,3,4,0,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,211,42
+652266,UEL,18/02/2021,20:00,Antwerp,Rangers,3,4,2,1,8,15,6,6,0,4,3,3,1,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,740,257
+652268,UEL,18/02/2021,20:00,RB Salzburg,Villarreal,0,2,0,1,12,8,2,4,3,2,4,1,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,571,533
+652270,UEL,18/02/2021,20:00,Molde,TSG Hoffenheim,3,3,1,3,9,25,4,13,5,8,1,0,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,329,167
+652272,UEL,18/02/2021,20:00,Granada,Napoli,2,0,2,0,9,11,4,1,4,6,5,5,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,715,492
+652274,UEL,18/02/2021,20:00,Maccabi Tel-Aviv,Shakhtar Donetsk,0,2,0,1,11,10,3,6,5,3,2,2,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,604,550
+652276,UEL,18/02/2021,20:00,Lille,Ajax Amsterdam,1,2,0,0,4,9,1,5,1,1,4,4,0,0,post,,,,,,,round-of-32,1,,,,,0,,,,api1,79,194
+652247,UEL,24/02/2021,17:00,Tottenham Hotspur,Wolfsberger AC,4,0,1,0,18,6,8,3,4,2,3,2,0,0,post,,,,,,,round-of-32,2,8,1,H,,0,,,,api1,47,1025
+652265,UEL,25/02/2021,17:55,Arsenal,Benfica,3,2,1,1,10,6,5,2,1,1,0,1,0,0,post,,,,,,,round-of-32,2,4,3,H,,0,,,,api1,42,211
+652267,UEL,25/02/2021,17:55,Rangers,Antwerp,5,2,1,1,13,9,8,4,4,6,2,2,0,0,post,,,,,,,round-of-32,2,9,5,H,,0,,,,api1,257,740
+652269,UEL,25/02/2021,17:55,Villarreal,RB Salzburg,2,1,1,1,5,11,4,2,1,2,1,4,0,0,post,,,,,,,round-of-32,2,4,1,H,,0,,,,api1,533,571
+652271,UEL,25/02/2021,17:55,TSG Hoffenheim,Molde,0,2,0,1,27,3,9,2,13,1,1,3,0,0,post,,,,,,,round-of-32,2,3,5,A,,0,,,,api1,167,329
+652273,UEL,25/02/2021,17:55,Napoli,Granada,2,1,1,1,22,6,7,2,8,4,5,6,0,0,post,,,,,,,round-of-32,2,2,3,A,,0,,,,api1,492,715
+652275,UEL,25/02/2021,17:55,Shakhtar Donetsk,Maccabi Tel-Aviv,1,0,0,0,12,14,2,1,0,7,1,0,0,0,post,,,,,,,round-of-32,2,3,0,H,,0,,,,api1,550,604
+652277,UEL,25/02/2021,17:55,Ajax Amsterdam,Lille,2,1,1,0,10,18,7,5,2,3,2,4,0,0,post,,,,,,,round-of-32,2,4,2,H,,0,,,,api1,194,79
+652249,UEL,25/02/2021,20:00,Club Brugge,Dynamo Kyiv,0,1,0,0,18,6,3,3,6,7,1,1,0,0,post,,,,,,,round-of-32,2,1,2,A,,0,,,,api1,569,572
+652251,UEL,25/02/2021,20:00,Manchester United,Real Sociedad,0,0,0,0,11,9,4,1,4,7,3,0,0,0,post,,,,,,,round-of-32,2,4,0,H,,0,,,,api1,33,548
+652253,UEL,25/02/2021,20:00,AC Milan,Red Star Belgrade,1,1,1,1,16,16,4,2,6,7,1,2,0,1,post,,,,,,,round-of-32,2,3,3,H,,0,,,,api1,489,598
+652255,UEL,25/02/2021,20:00,Leicester City,Slavia Prague,0,2,0,0,11,7,3,3,5,5,2,3,0,0,post,,,,,,,round-of-32,2,0,2,A,,0,,,,api1,46,560
+652257,UEL,25/02/2021,20:00,AS Roma,Braga,3,1,1,0,12,9,4,3,8,6,1,0,0,0,post,,,,,,,round-of-32,2,5,1,H,,0,,,,api1,497,217
+652259,UEL,25/02/2021,20:00,Dinamo Zagreb,Krasnodar,1,0,1,0,10,8,5,2,10,5,1,1,0,0,post,,,,,,,round-of-32,2,4,2,H,,0,,,,api1,620,621
+652261,UEL,25/02/2021,20:00,Bayer Leverkusen,Young Boys,0,2,0,0,12,8,4,3,5,3,1,0,0,0,post,,,,,,,round-of-32,2,3,6,A,,0,,,,api1,168,565
+652263,UEL,25/02/2021,20:00,PSV Eindhoven,Olympiacos,2,1,2,0,14,12,4,2,8,2,2,4,0,0,post,,,,,,,round-of-32,2,4,5,A,,0,,,,api1,197,553
+679948,UEL,11/03/2021,17:55,Ajax Amsterdam,Young Boys,3,0,0,0,21,1,9,0,6,0,1,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,194,565
+679950,UEL,11/03/2021,17:55,Dynamo Kyiv,Villarreal,0,2,0,1,8,15,0,6,4,4,1,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,572,533
+679952,UEL,11/03/2021,17:55,Manchester United,AC Milan,1,1,0,0,7,15,2,5,4,3,1,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,33,489
+679954,UEL,11/03/2021,17:55,Slavia Prague,Rangers,1,1,1,1,12,6,3,2,6,2,1,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,560,257
+679956,UEL,11/03/2021,20:00,AS Roma,Shakhtar Donetsk,3,0,1,0,10,7,7,4,7,3,2,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,497,550
+679958,UEL,11/03/2021,20:00,Olympiacos,Arsenal,1,3,0,1,6,18,2,8,1,4,2,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,553,42
+679961,UEL,11/03/2021,20:00,Tottenham Hotspur,Dinamo Zagreb,2,0,1,0,12,5,5,2,6,1,3,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,47,620
+679962,UEL,11/03/2021,20:00,Granada,Molde,2,0,1,0,12,10,6,4,10,7,1,4,0,1,post,,,,,,,round-of-16,1,,,,,0,,,,api1,715,329
+679957,UEL,18/03/2021,17:55,Shakhtar Donetsk,AS Roma,1,2,0,0,8,9,4,4,5,0,2,2,0,0,post,,,,,,,round-of-16,2,1,5,A,,0,,,,api1,550,497
+679959,UEL,18/03/2021,17:55,Arsenal,Olympiacos,0,1,0,0,12,8,5,2,6,3,2,2,0,1,post,,,,,,,round-of-16,2,3,2,H,,0,,,,api1,42,553
+679960,UEL,18/03/2021,17:55,Dinamo Zagreb,Tottenham Hotspur,3,0,0,0,21,18,5,5,,,2,1,0,0,post,,,,,,,round-of-16,2,3,2,H,,0,1,2,0,api1,620,47
+679963,UEL,18/03/2021,17:55,Molde,Granada,2,1,1,0,15,14,6,4,7,5,1,1,0,0,post,,,,,,,round-of-16,2,2,3,A,,0,,,,api1,329,715
+679949,UEL,18/03/2021,20:00,Young Boys,Ajax Amsterdam,0,2,0,1,9,16,2,9,6,7,2,1,0,0,post,,,,,,,round-of-16,2,0,5,A,,0,,,,api1,565,194
+679951,UEL,18/03/2021,20:00,Villarreal,Dynamo Kyiv,2,0,2,0,10,4,3,2,4,2,2,0,0,0,post,,,,,,,round-of-16,2,4,0,H,,0,,,,api1,533,572
+679953,UEL,18/03/2021,20:00,AC Milan,Manchester United,0,1,0,0,10,13,4,4,4,4,4,1,0,0,post,,,,,,,round-of-16,2,1,2,A,,0,,,,api1,489,33
+679955,UEL,18/03/2021,20:00,Rangers,Slavia Prague,0,2,0,1,7,6,1,4,3,6,4,3,2,0,post,,,,,,,round-of-16,2,1,3,A,,0,,,,api1,257,560
+686300,UEL,08/04/2021,20:00,Granada,Manchester United,0,2,0,1,11,13,3,3,11,5,2,5,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,715,33
+686302,UEL,08/04/2021,20:00,Arsenal,Slavia Prague,1,1,0,0,11,10,2,4,5,3,0,1,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,42,560
+686304,UEL,08/04/2021,20:00,Ajax Amsterdam,AS Roma,1,2,1,0,15,7,9,4,9,4,2,3,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,194,497
+686306,UEL,08/04/2021,20:00,Dinamo Zagreb,Villarreal,0,1,0,1,11,14,4,3,6,7,0,1,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,620,533
+686301,UEL,15/04/2021,20:00,Manchester United,Granada,2,0,1,0,9,11,2,3,0,4,1,3,0,0,post,,,,,,,quarterfinals,2,4,0,H,,0,,,,api1,33,715
+686303,UEL,15/04/2021,20:00,Slavia Prague,Arsenal,0,4,0,3,7,7,0,5,3,5,2,1,0,0,post,,,,,,,quarterfinals,2,1,5,A,,0,,,,api1,560,42
+686305,UEL,15/04/2021,20:00,AS Roma,Ajax Amsterdam,1,1,0,0,7,10,3,3,2,6,5,2,0,0,post,,,,,,,quarterfinals,2,3,2,H,,0,,,,api1,497,194
+686307,UEL,15/04/2021,20:00,Villarreal,Dinamo Zagreb,2,1,2,0,12,8,5,3,4,2,1,1,0,0,post,,,,,,,quarterfinals,2,3,1,H,,0,,,,api1,533,620
+698709,UEL,29/04/2021,20:00,Villarreal,Arsenal,2,1,2,0,9,9,6,2,3,3,2,3,1,1,post,,,,,,,semifinals,1,,,,,0,,,,api1,533,42
+698711,UEL,29/04/2021,20:00,Manchester United,AS Roma,6,2,1,2,20,5,11,3,6,2,1,2,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,33,497
+698710,UEL,06/05/2021,20:00,Arsenal,Villarreal,0,0,0,0,14,8,2,3,8,5,1,1,0,0,post,,,,,,,semifinals,2,1,2,A,,0,,,,api1,42,533
+698712,UEL,06/05/2021,20:00,AS Roma,Manchester United,3,2,0,1,22,13,12,5,7,1,2,4,0,0,post,,,,,,,semifinals,2,5,8,A,,0,,,,api1,497,33
+702510,UEL,26/05/2021,20:00,Villarreal,Manchester United,1,1,1,0,12,14,1,2,,,2,1,0,0,post,,,,,,,final,,,,H,Penaltılar 11-10,1,1,1,1,api1,533,33

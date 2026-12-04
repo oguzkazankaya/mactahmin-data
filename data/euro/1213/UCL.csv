@@ -1,0 +1,126 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+355628,UCL,18/09/2012,19:45,Montpellier,Arsenal,1,2,1,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,82,42
+355629,UCL,18/09/2012,19:45,Dinamo Zagreb,FC Porto,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,212
+355630,UCL,18/09/2012,19:45,Paris Saint-Germain,Dynamo Kyiv,4,1,3,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,572
+355631,UCL,18/09/2012,19:45,Olympiacos,Schalke 04,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,553,174
+355632,UCL,18/09/2012,19:45,Málaga,Zenit Saint Petersburg,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,535,596
+355633,UCL,18/09/2012,19:45,AC Milan,Anderlecht,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,489,554
+355634,UCL,18/09/2012,19:45,Borussia Dortmund,Ajax Amsterdam,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,165,194
+355635,UCL,18/09/2012,19:45,Real Madrid,Manchester City,3,2,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,50
+355636,UCL,19/09/2012,19:45,Barcelona,Spartak Moscow,3,2,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,558
+355637,UCL,19/09/2012,19:45,Chelsea,Juventus,2,2,2,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,49,496
+355638,UCL,19/09/2012,19:45,Manchester United,Galatasaray,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,645
+355639,UCL,19/09/2012,19:45,Shakhtar Donetsk,FC Nordsjælland,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,398
+355640,UCL,19/09/2012,19:45,Lille,Bate Borisov,1,3,0,3,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,79,388
+355641,UCL,19/09/2012,19:45,Bayern Munich,Valencia,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,532
+355642,UCL,19/09/2012,19:45,Celtic,Benfica,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,211
+355643,UCL,19/09/2012,19:45,Braga,CFR 1907 Cluj,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,217,2246
+355644,UCL,02/10/2012,17:00,Spartak Moscow,Celtic,2,3,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,558,247
+355645,UCL,02/10/2012,19:45,Benfica,Barcelona,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,529
+355646,UCL,02/10/2012,19:45,FC Nordsjælland,Chelsea,0,4,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,398,49
+355647,UCL,02/10/2012,19:45,CFR 1907 Cluj,Manchester United,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,2246,33
+355648,UCL,02/10/2012,19:45,Juventus,Shakhtar Donetsk,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,550
+355649,UCL,02/10/2012,19:45,Valencia,Lille,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,532,79
+355650,UCL,02/10/2012,19:45,Bate Borisov,Bayern Munich,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,388,157
+355651,UCL,02/10/2012,19:45,Galatasaray,Braga,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,645,217
+355652,UCL,03/10/2012,17:00,Zenit Saint Petersburg,AC Milan,2,3,1,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,596,489
+355653,UCL,03/10/2012,19:45,Arsenal,Olympiacos,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,553
+355654,UCL,03/10/2012,19:45,Dynamo Kyiv,Dinamo Zagreb,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,620
+355655,UCL,03/10/2012,19:45,FC Porto,Paris Saint-Germain,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,212,85
+355656,UCL,03/10/2012,19:45,Schalke 04,Montpellier,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,174,82
+355657,UCL,03/10/2012,19:45,Anderlecht,Málaga,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,554,535
+355658,UCL,03/10/2012,19:45,Manchester City,Borussia Dortmund,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,165
+355659,UCL,03/10/2012,19:45,Ajax Amsterdam,Real Madrid,1,4,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,194,541
+355660,UCL,23/10/2012,17:00,Spartak Moscow,Benfica,2,1,2,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,558,211
+355661,UCL,23/10/2012,19:45,Barcelona,Celtic,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,247
+355662,UCL,23/10/2012,19:45,Shakhtar Donetsk,Chelsea,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,49
+355663,UCL,23/10/2012,19:45,Manchester United,Braga,3,2,1,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,217
+355664,UCL,23/10/2012,19:45,FC Nordsjælland,Juventus,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,398,496
+355665,UCL,23/10/2012,19:45,Bate Borisov,Valencia,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,388,532
+355666,UCL,23/10/2012,19:45,Lille,Bayern Munich,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,79,157
+355667,UCL,23/10/2012,19:45,Galatasaray,CFR 1907 Cluj,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,645,2246
+355668,UCL,24/10/2012,17:00,Zenit Saint Petersburg,Anderlecht,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,596,554
+355669,UCL,24/10/2012,19:45,Arsenal,Schalke 04,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,174
+355670,UCL,24/10/2012,19:45,FC Porto,Dynamo Kyiv,3,2,2,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,212,572
+355671,UCL,24/10/2012,19:45,Dinamo Zagreb,Paris Saint-Germain,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,85
+355672,UCL,24/10/2012,19:45,Montpellier,Olympiacos,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,82,553
+355673,UCL,24/10/2012,19:45,Málaga,AC Milan,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,535,489
+355674,UCL,24/10/2012,19:45,Ajax Amsterdam,Manchester City,3,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,194,50
+355675,UCL,24/10/2012,19:45,Borussia Dortmund,Real Madrid,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,165,541
+355676,UCL,06/11/2012,19:45,Schalke 04,Arsenal,2,2,1,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,174,42
+355677,UCL,06/11/2012,19:45,Dynamo Kyiv,FC Porto,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,212
+355678,UCL,06/11/2012,19:45,Paris Saint-Germain,Dinamo Zagreb,4,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,620
+355679,UCL,06/11/2012,19:45,Olympiacos,Montpellier,3,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,553,82
+355680,UCL,06/11/2012,19:45,Anderlecht,Zenit Saint Petersburg,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,554,596
+355681,UCL,06/11/2012,19:45,AC Milan,Málaga,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,489,535
+355682,UCL,06/11/2012,19:45,Manchester City,Ajax Amsterdam,2,2,1,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,194
+355683,UCL,06/11/2012,19:45,Real Madrid,Borussia Dortmund,2,2,1,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,165
+355684,UCL,07/11/2012,19:45,Celtic,Barcelona,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,529
+355685,UCL,07/11/2012,19:45,Chelsea,Shakhtar Donetsk,3,2,2,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,49,550
+355686,UCL,07/11/2012,19:45,Braga,Manchester United,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,217,33
+355687,UCL,07/11/2012,19:45,Juventus,FC Nordsjælland,4,0,3,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,398
+355688,UCL,07/11/2012,19:45,Valencia,Bate Borisov,4,2,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,532,388
+355689,UCL,07/11/2012,19:45,Bayern Munich,Lille,6,1,5,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,79
+355690,UCL,07/11/2012,19:45,Benfica,Spartak Moscow,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,558
+355691,UCL,07/11/2012,19:45,CFR 1907 Cluj,Galatasaray,1,3,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,2246,645
+355692,UCL,20/11/2012,17:00,Spartak Moscow,Barcelona,0,3,0,3,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,558,529
+355693,UCL,20/11/2012,17:00,Bate Borisov,Lille,0,2,0,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,388,79
+355694,UCL,20/11/2012,19:45,Juventus,Chelsea,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,496,49
+355695,UCL,20/11/2012,19:45,Galatasaray,Manchester United,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,645,33
+355696,UCL,20/11/2012,19:45,FC Nordsjælland,Shakhtar Donetsk,2,5,2,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,398,550
+355697,UCL,20/11/2012,19:45,Valencia,Bayern Munich,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,532,157
+355698,UCL,20/11/2012,19:45,Benfica,Celtic,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,211,247
+355699,UCL,20/11/2012,19:45,CFR 1907 Cluj,Braga,3,1,3,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,2246,217
+355700,UCL,21/11/2012,17:00,Zenit Saint Petersburg,Málaga,2,2,0,2,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,596,535
+355701,UCL,21/11/2012,19:45,Arsenal,Montpellier,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,42,82
+355702,UCL,21/11/2012,19:45,FC Porto,Dinamo Zagreb,3,0,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,212,620
+355703,UCL,21/11/2012,19:45,Dynamo Kyiv,Paris Saint-Germain,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,572,85
+355704,UCL,21/11/2012,19:45,Schalke 04,Olympiacos,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,174,553
+355705,UCL,21/11/2012,19:45,Anderlecht,AC Milan,1,3,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,554,489
+355706,UCL,21/11/2012,19:45,Ajax Amsterdam,Borussia Dortmund,1,4,0,3,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,194,165
+355707,UCL,21/11/2012,19:45,Manchester City,Real Madrid,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,50,541
+355708,UCL,04/12/2012,19:45,Olympiacos,Arsenal,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,553,42
+355709,UCL,04/12/2012,19:45,Dinamo Zagreb,Dynamo Kyiv,1,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,620,572
+355710,UCL,04/12/2012,19:45,Paris Saint-Germain,FC Porto,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,85,212
+355711,UCL,04/12/2012,19:45,Montpellier,Schalke 04,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,82,174
+355712,UCL,04/12/2012,19:45,Málaga,Anderlecht,2,2,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,535,554
+355713,UCL,04/12/2012,19:45,AC Milan,Zenit Saint Petersburg,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,489,596
+355714,UCL,04/12/2012,19:45,Borussia Dortmund,Manchester City,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,165,50
+355715,UCL,04/12/2012,19:45,Real Madrid,Ajax Amsterdam,4,1,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,541,194
+355716,UCL,05/12/2012,19:45,Barcelona,Benfica,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,529,211
+355717,UCL,05/12/2012,19:45,Chelsea,FC Nordsjælland,6,1,2,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,49,398
+355718,UCL,05/12/2012,19:45,Manchester United,CFR 1907 Cluj,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,33,2246
+355719,UCL,05/12/2012,19:45,Shakhtar Donetsk,Juventus,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,550,496
+355720,UCL,05/12/2012,19:45,Lille,Valencia,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,79,532
+355721,UCL,05/12/2012,19:45,Bayern Munich,Bate Borisov,4,1,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,157,388
+355722,UCL,05/12/2012,19:45,Celtic,Spartak Moscow,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,247,558
+355723,UCL,05/12/2012,19:45,Braga,Galatasaray,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,217,645
+355612,UCL,12/02/2013,19:45,Celtic,Juventus,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,247,496
+355614,UCL,12/02/2013,19:45,Valencia,Paris Saint-Germain,1,2,0,2,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,532,85
+355616,UCL,13/02/2013,19:45,Shakhtar Donetsk,Borussia Dortmund,2,2,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,550,165
+355618,UCL,13/02/2013,19:45,Real Madrid,Manchester United,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,541,33
+355620,UCL,19/02/2013,19:45,Arsenal,Bayern Munich,1,3,0,2,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,42,157
+355622,UCL,19/02/2013,19:45,FC Porto,Málaga,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,212,535
+355624,UCL,20/02/2013,19:45,Galatasaray,Schalke 04,1,1,1,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,645,174
+355626,UCL,20/02/2013,19:45,AC Milan,Barcelona,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,489,529
+355617,UCL,05/03/2013,19:45,Borussia Dortmund,Shakhtar Donetsk,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,5,2,H,,0,,,,api1,165,550
+355619,UCL,05/03/2013,19:45,Manchester United,Real Madrid,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,2,3,A,,0,,,,api1,33,541
+355613,UCL,06/03/2013,19:45,Juventus,Celtic,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,5,0,H,,0,,,,api1,496,247
+355615,UCL,06/03/2013,19:45,Paris Saint-Germain,Valencia,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,3,2,H,,0,,,,api1,85,532
+355625,UCL,12/03/2013,19:45,Schalke 04,Galatasaray,2,3,1,2,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,3,4,A,,0,,,,api1,174,645
+355627,UCL,12/03/2013,19:45,Barcelona,AC Milan,4,0,2,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,4,2,H,,0,,,,api1,529,489
+355621,UCL,13/03/2013,19:45,Bayern Munich,Arsenal,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,3,3,A,,0,,,,api1,157,42
+355623,UCL,13/03/2013,19:45,Málaga,FC Porto,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,round-of-16,2,2,1,H,,0,,,,api1,535,212
+355604,UCL,02/04/2013,19:45,Paris Saint-Germain,Barcelona,2,2,0,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,85,529
+355606,UCL,02/04/2013,19:45,Bayern Munich,Juventus,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,157,496
+355608,UCL,03/04/2013,19:45,Málaga,Borussia Dortmund,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,535,165
+355610,UCL,03/04/2013,19:45,Real Madrid,Galatasaray,3,0,2,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,541,645
+355609,UCL,09/04/2013,19:45,Borussia Dortmund,Málaga,3,2,1,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,2,3,2,H,,0,,,,api1,165,535
+355611,UCL,09/04/2013,19:45,Galatasaray,Real Madrid,3,2,0,1,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,2,3,5,A,,0,,,,api1,645,541
+355605,UCL,10/04/2013,19:45,Barcelona,Paris Saint-Germain,1,1,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,2,3,3,H,,0,,,,api1,529,85
+355607,UCL,10/04/2013,19:45,Juventus,Bayern Munich,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,quarterfinals,2,0,4,A,,0,,,,api1,496,157
+355600,UCL,23/04/2013,19:45,Bayern Munich,Barcelona,4,0,1,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,157,529
+355602,UCL,24/04/2013,19:45,Borussia Dortmund,Real Madrid,4,1,1,1,,,,,,,0,0,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,165,541
+355603,UCL,30/04/2013,19:45,Real Madrid,Borussia Dortmund,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,2,3,4,A,,0,,,,api1,541,165
+355601,UCL,01/05/2013,19:45,Barcelona,Bayern Munich,0,3,0,0,,,,,,,0,0,0,0,post,,,,,,,semifinals,2,0,7,A,,0,,,,api1,529,157
+355599,UCL,25/05/2013,19:45,Borussia Dortmund,Bayern Munich,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,final,,,,A,,1,,,,api1,165,157

@@ -1,0 +1,142 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+787807,UECL,14/09/2021,15:30,Maccabi Haifa,Feyenoord Rotterdam,0,0,0,0,4,16,0,4,2,4,4,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,4195,209
+787813,UECL,14/09/2021,15:30,Maccabi Tel-Aviv,Alashkert,4,1,3,1,18,13,9,5,5,2,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,604,582
+787805,UECL,16/09/2021,15:30,Kairat Almaty,Omonia Nicosia,0,0,0,0,13,7,3,3,5,6,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,664,3402
+787806,UECL,16/09/2021,17:45,Slavia Prague,1. FC Union Berlin,3,1,1,0,15,5,4,1,4,3,3,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,560,182
+787808,UECL,16/09/2021,17:45,Slovan Bratislava,F.C. København,1,3,1,2,7,9,1,5,4,4,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,656,400
+787809,UECL,16/09/2021,17:45,Lincoln Red Imps,PAOK,0,2,0,1,8,13,3,5,7,3,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,667,619
+787810,UECL,16/09/2021,17:45,Stade Rennais,Tottenham Hotspur,2,2,1,1,18,10,4,4,2,1,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,94,47
+787811,UECL,16/09/2021,17:45,Mura,Vitesse,0,2,0,1,8,26,1,8,6,12,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,4197,200
+787812,UECL,16/09/2021,17:45,FK Qarabag,FC Basel,0,0,0,0,13,7,5,1,8,1,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,556,551
+787814,UECL,16/09/2021,17:45,HJK Helsinki,LASK Linz,0,2,0,1,10,13,3,5,6,2,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,649,1026
+787815,UECL,16/09/2021,17:45,Flora Tallinn,KAA Gent,0,1,0,0,7,18,3,8,3,6,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,687,631
+787816,UECL,16/09/2021,20:00,Anorthosis,FK Partizan,0,2,0,1,9,14,4,6,3,7,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,2269,573
+787817,UECL,16/09/2021,20:00,AS Roma,CSKA Sofia,5,1,2,1,16,11,7,4,5,5,0,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,497,853
+787818,UECL,16/09/2021,20:00,Bodo/Glimt,FC Zorya Luhansk,3,1,0,0,16,11,6,1,4,2,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,327,599
+787819,UECL,16/09/2021,20:00,Jablonec,CFR 1907 Cluj,1,0,0,0,12,11,5,4,5,5,3,1,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,1122,2246
+787820,UECL,16/09/2021,20:00,Randers FC,AZ Alkmaar,2,2,1,2,7,14,2,6,2,3,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,401,201
+787821,UECL,30/09/2021,17:45,Alashkert,HJK Helsinki,2,4,1,1,10,8,4,4,7,4,2,2,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,582,649
+787822,UECL,30/09/2021,17:45,LASK Linz,Maccabi Tel-Aviv,1,1,1,0,14,9,6,3,4,3,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1026,604
+787823,UECL,30/09/2021,17:45,KAA Gent,Anorthosis,2,0,1,0,18,5,7,2,11,1,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,631,2269
+787824,UECL,30/09/2021,17:45,FK Partizan,Flora Tallinn,2,0,2,0,12,8,6,3,3,3,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,573,687
+787825,UECL,30/09/2021,17:45,FC Zorya Luhansk,AS Roma,0,3,0,1,12,18,2,10,5,5,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,599,497
+787826,UECL,30/09/2021,17:45,CSKA Sofia,Bodo/Glimt,0,0,0,0,8,11,2,2,11,8,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,853,327
+787827,UECL,30/09/2021,17:45,AZ Alkmaar,Jablonec,1,0,0,0,10,11,3,1,4,2,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,201,1122
+787828,UECL,30/09/2021,17:45,CFR 1907 Cluj,Randers FC,1,1,0,1,10,15,2,2,6,3,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,2246,401
+787829,UECL,30/09/2021,20:00,Feyenoord Rotterdam,Slavia Prague,2,1,2,0,12,8,5,4,7,4,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,209,560
+787830,UECL,30/09/2021,20:00,1. FC Union Berlin,Maccabi Haifa,3,0,1,0,12,6,6,1,1,1,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,182,4195
+787831,UECL,30/09/2021,20:00,PAOK,Slovan Bratislava,1,1,1,1,12,7,2,5,6,2,1,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,619,656
+787832,UECL,30/09/2021,20:00,F.C. København,Lincoln Red Imps,3,1,2,1,22,11,6,1,8,3,1,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,400,667
+787833,UECL,30/09/2021,20:00,Tottenham Hotspur,Mura,5,1,2,0,13,3,7,1,2,2,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,4197
+787834,UECL,30/09/2021,20:00,Vitesse,Stade Rennais,1,2,1,0,20,13,6,4,4,3,4,5,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,200,94
+787835,UECL,30/09/2021,20:00,FC Basel,Kairat Almaty,4,2,3,0,18,16,8,9,9,6,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,551,664
+787836,UECL,30/09/2021,20:00,Omonia Nicosia,FK Qarabag,1,4,1,0,4,21,3,8,2,1,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,3402,556
+787846,UECL,21/10/2021,15:30,HJK Helsinki,Maccabi Tel-Aviv,0,5,0,1,6,13,3,7,1,0,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,649,604
+787837,UECL,21/10/2021,17:45,Anorthosis,Flora Tallinn,2,2,2,1,15,12,6,3,4,0,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,2269,687
+787838,UECL,21/10/2021,17:45,Bodo/Glimt,AS Roma,6,1,2,1,13,6,9,2,3,3,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,327,497
+787839,UECL,21/10/2021,17:45,Alashkert,LASK Linz,0,3,0,1,11,16,4,9,5,3,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,582,1026
+787840,UECL,21/10/2021,17:45,Feyenoord Rotterdam,1. FC Union Berlin,3,1,2,1,21,7,11,3,7,4,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,209,182
+787841,UECL,21/10/2021,17:45,Maccabi Haifa,Slavia Prague,1,0,1,0,9,19,3,5,4,9,4,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,4195,560
+787842,UECL,21/10/2021,17:45,F.C. København,PAOK,1,2,0,2,8,16,3,8,4,5,3,4,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,400,619
+787843,UECL,21/10/2021,17:45,Mura,Stade Rennais,1,2,1,2,11,28,3,8,2,8,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,4197,94
+787844,UECL,21/10/2021,17:45,Vitesse,Tottenham Hotspur,1,0,0,0,15,6,4,1,5,2,3,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,200,47
+787845,UECL,21/10/2021,17:45,FK Qarabag,Kairat Almaty,2,1,0,1,19,8,8,2,10,3,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,556,664
+787847,UECL,21/10/2021,20:00,FK Partizan,KAA Gent,0,1,0,0,10,14,2,4,4,6,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,573,631
+787848,UECL,21/10/2021,20:00,CSKA Sofia,FC Zorya Luhansk,0,1,0,0,15,9,4,3,10,3,5,3,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,853,599
+787849,UECL,21/10/2021,20:00,Jablonec,Randers FC,2,2,1,1,12,19,6,6,3,4,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1122,401
+787850,UECL,21/10/2021,20:00,CFR 1907 Cluj,AZ Alkmaar,0,1,0,1,9,5,3,4,5,4,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,2246,201
+787851,UECL,21/10/2021,20:00,Slovan Bratislava,Lincoln Red Imps,2,0,0,0,18,6,6,1,3,2,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,656,667
+787852,UECL,21/10/2021,20:00,FC Basel,Omonia Nicosia,3,1,2,1,21,10,11,2,8,5,0,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,551,3402
+787853,UECL,04/11/2021,15:30,Kairat Almaty,FK Qarabag,1,2,0,0,15,8,8,2,1,6,3,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,664,556
+787862,UECL,04/11/2021,15:30,Flora Tallinn,Anorthosis,2,2,0,2,20,13,11,7,9,3,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,687,2269
+787854,UECL,04/11/2021,17:45,Maccabi Tel-Aviv,HJK Helsinki,3,0,1,0,10,4,3,1,9,2,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,604,649
+787855,UECL,04/11/2021,17:45,LASK Linz,Alashkert,2,0,1,0,28,2,8,2,5,0,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1026,582
+787856,UECL,04/11/2021,17:45,KAA Gent,FK Partizan,1,1,0,0,17,9,6,3,6,1,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,631,573
+787857,UECL,04/11/2021,17:45,FC Zorya Luhansk,CSKA Sofia,2,0,0,0,7,9,3,1,4,4,3,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,599,853
+787858,UECL,04/11/2021,17:45,AZ Alkmaar,CFR 1907 Cluj,2,0,1,0,12,6,5,0,1,1,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,201,2246
+787859,UECL,04/11/2021,17:45,Randers FC,Jablonec,2,2,0,0,14,13,4,3,4,6,2,2,1,1,post,,,,,,,group-stage,,,,,,0,,,,api1,401,1122
+787860,UECL,04/11/2021,17:45,Lincoln Red Imps,Slovan Bratislava,1,4,1,2,13,11,3,5,5,3,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,667,656
+787861,UECL,04/11/2021,17:45,Omonia Nicosia,FC Basel,1,1,1,0,8,14,1,6,0,8,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,3402,551
+787863,UECL,04/11/2021,20:00,AS Roma,Bodo/Glimt,2,2,0,1,20,6,4,2,13,1,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,497,327
+787864,UECL,04/11/2021,20:00,Slavia Prague,Maccabi Haifa,1,0,0,0,16,6,4,1,9,1,6,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,560,4195
+787865,UECL,04/11/2021,20:00,1. FC Union Berlin,Feyenoord Rotterdam,1,2,1,1,20,13,6,7,7,6,2,1,2,0,post,,,,,,,group-stage,,,,,,0,,,,api1,182,209
+787866,UECL,04/11/2021,20:00,PAOK,F.C. København,1,2,1,1,16,10,4,4,9,1,3,5,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,619,400
+787867,UECL,04/11/2021,20:00,Stade Rennais,Mura,1,0,0,0,26,7,7,1,11,6,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,94,4197
+787868,UECL,04/11/2021,20:00,Tottenham Hotspur,Vitesse,3,2,3,2,12,16,5,6,2,9,1,3,1,2,post,,,,,,,group-stage,,,,,,0,,,,api1,47,200
+787869,UECL,25/11/2021,15:30,Kairat Almaty,FC Basel,2,3,1,1,15,11,6,4,4,6,5,4,1,0,post,,,,,,,group-stage,,,,,,0,,,,api1,664,551
+787879,UECL,25/11/2021,15:30,Flora Tallinn,FK Partizan,1,0,1,0,13,13,2,4,1,9,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,687,573
+787870,UECL,25/11/2021,17:45,Slavia Prague,Feyenoord Rotterdam,2,2,1,1,11,9,6,5,6,3,6,4,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,560,209
+787871,UECL,25/11/2021,17:45,Maccabi Haifa,1. FC Union Berlin,0,1,0,0,14,8,4,2,3,2,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,4195,182
+787872,UECL,25/11/2021,17:45,Slovan Bratislava,PAOK,0,0,0,0,6,14,3,2,5,5,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,656,619
+787873,UECL,25/11/2021,17:45,Lincoln Red Imps,F.C. København,0,4,0,2,4,23,0,9,0,6,3,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,667,400
+787874,UECL,25/11/2021,17:45,Stade Rennais,Vitesse,3,3,2,1,16,17,7,8,3,5,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,94,200
+787875,UECL,25/11/2021,17:45,Mura,Tottenham Hotspur,2,1,1,0,7,15,2,3,1,3,7,2,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,4197,47
+787876,UECL,25/11/2021,17:45,FK Qarabag,Omonia Nicosia,2,2,0,1,17,7,6,4,13,4,3,4,0,1,post,,,,,,,group-stage,,,,,,0,,,,api1,556,3402
+787878,UECL,25/11/2021,17:45,HJK Helsinki,Alashkert,1,0,0,0,5,11,3,2,1,6,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,649,582
+787877,UECL,25/11/2021,20:00,Maccabi Tel-Aviv,LASK Linz,0,1,0,0,9,17,3,4,6,6,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,604,1026
+787880,UECL,25/11/2021,20:00,Anorthosis,KAA Gent,1,0,1,0,2,10,1,2,0,3,4,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,2269,631
+787881,UECL,25/11/2021,20:00,AS Roma,FC Zorya Luhansk,4,0,2,0,19,8,9,2,8,5,2,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,497,599
+787882,UECL,25/11/2021,20:00,Bodo/Glimt,CSKA Sofia,2,0,1,0,12,7,3,1,7,5,1,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,327,853
+787883,UECL,25/11/2021,20:00,Jablonec,AZ Alkmaar,1,1,1,1,10,12,3,3,6,0,4,5,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1122,201
+787884,UECL,25/11/2021,20:00,Randers FC,CFR 1907 Cluj,2,1,0,0,23,9,11,2,6,2,1,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,401,2246
+787885,UECL,09/12/2021,17:45,Alashkert,Maccabi Tel-Aviv,1,1,0,0,6,12,2,4,1,8,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,582,604
+787886,UECL,09/12/2021,17:45,LASK Linz,HJK Helsinki,3,0,1,0,20,6,6,1,6,2,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,1026,649
+787887,UECL,09/12/2021,17:45,KAA Gent,Flora Tallinn,1,0,0,0,13,7,6,3,2,3,0,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,631,687
+787888,UECL,09/12/2021,17:45,FK Partizan,Anorthosis,1,1,1,1,12,15,3,4,7,6,3,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,573,2269
+787889,UECL,09/12/2021,17:45,FC Zorya Luhansk,Bodo/Glimt,1,1,1,0,9,15,2,5,5,9,2,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,599,327
+787890,UECL,09/12/2021,17:45,CSKA Sofia,AS Roma,2,3,0,2,13,8,5,5,7,7,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,853,497
+787891,UECL,09/12/2021,17:45,AZ Alkmaar,Randers FC,1,0,0,0,18,3,8,0,3,4,0,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,201,401
+787892,UECL,09/12/2021,17:45,CFR 1907 Cluj,Jablonec,2,0,1,0,10,14,4,3,3,4,2,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,2246,1122
+787893,UECL,09/12/2021,20:00,Feyenoord Rotterdam,Maccabi Haifa,2,1,1,0,19,7,10,2,9,3,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,209,4195
+787894,UECL,09/12/2021,20:00,1. FC Union Berlin,Slavia Prague,1,1,0,0,12,11,2,5,8,4,2,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,182,560
+787895,UECL,09/12/2021,20:00,PAOK,Lincoln Red Imps,2,0,1,0,15,3,5,1,9,2,3,2,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,619,667
+787896,UECL,09/12/2021,20:00,F.C. København,Slovan Bratislava,2,0,1,0,13,8,6,2,5,5,3,3,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,400,656
+787897,UECL,09/12/2021,20:00,Tottenham Hotspur,Stade Rennais,0,3,,,,,,,,,0,0,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,47,94
+787898,UECL,09/12/2021,20:00,Vitesse,Mura,3,1,3,0,25,10,11,3,11,5,2,4,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,200,4197
+787899,UECL,09/12/2021,20:00,FC Basel,FK Qarabag,3,0,1,0,18,21,8,7,5,9,1,1,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,551,556
+787900,UECL,09/12/2021,20:00,Omonia Nicosia,Kairat Almaty,0,0,0,0,9,8,0,3,6,5,0,7,0,0,post,,,,,,,group-stage,,,,,,0,,,,api1,3402,664
+816202,UECL,17/02/2022,17:45,PSV Eindhoven,Maccabi Tel-Aviv,1,0,1,0,12,1,6,1,7,2,2,2,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,197,604
+816204,UECL,17/02/2022,17:45,Fenerbahce,Slavia Prague,2,3,0,1,10,12,3,5,2,5,2,1,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,611,560
+816206,UECL,17/02/2022,17:45,FC Midtjylland,PAOK,1,0,1,0,7,7,2,1,3,7,1,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,397,619
+834585,UECL,17/02/2022,17:45,Rapid Vienna,Vitesse,2,1,2,0,11,17,2,5,0,3,6,4,1,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,781,200
+816200,UECL,17/02/2022,20:00,Marseille,FK Qarabag,3,1,2,0,18,12,9,4,4,5,3,0,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,81,556
+816208,UECL,17/02/2022,20:00,Leicester City,Randers FC,4,1,1,1,24,4,15,2,5,2,0,0,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,46,401
+816210,UECL,17/02/2022,20:00,Celtic,Bodo/Glimt,1,3,0,1,16,7,6,4,12,0,0,2,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,247,327
+816212,UECL,17/02/2022,20:00,Sparta Prague,FK Partizan,0,1,0,0,5,9,2,4,1,2,2,3,0,0,post,,,,,,,knockout-round-playoffs,1,,,,,0,,,,api1,628,573
+816201,UECL,24/02/2022,17:45,FK Qarabag,Marseille,0,3,0,1,21,6,3,4,14,1,3,5,0,0,post,,,,,,,knockout-round-playoffs,2,1,6,A,,0,,,,api1,556,81
+816203,UECL,24/02/2022,17:45,Maccabi Tel-Aviv,PSV Eindhoven,1,1,0,0,10,13,6,2,3,9,1,1,0,0,post,,,,,,,knockout-round-playoffs,2,1,2,A,,0,,,,api1,604,197
+816209,UECL,24/02/2022,17:45,Randers FC,Leicester City,1,3,0,1,23,7,6,5,8,6,1,1,0,0,post,,,,,,,knockout-round-playoffs,2,2,7,A,,0,,,,api1,401,46
+816211,UECL,24/02/2022,17:45,Bodo/Glimt,Celtic,2,0,1,0,13,7,6,2,8,4,2,2,0,0,post,,,,,,,knockout-round-playoffs,2,5,1,H,,0,,,,api1,327,247
+816213,UECL,24/02/2022,17:45,FK Partizan,Sparta Prague,2,1,2,0,11,12,3,3,4,7,6,3,1,0,post,,,,,,,knockout-round-playoffs,2,3,1,H,,0,,,,api1,573,628
+816205,UECL,24/02/2022,20:00,Slavia Prague,Fenerbahce,3,2,2,1,21,11,8,3,8,4,2,3,0,0,post,,,,,,,knockout-round-playoffs,2,6,4,H,,0,,,,api1,560,611
+816207,UECL,24/02/2022,20:00,PAOK,FC Midtjylland,2,1,2,0,12,14,7,4,,,4,1,0,0,post,,,,,,,knockout-round-playoffs,2,2,2,H,Penaltılar 5-3,0,1,2,1,api1,619,397
+834586,UECL,24/02/2022,20:00,Vitesse,Rapid Vienna,2,0,2,0,9,4,5,2,5,1,2,3,0,0,post,,,,,,,knockout-round-playoffs,2,3,2,H,,0,,,,api1,200,781
+844633,UECL,10/03/2022,17:45,PAOK,KAA Gent,1,0,0,0,8,5,2,2,8,2,3,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,619,631
+844635,UECL,10/03/2022,17:45,Vitesse,AS Roma,0,1,0,1,13,6,5,3,5,4,1,3,0,1,post,,,,,,,round-of-16,1,,,,,0,,,,api1,200,497
+844637,UECL,10/03/2022,17:45,Slavia Prague,LASK Linz,4,1,2,0,17,9,9,3,3,6,1,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,560,1026
+844639,UECL,10/03/2022,17:45,FK Partizan,Feyenoord Rotterdam,2,5,1,1,11,19,6,8,4,5,3,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,573,209
+844641,UECL,10/03/2022,20:00,Marseille,FC Basel,2,1,1,0,20,8,5,2,5,2,1,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,81,551
+844643,UECL,10/03/2022,20:00,Leicester City,Stade Rennais,2,0,1,0,11,14,3,1,8,5,0,1,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,46,94
+844645,UECL,10/03/2022,20:00,PSV Eindhoven,F.C. København,4,4,1,3,18,14,9,7,5,3,2,2,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,197,400
+844647,UECL,10/03/2022,20:00,Bodo/Glimt,AZ Alkmaar,2,1,1,0,11,6,5,3,1,3,1,3,0,0,post,,,,,,,round-of-16,1,,,,,0,,,,api1,327,201
+844642,UECL,17/03/2022,17:45,FC Basel,Marseille,1,2,0,0,7,13,5,8,3,8,5,5,0,0,post,,,,,,,round-of-16,2,2,4,A,,0,,,,api1,551,81
+844644,UECL,17/03/2022,17:45,Stade Rennais,Leicester City,2,1,1,0,12,10,3,4,6,7,5,3,0,0,post,,,,,,,round-of-16,2,2,3,A,,0,,,,api1,94,46
+844646,UECL,17/03/2022,17:45,F.C. København,PSV Eindhoven,0,4,0,2,6,12,1,6,4,6,2,2,0,0,post,,,,,,,round-of-16,2,4,8,A,,0,,,,api1,400,197
+844648,UECL,17/03/2022,17:45,AZ Alkmaar,Bodo/Glimt,2,2,2,1,19,7,6,4,,,4,2,0,0,post,,,,,,,round-of-16,2,3,4,A,,0,1,2,1,api1,201,327
+844634,UECL,17/03/2022,20:00,KAA Gent,PAOK,1,2,1,1,19,9,7,3,8,3,2,1,0,0,post,,,,,,,round-of-16,2,1,3,A,,0,,,,api1,631,619
+844636,UECL,17/03/2022,20:00,AS Roma,Vitesse,1,1,0,0,18,9,1,2,5,5,3,2,0,0,post,,,,,,,round-of-16,2,2,1,H,,0,,,,api1,497,200
+844638,UECL,17/03/2022,20:00,LASK Linz,Slavia Prague,4,3,1,2,17,5,11,4,3,1,3,3,0,2,post,,,,,,,round-of-16,2,5,7,A,,0,,,,api1,1026,560
+844640,UECL,17/03/2022,20:00,Feyenoord Rotterdam,FK Partizan,3,1,1,0,17,10,6,3,3,4,0,2,0,0,post,,,,,,,round-of-16,2,8,3,H,,0,,,,api1,209,573
+851344,UECL,07/04/2022,17:45,Feyenoord Rotterdam,Slavia Prague,3,3,1,1,15,12,6,3,4,5,5,3,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,209,560
+851346,UECL,07/04/2022,20:00,Leicester City,PSV Eindhoven,0,0,0,0,10,5,2,1,5,3,1,0,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,46,197
+851348,UECL,07/04/2022,20:00,Bodo/Glimt,AS Roma,2,1,0,1,15,14,6,4,3,7,0,2,0,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,327,497
+851350,UECL,07/04/2022,20:00,Marseille,PAOK,2,1,2,0,17,3,9,1,10,1,3,2,1,0,post,,,,,,,quarterfinals,1,,,,,0,,,,api1,81,619
+851347,UECL,14/04/2022,17:45,PSV Eindhoven,Leicester City,1,2,1,0,11,15,4,5,7,6,1,1,0,0,post,,,,,,,quarterfinals,2,1,2,A,,0,,,,api1,197,46
+851345,UECL,14/04/2022,20:00,Slavia Prague,Feyenoord Rotterdam,1,3,1,1,19,12,4,6,7,4,1,1,1,0,post,,,,,,,quarterfinals,2,4,6,A,,0,,,,api1,560,209
+851349,UECL,14/04/2022,20:00,AS Roma,Bodo/Glimt,4,0,3,0,18,7,9,1,5,2,1,0,0,0,post,,,,,,,quarterfinals,2,5,2,H,,0,,,,api1,497,327
+851351,UECL,14/04/2022,20:00,PAOK,Marseille,0,1,0,1,16,6,5,1,6,7,2,0,0,0,post,,,,,,,quarterfinals,2,1,3,A,,0,,,,api1,619,81
+857612,UECL,28/04/2022,20:00,Leicester City,AS Roma,1,1,0,1,13,4,2,2,11,1,2,2,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,46,497
+857614,UECL,28/04/2022,20:00,Feyenoord Rotterdam,Marseille,3,2,2,2,12,12,5,7,6,5,3,1,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,209,81
+857613,UECL,05/05/2022,20:00,AS Roma,Leicester City,1,0,1,0,11,10,4,2,8,7,2,2,0,0,post,,,,,,,semifinals,2,2,1,H,,0,,,,api1,497,46
+857615,UECL,05/05/2022,20:00,Marseille,Feyenoord Rotterdam,0,0,0,0,11,7,3,3,4,2,4,4,0,0,post,,,,,,,semifinals,2,2,3,A,,0,,,,api1,81,209
+861080,UECL,25/05/2022,20:00,AS Roma,Feyenoord Rotterdam,1,0,1,0,9,13,3,5,4,6,4,1,0,0,post,,,,,,,final,,,,H,,1,,,,api1,497,209

@@ -1,0 +1,94 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
+455191,EFL,09/08/2016,19:45,Accrington Stanley,Bradford City,0,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 11-10,0,,,,api1,1360,1343
+455192,EFL,09/08/2016,19:45,Barnsley,Northampton Town,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,747,1337
+455193,EFL,09/08/2016,19:45,Birmingham City,Oxford United,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,0,0,api1,54,1338
+455194,EFL,09/08/2016,19:45,Blackpool,Bolton Wanderers,4,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,2,2,api1,1356,68
+455195,EFL,09/08/2016,19:45,Brighton & Hove Albion,Colchester United,4,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,51,1361
+455196,EFL,09/08/2016,19:45,Cambridge United,Sheffield Wednesday,2,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,api1,1370,74
+455197,EFL,09/08/2016,19:45,Carlisle United,Port Vale,2,1,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1371,1351
+455198,EFL,09/08/2016,19:45,Cheltenham Town,Charlton Athletic,1,0,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1372,1335
+455199,EFL,09/08/2016,19:45,Coventry City,Portsmouth,3,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,2,2,api1,1346,1355
+455200,EFL,09/08/2016,19:45,Derby County,Grimsby Town,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,69,1365
+455201,EFL,09/08/2016,19:45,Doncaster Rovers,Nottingham Forest,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1354,65
+455202,EFL,09/08/2016,19:45,Exeter City,Brentford,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,0,0,api1,1364,55
+455203,EFL,09/08/2016,19:45,Ipswich Town,Stevenage,0,1,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,57,1368
+455204,EFL,09/08/2016,19:45,Leyton Orient,Fulham,2,3,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1373,36
+455205,EFL,09/08/2016,19:45,Mansfield Town,Blackburn Rovers,1,3,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1374,67
+455206,EFL,09/08/2016,19:45,Newport County,Milton Keynes Dons,2,3,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1367,1348
+455207,EFL,09/08/2016,19:45,Oldham Athletic,Wigan Athletic,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1349,61
+455208,EFL,09/08/2016,19:45,Peterborough United,AFC Wimbledon,3,2,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1350,1333
+455209,EFL,09/08/2016,19:45,Preston North End,Hartlepool,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,59,1366
+455210,EFL,09/08/2016,19:45,Rochdale,Chesterfield,3,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1339,1345
+455211,EFL,09/08/2016,19:45,Rotherham United,Morecambe,4,5,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,3,3,api1,73,1375
+455212,EFL,09/08/2016,19:45,Scunthorpe United,Notts County,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,0,0,api1,1340,1376
+455213,EFL,09/08/2016,19:45,Sheffield United,Crewe Alexandra,1,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,1,1,api1,62,1363
+455214,EFL,09/08/2016,19:45,Shrewsbury Town,Huddersfield Town,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1352,37
+455215,EFL,09/08/2016,19:45,Southend United,Gillingham,1,3,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1341,1347
+455216,EFL,09/08/2016,19:45,Walsall,Yeovil Town,0,2,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,1,0,0,api1,1342,1377
+455217,EFL,09/08/2016,19:45,Wolverhampton Wanderers,Crawley Town,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,39,1362
+455218,EFL,09/08/2016,19:45,Wycombe Wanderers,Bristol City,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1358,56
+455219,EFL,09/08/2016,20:00,Barnet,Millwall,0,4,0,2,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1369,58
+455220,EFL,09/08/2016,20:00,Reading,Plymouth Argyle,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,53,1357
+455221,EFL,10/08/2016,19:30,Burton Albion,Bury,3,2,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,,0,1,1,1,api1,748,1344
+455222,EFL,10/08/2016,19:45,Fleetwood Town,Leeds United,3,3,1,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 4-5,0,,,,api1,1336,63
+455223,EFL,10/08/2016,19:45,Luton Town,Aston Villa,3,1,1,1,9,8,6,3,5,4,2,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1359,66
+455224,EFL,10/08/2016,19:45,Queens Park Rangers,Swindon Town,3,3,0,0,,,,,,,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-2,0,,,,api1,72,1353
+455225,EFL,11/08/2016,19:45,Bristol Rovers,Cardiff City,1,0,0,0,11,12,5,4,,,1,0,0,0,post,,,,,,,first-round,,,,H,,0,1,0,0,api1,1334,43
+455166,EFL,23/08/2016,19:30,Crystal Palace,Blackpool,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,52,1356
+455167,EFL,23/08/2016,19:45,Queens Park Rangers,Rochdale,2,1,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,72,1339
+455168,EFL,23/08/2016,19:45,Scunthorpe United,Bristol City,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,api1,1340,56
+455169,EFL,23/08/2016,19:45,Watford,Gillingham,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,1,1,1,api1,38,1347
+455170,EFL,23/08/2016,19:45,Peterborough United,Swansea City,1,3,0,3,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1350,76
+455171,EFL,23/08/2016,19:45,Everton,Yeovil Town,4,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,45,1377
+455172,EFL,23/08/2016,19:45,Millwall,Nottingham Forest,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,58,65
+455173,EFL,23/08/2016,19:45,Luton Town,Leeds United,0,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1359,63
+455174,EFL,23/08/2016,19:45,Chelsea,Bristol Rovers,3,2,3,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,49,1334
+455175,EFL,23/08/2016,19:45,Burton Albion,Liverpool,0,5,0,2,2,13,0,8,6,3,2,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,748,40
+455176,EFL,23/08/2016,19:45,Blackburn Rovers,Crewe Alexandra,4,3,1,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,3,3,api1,67,1363
+455177,EFL,23/08/2016,19:45,Preston North End,Oldham Athletic,2,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,59,1349
+455178,EFL,23/08/2016,19:45,Oxford United,Brighton & Hove Albion,2,4,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1338,51
+455179,EFL,23/08/2016,19:45,Newcastle United,Cheltenham Town,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,34,1372
+455180,EFL,23/08/2016,19:45,Exeter City,Hull City,1,3,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1364,64
+455181,EFL,23/08/2016,19:45,Derby County,Carlisle United,2,2,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 14-13,0,,,,api1,69,1371
+455182,EFL,23/08/2016,19:45,Northampton Town,West Bromwich Albion,4,4,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 4-3,0,,,,api1,1337,60
+455183,EFL,23/08/2016,19:45,Wolverhampton Wanderers,Cambridge United,2,1,2,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,39,1370
+455184,EFL,23/08/2016,19:45,Stevenage,Stoke City,0,4,0,2,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1368,75
+455185,EFL,23/08/2016,19:45,Norwich City,Coventry City,6,1,2,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,71,1346
+455186,EFL,23/08/2016,20:00,Reading,Milton Keynes Dons,3,3,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 4-2,0,,,,api1,53,1348
+455187,EFL,24/08/2016,19:45,Sunderland,Shrewsbury Town,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,746,1352
+455188,EFL,24/08/2016,19:45,Accrington Stanley,Burnley,1,0,0,0,9,11,5,6,,,2,2,0,0,post,,,,,,,second-round,,,,H,,0,1,0,0,api1,1360,44
+455189,EFL,24/08/2016,19:45,Morecambe,AFC Bournemouth,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1375,35
+455190,EFL,24/08/2016,19:45,Fulham,Middlesbrough,2,1,0,1,,,,,,,0,0,0,0,post,,,,,,,second-round,,,,H,,0,1,1,1,api1,36,70
+455150,EFL,20/09/2016,19:45,Nottingham Forest,Arsenal,0,4,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,65,42
+455151,EFL,20/09/2016,19:45,Leeds United,Blackburn Rovers,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,63,67
+455152,EFL,20/09/2016,19:45,AFC Bournemouth,Preston North End,2,3,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,1,2,2,api1,35,59
+455153,EFL,20/09/2016,19:45,Everton,Norwich City,0,2,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,45,71
+455154,EFL,20/09/2016,19:45,Derby County,Liverpool,0,3,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,69,40
+455155,EFL,20/09/2016,19:45,Brighton & Hove Albion,Reading,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,51,53
+455156,EFL,20/09/2016,19:45,Newcastle United,Wolverhampton Wanderers,2,0,2,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,34,39
+455157,EFL,20/09/2016,19:45,Leicester City,Chelsea,2,4,2,1,6,22,3,12,,,2,1,1,0,post,,,,,,,third-round,,,,A,,0,1,2,2,api1,46,49
+455158,EFL,21/09/2016,19:45,Queens Park Rangers,Sunderland,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,72,746
+455159,EFL,21/09/2016,19:45,West Ham United,Accrington Stanley,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,48,1360
+455160,EFL,21/09/2016,19:45,Southampton,Crystal Palace,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,41,52
+455161,EFL,21/09/2016,19:45,Swansea City,Manchester City,1,2,0,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,76,50
+455162,EFL,21/09/2016,19:45,Fulham,Bristol City,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,36,56
+455163,EFL,21/09/2016,19:45,Northampton Town,Manchester United,1,3,1,1,9,9,1,7,5,4,2,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1337,33
+455164,EFL,21/09/2016,20:00,Tottenham Hotspur,Gillingham,5,0,1,0,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,47,1347
+455165,EFL,21/09/2016,20:00,Stoke City,Hull City,1,2,1,1,,,,,,,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,75,64
+455142,EFL,25/10/2016,19:45,Arsenal,Reading,2,0,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,42,53
+455143,EFL,25/10/2016,19:45,Liverpool,Tottenham Hotspur,2,1,1,0,13,8,8,5,6,6,3,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,40,47
+455144,EFL,25/10/2016,19:45,Bristol City,Hull City,1,2,0,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,56,64
+455145,EFL,25/10/2016,19:45,Leeds United,Norwich City,3,3,1,1,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,Penaltılar 3-2,0,,,,api1,63,71
+455146,EFL,25/10/2016,19:45,Newcastle United,Preston North End,6,0,2,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,34,59
+455147,EFL,26/10/2016,19:45,West Ham United,Chelsea,2,1,1,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,48,49
+455148,EFL,26/10/2016,19:45,Southampton,Sunderland,1,0,0,0,,,,,,,0,0,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,41,746
+455149,EFL,26/10/2016,20:00,Manchester United,Manchester City,1,0,0,0,3,3,1,0,4,3,3,1,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,33,50
+455138,EFL,29/11/2016,19:45,Liverpool,Leeds United,2,0,0,0,9,10,4,4,3,5,1,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,40,63
+455139,EFL,29/11/2016,19:45,Hull City,Newcastle United,1,1,0,0,8,18,3,5,3,7,3,3,1,0,post,,,,,,,quarterfinals,,,,H,Penaltılar 3-1,0,,,,api1,64,34
+455140,EFL,30/11/2016,19:45,Arsenal,Southampton,0,2,0,2,10,9,5,6,10,4,3,1,0,0,post,,,,,,,quarterfinals,,,,A,,0,,,,api1,42,41
+455141,EFL,30/11/2016,20:00,Manchester United,West Ham United,4,1,1,1,15,5,12,2,5,5,2,1,0,0,post,,,,,,,quarterfinals,,,,H,,0,,,,api1,33,48
+455134,EFL,10/01/2017,20:00,Manchester United,Hull City,2,0,0,0,21,6,6,3,8,2,0,1,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,33,64
+455136,EFL,11/01/2017,19:45,Southampton,Liverpool,1,0,1,0,11,9,5,2,2,5,2,0,0,0,post,,,,,,,semifinals,1,,,,,0,,,,api1,41,40
+455137,EFL,25/01/2017,20:00,Liverpool,Southampton,0,1,0,0,13,7,3,2,8,4,0,0,0,0,post,,,,,,,semifinals,2,0,2,A,,0,,,,api1,40,41
+455135,EFL,26/01/2017,19:45,Hull City,Manchester United,2,1,1,0,14,8,5,2,6,10,0,2,0,0,post,,,,,,,semifinals,2,2,3,A,,0,,,,api1,64,33
+455133,EFL,26/02/2017,16:30,Manchester United,Southampton,3,2,2,1,10,12,6,5,3,12,2,3,0,0,post,,,,,,,final,,,,H,,1,,,,api1,33,41
