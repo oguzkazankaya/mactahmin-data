@@ -606,7 +606,9 @@ def extras(client, cur, comps, stores, now, log):
             if not soon and not missing:
                 continue
             last = odds.setdefault("_t", {}).get(code)
-            if last:
+            # tam oran defteri (Mk) olmadan saklanmış yaklaşan maç varsa (eski kayıt) beklemeden yeniden istenir
+            legacy = any("Mk" not in odds.get(str(r["id"]), {"Mk": 1}) for r in soon)
+            if last and not legacy:
                 ago = now - datetime.fromisoformat(last)
                 closing = any(kickoff(r) < now + timedelta(hours=3) for r in soon)
                 if ago < (timedelta(minutes=90) if closing else timedelta(hours=6)):
