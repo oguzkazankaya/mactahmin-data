@@ -336,7 +336,7 @@ def write_matchfiles(stores, cur, data, log):
 
 def write_matchinfo(stores, cur, data, squads, inj, now, log):
     """Yaklaşan ve yeni oynanmış maçlar için sakat / cezalı oyuncular ve muhtemel ilk 11:
-    data/matchinfo/<sezon>.json -> {"t": zaman, "fx": {maç: {"d": tarih, "h": ev, "a": deplasman,
+    data/matchinfo/<sezon>.json -> {"t": zaman, "fx": {maç: {"d": tarih, "h": ev, "a": deplasman, "ven": stadyum, "city", "ref": hakem,
       "inj": {takım: [[oyuncu, ad, "o"|"q", neden], ...]},
       "xi": {takım: {"f": diziliş, "b": örnek maç, "bd": örnek maçın tarihi, "p": [[oyuncu, ad, no, mevki, yer, işaret]]}}}}}
     işaret: 0 son maçtaki yerinde, 1 eksik oyuncunun yerine konan, 2 oynaması şüpheli.
@@ -369,6 +369,9 @@ def write_matchinfo(stores, cur, data, squads, inj, now, log):
             continue
         hid, aid = r["h"][0], r["a"][0]
         o = {"d": london(r).date().isoformat(), "h": hid, "a": aid}
+        for k, v in (("ven", r.get("vn")), ("city", r.get("vc")), ("ref", r.get("ref"))):
+            if v:
+                o[k] = v
         teams_inj = (fxinj.get(str(r["id"])) or {}).get("t") or {}
         if teams_inj:
             o["inj"] = teams_inj
@@ -381,8 +384,7 @@ def write_matchinfo(stores, cur, data, squads, inj, now, log):
                     n_xi += 1
             if xi:
                 o["xi"] = xi
-        if "inj" in o or "xi" in o:
-            out[str(r["id"])] = o
+        out[str(r["id"])] = o
     os.makedirs(os.path.join(data, "matchinfo"), exist_ok=True)
     with open(os.path.join(data, "matchinfo", f"{sc}.json"), "w", encoding="utf-8") as f:
         json.dump({"t": now.strftime("%Y-%m-%dT%H:%MZ"), "fx": out}, f, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
