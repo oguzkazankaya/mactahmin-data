@@ -319,7 +319,7 @@ def write_matchfiles(stores, cur, data, log):
             o = {"id": r["id"], "c": code, "d": r["d"], "h": r["h"], "a": r["a"], "g": r["g"], "ht": r.get("ht"),
                  "ven": r.get("vn"), "city": r.get("vc"), "ref": r.get("ref"), "s": det.get("s") or {},
                  "lu": det.get("lu") or [], "ev": det.get("ev") or [], "pl": det.get("pl") or {}}
-            text = json.dumps({k: v for k, v in o.items() if v not in (None, "")}, ensure_ascii=False, separators=(",", ":"))
+            text = json.dumps({k: v for k, v in o.items() if v not in (None, "")}, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
             p = os.path.join(root, name)
             if os.path.exists(p):
                 with open(p, encoding="utf-8") as f:
@@ -447,49 +447,87 @@ def expected_xi(tid, ko, past, injured, squad):
 LEADERS = 25
 
 
+# krallık kategorileri: sütun adı -> günlükten değer (maç satırı g; ayrıntı d = g[19] ya da None)
+LEADER_CATS = [
+    ("Goals", lambda g, d: g[10] or 0),
+    ("Assists", lambda g, d: g[11] or 0),
+    ("Shots", lambda g, d: g[12] or 0),
+    ("OnTarget", lambda g, d: g[13] or 0),
+    ("KeyPasses", lambda g, d: (d[1] or 0) if d else 0),
+    ("Tackles", lambda g, d: ((d[3] or 0) + (d[5] or 0)) if d else 0),
+    ("Dribbles", lambda g, d: (d[9] or 0) if d else 0),
+    ("Saves", lambda g, d: g[16] or 0),
+    ("Yellow", lambda g, d: g[14] or 0),
+    ("Red", lambda g, d: g[15] or 0),
+]
+LEADERS_EXTRA = 15   # gol / asist dışındaki kategorilerde ilk 15
+
+
 def write_leaders(root, logs, index_names, prof, seen):
-    """Yarışma başına gol ve asist krallığı (maç maç oyuncu istatistiklerinden): data/players/<sezon>/leaders.csv
-    Comp,Player,Name,Team,Goals,Assists,Games,Minutes,TeamName — gol ve asistte ilk 25 (eşitlikte aynı sayıdakiler de)."""
-    agg = {}   # (yarışma, oyuncu) -> [gol, asist, maç, dakika, son maç günü, takım]
+    """Yarışma başına krallıklar (maç maç oyuncu istatistiklerinden): data/players/<sezon>/leaders.csv
+    Comp,Player,Name,Team,Goals,Assists,Games,Minutes,TeamName + Shots,OnTarget,KeyPasses,Tackles(top kapma + araya
+    girme),Dribbles(başarılı çalım),Saves,Yellow,Red,Rating(ortalama maç puanı; yarışmada en çok puan alan oyuncunun
+    maçlarının %40'ı ve en az 3 maçta puan alanlar, yoksa boş),Rated(puan alınan maç).
+    Gol ve asistte ilk 25, diğerlerinde ilk 15 (eşitlikte aynı değerdekiler de)."""
+    cats = [c for c, _ in LEADER_CATS]
+    agg = {}   # (yarışma, oyuncu) -> {kategori..., Games, Minutes, _day, Team, _rs, Rated}
     seen_ev = set()
     for (tid, pid), games in logs.items():
         for g in games:
             if (pid, g[0]) in seen_ev:
                 continue
             seen_ev.add((pid, g[0]))
-            x = agg.setdefault((g[2], pid), [0, 0, 0, 0, "", tid])
-            x[0] += g[10] or 0
-            x[1] += g[11] or 0
-            x[2] += 1
-            x[3] += g[9] or 0
-            if g[1] >= x[4]:
-                x[4], x[5] = g[1], tid
+            x = agg.get((g[2], pid))
+            if x is None:
+                x = agg[(g[2], pid)] = dict({c: 0 for c in cats}, Games=0, Minutes=0, _day="", Team=tid, _rs=0.0, Rated=0)
+            d = g[19] if len(g) > 19 and isinstance(g[19], list) else None
+            for c, f in LEADER_CATS:
+                x[c] += f(g, d)
+            x["Games"] += 1
+            x["Minutes"] += g[9] or 0
+            r = g[18] if len(g) > 18 else None
+            if isinstance(r, (int, float)) and r > 0 and (g[9] or 0) > 0:
+                x["_rs"] += r
+                x["Rated"] += 1
+            if g[1] >= x["_day"]:
+                x["_day"], x["Team"] = g[1], tid
     # site için takımın görünen adı (uygulama takımı kimlikten bulur)
     shown = {}
     for r in read_rows(os.path.join(root, "..", "..", "teams.csv")):
         api = (r.get("ApiId") or "").strip()
         if api.isdigit():
             shown.setdefault(int(api), r.get("Espn") or r.get("Name") or "")
+
+    def top(mine, key, n):
+        ranked = sorted((m for m in mine if key(m[1]) > 0), key=lambda m: (-key(m[1]), m[1]["Minutes"]))
+        if len(ranked) > n:
+            cut = key(ranked[n - 1][1])
+            ranked = [m for m in ranked if key(m[1]) >= cut]
+        return {pid for pid, _ in ranked}
+
     rows = []
     for comp in sorted({c for c, _ in agg}):
         mine = [(pid, v) for (c, pid), v in agg.items() if c == comp]
+        most = max((v["Rated"] for _, v in mine), default=0)
+        need = max(3, -(-most * 4 // 10))
+        for _, v in mine:
+            v["Rating"] = round(v["_rs"] / v["Rated"], 2) if v["Rated"] >= need else 0
         keep = set()
-        for i in (0, 1):
-            ranked = sorted((m for m in mine if m[1][i] > 0), key=lambda m: (-m[1][i], m[1][3]))
-            if len(ranked) > LEADERS:
-                cut = ranked[LEADERS - 1][1][i]
-                ranked = [m for m in ranked if m[1][i] >= cut]
-            keep |= {pid for pid, _ in ranked}
+        for c in cats + ["Rating"]:
+            keep |= top(mine, lambda v, c=c: v[c], LEADERS if c in ("Goals", "Assists") else LEADERS_EXTRA)
         for pid, v in mine:
             if pid not in keep:
                 continue
             pr = prof.get(str(pid)) or {}
             name = index_names.get(pid) or full_name(pr, (seen.get(pid) or {}).get("n")) or str(pid)
-            rows.append({"Comp": comp, "Player": pid, "Name": name, "Team": v[5], "Goals": v[0], "Assists": v[1],
-                         "Games": v[2], "Minutes": v[3], "TeamName": shown.get(v[5], "")})
+            row = {"Comp": comp, "Player": pid, "Name": name, "Team": v["Team"], "TeamName": shown.get(v["Team"], ""),
+                   "Games": v["Games"], "Minutes": v["Minutes"], "Rated": v["Rated"], "Rating": v["Rating"] or ""}
+            row.update({c: v[c] for c in cats})
+            rows.append(row)
     rows.sort(key=lambda r: (r["Comp"], -r["Goals"], -r["Assists"], r["Minutes"]))
     write_rows(os.path.join(root, "leaders.csv"),
-               ["Comp", "Player", "Name", "Team", "Goals", "Assists", "Games", "Minutes", "TeamName"], rows)
+               ["Comp", "Player", "Name", "Team", "Goals", "Assists", "Games", "Minutes", "TeamName"]
+               + [c for c in cats if c not in ("Goals", "Assists")] + ["Rating", "Rated"], rows)
 
 
 # ---------------------------------------------------------------- logo önbelleği
