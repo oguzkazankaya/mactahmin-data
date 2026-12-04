@@ -70,7 +70,6 @@ Player,Name,Team,Pos
 693621,A. Iguaz,720,F
 374829,A. Ihde,12831,
 555768,A. Ikari,166,M
-502417,A. Jones,197,F
 624124,A. Kacbufi,3327,D
 162145,A. Kamara,1639,M
 608108,A. Kashi,93,F
@@ -1239,6 +1238,7 @@ Player,Name,Team,Pos
 326080,Aurélien Platret,1299,M
 1271,Aurélien Tchouaméni,541,M
 50737,Auston Trusty,247,D
+502417,Austyn Jones,197,F
 20596,Axel Bamba,1297,D
 335095,Axel Bolin,163,M
 37768,Axel Borgmann,1320,D
@@ -3302,7 +3302,6 @@ Player,Name,Team,Pos
 480573,F. Lienert,9359,D
 177514,F. Maiolo,12831,
 961,F. Mambimbi,111,F
-498282,F. Matijašević,571,M
 202770,F. Messina,14524,M
 559714,F. Meznar,511,F
 583659,F. Muller,183,D
@@ -3468,6 +3467,7 @@ Player,Name,Team,Pos
 303020,Filip Lissah,76,D
 138937,Filip Marschall,58,G
 138937,Filip Marschall,1368,G
+498282,Filip Matijašević,571,M
 342156,Filip Mielke,3723,D
 49874,Filip Novák,1122,D
 181824,Filip Prebsl,567,D
@@ -3717,7 +3717,6 @@ Player,Name,Team,Pos
 560932,G. Miller,9571,M
 610695,G. Minutillo,168,M
 531341,G. Nyheim,321,M
-496791,G. Okon-Engstler,569,M
 18284,G. Olley,1828,M
 567955,G. Olsen,400,M
 442379,G. Otegbayo,74,D
@@ -3887,6 +3886,7 @@ Player,Name,Team,Pos
 31517,Gianluca Frabotta,509,D
 325,Gianluca Gaetano,499,M
 30425,Gianluca Mancini,497,D
+496791,Gianluca Okon-Engstler,569,M
 629981,Gianluca Pelzer,1627,D
 362755,Gianluca Prestianni Gross,211,M
 30544,Gianluca Scamacca,499,F
@@ -4656,7 +4656,6 @@ Player,Name,Team,Pos
 668698,J. Dalziel,256,D
 82948,J. Davies,1381,M
 598365,J. Davies,43,M
-520509,J. de Asís,539,F
 650564,J. Diallo,159,D
 535703,J. Diaz,3569,M
 551402,J. Diaz Peregrina,724,D
@@ -5402,6 +5401,7 @@ Player,Name,Team,Pos
 142620,Jorge Costa Monteiro,664,F
 686107,Jorge Cruz,534,F
 131,Jorge Cuenca Barreno,36,D
+520509,Jorge de Asís,539,F
 128582,Jorge de Frutos Sebastián,728,F
 579377,Jorge Domínguez,717,F
 119974,Jorge García Salmón,9408,M
@@ -5568,6 +5568,7 @@ Player,Name,Team,Pos
 361433,João Carapinha Carvalho,217,G
 397929,João Carvalho Fonseca,211,D
 855,João Cavaco Cancelo,529,D
+505579,João da Silva Almeida,1298,D
 453955,João de Oliveira Afonso,212,G
 133185,João de Souza Cardoso,530,M
 414455,João de Souza Menezes,212,D
@@ -5593,7 +5594,6 @@ Player,Name,Team,Pos
 454456,João Schlickmann Carbone,606,D
 363691,João Tornich,1026,D
 307834,João Vieira Ferreira Sousa,563,F
-505579,João Vitor,1298,D
 26591,Joël Abu Hanna,1324,D
 277862,Joël Almada Monteiro,867,F
 36828,Joël Drommel,415,G
@@ -6922,7 +6922,6 @@ Player,Name,Team,Pos
 551371,M. Monedero,9580,G
 684560,M. Morelli,487,D
 613450,M. Mout,1579,M
-486052,M. Muzungu,194,D
 25087,M. Männel,190,G
 529934,M. Nasnas,400,M
 621893,M. Nguefack,163,M
@@ -6932,7 +6931,6 @@ Player,Name,Team,Pos
 571687,M. Okwaro,93,D
 339570,M. Onken,1655,G
 528054,M. Orozco,5254,F
-483126,M. Oyatambwe,91,M
 303016,M. Oyedele,95,M
 551021,M. Ozkan,3569,G
 564761,M. Paalberg,1063,F
@@ -7385,6 +7383,7 @@ Player,Name,Team,Pos
 15871,Marvin Schwäbe,192,G
 191240,Marvin Senaya,108,M
 26107,Marvin Wanitzek,785,M
+486052,Marvyn Muzungu,194,D
 485510,Marwane Kritta,527,M
 449985,Marwin Reiner Ian Schmitz,186,M
 897,Mason Greenwood,611,M
@@ -7539,6 +7538,7 @@ Player,Name,Team,Pos
 128353,Matthias Braunöder,1581,M
 2915,Matthias Ginter,160,D
 176022,Matthias Seidl,781,M
+483126,Matthias Wamu Oyatambwe,91,M
 25463,Matthias Zimmermann,158,D
 127546,Matthieu Huard,104,D
 20525,Matthieu Udol,116,M
@@ -10215,7 +10215,6 @@ Player,Name,Team,Pos
 19923,T. Anderson,1352,D
 616951,T. Annoni,527,M
 500056,T. Banjić,573,G
-484219,T. Bloomfield,66,D
 26444,T. Bonga,784,F
 562203,T. Bothe,1655,F
 671565,T. Bradley,1339,D
@@ -10362,6 +10361,7 @@ Player,Name,Team,Pos
 61993,Tayyip Sanuç,1007,D
 305959,Taïryk Arconte,58,F
 62285,Taşkın İlter,3588,M
+484219,Teddie Bloomfield,66,D
 21794,Teddy Averlant,90,M
 20618,Teddy Bartouche-Selbonne,90,G
 175171,Teddy Boulhendi,84,G
