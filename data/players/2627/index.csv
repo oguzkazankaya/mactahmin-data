@@ -28,7 +28,6 @@ Player,Name,Team,Pos
 19859,A. Cannon,1336,M
 654035,A. Cannoni,899,D
 682378,A. Cantarell,547,F
-324092,A. Capelli,870,M
 562453,A. Cedergren,560,F
 694555,A. Ceesay,1165,F
 610910,A. Chiummariello,492,M
@@ -588,6 +587,7 @@ Player,Name,Team,Pos
 31009,Alessandro Bastoni,505,D
 56193,Alessandro Bellemo,1584,M
 302432,Alessandro Bianco,899,M
+324092,Alessandro Capelli,870,M
 348568,Alessandro Circati,211,D
 56864,Alessandro Confente,801,G
 592764,Alessandro Crimaldi,176,F
@@ -1543,7 +1543,6 @@ Player,Name,Team,Pos
 477549,Bi Goore,631,F
 682991,Bican Tibukoglu,3597,D
 554494,Bidu,228,F
-305817,Biel,3403,F
 37111,Bilal Bayazıt,3603,G
 21589,Bilal Boutobba,3588,F
 191229,Bilal Brahimi,1297,F
@@ -1717,7 +1716,6 @@ Player,Name,Team,Pos
 326148,C. Doumbia,1301,D
 432784,C. Efzona,3403,M
 20091,C. Evans,1336,F
-329669,C. Faedo,870,D
 578643,C. Ferreres,731,M
 496741,C. Filis,553,M
 693179,C. Forster,188,F
@@ -1852,6 +1850,7 @@ Player,Name,Team,Pos
 67955,Carles Pérez Sayol,547,M
 47710,Carljohan Eriksson,398,G
 178146,Carlo Boukhalfa,1011,M
+329669,Carlo Faedo,870,D
 850,Carlo Pinsoglio,496,G
 25820,Carlo Sickinger,181,M
 122627,Carlos Albarrán Sanz,713,D
@@ -3760,6 +3759,7 @@ Player,Name,Team,Pos
 266630,Gabriel Silva Vieira,217,F
 31624,Gabriel Strefezza Rebelato,522,F
 11421,Gabriel Suazo Urbina,536,D
+305817,Gabriel Teixeira Aragão,3403,F
 182504,Gabriel Veiga Novas,212,M
 180235,Gabriel Veron,212,F
 280334,Gabriel Vidović,185,F
@@ -4094,7 +4094,6 @@ Player,Name,Team,Pos
 512717,H. Kante,560,M
 546570,H. Lister,67,M
 676200,H. Lopez,9571,M
-318320,H. Magnússon,278,F
 282999,H. Male,1381,G
 585144,H. McGlinchey,62,D
 609894,H. Mejia,4665,D
@@ -4260,6 +4259,7 @@ Player,Name,Team,Pos
 492729,Honoré Bayanginisa,115,M
 343378,Hope Ddamulira Kabuye,1165,F
 42642,Horaţiu Moldovan,3588,G
+318320,Hrannar Magnússon,278,F
 14276,Hrvoje Smolčić,6343,D
 309749,Hugo Ahl,1122,M
 628578,Hugo Barbier,102,M
@@ -6975,7 +6975,6 @@ Player,Name,Team,Pos
 673009,M. Soumah,1299,M
 203070,M. Sponsel,1620,D
 610938,M. Strika,598,D
-289445,M. Tanlongo,228,M
 654053,M. Tassara,527,G
 565583,M. Theiss,188,F
 558579,M. Tirelli,527,F
@@ -7422,6 +7421,7 @@ Player,Name,Team,Pos
 265491,Mateo Lisica,620,F
 76868,Mateo Marić,3402,M
 292172,Mateo Pellegrino Casalánguida,502,F
+289445,Mateo Tanlongo,228,M
 406094,Mateo Zelic,160,F
 108519,Mateu Morey Bauzà,547,D
 456206,Mateus Dami Mané,39,M
@@ -9633,7 +9633,6 @@ Player,Name,Team,Pos
 275565,S. Roughan,37,D
 568156,S. Sanchez,531,M
 550836,S. Sarli,188,D
-335099,S. Scaglia,870,G
 113590,S. Schwarz,14524,M
 340944,S. Sembene,3326,D
 167108,S. Sherring,1339,D
@@ -9761,12 +9760,12 @@ Player,Name,Team,Pos
 512859,Samuel Isife,560,M
 19143,Samuel Johnstone,247,G
 162595,Samuel Jumpe Soares,211,G
-338748,Samuel Justo,228,M
 308581,Samuel Klein,186,M
 303118,Samuel Kotto,93,D
 98863,Samuel Kozlovský,656,D
 560769,Samuel Kuffour,1361,D
 129777,Samuel Lopes Robalo Pedro,10124,F
+338748,Samuel Loureiro Carvalho Justo,228,M
 674119,Samuel Ngandu,256,D
 449676,Samuel Nibombé,91,D
 119883,Samuel Obeng Gyabaa,722,F
@@ -10028,6 +10027,7 @@ Player,Name,Team,Pos
 31585,Simone Pontisso,520,M
 31136,Simone Romagnoli,511,D
 31557,Simone Santoro,899,M
+335099,Simone Scaglia,870,G
 50054,Simone Scuffet,801,G
 30458,Simone Trimboli,1693,M
 277174,Simone Tronchin,1578,M
