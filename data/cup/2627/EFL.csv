@@ -1,89 +1,89 @@
-Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId
-1554097,EFL,01/08/2026,15:00,Tranmere Rovers,Rochdale,2,2,1,1,15,8,6,2,4,3,3,0,0,0,post,,,,,,,preliminary-round,,,,A,Penaltılar 1-2,0,,,,api1,1381,1339
-1554098,EFL,03/08/2026,19:30,York City,Crawley Town,0,2,0,1,11,8,2,5,6,3,4,3,0,0,post,,,,,,,preliminary-round,,,,A,,0,,,,api1,1828,1362
-1567390,EFL,06/08/2026,19:45,Bristol City,Walsall,0,1,0,0,32,8,9,5,13,4,0,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,56,1342
-1567419,EFL,07/08/2026,19:45,Wolverhampton Wanderers,Port Vale,3,0,3,0,16,11,7,3,9,5,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,39,1351
-1567420,EFL,07/08/2026,19:45,Wycombe Wanderers,Stevenage,1,2,1,1,13,13,3,5,4,3,2,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1358,1368
-1567407,EFL,07/08/2026,20:00,Middlesbrough,Wrexham,1,0,0,0,13,11,3,2,7,3,1,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,70,1837
-1567395,EFL,08/08/2026,13:00,Cambridge United,Barnet,2,1,0,0,13,17,7,6,5,4,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1370,1369
-1567411,EFL,08/08/2026,14:00,Queens Park Rangers,Millwall,1,1,0,0,11,5,3,2,6,1,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 0-2,0,,,,api1,72,58
-1567388,EFL,08/08/2026,15:00,AFC Wimbledon,Newport County,1,1,0,0,16,14,5,4,7,5,2,1,0,0,post,,,,,,,first-round,,,,H,Penaltılar 5-4,0,,,,api1,1333,1367
-1567389,EFL,08/08/2026,15:00,Barnsley,Wigan Athletic,1,1,0,1,11,13,4,8,9,6,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 6-5,0,,,,api1,747,61
-1567391,EFL,08/08/2026,15:00,Bristol Rovers,Peterborough United,0,1,0,1,20,9,4,3,2,5,1,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1334,1350
-1567392,EFL,08/08/2026,15:00,Bromley,Reading,1,1,1,1,15,16,3,5,5,10,2,1,1,0,post,,,,,,,first-round,,,,A,Penaltılar 4-5,0,,,,api1,1832,53
-1567393,EFL,08/08/2026,15:00,Burnley,Notts County,1,1,0,1,12,6,4,2,4,3,0,3,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-3,0,,,,api1,44,1376
-1567394,EFL,08/08/2026,15:00,Burton Albion,Blackburn Rovers,1,2,1,0,17,27,7,7,6,9,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,748,67
-1567396,EFL,08/08/2026,15:00,Cardiff City,Swindon Town,3,2,2,1,15,13,4,1,6,3,1,1,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,43,1353
-1567399,EFL,08/08/2026,15:00,Crewe Alexandra,Accrington Stanley,2,1,1,0,15,16,3,4,1,6,0,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1363,1360
-1567400,EFL,08/08/2026,15:00,Derby County,Lincoln City,1,2,1,2,8,14,4,4,3,6,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,69,1379
-1567401,EFL,08/08/2026,15:00,Fleetwood Town,Chesterfield,1,0,1,0,5,15,2,1,7,9,3,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1336,1345
-1567402,EFL,08/08/2026,15:00,Gillingham,Luton Town,0,3,0,1,7,17,2,11,2,9,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1347,1359
-1567403,EFL,08/08/2026,15:00,Grimsby Town,Blackpool,1,3,0,1,13,10,8,4,13,4,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1365,1356
-1567404,EFL,08/08/2026,15:00,Leicester City,Northampton Town,1,0,1,0,8,4,3,2,7,5,4,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,46,1337
-1567405,EFL,08/08/2026,15:00,Leyton Orient,Oxford United,2,0,0,0,12,6,3,2,7,2,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1373,1338
-1567408,EFL,08/08/2026,15:00,Norwich City,Milton Keynes Dons,4,1,3,0,25,8,7,5,7,3,4,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,71,1348
-1567410,EFL,08/08/2026,15:00,Preston North End,Huddersfield Town,1,1,0,1,10,10,3,2,7,6,3,2,1,0,post,,,,,,,first-round,,,,H,Penaltılar 4-3,0,,,,api1,59,37
-1567413,EFL,08/08/2026,15:00,Salford City,Shrewsbury Town,1,1,0,0,21,11,5,3,8,2,2,3,1,1,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,,,,api1,1844,1352
-1567414,EFL,08/08/2026,15:00,Sheffield Wednesday,Bolton Wanderers,1,0,0,0,13,11,3,1,6,5,0,2,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,74,68
-1567415,EFL,08/08/2026,15:00,Stockport County,Doncaster Rovers,1,1,0,0,19,8,9,1,6,8,0,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 4-5,0,,,,api1,4686,1354
-1567416,EFL,08/08/2026,15:00,Stoke City,Oldham Athletic,2,0,0,0,11,9,3,4,3,3,2,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,75,1349
-1567417,EFL,08/08/2026,15:00,Swansea City,Birmingham City,0,1,0,1,14,6,2,1,6,4,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,76,54
-1567418,EFL,08/08/2026,15:00,West Ham United,Portsmouth,3,1,2,1,12,12,7,4,3,7,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,48,1355
-1610582,EFL,08/08/2026,15:00,Bradford City,Rochdale,2,0,1,0,23,9,11,2,10,2,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1343,1339
-1610960,EFL,08/08/2026,15:00,Watford,Crawley Town,1,0,0,0,36,9,11,3,12,1,2,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,38,1362
-1567397,EFL,08/08/2026,17:30,Cheltenham Town,Charlton Athletic,1,3,0,3,7,17,2,9,2,3,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1372,1335
-1567398,EFL,08/08/2026,17:30,Colchester United,Southampton,0,2,0,0,11,25,4,5,1,5,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1361,41
-1567412,EFL,08/08/2026,17:30,Rotherham United,West Bromwich Albion,1,4,0,2,8,18,2,10,1,2,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,73,60
-1567406,EFL,09/08/2026,16:00,Mansfield Town,Sheffield United,0,3,0,1,7,20,2,4,5,3,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1374,62
-1567409,EFL,10/08/2026,20:00,Plymouth Argyle,Exeter City,2,0,0,0,21,8,6,1,9,3,0,3,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,1357,1364
-1623086,EFL,25/08/2026,19:00,Cardiff City,Norwich City,1,2,0,1,11,12,3,3,5,3,3,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,43,71
-1623087,EFL,25/08/2026,19:30,Doncaster Rovers,Middlesbrough,1,3,0,1,12,24,5,8,1,7,2,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1354,70
-1623081,EFL,25/08/2026,19:45,Barnsley,Crewe Alexandra,3,2,3,1,30,16,8,9,20,7,2,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,747,1363
-1623083,EFL,25/08/2026,19:45,Blackpool,Lincoln City,1,4,1,1,8,14,3,9,1,1,3,1,1,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1356,1379
-1623085,EFL,25/08/2026,19:45,Cambridge United,Millwall,0,1,0,1,8,10,1,4,4,1,2,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1370,58
-1623088,EFL,25/08/2026,19:45,Ipswich Town,Leicester City,3,1,0,0,15,22,9,8,5,3,3,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,57,46
-1623090,EFL,25/08/2026,19:45,Southampton,West Ham United,1,4,1,1,12,18,5,8,2,5,2,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,41,48
-1623091,EFL,25/08/2026,19:45,Stevenage,Reading,0,3,0,2,13,10,3,5,5,5,2,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1368,53
-1623093,EFL,25/08/2026,19:45,Blackburn Rovers,Sheffield United,1,2,0,1,9,16,5,5,6,4,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,67,62
-1623094,EFL,25/08/2026,19:45,Fleetwood Town,Shrewsbury Town,4,0,3,0,8,11,3,4,3,7,1,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1336,1352
-1623095,EFL,25/08/2026,19:45,Plymouth Argyle,Coventry City,2,4,1,2,11,12,5,5,3,3,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1357,1346
-1623096,EFL,25/08/2026,19:45,Sheffield Wednesday,Wolverhampton Wanderers,0,2,0,2,11,13,3,3,2,6,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,74,39
-1623097,EFL,25/08/2026,19:45,Stoke City,Hull City,1,1,1,1,10,18,4,6,1,4,1,1,0,0,post,,,,,,,second-round,,,,A,Penaltılar 4-5,0,,,,api1,75,64
-1623098,EFL,25/08/2026,19:45,Walsall,Leyton Orient,0,0,0,0,13,20,4,5,2,8,2,1,0,0,post,,,,,,,second-round,,,,A,Penaltılar 5-6,0,,,,api1,1342,1373
-1623099,EFL,25/08/2026,19:45,Watford,Peterborough United,1,5,0,2,17,19,5,10,2,2,0,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,38,1350
-1623082,EFL,25/08/2026,20:00,Birmingham City,Brentford,1,6,1,3,8,18,2,8,4,7,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,54,55
-1623100,EFL,25/08/2026,20:00,Nottingham Forest,Leeds United,0,2,0,0,8,13,3,5,3,2,4,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,65,63
-1623084,EFL,26/08/2026,19:45,Bradford City,Burnley,0,0,0,0,16,23,4,6,5,14,2,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 4-2,0,,,,api1,1343,44
-1623089,EFL,26/08/2026,19:45,Newcastle United,West Bromwich Albion,3,2,1,1,16,13,7,3,6,2,3,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,34,60
-1623092,EFL,26/08/2026,19:45,Tottenham Hotspur,Charlton Athletic,5,1,2,0,20,6,11,4,11,6,1,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,47,1335
-1623101,EFL,26/08/2026,20:00,Preston North End,Everton,0,4,0,1,5,29,1,10,3,5,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,59,45
-1623102,EFL,27/08/2026,19:30,Chelsea,Luton Town,2,0,0,0,26,7,7,1,9,3,0,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,49,1359
-1623103,EFL,27/08/2026,20:00,Fulham,AFC Wimbledon,3,0,2,0,29,5,8,2,10,4,1,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,36,1333
-1635556,EFL,08/09/2026,19:45,AFC Bournemouth,Lincoln City,4,0,1,0,36,2,8,1,10,0,2,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,35,1379
-1635558,EFL,08/09/2026,19:45,Crystal Palace,Middlesbrough,3,0,1,0,8,16,5,4,1,6,0,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,52,70
-1635562,EFL,08/09/2026,19:45,Leyton Orient,Bradford City,1,3,1,1,16,17,4,9,8,12,3,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1373,1343
-1635569,EFL,08/09/2026,19:45,Sunderland,Hull City,1,0,0,0,13,7,3,1,7,12,1,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,746,64
-1635566,EFL,08/09/2026,20:00,Millwall,Newcastle United,0,1,0,0,9,25,2,6,1,15,2,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,58,34
-1636205,EFL,09/09/2026,20:00,Chelsea,Leeds United,6,3,0,1,16,18,8,6,3,5,2,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,49,63
-1635567,EFL,15/09/2026,19:30,Peterborough United,Barnsley,3,3,2,2,16,28,9,15,7,1,3,3,0,0,post,,,,,,,third-round,,,,H,Penaltılar 7-6,0,,,,api1,1350,747
-1636206,EFL,15/09/2026,19:45,West Ham United,Fulham,2,3,2,2,11,12,3,6,5,4,0,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,48,36
-1635561,EFL,15/09/2026,20:00,Ipswich Town,Arsenal,2,4,0,2,8,12,3,6,3,2,2,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,57,42
-1635563,EFL,15/09/2026,20:00,Liverpool,Tottenham Hotspur,3,1,1,0,12,17,5,6,5,9,4,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,40,47
-1635568,EFL,15/09/2026,20:00,Reading,Brentford,1,2,0,2,17,24,3,8,5,7,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,53,55
-1635559,EFL,16/09/2026,19:45,Everton,Wolverhampton Wanderers,1,0,0,0,16,6,6,2,6,2,1,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,45,39
-1635560,EFL,16/09/2026,19:45,Fleetwood Town,Sheffield United,1,0,0,0,11,10,5,4,4,5,2,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1336,62
-1635557,EFL,16/09/2026,20:00,Coventry City,Aston Villa,1,3,1,2,15,18,5,9,2,9,3,3,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1346,66
-1635565,EFL,16/09/2026,20:00,Manchester United,Brighton & Hove Albion,2,3,2,1,12,18,4,5,4,3,0,4,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,33,51
-1635564,EFL,17/09/2026,19:30,Manchester City,Norwich City,5,0,2,0,14,4,6,0,2,3,0,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,50,71
-1640384,EFL,27/10/2026,19:45,Bradford City,Peterborough United,2,0,1,0,15,16,8,3,8,6,6,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,1343,1350
-1640386,EFL,27/10/2026,20:00,Fleetwood Town,Arsenal,1,1,1,0,3,26,2,7,2,5,3,0,0,1,post,,,,,,,fourth-round,,,,H,Penaltılar 5-3,0,,,,api1,1336,42
-1640575,EFL,28/10/2026,19:30,Manchester City,Brighton & Hove Albion,2,2,1,1,13,17,3,6,3,7,1,3,0,0,post,,,,,,,fourth-round,,,,H,Penaltılar 4-3,0,,,,api1,50,51
-1640383,EFL,28/10/2026,19:45,AFC Bournemouth,Aston Villa,3,0,1,0,19,17,7,5,6,2,3,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,35,66
-1640387,EFL,28/10/2026,19:45,Fulham,Crystal Palace,0,1,0,1,14,4,4,3,9,0,1,2,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,36,52
-1640389,EFL,28/10/2026,19:45,Sunderland,Brentford,3,2,3,1,7,16,4,7,0,5,1,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,746,55
-1640388,EFL,28/10/2026,20:00,Liverpool,Chelsea,1,1,1,1,10,11,4,4,7,5,2,2,0,0,post,,,,,,,fourth-round,,,,H,Penaltılar 6-5,0,,,,api1,40,49
-1640385,EFL,29/10/2026,19:45,Everton,Newcastle United,3,1,2,0,11,28,5,9,4,10,5,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,45,34
-1647901,EFL,15/12/2026,19:45,Crystal Palace,Sunderland,,,,,,,,,,,,,,,pre,,,,,,,quarterfinals,,,,,,0,,,,api1,52,746
-1647902,EFL,15/12/2026,19:45,Liverpool,AFC Bournemouth,,,,,,,,,,,,,,,pre,,,,,,,quarterfinals,,,,,,0,,,,api1,40,35
-1647903,EFL,15/12/2026,19:45,Manchester City,Bradford City,,,,,,,,,,,,,,,pre,,,,,,,quarterfinals,,,,,,0,,,,api1,50,1343
-1648238,EFL,15/12/2026,19:45,Fleetwood Town,Everton,,,,,,,,,,,,,,,pre,,,,,,,quarterfinals,,,,,,0,,,,api1,1336,45
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId,Mk
+1554097,EFL,01/08/2026,15:00,Tranmere Rovers,Rochdale,2,2,1,1,15,8,6,2,4,3,3,0,0,0,post,,,,,,,preliminary-round,,,,A,Penaltılar 1-2,0,,,,api1,1381,1339,
+1554098,EFL,03/08/2026,19:30,York City,Crawley Town,0,2,0,1,11,8,2,5,6,3,4,3,0,0,post,,,,,,,preliminary-round,,,,A,,0,,,,api1,1828,1362,
+1567390,EFL,06/08/2026,19:45,Bristol City,Walsall,0,1,0,0,32,8,9,5,13,4,0,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,56,1342,
+1567419,EFL,07/08/2026,19:45,Wolverhampton Wanderers,Port Vale,3,0,3,0,16,11,7,3,9,5,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,39,1351,
+1567420,EFL,07/08/2026,19:45,Wycombe Wanderers,Stevenage,1,2,1,1,13,13,3,5,4,3,2,4,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1358,1368,
+1567407,EFL,07/08/2026,20:00,Middlesbrough,Wrexham,1,0,0,0,13,11,3,2,7,3,1,4,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,70,1837,
+1567395,EFL,08/08/2026,13:00,Cambridge United,Barnet,2,1,0,0,13,17,7,6,5,4,2,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1370,1369,
+1567411,EFL,08/08/2026,14:00,Queens Park Rangers,Millwall,1,1,0,0,11,5,3,2,6,1,0,0,0,0,post,,,,,,,first-round,,,,A,Penaltılar 0-2,0,,,,api1,72,58,
+1567388,EFL,08/08/2026,15:00,AFC Wimbledon,Newport County,1,1,0,0,16,14,5,4,7,5,2,1,0,0,post,,,,,,,first-round,,,,H,Penaltılar 5-4,0,,,,api1,1333,1367,
+1567389,EFL,08/08/2026,15:00,Barnsley,Wigan Athletic,1,1,0,1,11,13,4,8,9,6,0,0,0,0,post,,,,,,,first-round,,,,H,Penaltılar 6-5,0,,,,api1,747,61,
+1567391,EFL,08/08/2026,15:00,Bristol Rovers,Peterborough United,0,1,0,1,20,9,4,3,2,5,1,3,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1334,1350,
+1567392,EFL,08/08/2026,15:00,Bromley,Reading,1,1,1,1,15,16,3,5,5,10,2,1,1,0,post,,,,,,,first-round,,,,A,Penaltılar 4-5,0,,,,api1,1832,53,
+1567393,EFL,08/08/2026,15:00,Burnley,Notts County,1,1,0,1,12,6,4,2,4,3,0,3,0,0,post,,,,,,,first-round,,,,H,Penaltılar 4-3,0,,,,api1,44,1376,
+1567394,EFL,08/08/2026,15:00,Burton Albion,Blackburn Rovers,1,2,1,0,17,27,7,7,6,9,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,748,67,
+1567396,EFL,08/08/2026,15:00,Cardiff City,Swindon Town,3,2,2,1,15,13,4,1,6,3,1,1,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,43,1353,
+1567399,EFL,08/08/2026,15:00,Crewe Alexandra,Accrington Stanley,2,1,1,0,15,16,3,4,1,6,0,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1363,1360,
+1567400,EFL,08/08/2026,15:00,Derby County,Lincoln City,1,2,1,2,8,14,4,4,3,6,1,2,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,69,1379,
+1567401,EFL,08/08/2026,15:00,Fleetwood Town,Chesterfield,1,0,1,0,5,15,2,1,7,9,3,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1336,1345,
+1567402,EFL,08/08/2026,15:00,Gillingham,Luton Town,0,3,0,1,7,17,2,11,2,9,1,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1347,1359,
+1567403,EFL,08/08/2026,15:00,Grimsby Town,Blackpool,1,3,0,1,13,10,8,4,13,4,0,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1365,1356,
+1567404,EFL,08/08/2026,15:00,Leicester City,Northampton Town,1,0,1,0,8,4,3,2,7,5,4,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,46,1337,
+1567405,EFL,08/08/2026,15:00,Leyton Orient,Oxford United,2,0,0,0,12,6,3,2,7,2,1,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1373,1338,
+1567408,EFL,08/08/2026,15:00,Norwich City,Milton Keynes Dons,4,1,3,0,25,8,7,5,7,3,4,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,71,1348,
+1567410,EFL,08/08/2026,15:00,Preston North End,Huddersfield Town,1,1,0,1,10,10,3,2,7,6,3,2,1,0,post,,,,,,,first-round,,,,H,Penaltılar 4-3,0,,,,api1,59,37,
+1567413,EFL,08/08/2026,15:00,Salford City,Shrewsbury Town,1,1,0,0,21,11,5,3,8,2,2,3,1,1,post,,,,,,,first-round,,,,A,Penaltılar 3-4,0,,,,api1,1844,1352,
+1567414,EFL,08/08/2026,15:00,Sheffield Wednesday,Bolton Wanderers,1,0,0,0,13,11,3,1,6,5,0,2,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,74,68,
+1567415,EFL,08/08/2026,15:00,Stockport County,Doncaster Rovers,1,1,0,0,19,8,9,1,6,8,0,1,0,0,post,,,,,,,first-round,,,,A,Penaltılar 4-5,0,,,,api1,4686,1354,
+1567416,EFL,08/08/2026,15:00,Stoke City,Oldham Athletic,2,0,0,0,11,9,3,4,3,3,2,1,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,75,1349,
+1567417,EFL,08/08/2026,15:00,Swansea City,Birmingham City,0,1,0,1,14,6,2,1,6,4,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,76,54,
+1567418,EFL,08/08/2026,15:00,West Ham United,Portsmouth,3,1,2,1,12,12,7,4,3,7,1,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,48,1355,
+1610582,EFL,08/08/2026,15:00,Bradford City,Rochdale,2,0,1,0,23,9,11,2,10,2,0,2,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,1343,1339,
+1610960,EFL,08/08/2026,15:00,Watford,Crawley Town,1,0,0,0,36,9,11,3,12,1,2,3,0,0,post,,,,,,,first-round,,,,H,,0,,,,api1,38,1362,
+1567397,EFL,08/08/2026,17:30,Cheltenham Town,Charlton Athletic,1,3,0,3,7,17,2,9,2,3,1,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1372,1335,
+1567398,EFL,08/08/2026,17:30,Colchester United,Southampton,0,2,0,0,11,25,4,5,1,5,0,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1361,41,
+1567412,EFL,08/08/2026,17:30,Rotherham United,West Bromwich Albion,1,4,0,2,8,18,2,10,1,2,2,0,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,73,60,
+1567406,EFL,09/08/2026,16:00,Mansfield Town,Sheffield United,0,3,0,1,7,20,2,4,5,3,2,1,0,0,post,,,,,,,first-round,,,,A,,0,,,,api1,1374,62,
+1567409,EFL,10/08/2026,20:00,Plymouth Argyle,Exeter City,2,0,0,0,21,8,6,1,9,3,0,3,0,1,post,,,,,,,first-round,,,,H,,0,,,,api1,1357,1364,
+1623086,EFL,25/08/2026,19:00,Cardiff City,Norwich City,1,2,0,1,11,12,3,3,5,3,3,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,43,71,
+1623087,EFL,25/08/2026,19:30,Doncaster Rovers,Middlesbrough,1,3,0,1,12,24,5,8,1,7,2,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1354,70,
+1623081,EFL,25/08/2026,19:45,Barnsley,Crewe Alexandra,3,2,3,1,30,16,8,9,20,7,2,0,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,747,1363,
+1623083,EFL,25/08/2026,19:45,Blackpool,Lincoln City,1,4,1,1,8,14,3,9,1,1,3,1,1,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1356,1379,
+1623085,EFL,25/08/2026,19:45,Cambridge United,Millwall,0,1,0,1,8,10,1,4,4,1,2,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1370,58,
+1623088,EFL,25/08/2026,19:45,Ipswich Town,Leicester City,3,1,0,0,15,22,9,8,5,3,3,2,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,57,46,
+1623090,EFL,25/08/2026,19:45,Southampton,West Ham United,1,4,1,1,12,18,5,8,2,5,2,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,41,48,
+1623091,EFL,25/08/2026,19:45,Stevenage,Reading,0,3,0,2,13,10,3,5,5,5,2,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1368,53,
+1623093,EFL,25/08/2026,19:45,Blackburn Rovers,Sheffield United,1,2,0,1,9,16,5,5,6,4,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,67,62,
+1623094,EFL,25/08/2026,19:45,Fleetwood Town,Shrewsbury Town,4,0,3,0,8,11,3,4,3,7,1,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,1336,1352,
+1623095,EFL,25/08/2026,19:45,Plymouth Argyle,Coventry City,2,4,1,2,11,12,5,5,3,3,1,2,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,1357,1346,
+1623096,EFL,25/08/2026,19:45,Sheffield Wednesday,Wolverhampton Wanderers,0,2,0,2,11,13,3,3,2,6,1,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,74,39,
+1623097,EFL,25/08/2026,19:45,Stoke City,Hull City,1,1,1,1,10,18,4,6,1,4,1,1,0,0,post,,,,,,,second-round,,,,A,Penaltılar 4-5,0,,,,api1,75,64,
+1623098,EFL,25/08/2026,19:45,Walsall,Leyton Orient,0,0,0,0,13,20,4,5,2,8,2,1,0,0,post,,,,,,,second-round,,,,A,Penaltılar 5-6,0,,,,api1,1342,1373,
+1623099,EFL,25/08/2026,19:45,Watford,Peterborough United,1,5,0,2,17,19,5,10,2,2,0,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,38,1350,
+1623082,EFL,25/08/2026,20:00,Birmingham City,Brentford,1,6,1,3,8,18,2,8,4,7,2,1,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,54,55,
+1623100,EFL,25/08/2026,20:00,Nottingham Forest,Leeds United,0,2,0,0,8,13,3,5,3,2,4,3,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,65,63,
+1623084,EFL,26/08/2026,19:45,Bradford City,Burnley,0,0,0,0,16,23,4,6,5,14,2,0,0,0,post,,,,,,,second-round,,,,H,Penaltılar 4-2,0,,,,api1,1343,44,
+1623089,EFL,26/08/2026,19:45,Newcastle United,West Bromwich Albion,3,2,1,1,16,13,7,3,6,2,3,3,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,34,60,
+1623092,EFL,26/08/2026,19:45,Tottenham Hotspur,Charlton Athletic,5,1,2,0,20,6,11,4,11,6,1,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,47,1335,
+1623101,EFL,26/08/2026,20:00,Preston North End,Everton,0,4,0,1,5,29,1,10,3,5,0,0,0,0,post,,,,,,,second-round,,,,A,,0,,,,api1,59,45,
+1623102,EFL,27/08/2026,19:30,Chelsea,Luton Town,2,0,0,0,26,7,7,1,9,3,0,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,49,1359,
+1623103,EFL,27/08/2026,20:00,Fulham,AFC Wimbledon,3,0,2,0,29,5,8,2,10,4,1,1,0,0,post,,,,,,,second-round,,,,H,,0,,,,api1,36,1333,
+1635556,EFL,08/09/2026,19:45,AFC Bournemouth,Lincoln City,4,0,1,0,36,2,8,1,10,0,2,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,35,1379,
+1635558,EFL,08/09/2026,19:45,Crystal Palace,Middlesbrough,3,0,1,0,8,16,5,4,1,6,0,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,52,70,
+1635562,EFL,08/09/2026,19:45,Leyton Orient,Bradford City,1,3,1,1,16,17,4,9,8,12,3,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1373,1343,
+1635569,EFL,08/09/2026,19:45,Sunderland,Hull City,1,0,0,0,13,7,3,1,7,12,1,3,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,746,64,
+1635566,EFL,08/09/2026,20:00,Millwall,Newcastle United,0,1,0,0,9,25,2,6,1,15,2,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,58,34,
+1636205,EFL,09/09/2026,20:00,Chelsea,Leeds United,6,3,0,1,16,18,8,6,3,5,2,0,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,49,63,
+1635567,EFL,15/09/2026,19:30,Peterborough United,Barnsley,3,3,2,2,16,28,9,15,7,1,3,3,0,0,post,,,,,,,third-round,,,,H,Penaltılar 7-6,0,,,,api1,1350,747,
+1636206,EFL,15/09/2026,19:45,West Ham United,Fulham,2,3,2,2,11,12,3,6,5,4,0,1,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,48,36,
+1635561,EFL,15/09/2026,20:00,Ipswich Town,Arsenal,2,4,0,2,8,12,3,6,3,2,2,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,57,42,
+1635563,EFL,15/09/2026,20:00,Liverpool,Tottenham Hotspur,3,1,1,0,12,17,5,6,5,9,4,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,40,47,
+1635568,EFL,15/09/2026,20:00,Reading,Brentford,1,2,0,2,17,24,3,8,5,7,0,0,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,53,55,
+1635559,EFL,16/09/2026,19:45,Everton,Wolverhampton Wanderers,1,0,0,0,16,6,6,2,6,2,1,2,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,45,39,
+1635560,EFL,16/09/2026,19:45,Fleetwood Town,Sheffield United,1,0,0,0,11,10,5,4,4,5,2,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,1336,62,
+1635557,EFL,16/09/2026,20:00,Coventry City,Aston Villa,1,3,1,2,15,18,5,9,2,9,3,3,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,1346,66,
+1635565,EFL,16/09/2026,20:00,Manchester United,Brighton & Hove Albion,2,3,2,1,12,18,4,5,4,3,0,4,0,0,post,,,,,,,third-round,,,,A,,0,,,,api1,33,51,
+1635564,EFL,17/09/2026,19:30,Manchester City,Norwich City,5,0,2,0,14,4,6,0,2,3,0,1,0,0,post,,,,,,,third-round,,,,H,,0,,,,api1,50,71,
+1640384,EFL,27/10/2026,19:45,Bradford City,Peterborough United,2,0,1,0,15,16,8,3,8,6,6,2,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,1343,1350,
+1640386,EFL,27/10/2026,20:00,Fleetwood Town,Arsenal,1,1,1,0,3,26,2,7,2,5,3,0,0,1,post,,,,,,,fourth-round,,,,H,Penaltılar 5-3,0,,,,api1,1336,42,
+1640575,EFL,28/10/2026,19:30,Manchester City,Brighton & Hove Albion,2,2,1,1,13,17,3,6,3,7,1,3,0,0,post,,,,,,,fourth-round,,,,H,Penaltılar 4-3,0,,,,api1,50,51,
+1640383,EFL,28/10/2026,19:45,AFC Bournemouth,Aston Villa,3,0,1,0,19,17,7,5,6,2,3,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,35,66,
+1640387,EFL,28/10/2026,19:45,Fulham,Crystal Palace,0,1,0,1,14,4,4,3,9,0,1,2,0,0,post,,,,,,,fourth-round,,,,A,,0,,,,api1,36,52,
+1640389,EFL,28/10/2026,19:45,Sunderland,Brentford,3,2,3,1,7,16,4,7,0,5,1,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,746,55,
+1640388,EFL,28/10/2026,20:00,Liverpool,Chelsea,1,1,1,1,10,11,4,4,7,5,2,2,0,0,post,,,,,,,fourth-round,,,,H,Penaltılar 6-5,0,,,,api1,40,49,
+1640385,EFL,29/10/2026,19:45,Everton,Newcastle United,3,1,2,0,11,28,5,9,4,10,5,3,0,0,post,,,,,,,fourth-round,,,,H,,0,,,,api1,45,34,
+1647901,EFL,15/12/2026,19:45,Crystal Palace,Sunderland,,,,,,,,,,,,,,,pre,,,,,,,quarterfinals,,,,,,0,,,,api1,52,746,
+1647902,EFL,15/12/2026,19:45,Liverpool,AFC Bournemouth,,,,,,,,,,,,,,,pre,,,,,,,quarterfinals,,,,,,0,,,,api1,40,35,
+1647903,EFL,15/12/2026,19:45,Manchester City,Bradford City,,,,,,,,,,,,,,,pre,,,,,,,quarterfinals,,,,,,0,,,,api1,50,1343,
+1648238,EFL,15/12/2026,19:45,Fleetwood Town,Everton,,,,,,,,,,,,,,,pre,,,,,,,quarterfinals,,,,,,0,,,,api1,1336,45,
