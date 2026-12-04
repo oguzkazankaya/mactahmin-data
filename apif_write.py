@@ -600,6 +600,8 @@ def write_all(stores, names, cur, data, log):
     # maç olayları (gol, kart, oyuncu değişikliği): maç sayfası canlı veri tablosunda olmayan (14 günden eski) maçlar için
     import apif_archive
     apif_archive.write_events(cur_stores, names, data, [])
+    # maçların teknik direktörleri (o maçtaki; skor kartında gösterilir)
+    apif_archive.write_coaches(cur_stores, names, data, [])
     mirror_logos(data, log)
     stamp = now.strftime("%Y-%m-%dT%H:%MZ")
     write_rows(os.path.join(data, "corrections.csv"),

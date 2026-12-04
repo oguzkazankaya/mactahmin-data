@@ -5,6 +5,8 @@
                                    [["gg/aa/yyyy", ev sahibi, deplasman, [[dakika, tür, ev mi (1/0), oyuncu, öbür oyuncu], ...]], ...]
                                    tür: gol | pen | kk (kendi kalesine) | sari | kirmizi | deg (öbür oyuncu: oyuna giren;
                                    oyuncu: çıkan). Golde öbür oyuncu asist yapandır.
+  data/coaches/<sezon>.json       maçların teknik direktörleri (o maçtaki, kadro kaydından): {"<KOD>": [["gg/aa/yyyy",
+                                   ev sahibi, deplasman, ev sahibi TD, deplasman TD], ...]} (bilinmeyen TD boş)
   data/<sezon>/<LİG>.csv, data/euro|cup/<sezon>/<KOD>.csv
                                    yalnızca --csv ile: arşiv sezonlarının (uygulamanın açılışta okumadığı eski sezonlar)
                                    maç dosyaları, bir kez yazılır. Süren ve son sezonların dosyalarına dokunulmaz.
@@ -125,6 +127,49 @@ def write_events(stores, names, data, log):
         log.append(f"olaylar {sc} {code}: {len(rows)} maç")
 
 
+def coaches_of(r):
+    """Kadro kaydındaki teknik direktörler (ev sahibi, deplasman); yoksa boş."""
+    lus = (r.get("det") or {}).get("lu") or []
+    by = {lu.get("t"): lu for lu in lus}
+    out = []
+    for i, tid in enumerate((r["h"][0], r["a"][0])):
+        lu = by.get(tid)
+        if lu is None and len(lus) == 2 and all(x.get("t") is None for x in lus):
+            lu = lus[i]   # takım kimliği yazılmamış eski kayıt: sıra ev sahibi, deplasman
+        c = (lu or {}).get("c") or [None, None]
+        out.append((c[1] or "").strip() if len(c) > 1 else "")
+    return out
+
+
+def write_coaches(stores, names, data, log):
+    """Sezonun bütün oynanmış maçlarının teknik direktörleri: data/coaches/<sezon>.json (yarışma kodu -> satırlar)."""
+    by_season = {}
+    for (s, code), st in sorted(stores.items()):
+        kind = "League" if code in A.DOMESTIC else "Cup"
+        rows = []
+        for r in sorted(st.values(), key=lambda r: (r["d"], r["id"])):
+            if not kept(code, r):
+                continue
+            hc, ac = coaches_of(r)
+            if not hc and not ac:
+                continue
+            loc = A.kickoff(r).astimezone(A.LONDON)
+            rows.append([loc.strftime("%d/%m/%Y"),
+                         A.team_name(names, r["h"][0], r["h"][1], kind),
+                         A.team_name(names, r["a"][0], r["a"][1], kind), hc, ac])
+        if rows:
+            by_season.setdefault(A.season_code(s), {})[code] = rows
+    for sc, comps in by_season.items():
+        p = os.path.join(data, "coaches", f"{sc}.json")
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        text = json.dumps(comps, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+        old = open(p, encoding="utf-8").read() if os.path.exists(p) else None
+        if text != old:
+            with open(p, "w", encoding="utf-8") as f:
+                f.write(text)
+        log.append(f"teknik direktörler {sc}: {sum(len(v) for v in comps.values())} maç")
+
+
 def write_csvs(stores, names, data, log):
     """Arşiv sezonlarının maç dosyaları (ortak dışa aktarımla; ligde yalnızca oynanmış normal sezon maçları)."""
     clean = {}
@@ -178,6 +223,7 @@ def main():
     for s in seasons:
         stores = stores_of(s)
         write_events(stores, names, a.data, log)
+        write_coaches(stores, names, a.data, log)
         if a.csv:
             write_csvs(stores, names, a.data, log)
     if a.csv:
