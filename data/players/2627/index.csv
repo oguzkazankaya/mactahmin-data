@@ -112,7 +112,6 @@ Player,Name,Team,Pos
 586148,A. Novak,567,F
 535349,A. Ntamack,89,F
 445534,A. Nurgaliev,664,D
-444451,A. Ochoa,535,M
 137229,A. Odimayo,1362,D
 642374,A. Ogulcan,3601,F
 655592,A. Ohana,563,F
@@ -200,6 +199,7 @@ Player,Name,Team,Pos
 46673,Aarón Escandell Banacloche,718,G
 574788,Aarón Fernández,5271,F
 25914,Aarón Martín Caricol,4665,D
+444451,Aarón Ochoa Moloney,535,M
 129675,Ababacar Lô,433,D
 263676,Abbosbek Fayzullaev,564,F
 277191,Abdallah Sima,116,F
@@ -671,12 +671,12 @@ Player,Name,Team,Pos
 386837,Alexandr Sojka,567,M
 119745,Alexandre Corredera Alardi,731,M
 1258,Alexandre Lauray,1298,M
-430774,Alexandre Miguel Soares Carvalho Brito,3403,M
 47547,Alexandre Moreno Lopera,547,D
 21080,Alexandre Olliero,101,G
 162594,Alexandre Penetra Correia,6343,D
 1913,Alexandre Phliponeau,110,M
 174768,Alexandre Pierre,115,G
+430774,Alexandre Soares Carvalho Brito,3403,M
 91745,Alexandre Zurawski,728,F
 313222,Alexandros Kalogeropoulos,171,D
 68213,Alexandros Kyziridis,6343,M
@@ -1714,7 +1714,6 @@ Player,Name,Team,Pos
 664016,C. Diaz,724,D
 557389,C. Dinsdale,746,M
 326148,C. Doumbia,1301,D
-432784,C. Efzona,3403,M
 20091,C. Evans,1336,F
 578643,C. Ferreres,731,M
 496741,C. Filis,553,M
@@ -2037,6 +2036,7 @@ Player,Name,Team,Pos
 18931,Christopher Wood,65,F
 626784,Christopher Wähling,1627,M
 343345,Christos Alexiou,575,D
+432784,Christos Efzona,3403,M
 686981,Christos Evzonas,3403,M
 26644,Christos Mandas,487,G
 392514,Christos Mouzakitis,64,M
@@ -3700,7 +3700,6 @@ Player,Name,Team,Pos
 540418,G. Chanturia,3502,D
 557008,G. Di Biase,1362,F
 552679,G. Giammattei,497,M
-423227,G. Gogsadze,3502,D
 565585,G. Gryba,59,F
 671674,G. Ikoroha,72,M
 644031,G. Jimenez,4665,F
@@ -3914,6 +3913,7 @@ Player,Name,Team,Pos
 68177,Giorgi Abuashvili,112,F
 8481,Giorgi Chakvetadze,494,M
 265741,Giorgi Gocholeishvili,724,D
+423227,Giorgi Gogsadze,3502,D
 24567,Giorgi Guliashvili,4665,F
 444481,Giorgi Kavelashvili,1393,G
 24461,Giorgi Kobuladze,3502,D
@@ -3993,7 +3993,7 @@ Player,Name,Team,Pos
 47291,Gorka Guruzeta Rodríguez,531,F
 18821,Grady Diangana,797,F
 498792,Grady Makiobo Makiobo,496,M
-444508,Grady Mcdonnell,65,M
+444508,Grady McDonnell,65,M
 134458,Graeme Lee Torrilla,667,M
 19457,Graham Burke,652,F
 1464,Granit Xhaka,746,M
@@ -4694,7 +4694,6 @@ Player,Name,Team,Pos
 453712,J. Koller,197,M
 610593,J. Kone,83,F
 18080,J. Koroma,1345,M
-436443,J. Kusi-Asare,36,F
 545996,J. Lienou,63,D
 175414,J. Liongola,74,M
 19866,J. Lowe,74,F
@@ -5305,6 +5304,7 @@ Player,Name,Team,Pos
 182546,Jon Pacheco Dozagarat,548,D
 182598,Jon Rojo,9413,D
 152946,Jon Russell,1374,M
+436443,Jonah Kusi-Asare,36,F
 334146,Jonah Sticker,185,D
 668936,Jonah-Frederik Wagner,14826,F
 369425,Jonas Adjei Adjetey,161,D
@@ -6667,7 +6667,7 @@ Player,Name,Team,Pos
 67953,Lucas Perrin,83,D
 330238,Lucas Pires Silva,44,D
 322560,Lucas Stassin,536,F
-431660,Lucas Taibo,228,D
+431660,Lucas Taibo Domínguez,228,D
 1462,Lucas Torreira di Pascua,645,M
 1825,Lucas Torró Marset,727,M
 664,Lucas Tousart,106,D
@@ -8754,7 +8754,6 @@ Player,Name,Team,Pos
 546756,P. Nash,194,F
 15727,P. Ochs,784,M
 549426,P. Otoo,1164,F
-443765,P. Petrou,3403,G
 567790,P. Potmesil,560,F
 657710,P. Sagredo Garcia,9580,F
 670501,P. Sanchez,10139,F
@@ -8819,7 +8818,6 @@ Player,Name,Team,Pos
 237129,Pape Sarr,496,M
 403878,Pape Sy,112,G
 386276,Paris Brunner,91,F
-423714,Park Seung-Soo,34,M
 18970,Pascal Groß,51,M
 382486,Pascal Klemens,159,D
 338856,Pascal Lemina,3597,M
@@ -8972,6 +8970,7 @@ Player,Name,Team,Pos
 471581,Petko Hristov Panayotov,853,M
 635853,Petr Kubín,567,D
 606,Petros Mantalos,575,M
+443765,Petros Petrou,3403,G
 352728,Petter Dahl,781,M
 55376,Petteri Juhana Pennanen,1165,M
 269531,Pharrell Collins,169,D
@@ -9951,6 +9950,7 @@ Player,Name,Team,Pos
 62029,Serkan Göksu,3577,M
 83470,Seth Saarinen,1164,D
 2909,Seung-Ho Paik,54,M
+423714,Seung-Soo Park,34,M
 191415,Severin Guendouz,254,F
 348533,Seydou Fini,512,F
 137430,Seyfettin Yaşar,3588,D
@@ -10222,7 +10222,6 @@ Player,Name,Team,Pos
 568382,T. Breum-Harild,400,G
 357742,T. Burdzilauskas,3872,D
 194495,T. Cann,73,G
-416250,T. Carroll,66,D
 674690,T. Collin,96,G
 17929,T. Conlon,1381,M
 667813,T. Deflorenne,93,M
@@ -10402,6 +10401,7 @@ Player,Name,Team,Pos
 373784,Theo Janotta,1324,D
 442045,Theo Julienne,42,M
 162547,Theo Zidane Fernández,713,M
+416250,Theodore Carroll,66,D
 443714,Theofanis Bakoulas,553,M
 669028,Theos Kazakeos,3402,M
 2219,Theoson-Jordan Siebatcheu,178,F
