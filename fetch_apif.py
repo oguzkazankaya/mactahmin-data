@@ -217,6 +217,8 @@ def compact_fixture(f, old=None):
         "g": pair(f.get("goals")), "ht": pair(sc.get("halftime")), "ft": pair(sc.get("fulltime")),
         "et": pair(sc.get("extratime")), "pen": pair(sc.get("penalty")),
         "ven": ((fx.get("venue") or {}).get("id")),
+        "vn": ((fx.get("venue") or {}).get("name")),
+        "vc": ((fx.get("venue") or {}).get("city")),
         "ref": fx.get("referee"),
     }
     if "statistics" in f or "events" in f or "lineups" in f:
@@ -230,7 +232,9 @@ def compact_fixture(f, old=None):
 
 STAT_KEYS = {"Total Shots": "sh", "Shots on Goal": "sot", "Corner Kicks": "co", "Fouls": "fo",
              "Yellow Cards": "yc", "Red Cards": "rc", "expected_goals": "xg", "Ball Possession": "pos",
-             "Offsides": "off", "Goalkeeper Saves": "sav", "Total passes": "pas"}
+             "Offsides": "off", "Goalkeeper Saves": "sav", "Total passes": "pas",
+             "Shots off Goal": "sof", "Blocked Shots": "bsh", "Shots insidebox": "sib", "Shots outsidebox": "sob",
+             "Passes accurate": "pac", "Passes %": "pp", "goals_prevented": "gp"}
 
 
 def num(v):
@@ -268,7 +272,7 @@ def compact_detail(f):
         lineups.append({"t": (l.get("team") or {}).get("id"), "f": l.get("formation"),
                         "c": [(l.get("coach") or {}).get("id"), (l.get("coach") or {}).get("name")],
                         "xi": [pl(x) for x in l.get("startXI") or []], "sub": [pl(x) for x in l.get("substitutes") or []]})
-    det = {"s": stats, "ev": events, "lu": lineups}
+    det = {"s": stats, "ev": events, "lu": lineups, "v": DET_VER}
     if "players" in f:
         det["pl"] = compact_players(f)
     return det
@@ -282,7 +286,25 @@ def _rating(v):
     return round(x, 2) if math.isfinite(x) and 0 < x <= 10 else None
 
 
-PL_FIELDS = 14   # compact_players satır uzunluğu (maç puanı eklenmeden önceki kayıtlar 13 alanlı)
+PL_FIELDS = 15   # compact_players satır uzunluğu (13: eski, 14: maç puanı, 15: ayrıntılı istatistik)
+# ayrıntı kaydının sürümü: 2 = bütün takım istatistikleri + ayrıntılı oyuncu istatistikleri (süren sezonda bir kez yeniden istenir)
+DET_VER = 2
+
+
+def _detail_stats(st):
+    """Oyuncunun maç içi ayrıntılı istatistikleri (maç sayfasında oyuncuya dokununca):
+    [pas, kilit pas, isabetli pas, top kapma, şut engelleme, pas arası, ikili mücadele, kazanılan ikili, çalım denemesi,
+     başarılı çalım, geçilme, maruz kalınan faul, yapılan faul, ofsayt, kazandırdığı penaltı, yaptırdığı penaltı,
+     penaltı golü, kaçan penaltı, kurtarılan penaltı, kaptan]"""
+    def n(v):
+        return num(v)
+    ps, tk, du, dr, fo, pe = (st.get(k) or {} for k in ("passes", "tackles", "duels", "dribbles", "fouls", "penalty"))
+    g = st.get("games") or {}
+    return [n(ps.get("total")), n(ps.get("key")), n(ps.get("accuracy")), n(tk.get("total")), n(tk.get("blocks")),
+            n(tk.get("interceptions")), n(du.get("total")), n(du.get("won")), n(dr.get("attempts")), n(dr.get("success")),
+            n(dr.get("past")), n(fo.get("drawn")), n(fo.get("committed")), n(st.get("offsides")), n(pe.get("won")),
+            n(pe.get("commited") if "commited" in pe else pe.get("committed")), n(pe.get("scored")), n(pe.get("missed")),
+            n(pe.get("saved")), 1 if g.get("captain") else 0]
 
 
 def compact_players(f):
@@ -306,7 +328,7 @@ def compact_players(f):
             rows.append([p.get("id"), p.get("name"), mins, g.get("position"), 1 if g.get("substitute") else 0,
                          gl.get("total") or 0, gl.get("assists") or 0, sh.get("total") or 0, sh.get("on") or 0,
                          gl.get("saves") or 0, gl.get("conceded") or 0, cd.get("yellow") or 0, cd.get("red") or 0,
-                         _rating(g.get("rating"))])
+                         _rating(g.get("rating")), _detail_stats(st)])
         out[str(tid)] = rows
     return out
 
@@ -329,7 +351,7 @@ def needs_detail(r, now, code, cur_season=False):
 def _players_stale(r):
     """Süren sezonda oyuncu istatistikleri eksik ya da maç puanı eklenmeden önce alınmış (bir kez yeniden istenir)"""
     det = r.get("det") or {"pl": {}}
-    if "pl" not in det:
+    if "pl" not in det or det.get("v", 1) < DET_VER:
         return True
     return any(len(row) < PL_FIELDS for rows in det["pl"].values() for row in rows)
 
@@ -617,7 +639,11 @@ def extras(client, cur, comps, stores, now, log):
     stand = load_side(cur, "standings")
     squads = load_side(cur, "squads")
     prof = load_side(cur, "profiles")
+    inj = load_side(cur, "injuries")
     try:
+        # 0) sakatlık / ceza listesi: tarih başına 1 istek (bütün ligler birden). Bugün ve yarın her çalışmada
+        #    (en çok 2,5 saatte bir), 2-3 gün sonrası 12 saatte bir; o gün maçımız yoksa istenmez. Günde ~20 istek.
+        refresh_injuries(client, cur, stores, now, inj)
         # 1) oranlar: önümüzdeki 10 günde maçı olan ligler ve kupalar; maç başlayınca oran donar
         for code in comps:
             rows = stores[(cur, code)].values()
@@ -735,6 +761,55 @@ def extras(client, cur, comps, stores, now, log):
         save_side(cur, "standings", stand)
         save_side(cur, "squads", squads)
         save_side(cur, "profiles", prof)
+        save_side(cur, "injuries", inj)
+
+
+def refresh_injuries(client, cur, stores, now, inj):
+    """inj: {"_t": {tarih: son istek}, "fx": {maç: {"d": tarih, "t": {takım: [[oyuncu, ad, "o"|"q", neden], ...]}}}}
+    o: maçta yok (sakat, cezalı, kadro dışı), q: oynaması şüpheli."""
+    tdy = now.astimezone(LONDON).date()
+    ours = {}
+    for (s, code), st in stores.items():
+        if s != cur:
+            continue
+        for r in st.values():
+            ours[r["id"]] = r
+    fx = inj.setdefault("fx", {})
+    seen = inj.setdefault("_t", {})
+    for k in range(4):
+        d = tdy + timedelta(days=k)
+        ds = d.isoformat()
+        if not any(kickoff(r).astimezone(LONDON).date() == d and r["st"] not in FINISHED | DEAD for r in ours.values()):
+            continue
+        last = seen.get(ds)
+        if last and now - datetime.fromisoformat(last) < (timedelta(hours=2, minutes=30) if k < 2 else timedelta(hours=12)):
+            continue
+        items = client.get("injuries", date=ds, timezone="Europe/London")
+        if items is None:
+            continue
+        seen[ds] = now.isoformat(timespec="seconds")
+        got = {}
+        for it in items:
+            fid = (it.get("fixture") or {}).get("id")
+            p = it.get("player") or {}
+            tid = (it.get("team") or {}).get("id")
+            if fid not in ours or not p.get("id") or not tid:
+                continue
+            row = [p["id"], p.get("name"), "q" if (p.get("type") or "").lower().startswith("question") else "o", p.get("reason")]
+            lst = got.setdefault(str(fid), {}).setdefault(str(tid), [])
+            if all(x[0] != row[0] for x in lst):
+                lst.append(row)
+        # o günün maçları yeni listeyle değişir (listeden çıkan oyuncu artık sakat değil)
+        for fid in [f for f, v in fx.items() if v.get("d") == ds]:
+            del fx[fid]
+        for fid, teams in got.items():
+            fx[fid] = {"d": ds, "t": teams}
+    # 10 günden eski kayıtlar atılır
+    old = (tdy - timedelta(days=10)).isoformat()
+    for fid in [f for f, v in fx.items() if v.get("d", "") < old]:
+        del fx[fid]
+    for ds in [x for x in seen if x < old]:
+        del seen[ds]
 
 
 # ---------------------------------------------------------------- takım adları

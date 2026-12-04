@@ -237,13 +237,15 @@ def write_players(stores, names, cur, data, squads, prof, lib_names, now, log):
                 for row in pl.get(str(tid), []):
                     pid, nm, mins, pos, sub, g, a, sh, sot, sav, conc, yc, rc = row[:13]
                     rating = row[13] if len(row) > 13 else None
+                    more = row[14] if len(row) > 14 else None
                     if not pid:
                         continue
-                    # 19. alan: maç puanı (0-10, yoksa null) — form grafiği
+                    # 19. alan: maç puanı (0-10, yoksa null) — form grafiği; 20. alan: ayrıntılı istatistik
+                    # (fetch_apif._detail_stats sırası; eski kayıtta null)
                     logs.setdefault((tid, pid), []).append(
                         [str(r["id"]), day, code, str(tid), str(opp), "H" if side == 0 else "A", gf, ga,
                          0 if sub else 1, mins, g, a, sh, sot, yc, rc, sav, conc if (pos or "").upper() == "G" else 0,
-                         rating])
+                         rating, more])
                     x = seen.setdefault(pid, {"n": nm, "pos": {}})
                     if pos:
                         x["pos"][pos] = x["pos"].get(pos, 0) + 1
@@ -291,6 +293,149 @@ def write_players(stores, names, cur, data, squads, prof, lib_names, now, log):
     write_rows(os.path.join(root, "index.csv"), ["Player", "Name", "Team", "Pos"], index)
     write_leaders(root, logs, {r["Player"]: r["Name"] for r in index}, prof, seen)
     log.append(f"oyuncular: {len(teams)} takım, {len(index)} oyuncu")
+
+
+def write_matchfiles(stores, cur, data, log):
+    """Bitmiş her maç için tek dosya (maç sayfası; canlı skor tablosu 14 gün tutar, sonrası buradan):
+    data/match/<sezon>/<tarih>_<ev>_<deplasman>.json (tarih İngiltere saatiyle, takımlar API kimliği):
+    {"id", "d", "h": [kimlik, ad], "a", "g", "ht", "ven", "city", "ref", "s": {takım: istatistikler},
+     "lu": [{t, f, c: [kimlik, ad], xi: [[oyuncu, ad, no, mevki, yer]], sub}], "ev": olaylar,
+     "pl": {takım: [[oyuncu, ad, dakika, mevki, yedek, gol, asist, şut, isabetli, kurtarış, yenilen, sarı, kırmızı, puan,
+                     ayrıntılı (fetch_apif._detail_stats)]]}}"""
+    sc = A.season_code(cur)
+    root = os.path.join(data, "match", sc)
+    os.makedirs(root, exist_ok=True)
+    keep = set()
+    n = 0
+    for (s, code), st in stores.items():
+        if s != cur:
+            continue
+        for r in st.values():
+            det = r.get("det") or {}
+            if r["st"] not in A.FINISHED or not (det.get("lu") or det.get("s") or det.get("pl")):
+                continue
+            name = f"{london(r).date().isoformat()}_{r['h'][0]}_{r['a'][0]}.json"
+            keep.add(name)
+            o = {"id": r["id"], "c": code, "d": r["d"], "h": r["h"], "a": r["a"], "g": r["g"], "ht": r.get("ht"),
+                 "ven": r.get("vn"), "city": r.get("vc"), "ref": r.get("ref"), "s": det.get("s") or {},
+                 "lu": det.get("lu") or [], "ev": det.get("ev") or [], "pl": det.get("pl") or {}}
+            text = json.dumps({k: v for k, v in o.items() if v not in (None, "")}, ensure_ascii=False, separators=(",", ":"))
+            p = os.path.join(root, name)
+            if os.path.exists(p):
+                with open(p, encoding="utf-8") as f:
+                    if f.read() == text:
+                        continue
+            with open(p, "w", encoding="utf-8") as f:
+                f.write(text)
+            n += 1
+    for old in os.listdir(root):
+        if old.endswith(".json") and old not in keep:
+            os.remove(os.path.join(root, old))
+    log.append(f"maç dosyaları: {len(keep)} ({n} yeni / değişen)")
+
+
+def write_matchinfo(stores, cur, data, squads, inj, now, log):
+    """Yaklaşan ve yeni oynanmış maçlar için sakat / cezalı oyuncular ve muhtemel ilk 11:
+    data/matchinfo/<sezon>.json -> {"t": zaman, "fx": {maç: {"d": tarih, "h": ev, "a": deplasman,
+      "inj": {takım: [[oyuncu, ad, "o"|"q", neden], ...]},
+      "xi": {takım: {"f": diziliş, "b": örnek maç, "bd": örnek maçın tarihi, "p": [[oyuncu, ad, no, mevki, yer, işaret]]}}}}}
+    işaret: 0 son maçtaki yerinde, 1 eksik oyuncunun yerine konan, 2 oynaması şüpheli.
+    Muhtemel 11: takımın son lig / Avrupa maçındaki dizilişi (yerel kupa maçında kadro değiştirildiği için o maç
+    örnek alınmaz; 45 günden eskiyse son maç), maçta olmayacak oyuncunun yerine aynı mevkide son 6 maçta en çok
+    oynayan oyuncu. İstek atılmaz: kayıttaki maç kadrolarından hesaplanır."""
+    sc = A.season_code(cur)
+    by_team = {}
+    rows = []
+    for (s, code), st in stores.items():
+        if s != cur:
+            continue
+        for r in st.values():
+            rows.append((code, r))
+            if r["st"] not in A.FINISHED:
+                continue
+            for lu in (r.get("det") or {}).get("lu") or []:
+                if lu.get("t") and len(lu.get("xi") or []) == 11:
+                    by_team.setdefault(lu["t"], []).append((A.kickoff(r), code, r, lu))
+    for v in by_team.values():
+        v.sort(key=lambda x: x[0], reverse=True)
+    fxinj = (inj or {}).get("fx") or {}
+    out = {}
+    n_xi = 0
+    for code, r in rows:
+        ko = A.kickoff(r)
+        upcoming = r["st"] not in A.FINISHED | A.DEAD | A.LIVE and now - timedelta(hours=3) < ko < now + timedelta(days=7)
+        recent = now - timedelta(days=3) < ko <= now + timedelta(days=7)
+        if not (upcoming or recent) or r["st"] in A.DEAD:
+            continue
+        hid, aid = r["h"][0], r["a"][0]
+        o = {"d": london(r).date().isoformat(), "h": hid, "a": aid}
+        teams_inj = (fxinj.get(str(r["id"])) or {}).get("t") or {}
+        if teams_inj:
+            o["inj"] = teams_inj
+        if upcoming:
+            xi = {}
+            for tid in (hid, aid):
+                x = expected_xi(tid, ko, by_team.get(tid) or [], teams_inj.get(str(tid)) or [], squads.get(str(tid)))
+                if x:
+                    xi[str(tid)] = x
+                    n_xi += 1
+            if xi:
+                o["xi"] = xi
+        if "inj" in o or "xi" in o:
+            out[str(r["id"])] = o
+    os.makedirs(os.path.join(data, "matchinfo"), exist_ok=True)
+    with open(os.path.join(data, "matchinfo", f"{sc}.json"), "w", encoding="utf-8") as f:
+        json.dump({"t": now.strftime("%Y-%m-%dT%H:%MZ"), "fx": out}, f, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+    log.append(f"maç bilgisi: {len(out)} maç, {n_xi} muhtemel 11")
+
+
+def expected_xi(tid, ko, past, injured, squad):
+    past = [x for x in past if x[0] < ko]
+    if not past:
+        return None
+    base = next((x for x in past if x[1] not in A.CUPS and ko - x[0] < timedelta(days=45)), past[0])
+    _, _, br, blu = base
+    out_ids = {p[0] for p in injured if p[2] == "o"}
+    doubt = {p[0] for p in injured if p[2] == "q"}
+    roster = {p[0] for p in (squad or {}).get("p") or [] if p[0]}
+    gone = (lambda pid: pid not in roster) if roster else (lambda pid: False)
+    # son 6 maç: ilk 11'e çıkma, dakika, mevki, ad, numara
+    use = {}
+    for _, _, r, lu in past[:6]:
+        mins = {}
+        for row in ((r.get("det") or {}).get("pl") or {}).get(str(tid), []):
+            mins[row[0]] = row[2] or 0
+        for starter, lst in ((True, lu.get("xi") or []), (False, lu.get("sub") or [])):
+            for pid, nm, no, pos, _grid in lst:
+                if not pid:
+                    continue
+                u = use.setdefault(pid, {"s": 0, "m": 0, "pos": pos, "n": nm, "no": no})
+                u["s"] += 1 if starter else 0
+                u["m"] += mins.get(pid, 0)
+    xi = []
+    taken = set()
+    for pid, nm, no, pos, grid in blu["xi"]:
+        if pid and pid not in out_ids and not gone(pid):
+            xi.append([pid, nm, no, pos, grid, 2 if pid in doubt else 0])
+            taken.add(pid)
+        else:
+            xi.append([None, None, None, pos, grid, 1])
+    for slot in xi:
+        if slot[0] is not None:
+            continue
+        pos = slot[3]
+        def ok(pid, u, same):
+            return pid not in taken and pid not in out_ids and not gone(pid) and ((u["pos"] == pos) if same else (u["pos"] != "G") == (pos != "G"))
+        cand = [(u["s"] * 1000 + u["m"], pid, u) for pid, u in use.items() if ok(pid, u, True)] or \
+               [(u["s"] * 1000 + u["m"], pid, u) for pid, u in use.items() if ok(pid, u, False)]
+        if not cand:
+            return None
+        _, pid, u = max(cand, key=lambda c: (c[0], -c[1]))
+        slot[0], slot[1], slot[2] = pid, u["n"], u["no"]
+        if pid in doubt:
+            slot[5] = 1
+        taken.add(pid)
+    return {"f": blu.get("f"), "b": br["id"], "bd": london(br).date().isoformat(), "p": xi}
 
 
 LEADERS = 25
@@ -405,6 +550,8 @@ def write_all(stores, names, cur, data, log):
     write_tables(names, cur, data, stand)
     lib = write_library(stores, names, cur, data)
     write_players(cur_stores, names, cur, data, squads, prof, lib, now, log)
+    write_matchinfo(cur_stores, cur, data, squads, A.load_side(cur, "injuries"), now, log)
+    write_matchfiles(cur_stores, cur, data, log)
     # maç olayları (gol, kart, oyuncu değişikliği): maç sayfası canlı veri tablosunda olmayan (14 günden eski) maçlar için
     import apif_archive
     apif_archive.write_events(cur_stores, names, data, [])
