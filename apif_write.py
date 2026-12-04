@@ -24,7 +24,9 @@ from datetime import date, datetime, timedelta, timezone
 import fetch_apif as A
 
 ODDS_FIELDS = ["AvgH", "AvgD", "AvgA", "Avg>2.5", "Avg<2.5", "AHh", "AvgAHH", "AvgAHA",
-               "B365H", "B365D", "B365A", "B365>2.5", "B365<2.5", "B365AHH", "B365AHA"]
+               "B365H", "B365D", "B365A", "B365>2.5", "B365<2.5", "B365AHH", "B365AHA",
+               # motorun piyasa beklentisi ve öneri süzgeci: bütün pazarların ortalama oranları (fetch_apif.market_book)
+               "Mk"]
 LEAGUE_OUT = A.LEAGUE_FIELDS + ODDS_FIELDS
 POS = {"goalkeeper": "G", "defender": "D", "midfielder": "M", "attacker": "F", "g": "G", "d": "D", "m": "M", "f": "F"}
 MEDIA = "https://media.api-sports.io/football"
@@ -395,7 +397,7 @@ def write_all(stores, names, cur, data, log):
     cur_stores = {k: v for k, v in stores.items() if k[0] == cur}
     write_leagues(cur_stores, names, cur, data, odds, now, log)
     # kupalar: mevcut dışa aktarım, yalnızca bu sezon, doğrudan data/ altına
-    A.export({k: v for k, v in cur_stores.items() if k[1] not in A.DOMESTIC}, names, data, log)
+    A.export({k: v for k, v in cur_stores.items() if k[1] not in A.DOMESTIC}, names, data, log, odds)
     write_tables(names, cur, data, stand)
     lib = write_library(stores, names, cur, data)
     write_players(cur_stores, names, cur, data, squads, prof, lib, now, log)

@@ -1,0 +1,43 @@
+name: Mac oncesi
+
+# Maç öncesi motoru: 75 dakika içinde başlayacak maç varsa ilk 11'leri ve son oranları alır (prematch.py),
+# tahminleri günceller (bulletin.sh: bülten + data/frozen). Maç başlayınca tahmin kilitlenir.
+# Yaklaşan maç yoksa hiç istek atmaz ve hemen biter.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# ana veri güncellemesiyle aynı sıra: ikisi aynı anda depoya yazmaz
+concurrency:
+  group: veri-guncelle
+  cancel-in-progress: false
+
+jobs:
+  prematch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ilk 11 ve son oranlar
+        id: pm
+        env:
+          APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
+        run: python3 prematch.py
+      - name: Tahminleri guncelle
+        if: steps.pm.outputs.changed == '1'
+        timeout-minutes: 15
+        run: bash bulletin.sh
+      - name: Degisiklikleri kaydet
+        if: steps.pm.outputs.changed == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Degisiklik yok"; exit 0; fi
+          git commit -m "Mac oncesi guncelleme $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --autostash origin main || true
+          git push

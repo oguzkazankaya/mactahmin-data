@@ -21,6 +21,7 @@ Kullanım:
 import argparse
 import csv
 import json
+import math
 import os
 import re
 import sys
@@ -63,7 +64,7 @@ CUP_FIELDS = ["Id", "Div", "Date", "Time", "HomeTeam", "AwayTeam", "FTHG", "FTAG
               "HS", "AS", "HST", "AST", "HC", "AC", "HY", "AY", "HR", "AR", "Status",
               "HomeElo", "AwayElo", "PH", "PD", "PA", "POver25",
               "Stage", "Leg", "AggHome", "AggAway", "Advance", "Note", "Neutral", "ET", "RegHG", "RegAG", "Pv",
-              "HomeId", "AwayId"]
+              "HomeId", "AwayId", "Mk"]
 
 
 def season_code(y):
@@ -448,7 +449,8 @@ def save_side(season, name, obj):
 
 
 def _avg(xs):
-    xs = [x for x in xs if x and x > 1.0]
+    # bozuk değerler (sonsuz, NaN, 1 ve altı) ortalamaya girmez
+    xs = [x for x in xs if x and math.isfinite(x) and 1.0 < x < 1000]
     return round(sum(xs) / len(xs), 2) if xs else None
 
 
@@ -496,9 +498,91 @@ def summarize_odds(item):
         out.update({"AHh": ln, "AvgAHH": _avg(e["h"]), "AvgAHA": _avg(e["a"])})
         if e["b365"]:
             out.update({"B365AHH": e["b365"][0], "B365AHA": e["b365"][1]})
+    mk = market_book(item)
+    if mk:
+        out["Mk"] = mk
     out = {k: v for k, v in out.items() if v is not None}
     out["t"] = item.get("update")
     return out
+
+
+# Motorun piyasa beklentisi ve öneri süzgeci için bütün pazarlar tek sütunda ("Mk"): "kod=ortalama oran" boşlukla ayrılır.
+# Yalnızca motorun önerebildiği seçenekler saklanır; oranı olmayan seçenek motor tarafından hiç hesaplanmaz.
+#   1 X 2 | O2.5 U2.5 (toplam gol) | HO1.5 HU1.5 / AO.. AU.. (ev / deplasman golü) | BY BN (KG Var / Yok)
+#   1Y 1N XY XN 2Y 2N (MS & KG) | 1O2.5 1U2.5 XO.. 2U.. (MS & Alt/Üst) | YO2.5 YU2.5 NO2.5 NU2.5 (KG & Alt/Üst)
+#   CO9.5 CU9.5 (toplam korner) | C1 C2 (daha çok korner) | KO4.5 KU4.5 (toplam kart)
+_RES = {"Home": "1", "Draw": "X", "Away": "2"}
+_OU = re.compile(r"(Over|Under)\s+(\d+\.5)$")
+
+
+def _book_keys(bid, value):
+    """Bir bahis seçeneğinin motor kodu (bilinmeyen / gereksiz seçenek: None)."""
+    v = str(value).strip()
+    if bid == 1:
+        return _RES.get(v)
+    if bid in (5, 16, 17, 45, 80):
+        m = _OU.match(v)
+        if not m:
+            return None
+        pre = {5: "", 16: "H", 17: "A", 45: "C", 80: "K"}[bid]
+        return f"{pre}{m.group(1)[0]}{m.group(2)}"
+    if bid == 8:
+        return {"Yes": "BY", "No": "BN"}.get(v)
+    if bid == 24:
+        r, _, b = v.partition("/")
+        return f"{_RES[r]}{b[0]}" if r in _RES and b in ("Yes", "No") else None
+    if bid == 25:
+        r, _, t = v.partition("/")
+        m = _OU.match(t)
+        return f"{_RES[r]}{m.group(1)[0]}{m.group(2)}" if r in _RES and m else None
+    if bid == 49:
+        m = re.match(r"([ou])/(yes|no)\s+(\d+\.5)$", v)
+        return f"{'Y' if m.group(2) == 'yes' else 'N'}{m.group(1).upper()}{m.group(3)}" if m else None
+    if bid == 55:
+        return {"Home": "C1", "Away": "C2"}.get(v)
+    return None
+
+
+# motorun kullandığı çizgiler (Simulator ile aynı); 1,30 ve altındaki oranlar hiçbir zaman önerilmediği için saklanmaz
+# (piyasa uydurmasında gereken ana pazarlar hariç)
+_LINES = {"": (0.5, 4.5), "H": (0.5, 2.5), "A": (0.5, 2.5), "C": (5.5, 13.5), "K": (1.5, 7.5),
+          "1": (1.5, 2.5), "X": (1.5, 2.5), "2": (1.5, 2.5), "Y": (2.5, 2.5), "N": (2.5, 2.5)}
+_FIT = {"1", "X", "2", "O2.5", "U2.5", "BY", "BN"}
+MIN_BOOK_ODD = 1.30
+
+
+def _keep(k, x):
+    if k in _FIT:
+        return True
+    if x <= MIN_BOOK_ODD:
+        return False
+    m = re.match(r"([HACK12XYN]?)[OU](\d+\.5)$", k)
+    if m:
+        lo, hi = _LINES[m.group(1)]
+        return lo <= float(m.group(2)) <= hi
+    return True
+
+
+def market_book(item):
+    acc = {}
+    for b in item.get("bookmakers") or []:
+        for bt in b.get("bets") or []:
+            bid = bt.get("id")
+            if bid not in (1, 5, 8, 16, 17, 24, 25, 45, 49, 55, 80):
+                continue
+            seen = set()
+            for v in bt.get("values") or []:
+                k = _book_keys(bid, v.get("value"))
+                if not k or k in seen:
+                    continue
+                try:
+                    x = float(v.get("odd"))
+                except (TypeError, ValueError):
+                    continue
+                if math.isfinite(x) and 1.0 < x < 1000:
+                    seen.add(k)
+                    acc.setdefault(k, []).append(x)
+    return " ".join(f"{k}={_avg(xs):g}" for k, xs in sorted(acc.items()) if _avg(xs) and _keep(k, _avg(xs)))
 
 
 def extras(client, cur, comps, stores, now, log):
@@ -513,10 +597,8 @@ def extras(client, cur, comps, stores, now, log):
     squads = load_side(cur, "squads")
     prof = load_side(cur, "profiles")
     try:
-        # 1) oranlar: önümüzdeki 10 günde maçı olan ligler; maç başlayınca oran donar
+        # 1) oranlar: önümüzdeki 10 günde maçı olan ligler ve kupalar; maç başlayınca oran donar
         for code in comps:
-            if code not in DOMESTIC:
-                continue
             rows = stores[(cur, code)].values()
             soon = [r for r in rows if r["st"] not in FINISHED | DEAD and now < kickoff(r) < now + timedelta(days=10)]
             missing = [r for r in rows if r["st"] in FINISHED and str(r["id"]) not in odds
@@ -540,7 +622,7 @@ def extras(client, cur, comps, stores, now, log):
                 if str(fid) in odds and kickoff(r) <= now:
                     continue
                 o = summarize_odds(it)
-                if "AvgH" in o:
+                if "AvgH" in o or "Mk" in o:
                     odds[str(fid)] = o
         # 2) puan durumu (ligler: puan silme cezaları ve resmi sıra; Avrupa: lig aşaması tablosu)
         for code in comps:
@@ -998,7 +1080,7 @@ def fetch_tkf_groups(client, season, rows):
             json.dump(out, f, sort_keys=True)
 
 
-def export(stores, names, out_dir, log):
+def export(stores, names, out_dir, log, odds=None):
     unknown_rounds = set()
     for (s, code), st in sorted(stores.items()):
         sc = season_code(s)
@@ -1086,6 +1168,9 @@ def export(stores, names, out_dir, log):
                 lg = leg.get(r["id"])
                 if lg:
                     row["Leg"] = lg[0]
+                mk = ((odds or {}).get(str(r["id"])) or {}).get("Mk")
+                if mk:
+                    row["Mk"] = mk
                 if fin:
                     hg, ag = r["g"]
                     et = r["st"] in ("AET",) or (r["st"] == "PEN" and not (code in NO_EXTRA_TIME and stg != "final"))
