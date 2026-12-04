@@ -437,7 +437,11 @@ def expected_xi(tid, ko, past, injured, squad):
         if pid in doubt:
             slot[5] = 1
         taken.add(pid)
-    return {"f": blu.get("f"), "b": br["id"], "bd": london(br).date().isoformat(), "p": xi}
+    out = {"f": blu.get("f"), "b": br["id"], "bd": london(br).date().isoformat(), "p": xi}
+    coach = (blu.get("c") or [None, None])[1]
+    if coach:
+        out["c"] = coach
+    return out
 
 
 LEADERS = 25
