@@ -234,12 +234,16 @@ def write_players(stores, names, cur, data, squads, prof, lib_names, now, log):
             day = london(r).date().isoformat()
             for side, (tid, opp) in enumerate(((r["h"][0], r["a"][0]), (r["a"][0], r["h"][0]))):
                 gf, ga = (r["g"][0], r["g"][1]) if side == 0 else (r["g"][1], r["g"][0])
-                for pid, nm, mins, pos, sub, g, a, sh, sot, sav, conc, yc, rc in pl.get(str(tid), []):
+                for row in pl.get(str(tid), []):
+                    pid, nm, mins, pos, sub, g, a, sh, sot, sav, conc, yc, rc = row[:13]
+                    rating = row[13] if len(row) > 13 else None
                     if not pid:
                         continue
+                    # 19. alan: maç puanı (0-10, yoksa null) — form grafiği
                     logs.setdefault((tid, pid), []).append(
                         [str(r["id"]), day, code, str(tid), str(opp), "H" if side == 0 else "A", gf, ga,
-                         0 if sub else 1, mins, g, a, sh, sot, yc, rc, sav, conc if (pos or "").upper() == "G" else 0])
+                         0 if sub else 1, mins, g, a, sh, sot, yc, rc, sav, conc if (pos or "").upper() == "G" else 0,
+                         rating])
                     x = seen.setdefault(pid, {"n": nm, "pos": {}})
                     if pos:
                         x["pos"][pos] = x["pos"].get(pos, 0) + 1

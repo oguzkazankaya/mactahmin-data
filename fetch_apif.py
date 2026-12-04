@@ -274,9 +274,21 @@ def compact_detail(f):
     return det
 
 
+def _rating(v):
+    try:
+        x = float(v)
+    except (TypeError, ValueError):
+        return None
+    return round(x, 2) if math.isfinite(x) and 0 < x <= 10 else None
+
+
+PL_FIELDS = 14   # compact_players satır uzunluğu (maç puanı eklenmeden önceki kayıtlar 13 alanlı)
+
+
 def compact_players(f):
     """Maçtaki oyuncu istatistikleri: takım kimliği -> [[kimlik, ad, dakika, mevki, yedek mi, gol, asist, şut,
-    isabetli şut, kurtarış, yenilen gol, sarı, kırmızı], ...]. Yalnızca sahaya çıkanlar."""
+    isabetli şut, kurtarış, yenilen gol, sarı, kırmızı, maç puanı], ...]. Yalnızca sahaya çıkanlar.
+    Maç puanı: API-Football'un oyuncuya verdiği 0-10 performans puanı (form grafiği; kısa süre oynayana verilmeyebilir)."""
     out = {}
     for t in f.get("players") or []:
         tid = (t.get("team") or {}).get("id")
@@ -293,7 +305,8 @@ def compact_players(f):
             cd = st.get("cards") or {}
             rows.append([p.get("id"), p.get("name"), mins, g.get("position"), 1 if g.get("substitute") else 0,
                          gl.get("total") or 0, gl.get("assists") or 0, sh.get("total") or 0, sh.get("on") or 0,
-                         gl.get("saves") or 0, gl.get("conceded") or 0, cd.get("yellow") or 0, cd.get("red") or 0])
+                         gl.get("saves") or 0, gl.get("conceded") or 0, cd.get("yellow") or 0, cd.get("red") or 0,
+                         _rating(g.get("rating"))])
         out[str(tid)] = rows
     return out
 
@@ -307,10 +320,18 @@ def needs_detail(r, now, code, cur_season=False):
     istatistikleri (oyuncu sayfaları için) olmadan donmuş maç bir kez daha istenir."""
     if r["st"] not in FINISHED:
         return False
-    if r.get("fin") and not (cur_season and "pl" not in (r.get("det") or {"pl": 1})):
+    if r.get("fin") and not (cur_season and _players_stale(r)):
         return False
     stg = stage_of(code, r["r"])
     return stg is not None and not stg.startswith("?")
+
+
+def _players_stale(r):
+    """Süren sezonda oyuncu istatistikleri eksik ya da maç puanı eklenmeden önce alınmış (bir kez yeniden istenir)"""
+    det = r.get("det") or {"pl": {}}
+    if "pl" not in det:
+        return True
+    return any(len(row) < PL_FIELDS for rows in det["pl"].values() for row in rows)
 
 
 def finalize(r, now):
