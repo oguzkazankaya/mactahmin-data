@@ -24,6 +24,7 @@ import json
 import math
 import os
 import re
+import unicodedata
 import sys
 import time
 import urllib.parse
@@ -497,7 +498,7 @@ def _avg(xs):
     return round(sum(xs) / len(xs), 2) if xs else None
 
 
-def summarize_odds(item):
+def summarize_odds(item, teams=None, season=None):
     """Bir maçın bütün bahis şirketlerinin oranları -> football-data sütunları (ortalama ve Bet365).
     Asya handikabı: iki tarafın oranı birbirine en yakın çizgi (football-data'daki AHh gibi, ev sahibine göre)."""
     h, d, a, o, u = [], [], [], [], []
@@ -541,7 +542,7 @@ def summarize_odds(item):
         out.update({"AHh": ln, "AvgAHH": _avg(e["h"]), "AvgAHA": _avg(e["a"])})
         if e["b365"]:
             out.update({"B365AHH": e["b365"][0], "B365AHA": e["b365"][1]})
-    mk = market_book(item)
+    mk = market_book(item, teams, season)
     if mk:
         out["Mk"] = mk
     out = {k: v for k, v in out.items() if v is not None}
@@ -593,7 +594,77 @@ def _book_keys(bid, value):
         return f"{'Y' if m.group(2) == 'yes' else 'N'}{m.group(1).upper()}{m.group(3)}" if m else None
     if bid == 55:
         return {"Home": "C1", "Away": "C2"}.get(v)
+    # özel pazarlar (sürpriz tahmin adayları): maçta kırmızı kart, geriden gelip kazanma
+    if bid == 86:
+        return {"Yes": "RY", "No": "RN"}.get(v)
+    if bid in (124, 129):
+        return {"Yes": "W1" if bid == 124 else "W2"}.get(v)
     return None
+
+
+def _norm_tokens(s):
+    """Ad karşılaştırması için: aksanlar ve noktalama atılır, küçük harf (Türkçe ı/İ dahil)"""
+    s = str(s or "").replace("ı", "i").replace("İ", "I").replace("ø", "o").replace("Ø", "O").replace("ß", "ss")
+    s = unicodedata.normalize("NFKD", s)
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    return [t for t in re.split(r"[^a-z]+", s.replace(".", ". ")) if t] , s
+
+
+_TEAM_PLAYERS = {}
+
+
+def team_players(season, team):
+    """Takımın oyuncuları [(kimlik, [tam ad, kısa ad])]: data/players/<sezon>/team/<API kimliği>.json (herkese açık)"""
+    key = (str(season), str(team))
+    if key not in _TEAM_PLAYERS:
+        out = []
+        path = os.path.join(ROOT, "data", "players", str(season), "team", f"{team}.json")
+        try:
+            with open(path, encoding="utf-8") as f:
+                for p in json.load(f).get("players") or []:
+                    if p.get("id"):
+                        out.append((str(p["id"]), [x for x in (p.get("name"), p.get("short")) if x]))
+        except (OSError, ValueError):
+            pass
+        _TEAM_PLAYERS[key] = out
+    return _TEAM_PLAYERS[key]
+
+
+def _name_match(bet, known, loose=False):
+    """Bahis şirketinin adı ("Levi Colwill") bilinen adla ("Levi Samuels Colwill", "L. Colwill", "Pedri") aynı kişi mi.
+    Sıkı: aynı ad; ya da ilk sözcük aynı ve bütün sözcükler sırayla geçiyor; ya da baş harf + soyad.
+    Gevşek ([loose]): soyadı geçiyor ve ilk harf tutuyor ("Danny Welbeck" = "Daniel ... Welbeck")."""
+    b, _ = _norm_tokens(bet)
+    raw = str(known or "").strip()
+    p, _ = _norm_tokens(raw)
+    if not b or not p:
+        return False
+    if re.match(r"^\w{1,2}\.\s", raw, re.UNICODE):
+        rest = p[1:]
+        return bool(rest) and b[0][0] == p[0][0] and len(b) > len(rest) and b[-len(rest):] == rest
+    if b == p:
+        return True
+    if loose:
+        return len(b) >= 2 and b[-1] in p[1:] and b[0][0] == p[0][0]
+    if len(b) < 2 or b[0] != p[0]:
+        return False
+    it = iter(p)
+    return all(t in it for t in b)
+
+
+def scorer_ids(names, teams, season):
+    """Gol atar pazarındaki adlar → oyuncu kimliği; yalnızca maçın iki takımının oyuncularında, tek eşleşme varsa
+    (önce sıkı kural, eşleşme yoksa gevşek kural)"""
+    pool = [x for t in teams for x in team_players(season, t)]
+    out = {}
+    for n in names:
+        for loose in (False, True):
+            hits = {pid for pid, known in pool if any(_name_match(n, k, loose) for k in known)}
+            if hits:
+                if len(hits) == 1:
+                    out[n] = hits.pop()
+                break
+    return out
 
 
 # motorun kullandığı çizgiler (Simulator ile aynı); 1,30 ve altındaki oranlar hiçbir zaman önerilmediği için saklanmaz
@@ -616,12 +687,32 @@ def _keep(k, x):
     return True
 
 
-def market_book(item):
+# gol atar (92): oranı bundan yüksek oyuncular saklanmaz (olasılığı ~%10'un altında, sürpriz olamaz)
+MAX_SCORER_ODD = 10.0
+
+
+def market_book(item, teams=None, season=None):
+    """Bütün pazarların ortalama oranları ("kod=oran" boşlukla). [teams] (ev, deplasman API kimliği) ve [season]
+    verilirse oyuncu gol atar oranları da "G<oyuncu kimliği>" koduyla eklenir (ad dizinle eşleşmezse atlanır)."""
     acc = {}
     for b in item.get("bookmakers") or []:
         for bt in b.get("bets") or []:
             bid = bt.get("id")
-            if bid not in (1, 5, 8, 16, 17, 24, 25, 45, 49, 55, 80):
+            if bid == 92 and teams and season:
+                vals = [v for v in bt.get("values") or [] if v.get("value")]
+                ids = scorer_ids([v["value"] for v in vals], teams, season)
+                seen = set()
+                for v in vals:
+                    pid = ids.get(v["value"])
+                    try:
+                        x = float(v.get("odd"))
+                    except (TypeError, ValueError):
+                        continue
+                    if pid and pid not in seen and math.isfinite(x) and MIN_BOOK_ODD < x <= MAX_SCORER_ODD:
+                        seen.add(pid)
+                        acc.setdefault("G" + pid, []).append(x)
+                continue
+            if bid not in (1, 5, 8, 16, 17, 24, 25, 45, 49, 55, 80, 86, 124, 129):
                 continue
             seen = set()
             for v in bt.get("values") or []:
@@ -680,7 +771,7 @@ def extras(client, cur, comps, stores, now, log):
                     continue
                 if str(fid) in odds and kickoff(r) <= now:
                     continue
-                o = summarize_odds(it)
+                o = summarize_odds(it, (r["h"][0], r["a"][0]), season_code(cur))
                 if "AvgH" in o or "Mk" in o:
                     keep_matchday(odds.get(str(fid)), o, kickoff(r), now)
                     odds[str(fid)] = o

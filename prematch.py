@@ -137,7 +137,7 @@ def main():
             last = when(r.get("OddsAt"))
             if fresh_lineup or last is None or now - last >= ODDS_EVERY:
                 items = client.get("odds", fixture=fid) or []
-                mk = A.market_book(items[0]) if items else ""
+                mk = A.market_book(items[0], (r["HomeApi"], r["AwayApi"]), sc) if items else ""
                 if mk:
                     r.update({"Mk": mk, "OddsAt": now.isoformat(timespec="minutes")})
     except A.Stop as e:
