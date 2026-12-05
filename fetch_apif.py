@@ -64,7 +64,7 @@ CUP_FIELDS = ["Id", "Div", "Date", "Time", "HomeTeam", "AwayTeam", "FTHG", "FTAG
               "HS", "AS", "HST", "AST", "HC", "AC", "HY", "AY", "HR", "AR", "Status",
               "HomeElo", "AwayElo", "PH", "PD", "PA", "POver25",
               "Stage", "Leg", "AggHome", "AggAway", "Advance", "Note", "Neutral", "ET", "RegHG", "RegAG", "Pv",
-              "HomeId", "AwayId", "Mk"]
+              "HomeId", "AwayId", "Mk", "Mk0"]
 
 
 def season_code(y):
@@ -549,6 +549,18 @@ def summarize_odds(item):
     return out
 
 
+def keep_opening(prev, o):
+    """Açılış oranı: maçın ilk görülen tam oran defteri ("Mk0", zamanı "t0") her yenilemede korunur; "Mk" son oranı
+    tutar. Açılıştan son orana kayma (piyasanın hangi tarafa döndüğü) maç öncesi motor için ölçülebilsin. Kayıttan önce
+    saklanmış maçlarda elimizdeki en eski defter açılış sayılır."""
+    if prev and prev.get("Mk0"):
+        o["Mk0"], o["t0"] = prev["Mk0"], prev.get("t0")
+    elif prev and prev.get("Mk"):
+        o["Mk0"], o["t0"] = prev["Mk"], prev.get("t")
+    elif o.get("Mk"):
+        o["Mk0"], o["t0"] = o["Mk"], o.get("t")
+
+
 # Motorun piyasa beklentisi ve öneri süzgeci için bütün pazarlar tek sütunda ("Mk"): "kod=ortalama oran" boşlukla ayrılır.
 # Yalnızca motorun önerebildiği seçenekler saklanır; oranı olmayan seçenek motor tarafından hiç hesaplanmaz.
 #   1 X 2 | O2.5 U2.5 (toplam gol) | HO1.5 HU1.5 / AO.. AU.. (ev / deplasman golü) | BY BN (KG Var / Yok)
@@ -672,6 +684,7 @@ def extras(client, cur, comps, stores, now, log):
                     continue
                 o = summarize_odds(it)
                 if "AvgH" in o or "Mk" in o:
+                    keep_opening(odds.get(str(fid)), o)
                     odds[str(fid)] = o
         # 2) puan durumu (ligler: puan silme cezaları ve resmi sıra; Avrupa: lig aşaması tablosu)
         for code in comps:
@@ -1271,6 +1284,9 @@ def export(stores, names, out_dir, log, odds=None):
                 mk = ((odds or {}).get(str(r["id"])) or {}).get("Mk")
                 if mk:
                     row["Mk"] = mk
+                mk0 = ((odds or {}).get(str(r["id"])) or {}).get("Mk0")
+                if mk0:
+                    row["Mk0"] = mk0
                 if fin:
                     hg, ag = r["g"]
                     et = r["st"] in ("AET",) or (r["st"] == "PEN" and not (code in NO_EXTRA_TIME and stg != "final"))

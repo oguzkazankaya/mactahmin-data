@@ -25,8 +25,9 @@ import fetch_apif as A
 
 ODDS_FIELDS = ["AvgH", "AvgD", "AvgA", "Avg>2.5", "Avg<2.5", "AHh", "AvgAHH", "AvgAHA",
                "B365H", "B365D", "B365A", "B365>2.5", "B365<2.5", "B365AHH", "B365AHA",
-               # motorun piyasa beklentisi ve öneri süzgeci: bütün pazarların ortalama oranları (fetch_apif.market_book)
-               "Mk"]
+               # motorun piyasa beklentisi ve öneri süzgeci: bütün pazarların ortalama oranları (fetch_apif.market_book);
+               # Mk0: açılış oranları (ilk görülen defter, fetch_apif.keep_opening)
+               "Mk", "Mk0"]
 LEAGUE_OUT = A.LEAGUE_FIELDS + ODDS_FIELDS
 POS = {"goalkeeper": "G", "defender": "D", "midfielder": "M", "attacker": "F", "g": "G", "d": "D", "m": "M", "f": "F"}
 MEDIA = "https://media.api-sports.io/football"
