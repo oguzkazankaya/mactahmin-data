@@ -140,9 +140,9 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 29/11/2026,18:30,Arezzo,Pisa,post,1
 30/11/2026,19:30,Catanzaro,Avellino,post,1
 04/12/2026,19:30,Pisa,Sampdoria,post,1
-05/12/2026,14:00,Cesena,Carrarese,pre,1
-05/12/2026,14:00,Mantova,Ascoli,pre,1
-05/12/2026,14:00,Modena,Arezzo,pre,1
+05/12/2026,14:00,Cesena,Carrarese,post,1
+05/12/2026,14:00,Mantova,Ascoli,post,1
+05/12/2026,14:00,Modena,Arezzo,in,1
 05/12/2026,16:15,Padova,Vicenza,pre,1
 05/12/2026,18:30,Juve Stabia,Benevento,pre,1
 06/12/2026,14:00,Avellino,Sudtirol,pre,1

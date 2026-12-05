@@ -99,11 +99,11 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 29/11/2026,16:30,Hoffenheim,Augsburg,post,1
 29/11/2026,18:30,Dortmund,Leverkusen,post,1
 04/12/2026,19:30,Bayern Munich,Paderborn,post,1
-05/12/2026,14:30,RB Leipzig,Mainz,pre,1
-05/12/2026,14:30,Leverkusen,M'gladbach,pre,1
-05/12/2026,14:30,Freiburg,Hoffenheim,pre,1
-05/12/2026,14:30,Augsburg,FC Koln,pre,1
-05/12/2026,14:30,Union Berlin,Hamburg,pre,1
+05/12/2026,14:30,RB Leipzig,Mainz,in,1
+05/12/2026,14:30,Leverkusen,M'gladbach,in,1
+05/12/2026,14:30,Freiburg,Hoffenheim,in,1
+05/12/2026,14:30,Augsburg,FC Koln,in,1
+05/12/2026,14:30,Union Berlin,Hamburg,in,1
 05/12/2026,17:30,Ein Frankfurt,Werder Bremen,pre,1
 06/12/2026,14:30,Schalke 04,Dortmund,pre,1
 06/12/2026,16:30,Elversberg,Stuttgart,pre,1

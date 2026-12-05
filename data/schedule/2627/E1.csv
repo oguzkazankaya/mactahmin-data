@@ -216,16 +216,16 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 28/11/2026,15:00,Wrexham,Portsmouth,post,1
 29/11/2026,12:00,Swansea,Cardiff,post,1
 04/12/2026,20:00,Sheffield United,West Ham,post,1
-05/12/2026,12:30,Bolton,Blackburn,in,1
-05/12/2026,12:30,Bristol City,Swansea,in,1
-05/12/2026,12:30,Middlesbrough,Derby,in,1
-05/12/2026,12:30,Watford,Millwall,in,1
-05/12/2026,15:00,Cardiff,Lincoln,pre,1
-05/12/2026,15:00,Charlton,Birmingham,pre,1
-05/12/2026,15:00,Norwich,Wrexham,pre,1
-05/12/2026,15:00,Portsmouth,West Brom,pre,1
-05/12/2026,15:00,Stoke,QPR,pre,1
-05/12/2026,15:00,Wolves,Southampton,pre,1
+05/12/2026,12:30,Bolton,Blackburn,post,1
+05/12/2026,12:30,Bristol City,Swansea,post,1
+05/12/2026,12:30,Middlesbrough,Derby,post,1
+05/12/2026,12:30,Watford,Millwall,post,1
+05/12/2026,15:00,Cardiff,Lincoln,in,1
+05/12/2026,15:00,Charlton,Birmingham,in,1
+05/12/2026,15:00,Norwich,Wrexham,in,1
+05/12/2026,15:00,Portsmouth,West Brom,in,1
+05/12/2026,15:00,Stoke,QPR,in,1
+05/12/2026,15:00,Wolves,Southampton,in,1
 06/12/2026,12:00,Burnley,Preston,pre,1
 08/12/2026,19:45,Blackburn,Norwich,pre,1
 08/12/2026,19:45,Millwall,Sheffield United,pre,1
