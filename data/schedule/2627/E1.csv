@@ -216,10 +216,10 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 28/11/2026,15:00,Wrexham,Portsmouth,post,1
 29/11/2026,12:00,Swansea,Cardiff,post,1
 04/12/2026,20:00,Sheffield United,West Ham,post,1
-05/12/2026,12:30,Bolton,Blackburn,pre,1
-05/12/2026,12:30,Bristol City,Swansea,pre,1
-05/12/2026,12:30,Middlesbrough,Derby,pre,1
-05/12/2026,12:30,Watford,Millwall,pre,1
+05/12/2026,12:30,Bolton,Blackburn,in,1
+05/12/2026,12:30,Bristol City,Swansea,in,1
+05/12/2026,12:30,Middlesbrough,Derby,in,1
+05/12/2026,12:30,Watford,Millwall,in,1
 05/12/2026,15:00,Cardiff,Lincoln,pre,1
 05/12/2026,15:00,Charlton,Birmingham,pre,1
 05/12/2026,15:00,Norwich,Wrexham,pre,1
