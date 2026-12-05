@@ -102,7 +102,7 @@ Aston Villa,Aston Villa,66,Aston Villa,AVL,https://media.api-sports.io/football/
 Astur CF,Astur CF,25030,Astur CF,,https://media.api-sports.io/football/teams/25030.png,,25030
 Atalanta,Atalanta,499,Atalanta,ATA,https://media.api-sports.io/football/teams/499.png,CIT|I1|UECL,499
 Ath Bilbao,Athletic Club,531,Athletic,ATH,https://media.api-sports.io/football/teams/531.png,CDR|SP1,531
-Ath Madrid,Atlético Madrid,530,Atlético,ATM,https://media.api-sports.io/football/teams/530.png,SP1|UCL,530
+Ath Madrid,Atlético Madrid,530,Atlético,ATM,https://media.api-sports.io/football/teams/530.png,CDR|SP1|UCL,530
 Atlas Paillade,Atlas Paillade,,Atlas Paillade,,,CDF,
 Atletico Astorga,Atletico Astorga,,Atletico Astorga,,,,
 Atlètic Lleida,Atlètic Lleida,24574,Atlètic Lleida,,https://media.api-sports.io/football/teams/24574.png,,24574
@@ -140,7 +140,7 @@ Balıkesirspor,Balıkesirspor,3568,Balıkesirspor,,https://media.api-sports.io/f
 Bandırmaspor,Bandırmaspor,3584,Bandırmaspor,,https://media.api-sports.io/football/teams/3584.png,T2|TKF,3584
 Barakaldo,Barakaldo,5251,Barakaldo,,https://media.api-sports.io/football/teams/5251.png,CDR,5251
 Barbastro,Barbastro,9879,Barbastro,,https://media.api-sports.io/football/teams/9879.png,,9879
-Barcelona,Barcelona,529,Barcelona,BAR,https://media.api-sports.io/football/teams/529.png,SP1|UCL,529
+Barcelona,Barcelona,529,Barcelona,BAR,https://media.api-sports.io/football/teams/529.png,CDR|SP1|UCL,529
 Bari,Bari,508,Bari,BAR,https://media.api-sports.io/football/teams/508.png,,508
 Barnet,Barnet,1369,Barnet,,https://media.api-sports.io/football/teams/1369.png,EFL|FAC,1369
 Barnsley,Barnsley,747,Barnsley,,https://media.api-sports.io/football/teams/747.png,EFL|FAC,747
@@ -841,7 +841,7 @@ RC Saint-Joseph,RC Saint-Joseph,25370,RC Saint-Joseph,,https://media.api-sports.
 Reading,Reading,53,Reading,,https://media.api-sports.io/football/teams/53.png,EFL|FAC,53
 Real Aviles Industrial,Real Aviles Industrial,,Real Aviles Industrial,,,,
 Real Jaen CF,Real Jaen CF,5274,Real Jaen CF,,https://media.api-sports.io/football/teams/5274.png,CDR,5274
-Real Madrid,Real Madrid,541,Real Madrid,RMA,https://media.api-sports.io/football/teams/541.png,SP1|UCL,541
+Real Madrid,Real Madrid,541,Real Madrid,RMA,https://media.api-sports.io/football/teams/541.png,CDR|SP1|UCL,541
 Real Murcia,Real Murcia,5275,Real Murcia,,https://media.api-sports.io/football/teams/5275.png,,5275
 Real Unión Irun,Real Unión Irun,9586,Real Unión Irun,,https://media.api-sports.io/football/teams/9586.png,CDR,9586
 Real Ávila,Real Ávila,9736,Real Ávila,,https://media.api-sports.io/football/teams/9736.png,CDR,9736
@@ -962,7 +962,7 @@ Slavia Prague,Slavia Prague,560,Slavia Prague,,https://media.api-sports.io/footb
 Slough Town,Slough Town,4685,Slough Town,,https://media.api-sports.io/football/teams/4685.png,,4685
 Slovan Bratislava,Slovan Bratislava,656,Slovan Bratislava,,https://media.api-sports.io/football/teams/656.png,UCL,656
 Sochaux,Sochaux,115,Sochaux,SOC,https://media.api-sports.io/football/teams/115.png,CDF|F2,115
-Sociedad,Real Sociedad,548,Real Sociedad,RSO,https://media.api-sports.io/football/teams/548.png,SP1|UEL,548
+Sociedad,Real Sociedad,548,Real Sociedad,RSO,https://media.api-sports.io/football/teams/548.png,CDR|SP1|UEL,548
 Sociedad B,Real Sociedad II,9585,Real Sociedad II,RSO2,https://media.api-sports.io/football/teams/9585.png,SP2,9585
 Solihull Moors,Solihull Moors,1834,Solihull Moors,,https://media.api-sports.io/football/teams/1834.png,,1834
 Somaspor,Somaspor,6538,Somaspor,,https://media.api-sports.io/football/teams/6538.png,TKF,6538
