@@ -1,25 +1,25 @@
-Team,P,W,D,L,GF,GA,Pts,Deductions
-Wolves,19,11,5,3,35,20,38,0
-West Brom,19,11,5,3,31,18,38,0
-Stoke,19,12,2,5,28,20,38,0
-Middlesbrough,19,10,6,3,35,23,36,0
-Swansea,19,10,3,6,32,24,33,0
-Birmingham,19,9,5,5,33,21,32,0
-Southampton,19,10,5,4,35,20,31,4
-QPR,19,7,8,4,27,21,29,0
-West Ham,19,7,7,5,40,26,28,0
-Sheffield United,19,7,7,5,28,22,28,0
-Blackburn,19,8,4,7,27,28,28,0
-Norwich,19,8,3,8,37,28,27,0
-Portsmouth,19,7,5,7,22,22,26,0
-Wrexham,19,6,8,5,22,22,26,0
-Bolton,19,7,3,9,29,36,24,0
-Charlton,19,6,5,8,20,27,23,0
-Millwall,19,6,3,10,26,32,21,0
-Cardiff,19,5,6,8,31,38,21,0
-Bristol City,19,5,4,10,19,32,19,0
-Watford,19,4,4,11,14,30,16,0
-Lincoln,19,4,4,11,17,34,16,0
-Burnley,19,2,9,8,26,36,15,0
-Preston,19,3,5,11,20,33,14,0
-Derby,19,2,6,11,15,36,12,0
+Team,P,W,D,L,GF,GA,Pts,Deductions,Zone
+Wolves,19,11,5,3,35,20,38,0,pro
+West Brom,19,11,5,3,31,18,38,0,pro
+Stoke,19,12,2,5,28,20,38,0,propo
+Middlesbrough,19,10,6,3,35,23,36,0,propo
+Swansea,19,10,3,6,32,24,33,0,propo
+Birmingham,19,9,5,5,33,21,32,0,propo
+Southampton,19,10,5,4,35,20,31,4,propo
+QPR,19,7,8,4,27,21,29,0,propo
+West Ham,19,7,7,5,40,26,28,0,
+Sheffield United,19,7,7,5,28,22,28,0,
+Blackburn,19,8,4,7,27,28,28,0,
+Norwich,19,8,3,8,37,28,27,0,
+Portsmouth,19,7,5,7,22,22,26,0,
+Wrexham,19,6,8,5,22,22,26,0,
+Bolton,19,7,3,9,29,36,24,0,
+Charlton,19,6,5,8,20,27,23,0,
+Millwall,19,6,3,10,26,32,21,0,
+Cardiff,19,5,6,8,31,38,21,0,
+Bristol City,19,5,4,10,19,32,19,0,
+Watford,19,4,4,11,14,30,16,0,
+Lincoln,19,4,4,11,17,34,16,0,
+Burnley,19,2,9,8,26,36,15,0,rel
+Preston,19,3,5,11,20,33,14,0,rel
+Derby,19,2,6,11,15,36,12,0,rel
