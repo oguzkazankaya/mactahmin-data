@@ -160,7 +160,7 @@ Benfica,Benfica,211,Benfica,,https://media.api-sports.io/football/teams/211.png,
 Bergantiños,Bergantiños,,Bergantiños,,,,
 Bergerac Périgord FC,Bergerac Périgord FC,3022,Bergerac Périgord FC,,https://media.api-sports.io/football/teams/3022.png,,3022
 Berkhamsted,Berkhamsted,7214,Berkhamsted,,https://media.api-sports.io/football/teams/7214.png,FAC,7214
-Besiktas,Besiktas,549,Besiktas,BES,https://media.api-sports.io/football/teams/549.png,T1|UEL,549
+Besiktas,Besiktas,549,Besiktas,BES,https://media.api-sports.io/football/teams/549.png,T1|TKF|UEL,549
 Betis,Real Betis,543,Betis,BET,https://media.api-sports.io/football/teams/543.png,CDR|SP1|UCL,543
 Betis CF,Betis CF,26728,Betis CF,,https://media.api-sports.io/football/teams/26728.png,,26728
 Beyoğlu Yeni Çarşı,Beyoğlu Yeni Çarşı,7406,Beyoğlu Yeni Çarşı,,https://media.api-sports.io/football/teams/7406.png,TKF,7406
@@ -222,7 +222,7 @@ Bursa Yıldırım,Bursa Yıldırım,6517,Bursa Yıldırım,,https://media.api-sp
 Bursaspor,Bursaspor,1003,Bursaspor,,https://media.api-sports.io/football/teams/1003.png,T2|TKF,1003
 Burton Albion,Burton Albion,748,Burton Albion,,https://media.api-sports.io/football/teams/748.png,EFL|FAC,748
 Buxton,Buxton,7706,Buxton,,https://media.api-sports.io/football/teams/7706.png,,7706
-Buyuksehyr,Istanbul Basaksehir,564,Istanbul BB,IBFK,https://media.api-sports.io/football/teams/564.png,T1,564
+Buyuksehyr,Istanbul Basaksehir,564,Istanbul BB,IBFK,https://media.api-sports.io/football/teams/564.png,T1|TKF,564
 Büyükçekmece Gücü,Büyükçekmece Gücü,24603,Büyükçekmece Gücü,,https://media.api-sports.io/football/teams/24603.png,TKF,24603
 Büyükçekmece Tepecik,Büyükçekmece Tepecik,7424,Büyükçekmece Tepecik,,https://media.api-sports.io/football/teams/7424.png,,7424
 CA Boulay,CA Boulay,,CA Boulay,,,CDF,
@@ -444,7 +444,7 @@ FC Zorya Luhansk,FC Zorya Luhansk,599,FC Zorya Luhansk,,https://media.api-sports
 FCSB,FCSB,559,FCSB,,https://media.api-sports.io/football/teams/559.png,,559
 FCSR Haguenau,FCSR Haguenau,3058,FCSR Haguenau,,https://media.api-sports.io/football/teams/3058.png,,3058
 Feignies,Feignies,3176,Feignies,,https://media.api-sports.io/football/teams/3176.png,,3176
-Fenerbahce,Fenerbahce,611,Fenerbahce,FEN,https://media.api-sports.io/football/teams/611.png,T1|UCL,611
+Fenerbahce,Fenerbahce,611,Fenerbahce,FEN,https://media.api-sports.io/football/teams/611.png,T1|TKF|UCL,611
 FeralpiSalo,FeralpiSalo,884,FeralpiSalo,FER,https://media.api-sports.io/football/teams/884.png,,884
 Ferencvaros,Ferencvaros,651,Ferencvaros,,https://media.api-sports.io/football/teams/651.png,UEL,651
 Ferrol,Racing Ferrol,9409,Racing Ferro,FER,https://media.api-sports.io/football/teams/9409.png,,9409
@@ -471,7 +471,7 @@ FV Engers 07,FV Engers 07,,FV Engers 07,,,,
 FV Illertissen,FV Illertissen,9330,FV Illertissen,,https://media.api-sports.io/football/teams/9330.png,,9330
 Gainsborough Trinity,Gainsborough Trinity,4691,Gainsborough Trinity,,https://media.api-sports.io/football/teams/4691.png,,4691
 Galata,Galata,26465,Galata,,https://media.api-sports.io/football/teams/26465.png,TKF,26465
-Galatasaray,Galatasaray,645,Galatasaray,GAL,https://media.api-sports.io/football/teams/645.png,T1|UCL,645
+Galatasaray,Galatasaray,645,Galatasaray,GAL,https://media.api-sports.io/football/teams/645.png,T1|TKF|UCL,645
 Gateshead,Gateshead,1823,Gateshead,,https://media.api-sports.io/football/teams/1823.png,,1823
 Gaziantep,Gaziantep FK,3573,Gaziantep,GAZ,https://media.api-sports.io/football/teams/3573.png,T1|TKF,3573
 Gaziemir,Gaziemir,28388,Gaziemir,,https://media.api-sports.io/football/teams/28388.png,TKF,28388
@@ -1050,7 +1050,7 @@ Tottenham,Tottenham Hotspur,47,Spurs,TOT,https://media.api-sports.io/football/te
 Toulouse,Toulouse,96,Toulouse,TOU,https://media.api-sports.io/football/teams/96.png,CDF|F1,96
 Tourcoing,Tourcoing,,Tourcoing,,,CDF,
 Tours,Tours,,Tours,,,,
-Trabzonspor,Trabzonspor,998,Trabzonspor,TRAB,https://media.api-sports.io/football/teams/998.png,T1|UECL,998
+Trabzonspor,Trabzonspor,998,Trabzonspor,TRAB,https://media.api-sports.io/football/teams/998.png,T1|TKF|UECL,998
 Tranmere Rovers,Tranmere Rovers,1381,Tranmere Rovers,,https://media.api-sports.io/football/teams/1381.png,EFL,1381
 Trelissac FC,Trelissac FC,9246,Trelissac FC,,https://media.api-sports.io/football/teams/9246.png,CDF,9246
 Tremblay,Tremblay,13714,Tremblay,,https://media.api-sports.io/football/teams/13714.png,CDF,13714

@@ -132,9 +132,9 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 04/12/2026,19:45,Bologna,Roma,post,1
 05/12/2026,14:00,Monza,Como,post,1
 05/12/2026,17:00,Frosinone,Inter,post,1
-05/12/2026,19:45,Napoli,Lecce,pre,1
-06/12/2026,11:30,Genoa,Torino,pre,1
-06/12/2026,14:00,Lazio,Atalanta,pre,1
+05/12/2026,19:45,Napoli,Lecce,post,1
+06/12/2026,11:30,Genoa,Torino,post,1
+06/12/2026,14:00,Lazio,Atalanta,in,1
 06/12/2026,17:00,Juventus,Udinese,pre,1
 06/12/2026,19:45,Milan,Parma,pre,1
 07/12/2026,17:30,Venezia,Sassuolo,pre,1

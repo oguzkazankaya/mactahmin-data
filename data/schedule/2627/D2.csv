@@ -121,10 +121,10 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 05/12/2026,12:00,Kaiserslautern,Greuther Furth,post,1
 05/12/2026,12:00,Karlsruhe,Holstein Kiel,post,1
 05/12/2026,12:00,Nurnberg,Bochum,post,1
-05/12/2026,19:30,Hannover,Hertha,pre,1
-06/12/2026,12:30,Darmstadt,Braunschweig,pre,1
-06/12/2026,12:30,St Pauli,Heidenheim,pre,1
-06/12/2026,12:30,Wolfsburg,Magdeburg,pre,1
+05/12/2026,19:30,Hannover,Hertha,post,1
+06/12/2026,12:30,Darmstadt,Braunschweig,post,1
+06/12/2026,12:30,St Pauli,Heidenheim,post,1
+06/12/2026,12:30,Wolfsburg,Magdeburg,post,1
 11/12/2026,17:30,Bielefeld,Kaiserslautern,pre,1
 11/12/2026,17:30,Magdeburg,Nurnberg,pre,1
 12/12/2026,12:00,Braunschweig,Karlsruhe,pre,1

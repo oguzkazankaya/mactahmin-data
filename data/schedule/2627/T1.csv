@@ -120,9 +120,9 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 05/12/2026,10:30,Konyaspor,Gaziantep,post,1
 05/12/2026,13:00,Amedspor,Alanyaspor,post,1
 05/12/2026,16:00,Buyuksehyr,Fenerbahce,post,1
-06/12/2026,10:30,Erzurumspor,Kocaelispor,pre,1
-06/12/2026,13:00,Besiktas,Samsunspor,pre,1
-06/12/2026,13:00,Genclerbirligi,Eyupspor,pre,1
+06/12/2026,10:30,Erzurumspor,Kocaelispor,post,1
+06/12/2026,13:00,Besiktas,Samsunspor,post,1
+06/12/2026,13:00,Genclerbirligi,Eyupspor,post,1
 06/12/2026,16:00,Trabzonspor,Corum,pre,1
 07/12/2026,17:00,Kasimpasa,Goztep,pre,1
 11/12/2026,17:00,Corum,Amedspor,pre,1
