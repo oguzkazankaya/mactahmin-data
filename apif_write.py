@@ -7,7 +7,7 @@ eski sürümleri de aynen okur:
   data/schedule/<sezon>/<LİG>.csv   bütün sezon fikstürü
   data/euro|cup/<sezon>/<KOD>.csv   Avrupa ve yerel kupalar
   data/euro/<sezon>/<KOD>_table.csv lig aşaması puan tablosu
-  data/standings/<sezon>/<LİG>.csv  resmi puan durumu (puan silme cezaları)
+  data/standings/<sezon>/<LİG>.csv  resmi puan durumu (puan silme cezaları, Zone: API açıklamasından sıranın anlamı)
   data/teams.csv                    takım kütüphanesi (Id ve ApiId: API takım kimliği)
   data/players/<sezon>/...          kadrolar, oyuncu bilgileri ve maç maç oyuncu istatistikleri
   data/corrections.csv, verify.txt, updated.txt
@@ -134,6 +134,28 @@ def euro_note(rank):
     return "Eliminated"
 
 
+def zone_code(desc):
+    """Puan durumundaki sıranın anlamı: API-Football standings 'description' alanından (resmi veri; elle kural yok).
+    Kodlar uygulamadaki core/Zones.kt Zone.code ile aynı; tanınmayan açıklama boş (renk çizilmez)."""
+    d = (desc or "").strip().lower()
+    if not d:
+        return ""
+    play = any(k in d for k in ("play off", "play-off", "playoff", "play out", "play-out"))
+    if "relegation" in d or "play out" in d or "play-out" in d:
+        return "rel" if d.startswith("relegation") and not play else "relpo"
+    if "champions league" in d:
+        return "uclq" if "qualif" in d else "ucl"
+    if "europa league" in d:
+        return "uelq" if "qualif" in d else "uel"
+    if "conference league" in d:
+        return "ueclq" if "qualif" in d or play else "uecl"
+    if "promotion" in d:
+        return "propo" if play else "pro"
+    if "qualif" in d or play:
+        return "eurq"
+    return ""
+
+
 def write_tables(names, cur, data, stand):
     sc = A.season_code(cur)
     for code, m in stand.items():
@@ -144,10 +166,11 @@ def write_tables(names, cur, data, stand):
             out = []
             for rank, tid, nm, p, w, d, l, gf, ga, pts, desc, grp in sorted(tables[0], key=lambda x: x[0] or 99):
                 ded = max(0, 3 * (w or 0) + (d or 0) - (pts or 0))
+                # Zone: sıranın anlamı (Avrupa kupası, yükselme, küme düşme), API'nin açıklamasından
                 out.append({"Team": league_name(names, tid, nm), "P": p, "W": w, "D": d, "L": l, "GF": gf, "GA": ga,
-                            "Pts": pts, "Deductions": ded})
+                            "Pts": pts, "Deductions": ded, "Zone": zone_code(desc)})
             write_rows(os.path.join(data, "standings", sc, f"{code}.csv"),
-                       ["Team", "P", "W", "D", "L", "GF", "GA", "Pts", "Deductions"], out)
+                       ["Team", "P", "W", "D", "L", "GF", "GA", "Pts", "Deductions", "Zone"], out)
         elif code in A.EURO:
             big = max(tables, key=len)
             out = [{"Rank": rank, "Team": cup_name(names, tid, nm), "P": p, "W": w, "D": d, "L": l, "GF": gf, "GA": ga,
