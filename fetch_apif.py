@@ -43,8 +43,14 @@ DOMESTIC = {"E0": 39, "E1": 40, "SP1": 140, "SP2": 141, "D1": 78, "D2": 79,
             "I1": 135, "I2": 136, "F1": 61, "F2": 62, "T1": 203, "T2": 204}
 EURO = {"UCL": 2, "UEL": 3, "UECL": 848}
 CUPS = {"FAC": 45, "EFL": 48, "CDR": 143, "DFB": 81, "CIT": 137, "CDF": 66, "TKF": 206}
-ALL = {**DOMESTIC, **EURO, **CUPS}
+# milli takım yarışmaları (2026-12-07'de /leagues ile doğrulandı). API sezonları bizimkine uymuyor (Dünya Kupası 2026,
+# Uluslar Ligi 2026 = 2026-27, hazırlık maçları takvim yılı): maçlar tarihlerine göre bizim sezonlara dağıtılır (nat_season)
+NATIONAL = {"WC": 1, "EC": 4, "UNL": 5, "WCQ": 32, "ECQ": 960, "FRI": 10}
+# yaz turnuvaları (Haziran-Temmuz): Temmuz'daki maçlar turnuvanın başladığı sezonda kalır
+TOURNAMENTS = {"WC", "EC"}
+ALL = {**DOMESTIC, **EURO, **CUPS, **NATIONAL}
 BY_ID = {v: k for k, v in ALL.items()}
+NAT_IDS = {v: k for k, v in NATIONAL.items()}
 # ligler gibi 4 sezon (bu sezon + 3 yıllık arşiv)
 SEASONS = 4
 
@@ -74,6 +80,17 @@ def season_code(y):
 
 def season_start(d):
     return d.year if d.month >= 7 else d.year - 1
+
+
+def nat_season(code, iso):
+    """Milli takım maçının bizim sezonu (başlangıç yılı): tarihe göre; yaz turnuvasının Temmuz maçları önceki sezonda."""
+    d = datetime.fromisoformat(iso).astimezone(LONDON).date()
+    y = season_start(d)
+    return y - 1 if code in TOURNAMENTS and d.month == 7 else y
+
+
+def folder_of(code):
+    return "euro" if code in EURO else "national" if code in NATIONAL else "cup"
 
 
 # ---------------------------------------------------------------- istek katmanı
@@ -222,6 +239,8 @@ def compact_fixture(f, old=None):
         "vc": ((fx.get("venue") or {}).get("city")),
         "ref": fx.get("referee"),
     }
+    if lg.get("id") in NAT_IDS:
+        r["ls"] = lg.get("season")   # API sezonu (milli takımlarda bizim sezondan farklı: grup ve oran istekleri için)
     if "statistics" in f or "events" in f or "lineups" in f:
         r["det"] = compact_detail(f)
     elif old and "det" in old:
@@ -392,6 +411,8 @@ def _steps(client, seasons, comps, today, now, cur, stores, metas, dirty, merge,
     # 1) sezon listeleri: biten sezonda yalnız bir kez (tamamlanana dek), süren sezonda günde bir
     for s in seasons:
         for code in comps:
+            if code in NATIONAL:
+                continue
             m = metas[s].setdefault(code, {})
             if m.get("noplan") or m.get("complete"):
                 continue
@@ -409,9 +430,15 @@ def _steps(client, seasons, comps, today, now, cur, stores, metas, dirty, merge,
             if s < cur and rows and all(r["st"] in FINISHED | DEAD for r in rows):
                 m["complete"] = True
 
+    # 1b) milli takım yarışmaları: API sezonu başına bir liste, maçlar tarihlerine göre bizim sezonlara
+    nat_lists(client, seasons, comps, now, metas[max(seasons)], stores, merge, log)
+    if any(c in NATIONAL for c in comps):
+        nat_standings(client, comps, stores, now, log)
+
     # 2) süren sezonda bugünün ve dünün maçları (tarih başına 1 istek, bütün ligler): liste günde birken skorlar taze
     if cur in seasons:
         ids = {ALL[c]: c for c in comps}
+        rel = nat_relevant(stores) if "FRI" in comps else set()
         for d in (today - timedelta(days=1), today):
             items = client.get("fixtures", date=d.isoformat(), timezone="Europe/London")
             if items is None:
@@ -419,7 +446,12 @@ def _steps(client, seasons, comps, today, now, cur, stores, metas, dirty, merge,
             mine = {}
             for f in items:
                 code = ids.get(f["league"]["id"])
-                if code and f["league"].get("season") == cur:
+                if not code:
+                    continue
+                if code in NATIONAL:
+                    if nat_season(code, f["fixture"]["date"]) == cur and (code != "FRI" or friendly_ok(f, rel)):
+                        mine.setdefault(code, []).append(f)
+                elif f["league"].get("season") == cur:
                     mine.setdefault(code, []).append(f)
             for code, fs in mine.items():
                 merge(cur, code, fs)
@@ -467,6 +499,199 @@ def _steps(client, seasons, comps, today, now, cur, stores, metas, dirty, merge,
 
     if cur in seasons and getattr(client, "extras", False):
         extras(client, cur, [c for c in comps], stores, now, log)
+
+
+# ---------------------------------------------------------------- milli takımlar
+
+def nat_relevant(stores):
+    """Hazırlık maçlarından saklananlar: en az bir tarafı resmi milli turnuvalarımızda (Uluslar Ligi, elemeler,
+    Avrupa Şampiyonası, Dünya Kupası) oynamış takım olanlar. Dünyadaki bütün hazırlık maçları (yılda ~900) alınmaz."""
+    out = set()
+    seen = set()
+    for (s, code), st in stores.items():
+        if code in NATIONAL and code != "FRI":
+            seen.add((s, code))
+            for r in st.values():
+                out.update((r["h"][0], r["a"][0]))
+    # kayıtta olup bu çalışmada yüklenmeyen sezonlar da sayılır (yalnızca --comps FRI ile çalıştırılsa da süzgeç aynı)
+    for sc in sorted(os.listdir(STORE)) if os.path.isdir(STORE) else []:
+        if not (len(sc) == 4 and sc.isdigit()):
+            continue
+        y = 2000 + int(sc[:2])
+        for code in NATIONAL:
+            if code == "FRI" or (y, code) in seen:
+                continue
+            for r in load_store(y, code).values():
+                out.update((r["h"][0], r["a"][0]))
+    return out
+
+
+def friendly_ok(f, rel):
+    """İki taraf da milli takım (kulüp, B takımı ve FIFA dışı karmalar değil) ve en az biri turnuvalarımızdan"""
+    import national_names
+    tm = f.get("teams")
+    sides = [(tm["home"]["id"], tm["home"]["name"]), (tm["away"]["id"], tm["away"]["name"])] if tm else [f["h"], f["a"]]
+    return all(national_names.is_national(n) for _, n in sides) and any(t in rel for t, _ in sides)
+
+
+def nat_lists(client, seasons, comps, now, meta, stores, merge, log):
+    """Milli yarışmaların fikstür listeleri. API sezonları /leagues'ten (haftada bir istek); bizim sezonlarımızla
+    örtüşen her API sezonunun listesi bir istekte gelir (süren sezon günde bir, biten sezon tamamlanana dek bir kez)."""
+    codes = [c for c in comps if c in NATIONAL]
+    if not codes:
+        return
+    lo, hi = date(min(seasons), 7, 1), date(max(seasons) + 1, 7, 31)
+    nm = meta.setdefault("_national", {})
+    # hazırlık maçları en sonda: süzgeç öbür yarışmaların takımlarına bakar
+    for code in sorted(codes, key=lambda c: c == "FRI"):
+        m = nm.setdefault(code, {})
+        if not m.get("seasons") or now - datetime.fromisoformat(m["seasons_t"]) > timedelta(days=7):
+            resp = client.get("leagues", id=NATIONAL[code])
+            if resp:
+                m["seasons"] = [[x["year"], x["start"], x["end"]] for x in resp[0].get("seasons") or []]
+                m["seasons_t"] = now.isoformat(timespec="seconds")
+        rel = nat_relevant(stores) if code == "FRI" else None
+        for y, st, en in m.get("seasons") or []:
+            if date.fromisoformat(en) < lo or date.fromisoformat(st) > hi:
+                continue
+            a = m.setdefault("api", {}).setdefault(str(y), {})
+            if a.get("complete"):
+                continue
+            if a.get("listed") and now - datetime.fromisoformat(a["listed"]) < timedelta(hours=20):
+                continue
+            items = client.get("fixtures", league=NATIONAL[code], season=y, timezone="Europe/London")
+            if items is None:
+                log.append(f"{code} {y}: planda yok")
+                continue
+            by = {}
+            for f in items:
+                if rel is not None and not friendly_ok(f, rel):
+                    continue
+                sy = nat_season(code, f["fixture"]["date"])
+                if (sy, code) in stores:
+                    by.setdefault(sy, []).append(f)
+            for sy, fs in by.items():
+                merge(sy, code, fs)
+            a["listed"] = now.isoformat(timespec="seconds")
+            if items and date.fromisoformat(en) < now.date() - timedelta(days=7) and \
+                    all(((f["fixture"].get("status") or {}).get("short") or "").upper() in FINISHED | DEAD for f in items):
+                a["complete"] = True
+
+
+NAT_STAND = os.path.join(STORE, "_national_standings.json")
+
+
+_NAT_STAND_CACHE = {}
+
+
+def nat_stand_load():
+    if "d" not in _NAT_STAND_CACHE:
+        d = {}
+        if os.path.exists(NAT_STAND):
+            with open(NAT_STAND, encoding="utf-8") as f:
+                d = json.load(f)
+        _NAT_STAND_CACHE["d"] = d
+    return _NAT_STAND_CACHE["d"]
+
+
+def nat_standings(client, comps, stores, now, log):
+    """Milli turnuvaların grup tabloları ("KOD:API sezonu" -> tablolar). Grup aşaması olan her API sezonu için bir kez;
+    grup maçları sürerken (ya da 3 günden yeni sonuç varken) 6 saatte bir yenilenir."""
+    data = dict(nat_stand_load())
+    want = {}
+    for (s, code), st in stores.items():
+        if code not in NATIONAL or code == "FRI":
+            continue
+        for r in st.values():
+            if r.get("ls") is not None and stage_of(code, r["r"]) == "group-stage":
+                want.setdefault(f"{code}:{r['ls']}", []).append(r)
+    changed = False
+    for key, rows in sorted(want.items()):
+        code, y = key.split(":")
+        old = data.get(key)
+        last = datetime.fromisoformat(old["t"]) if old and old.get("t") else None
+        active = any(r["st"] not in FINISHED | DEAD or now - kickoff(r) < timedelta(days=3) for r in rows)
+        if last and (not active or now - last < timedelta(hours=6)):
+            continue
+        try:
+            resp = client.get("standings", league=NATIONAL[code], season=int(y))
+        except Stop:
+            _save_nat_stand(data) if changed else None
+            raise
+        if resp is None:
+            continue
+        tables = []
+        for lg in resp:
+            for table in (lg.get("league") or {}).get("standings") or []:
+                tables.append([[t.get("rank"), t["team"]["id"], t["team"]["name"], (t.get("all") or {}).get("played"),
+                                (t.get("all") or {}).get("win"), (t.get("all") or {}).get("draw"),
+                                (t.get("all") or {}).get("lose"), ((t.get("all") or {}).get("goals") or {}).get("for"),
+                                ((t.get("all") or {}).get("goals") or {}).get("against"), t.get("points"),
+                                t.get("description") or "", t.get("group") or ""] for t in table])
+        data[key] = {"t": now.isoformat(timespec="seconds"), "tables": tables}
+        changed = True
+    if changed:
+        _save_nat_stand(data)
+
+
+def _save_nat_stand(data):
+    os.makedirs(os.path.dirname(NAT_STAND), exist_ok=True)
+    with open(NAT_STAND + ".tmp", "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+    os.replace(NAT_STAND + ".tmp", NAT_STAND)
+    _NAT_STAND_CACHE.clear()
+
+
+def nat_group_code(name):
+    """API grup adı -> tur kodu: "Group A" -> group-a, "League B - Group C" -> group-b-c; harfsiz tablo (ör. Dünya
+    Kupası'ndaki üçüncüler sıralaması) None."""
+    lo = (name or "").strip().lower()
+    m = re.match(r"league\s+([a-d])[\s,-]*group\s+([a-l]|\d)\b", lo)
+    if m:
+        return f"group-{m.group(1)}-{m.group(2)}"
+    m = re.match(r"group\s+([a-l]|\d)$", lo)
+    if m:
+        return f"group-{m.group(1)}"
+    return None
+
+
+def nat_groups(code, ls):
+    """takım kimliği -> grup kodu (o API sezonunun resmi tablolarından)"""
+    out = {}
+    for table in (nat_stand_load().get(f"{code}:{ls}") or {}).get("tables") or []:
+        for row in table:
+            g = nat_group_code(row[11])
+            if g:
+                out[row[1]] = g
+    return out
+
+
+def nat_stage(code, rnd):
+    """Milli turnuva tur adı -> tur kodu."""
+    lo = rnd.strip().lower()
+    if code == "FRI" or lo.startswith("friendl"):
+        return "friendly"
+    if re.match(r"^(league [a-d]|group stage|group [a-l]|qualifying round)\s*-\s*\d+$", lo) or lo == "group stage":
+        return "group-stage"
+    if lo.startswith("quarter-finals"):
+        return "quarterfinals"   # Uluslar Ligi: "Quarter-finals - League A"
+    if "play-off" in lo or "playoff" in lo or "play off" in lo or "play-out" in lo:
+        if "semi" in lo:
+            return "playoff-semifinals"
+        if lo.endswith("final"):
+            return "playoff-final"
+        return "playoffs"
+    if code in ("WCQ", "ECQ"):
+        # elemelerin son aşaması API'de "Semi-finals" / "Final" diye geliyor: play-off yarı finali ve finali
+        if lo.startswith("semi"):
+            return "playoff-semifinals"
+        if lo == "final":
+            return "playoff-final"
+    if "3rd place" in lo or "third place" in lo:
+        return "third-place"
+    table = {"round of 32": "round-of-32", "round of 16": "round-of-16", "quarter-finals": "quarterfinals",
+             "semi-finals": "semifinals", "final": "final"}
+    return table.get(lo, "?" + rnd.strip())
 
 
 # ---------------------------------------------------------------- süren sezon: oranlar, puan durumu, kadrolar
@@ -761,7 +986,17 @@ def extras(client, cur, comps, stores, now, log):
                 closing = any(kickoff(r) < now + timedelta(hours=3) for r in soon)
                 if ago < (timedelta(minutes=90) if closing else timedelta(hours=6)):
                     continue
-            items = client.pages("odds", league=ALL[code], season=cur)
+            if code in NATIONAL:
+                # milli yarışmalarda API sezonu ayrı (hazırlık maçları takvim yılı): yaklaşan maçların sezonları
+                items = []
+                for ls in sorted({r.get("ls") for r in soon + missing if r.get("ls") is not None}):
+                    got = client.pages("odds", league=ALL[code], season=ls)
+                    if got is None:
+                        items = None
+                        break
+                    items += got
+            else:
+                items = client.pages("odds", league=ALL[code], season=cur)
             if items is not None:
                 odds["_t"][code] = now.isoformat(timespec="seconds")
             for it in items or []:
@@ -958,7 +1193,7 @@ def learn_names(stores, data_dir):
         sc = season_code(s)
         kind = "League" if code in DOMESTIC else "Cup"
         path = os.path.join(data_dir, sc, f"{code}.csv") if kind == "League" else \
-            os.path.join(data_dir, "euro" if code in EURO else "cup", sc, f"{code}.csv")
+            os.path.join(data_dir, folder_of(code), sc, f"{code}.csv")
         if not os.path.exists(path):
             continue
         with open(path, encoding="utf-8-sig") as f:
@@ -991,7 +1226,7 @@ def learn_names(stores, data_dir):
         sc = season_code(s)
         kind = "League" if code in DOMESTIC else "Cup"
         path = os.path.join(data_dir, sc, f"{code}.csv") if kind == "League" else \
-            os.path.join(data_dir, "euro" if code in EURO else "cup", sc, f"{code}.csv")
+            os.path.join(data_dir, folder_of(code), sc, f"{code}.csv")
         if not os.path.exists(path):
             continue
         with open(path, encoding="utf-8-sig") as f:
@@ -1020,6 +1255,21 @@ def learn_names(stores, data_dir):
     for (tid, kind), v in votes2.items():
         if not names[tid].get(kind):
             names[tid][kind] = max(v.items(), key=lambda kv: kv[1])[0]
+    # milli takımlar: Türkçe ad (kimlikleri kulüplerle çakışmaz; eski veriyle eşleme gerekmez)
+    import national_names
+    nat = {t for (s, code), st in stores.items() if code in NATIONAL for r in st.values() for t in (r["h"][0], r["a"][0])}
+    # kulüp adıyla çakışan milli takım (ör. İspanya 2. Ligi'ndeki "Andorra") "... Milli Takımı" olur: uygulama takımları
+    # adla tanır, iki takım karışmasın
+    taken = {v for tid, r in names.items() if tid not in nat for v in (r.get("League"), r.get("Cup")) if v}
+    for (s, code), st in stores.items():
+        if code not in NATIONAL:
+            continue
+        for r in st.values():
+            for tid, api in (r["h"], r["a"]):
+                nm = national_names.tr(api)
+                if nm in taken:
+                    nm += " Milli Takımı"
+                names[tid] = {"ApiId": str(tid), "ApiName": api, "League": "", "Cup": nm}
     p = os.path.join(ROOT, "apif", "teams.csv")
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, "w", encoding="utf-8", newline="") as f:
@@ -1045,6 +1295,8 @@ ORD = {"1st": "first", "2nd": "second", "3rd": "third", "4th": "fourth", "5th": 
 
 def stage_of(code, rnd):
     """API tur adı -> uygulamadaki tur kodu (ESPN'den gelen kodlarla aynı). None: dışarıda kalır (ön eleme)."""
+    if code in NATIONAL:
+        return nat_stage(code, rnd)
     x = rnd.strip()
     lo = x.lower()
     # tekrar maçı (replay) kendi turunun maçıdır
@@ -1254,6 +1506,93 @@ def group_letters(rows, standings):
     return letter_of
 
 
+def nat_letters(code, rows):
+    """Milli turnuvanın grup maçı -> grup kodu: resmi tablolardan (iki takım aynı gruptaysa); tablo yoksa birbiriyle
+    oynayan takımlardan (bağlı bileşen) sırayla harf."""
+    out, rest = {}, []
+    cache = {}
+    for r in rows:
+        if stage_of(code, r["r"]) != "group-stage":
+            continue
+        ls = r.get("ls")
+        if ls not in cache:
+            cache[ls] = nat_groups(code, ls)
+        g = cache[ls]
+        gh, ga = g.get(r["h"][0]), g.get(r["a"][0])
+        if gh and gh == ga:
+            out[r["id"]] = gh
+        else:
+            rest.append(r)
+    if rest:
+        used = set(out.values())
+        parent = {}
+
+        def find(x):
+            while parent.setdefault(x, x) != x:
+                parent[x] = parent[parent[x]]
+                x = parent[x]
+            return x
+        for r in rest:
+            parent[find(r["h"][0])] = find(r["a"][0])
+        comps = {}
+        for r in rest:
+            comps.setdefault(find(r["h"][0]), []).append(r)
+        letters = (f"group-{c}" for c in "abcdefghijklmnopqrstuvwxyz" if f"group-{c}" not in used)
+        for rs in sorted(comps.values(), key=lambda rs: min(r["d"] for r in rs)):
+            g = next(letters, None)
+            if g is None:
+                break
+            for r in rs:
+                out[r["id"]] = g
+    return out
+
+
+NAT_GROUP_FIELDS = ["Group", "Rank", "Team", "TeamId", "P", "W", "D", "L", "GF", "GA", "Pts", "Note"]
+
+
+def write_nat_groups(code, rows, out_dir, sc, names):
+    """Resmi grup tabloları: national/<sezon>/<KOD>_groups.csv (sıra ve puanlar API'nin; ikili averaj gibi kurallar
+    bizim hesabımıza bırakılmaz). Bu sezonun maçlarının API sezonları."""
+    lss = sorted({r.get("ls") for r in rows if r.get("ls") is not None and stage_of(code, r["r"]) == "group-stage"})
+    out = []
+    for ls in lss:
+        for table in (nat_stand_load().get(f"{code}:{ls}") or {}).get("tables") or []:
+            for row in table:
+                g = nat_group_code(row[11])
+                if not g:
+                    continue
+                rank, tid, nm, p, w, d, l, gf, ga, pts, desc, _ = row
+                out.append({"Group": g, "Rank": rank, "Team": team_name(names, tid, nm, "Cup"), "TeamId": tid,
+                            "P": p, "W": w, "D": d, "L": l, "GF": gf, "GA": ga, "Pts": pts, "Note": nat_note(desc)})
+    path = os.path.join(out_dir, "national", sc, f"{code}_groups.csv")
+    if out:
+        write_csv(path, NAT_GROUP_FIELDS, out)
+    elif os.path.exists(path):
+        os.remove(path)
+
+
+def nat_note(desc):
+    """Grup tablosundaki sıranın anlamı (API açıklamasından, Türkçe kısa)"""
+    lo = (desc or "").lower()
+    if not lo:
+        return ""
+    if "relegation" in lo:
+        return "Küme düşme play-off'u" if "play" in lo else "Küme düşme"
+    if "quarter" in lo:
+        return "Çeyrek final"
+    if "round of 32" in lo:
+        return "Son 32"
+    if "round of 16" in lo:
+        return "Son 16"
+    if "play" in lo:
+        return "Üst lig play-off'u" if "promotion" in lo and "world" not in lo and "euro" not in lo else "Play-off"
+    if "promotion - world cup" in lo or "promotion - euro" in lo:
+        return "Turnuvaya katılım"
+    if "promotion" in lo:
+        return "Üst lige çıkış"
+    return ""
+
+
 def tkf_groups(season):
     """Türkiye Kupası grup aşaması: takım kimliği -> "group-a" ... (puan durumu isteğinden, kayıtta)"""
     p = os.path.join(STORE, season_code(season), "TKF_groups.json")
@@ -1321,6 +1660,8 @@ def export(stores, names, out_dir, log, odds=None):
             ties = {}
             plan = {}
             tkf_letters = group_letters(rows, tkf_groups(s)) if code == "TKF" else {}
+            if code in NATIONAL:
+                tkf_letters = nat_letters(code, rows)
             if code in LADDER and (code, s) not in RAW_ROUNDS:
                 # grup dışı turlar: tarih sırasıyla, eşleşme (iki takım) sayısıyla merdivene oturtulur
                 first, pairs = {}, {}
@@ -1340,13 +1681,13 @@ def export(stores, names, out_dir, log, odds=None):
                     continue
                 if code in LADDER and (code, s) not in RAW_ROUNDS and r["id"] in rkey:
                     stg = plan.get(rkey[r["id"]], stg)
-                if stg == "group-stage" and code == "TKF":
+                if stg == "group-stage" and (code == "TKF" or code in NATIONAL):
                     stg = tkf_letters.get(r["id"], "group-stage")
                 if stg.startswith("?"):
                     unknown_rounds.add(f"{code}: {stg[1:]}")
                     continue
                 r["_stage"] = stg
-                if stg not in ("league-phase", "group-stage") and not stg.startswith("group-"):
+                if stg not in ("league-phase", "group-stage", "friendly") and not stg.startswith("group-"):
                     ties.setdefault((stg, tuple(sorted((r["h"][0], r["a"][0])))), []).append(r)
             leg = {}
             for (stg, _), legs in ties.items():
@@ -1366,7 +1707,9 @@ def export(stores, names, out_dir, log, odds=None):
                             "AwayTeam": team_name(names, r["a"][0], r["a"][1], "Cup"),
                             "Status": "post" if fin else "postponed" if r["st"] in DEAD else "in" if r["st"] in LIVE else "pre",
                             "Stage": stg, "HomeId": r["h"][0], "AwayId": r["a"][0], "Pv": "api1",
-                            "Neutral": 1 if (stg == "final" or (stg == "semifinals" and code in NEUTRAL_SEMIS)) else 0})
+                            "Neutral": 1 if (stg == "final" or (stg == "semifinals" and code in NEUTRAL_SEMIS)
+                                             or code in TOURNAMENTS
+                                             or (code == "UNL" and stg in ("semifinals", "third-place"))) else 0})
                 lg = leg.get(r["id"])
                 if lg:
                     row["Leg"] = lg[0]
@@ -1395,7 +1738,7 @@ def export(stores, names, out_dir, log, odds=None):
                     if pen[0] is not None:
                         row["Note"] = f"Penaltılar {pen[0]}-{pen[1]}"
                     # tur atlayan: tek maçta kazanan (penaltı dahil), iki ayakta toplam skor (+ penaltı)
-                    single = stg not in ("league-phase", "group-stage") and not stg.startswith("group-") and not lg
+                    single = stg not in ("league-phase", "group-stage", "friendly") and not stg.startswith("group-") and not lg
                     if lg and lg[0] == 2 and lg[1]["g"][0] is not None:
                         first = lg[1]
                         # ilk maçta ev sahibi bu maçın deplasmanı
@@ -1428,12 +1771,14 @@ def export(stores, names, out_dir, log, odds=None):
                 # tek maç berabere ya da iki ayaklı eşleşmede toplam skor eşit (eski deplasman golü kuralı)
                 level = (x["FTHG"] == x["FTAG"]) if not x["Leg"] else (x["Leg"] == 2 and x["AggHome"] == x["AggAway"])
                 if (x["Status"] == "post" and not x["Advance"] and level
-                        and x["Stage"] not in ("league-phase", "group-stage") and not x["Stage"].startswith("group-")):
+                        and x["Stage"] not in ("league-phase", "group-stage", "friendly", "third-place")
+                        and not x["Stage"].startswith("group-")):
                     h_on, a_on = last[x["HomeId"]] > dkey(x), last[x["AwayId"]] > dkey(x)
                     if h_on != a_on:
                         x["Advance"] = "H" if h_on else "A"
-            folder = "euro" if code in EURO else "cup"
-            write_csv(os.path.join(out_dir, folder, sc, f"{code}.csv"), CUP_FIELDS, out)
+            write_csv(os.path.join(out_dir, folder_of(code), sc, f"{code}.csv"), CUP_FIELDS, out)
+            if code in NATIONAL:
+                write_nat_groups(code, rows, out_dir, sc, names)
     for u in sorted(unknown_rounds):
         log.append(f"bilinmeyen tur adı: {u}")
 
