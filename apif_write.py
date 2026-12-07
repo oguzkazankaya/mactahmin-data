@@ -197,7 +197,8 @@ def write_library(stores, names, cur, data):
             by_api.setdefault(int(r["ApiId"]), n)
     comps = {}
     for (s, code), st in stores.items():
-        if s != cur:
+        # milli takımlar bütün sezonlardan (geçen yazın Dünya Kupası takımları da bayraklarıyla görünsün)
+        if s != cur and code not in A.NATIONAL:
             continue
         for r in st.values():
             stg = A.stage_of(code, r["r"])
@@ -205,18 +206,24 @@ def write_library(stores, names, cur, data):
                 continue
             for tid, nm in (r["h"], r["a"]):
                 key = (league_name if code in A.DOMESTIC else cup_name)(names, tid, nm)
-                comps.setdefault(tid, {"name": key, "api": nm, "c": set()})
+                comps.setdefault(tid, {"name": key, "api": nm, "c": set(), "nat": code in A.NATIONAL})
                 if code in A.DOMESTIC:
                     comps[tid]["name"] = key   # lig adı önceliklidir
-                comps[tid]["c"].add(code)
+                if s == cur:
+                    comps[tid]["c"].add(code)
     for tid, x in comps.items():
         name = by_api.get(tid) or x["name"]
         r = lib.get(name)
         if r is None:
-            r = {"Name": name, "Espn": x["api"], "Short": x["api"], "Abbr": ""}
+            # milli takımın görünen adı Türkçe (API adı İngilizce)
+            shown = name if x["nat"] else x["api"]
+            r = {"Name": name, "Espn": shown, "Short": shown, "Abbr": ""}
             lib[name] = r
         r["ApiId"] = tid
-        r["Comps"] = "|".join(sorted(x["c"]))
+        if x["c"] or not x["nat"]:
+            r["Comps"] = "|".join(sorted(x["c"]))
+        elif not r.get("Comps"):
+            r["Comps"] = ""
     for r in lib.values():
         api = str(r.get("ApiId") or "").strip()
         r["Id"] = api
@@ -320,6 +327,13 @@ def write_players(stores, names, cur, data, squads, prof, lib_names, now, log):
     log.append(f"oyuncular: {len(teams)} takım, {len(index)} oyuncu")
 
 
+def match_obj(code, r):
+    det = r.get("det") or {}
+    return {"id": r["id"], "c": code, "d": r["d"], "h": r["h"], "a": r["a"], "g": r["g"], "ht": r.get("ht"),
+            "ven": r.get("vn"), "city": r.get("vc"), "ref": r.get("ref"), "s": det.get("s") or {},
+            "lu": det.get("lu") or [], "ev": det.get("ev") or [], "pl": det.get("pl") or {}}
+
+
 def write_matchfiles(stores, cur, data, log):
     """Bitmiş her maç için tek dosya (maç sayfası; canlı skor tablosu 14 gün tutar, sonrası buradan):
     data/match/<sezon>/<tarih>_<ev>_<deplasman>.json (tarih İngiltere saatiyle, takımlar API kimliği):
@@ -341,9 +355,7 @@ def write_matchfiles(stores, cur, data, log):
                 continue
             name = f"{london(r).date().isoformat()}_{r['h'][0]}_{r['a'][0]}.json"
             keep.add(name)
-            o = {"id": r["id"], "c": code, "d": r["d"], "h": r["h"], "a": r["a"], "g": r["g"], "ht": r.get("ht"),
-                 "ven": r.get("vn"), "city": r.get("vc"), "ref": r.get("ref"), "s": det.get("s") or {},
-                 "lu": det.get("lu") or [], "ev": det.get("ev") or [], "pl": det.get("pl") or {}}
+            o = match_obj(code, r)
             text = json.dumps({k: v for k, v in o.items() if v not in (None, "")}, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
             p = os.path.join(root, name)
             if os.path.exists(p):
@@ -604,6 +616,61 @@ def mirror_logos(data, log, limit=400):
     log.append(f"logolar: {got} yeni, {len(missing)} bulunamadı")
 
 
+# ---------------------------------------------------------------- milli takımlar: geçmiş sezonlar
+
+def write_national_past(stores, names, cur, data, log):
+    """Milli maçların geçmiş sezon dosyaları (geçen yazın Dünya Kupası, Uluslar Ligi'nin geçen sezonu ...): geçmiş sezon
+    dosyalarına normalde dokunulmaz, ama milli yarışmalar sonradan eklendi ve API sezonları bizimkine yayılıyor.
+    Hepsi kayıttan (istek yok); değişmeyen dosya yeniden yazılmaz (yalnızca CSV'ler aynı içerikle yazılır)."""
+    import apif_archive
+    past = {k: v for k, v in stores.items() if k[1] in A.NATIONAL and k[0] != cur and v}
+    if not past:
+        return
+    A.export(past, names, data, log)
+    apif_archive.write_events(past, names, data, [])
+    # teknik direktörler: sezon dosyasındaki kulüp yarışmaları korunur, yalnızca milli yarışmalar eklenir
+    tmp = []
+    by = {}
+    for (s, code), st in past.items():
+        by.setdefault(s, {})[(s, code)] = st
+    for s, part in by.items():
+        p = os.path.join(data, "coaches", f"{A.season_code(s)}.json")
+        old = {}
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                old = json.load(f)
+        apif_archive.write_coaches(part, names, data, tmp)
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                new = json.load(f)
+            merged = {**{k: v for k, v in old.items() if k not in A.NATIONAL}, **{k: v for k, v in new.items() if k in A.NATIONAL}}
+            text = json.dumps(merged, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+            with open(p, "w", encoding="utf-8") as f:
+                f.write(text)
+    # maç dosyaları: yalnızca eklenir / güncellenir (o sezonun kulüp maç dosyaları silinmez)
+    n = 0
+    for (s, code), st in past.items():
+        root = os.path.join(data, "match", A.season_code(s))
+        os.makedirs(root, exist_ok=True)
+        for r in st.values():
+            det = r.get("det") or {}
+            if r["st"] not in A.FINISHED or not (det.get("lu") or det.get("s") or det.get("pl")):
+                continue
+            o = match_obj(code, r)
+            text = json.dumps({k: v for k, v in o.items() if v not in (None, "")}, ensure_ascii=False,
+                              separators=(",", ":"), sort_keys=True)
+            p = os.path.join(root, f"{london(r).date().isoformat()}_{r['h'][0]}_{r['a'][0]}.json")
+            if os.path.exists(p):
+                with open(p, encoding="utf-8") as f:
+                    if f.read() == text:
+                        continue
+            with open(p, "w", encoding="utf-8") as f:
+                f.write(text)
+            n += 1
+    if n:
+        log.append(f"milli maçlar (geçmiş sezonlar): {n} maç dosyası")
+
+
 # ---------------------------------------------------------------- hepsi
 
 def write_all(stores, names, cur, data, log):
@@ -618,7 +685,9 @@ def write_all(stores, names, cur, data, log):
     A.export({k: v for k, v in cur_stores.items() if k[1] not in A.DOMESTIC}, names, data, log, odds)
     write_tables(names, cur, data, stand)
     lib = write_library(stores, names, cur, data)
-    write_players(cur_stores, names, cur, data, squads, prof, lib, now, log)
+    # oyuncu sayfaları ve krallıklar kulüp maçlarından (milli maçlar oyuncunun kulüp kaydına karışmaz)
+    write_players({k: v for k, v in cur_stores.items() if k[1] not in A.NATIONAL}, names, cur, data, squads, prof, lib,
+                  now, log)
     write_matchinfo(cur_stores, cur, data, squads, A.load_side(cur, "injuries"), now, log)
     write_matchfiles(cur_stores, cur, data, log)
     # maç olayları (gol, kart, oyuncu değişikliği): maç sayfası canlı veri tablosunda olmayan (14 günden eski) maçlar için
@@ -626,6 +695,7 @@ def write_all(stores, names, cur, data, log):
     apif_archive.write_events(cur_stores, names, data, [])
     # maçların teknik direktörleri (o maçtaki; skor kartında gösterilir)
     apif_archive.write_coaches(cur_stores, names, data, [])
+    write_national_past(stores, names, cur, data, log)
     mirror_logos(data, log)
     stamp = now.strftime("%Y-%m-%dT%H:%MZ")
     write_rows(os.path.join(data, "corrections.csv"),

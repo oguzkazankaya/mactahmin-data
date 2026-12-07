@@ -59,10 +59,11 @@ def soon_in_data(now, window):
     """İstek atmadan: verideki fikstürlerde [now, now+window] içinde başlayan maç var mı (lig ve kupa dosyaları)."""
     sc = A.season_code(A.season_start(now.astimezone(A.LONDON).date()))
     paths = [os.path.join(DATA, "fixtures.csv")]
-    for folder in ("euro", "cup"):
+    for folder in ("euro", "cup", "national"):
         d = os.path.join(DATA, folder, sc)
         if os.path.isdir(d):
-            paths += [os.path.join(d, f) for f in os.listdir(d) if f.endswith(".csv") and not f.endswith("_table.csv")]
+            paths += [os.path.join(d, f) for f in os.listdir(d)
+                      if f.endswith(".csv") and not f.endswith("_table.csv") and not f.endswith("_groups.csv")]
     for p in paths:
         with open(p, encoding="utf-8-sig") as f:
             for r in csv.DictReader(f):
@@ -103,6 +104,12 @@ def main():
     path = os.path.join(DATA, "prematch", f"{sc}.csv")
     rows = read(path)
     before = {k: dict(v) for k, v in rows.items()}
+    nat_ids = set()
+    for y in {A.season_start(d) for d in (now.astimezone(A.LONDON).date(), (now + window).astimezone(A.LONDON).date())}:
+        d = os.path.join(DATA, "national", A.season_code(y))
+        for f in os.listdir(d) if os.path.isdir(d) else []:
+            if f.endswith(".csv") and not f.endswith("_groups.csv"):
+                nat_ids.update(x.get("Id", "") for x in csv.DictReader(open(os.path.join(d, f), encoding="utf-8-sig")))
     try:
         days = sorted({now.date(), (now + window).date()})
         fixtures = []
@@ -112,6 +119,9 @@ def main():
             fx, lg, tm = it.get("fixture") or {}, it.get("league") or {}, it.get("teams") or {}
             code = A.BY_ID.get(lg.get("id"))
             if code is None or (fx.get("status") or {}).get("short") not in ("NS", "TBD"):
+                continue
+            # milli maçlar: yalnızca verimizdeki (dünyadaki bütün hazırlık maçları değil)
+            if code in A.NATIONAL and str(fx.get("id")) not in nat_ids:
                 continue
             try:
                 ko = datetime.fromisoformat(fx["date"].replace("Z", "+00:00"))
