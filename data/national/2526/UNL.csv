@@ -1,0 +1,5 @@
+Id,Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR,Status,HomeElo,AwayElo,PH,PD,PA,POver25,Stage,Leg,AggHome,AggAway,Advance,Note,Neutral,ET,RegHG,RegAG,Pv,HomeId,AwayId,Mk,Mk12
+1316569,UNL,26/03/2026,17:00,Cebelitarık,Letonya,0,1,0,0,5,12,1,2,1,6,2,2,0,0,post,,,,,,,playoffs,1,,,,,0,,,,api1,1093,1092,,
+1316571,UNL,26/03/2026,17:00,Malta,Lüksemburg,0,2,0,0,10,7,3,2,1,3,2,0,0,0,post,,,,,,,playoffs,1,,,,,0,,,,api1,1112,1102,,
+1316570,UNL,31/03/2026,17:00,Letonya,Cebelitarık,1,0,0,0,14,6,5,2,9,3,2,5,0,0,post,,,,,,,playoffs,2,2,0,H,,0,,,,api1,1092,1093,,
+1316572,UNL,31/03/2026,17:00,Lüksemburg,Malta,3,0,1,0,13,13,6,5,3,6,3,1,0,1,post,,,,,,,playoffs,2,5,0,H,,0,,,,api1,1102,1112,,

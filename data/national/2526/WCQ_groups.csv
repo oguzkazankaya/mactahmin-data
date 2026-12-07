@@ -1,0 +1,55 @@
+Group,Rank,Team,TeamId,P,W,D,L,GF,GA,Pts,Note
+group-a,1,Almanya,25,6,5,0,1,16,3,15,Turnuvaya katılım
+group-a,2,Slovakya,773,6,4,0,2,6,8,12,Turnuvaya katılım
+group-a,3,Kuzey İrlanda,771,6,3,0,3,7,6,9,
+group-a,4,Lüksemburg,1102,6,0,0,6,1,13,0,
+group-b,1,İsviçre,15,6,4,2,0,14,2,14,Turnuvaya katılım
+group-b,2,Kosova,1111,6,3,2,1,6,5,11,Turnuvaya katılım
+group-b,3,Slovenya,1091,6,0,4,2,3,8,4,
+group-b,4,İsveç,5,6,0,2,4,4,12,2,
+group-c,1,İskoçya,1108,6,4,1,1,13,7,13,Turnuvaya katılım
+group-c,2,Danimarka,21,6,3,2,1,16,7,11,Turnuvaya katılım
+group-c,3,Yunanistan,1117,6,2,1,3,10,12,7,
+group-c,4,Belarus,1100,6,0,2,4,4,17,2,
+group-d,1,Fransa,2,6,5,1,0,16,4,16,Turnuvaya katılım
+group-d,2,Ukrayna,772,6,3,1,2,10,11,10,Turnuvaya katılım
+group-d,3,İzlanda,18,6,2,1,3,13,11,7,
+group-d,4,Azerbaycan,1096,6,0,1,5,3,16,1,
+group-e,1,İspanya,9,6,5,1,0,21,2,16,Turnuvaya katılım
+group-e,2,Türkiye,777,6,4,1,1,17,12,13,Turnuvaya katılım
+group-e,3,Gürcistan,1104,6,1,0,5,7,15,3,
+group-e,4,Bulgaristan,1103,6,1,0,5,3,19,3,
+group-f,1,Portekiz,27,6,4,1,1,20,7,13,Turnuvaya katılım
+group-f,2,İrlanda,776,6,3,1,2,9,7,10,Turnuvaya katılım
+group-f,3,Macaristan,769,6,2,2,2,11,10,8,
+group-f,4,Ermenistan,1094,6,1,0,5,3,19,3,
+group-g,1,Hollanda,1118,8,6,2,0,27,4,20,Turnuvaya katılım
+group-g,2,Polonya,24,8,5,2,1,14,7,17,Turnuvaya katılım
+group-g,3,Finlandiya,1099,8,3,1,4,8,14,10,
+group-g,4,Malta,1112,8,1,2,5,4,19,5,
+group-g,5,Litvanya,1097,8,0,3,5,6,15,3,
+group-h,1,Avusturya,775,8,6,1,1,22,4,19,Turnuvaya katılım
+group-h,2,Bosna-Hersek,1113,8,5,2,1,17,7,17,Turnuvaya katılım
+group-h,3,Romanya,774,8,4,1,3,19,10,13,
+group-h,4,Güney Kıbrıs,1106,8,2,2,4,11,11,8,
+group-h,5,San Marino,1115,8,0,0,8,2,39,0,
+group-i,1,Norveç,1090,8,8,0,0,37,5,24,Turnuvaya katılım
+group-i,2,İtalya,768,8,6,0,2,21,12,18,Turnuvaya katılım
+group-i,3,İsrail,1116,8,4,0,4,19,20,12,
+group-i,4,Estonya,1101,8,1,1,6,8,21,4,
+group-i,5,Moldova,1114,8,0,1,7,5,32,1,
+group-j,1,Belçika,1,8,5,3,0,29,7,18,Turnuvaya katılım
+group-j,2,Galler,767,8,5,1,2,21,11,16,Turnuvaya katılım
+group-j,3,Kuzey Makedonya,1105,8,3,4,1,13,10,13,
+group-j,4,Kazakistan,1095,8,2,2,4,9,13,8,
+group-j,5,Lihtenştayn,1107,8,0,0,8,0,31,0,
+group-k,1,İngiltere,10,8,8,0,0,22,0,24,Turnuvaya katılım
+group-k,2,Arnavutluk,778,8,4,2,2,7,5,14,Turnuvaya katılım
+group-k,3,Sırbistan,14,8,4,1,3,9,10,13,
+group-k,4,Letonya,1092,8,1,2,5,5,15,5,
+group-k,5,Andorra Milli Takımı,1110,8,0,1,7,3,16,1,
+group-l,1,Hırvatistan,3,8,7,1,0,26,4,22,Turnuvaya katılım
+group-l,2,Çekya,770,8,5,1,2,18,8,16,Turnuvaya katılım
+group-l,3,Faroe Adaları,1098,8,4,0,4,11,9,12,
+group-l,4,Karadağ,1109,8,3,0,5,8,17,9,
+group-l,5,Cebelitarık,1093,8,0,0,8,3,28,0,

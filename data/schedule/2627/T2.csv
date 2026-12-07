@@ -165,10 +165,10 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 06/12/2026,10:30,Kayserispor,Bodrumspor,post,1
 06/12/2026,13:00,Muğlaspor,Antalyaspor,post,1
 06/12/2026,16:00,Bursaspor,Boluspor,post,1
-07/12/2026,14:00,Iğdır FK,Sivasspor,pre,1
-07/12/2026,14:00,Mardin 1969,Sarıyer,pre,1
-07/12/2026,17:00,Esenler Erokspor,Pendikspor,pre,1
-07/12/2026,17:00,Karagumruk,Vanspor,pre,1
+07/12/2026,14:00,Iğdır FK,Sivasspor,post,1
+07/12/2026,14:00,Mardin 1969,Sarıyer,postponed,1
+07/12/2026,17:00,Esenler Erokspor,Pendikspor,post,1
+07/12/2026,17:00,Karagumruk,Vanspor,post,1
 13/12/2026,17:00,Antalyaspor,Manisa FK,pre,1
 13/12/2026,17:00,Bandırmaspor,Kayserispor,pre,1
 13/12/2026,17:00,Bodrumspor,Iğdır FK,pre,1

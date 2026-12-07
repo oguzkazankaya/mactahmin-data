@@ -1,4 +1,36 @@
 ApiId,ApiName,League,Cup
+1,Belgium,,Belçika
+2,France,,Fransa
+3,Croatia,,Hırvatistan
+4,Russia,,Rusya
+5,Sweden,,İsveç
+6,Brazil,,Brezilya
+7,Uruguay,,Uruguay
+8,Colombia,,Kolombiya
+9,Spain,,İspanya
+10,England,,İngiltere
+11,Panama,,Panama
+12,Japan,,Japonya
+13,Senegal,,Senegal
+14,Serbia,,Sırbistan
+15,Switzerland,,İsviçre
+16,Mexico,,Meksika
+17,South Korea,,Güney Kore
+18,Iceland,,İzlanda
+19,Nigeria,,Nijerya
+20,Australia,,Avustralya
+21,Denmark,,Danimarka
+22,Iran,,İran
+23,Saudi Arabia,,Suudi Arabistan
+24,Poland,,Polonya
+25,Germany,,Almanya
+26,Argentina,,Arjantin
+27,Portugal,,Portekiz
+28,Tunisia,,Tunus
+29,Costa Rica,,Kosta Rika
+30,Peru,,Peru
+31,Morocco,,Fas
+32,Egypt,,Mısır
 33,Manchester United,Man United,Manchester United
 34,Newcastle,Newcastle,Newcastle United
 35,Bournemouth,Bournemouth,AFC Bournemouth
@@ -289,6 +321,18 @@ ApiId,ApiName,League,Cup
 747,Barnsley,,Barnsley
 748,Burton Albion,,Burton Albion
 759,Viking,,Viking FK
+767,Wales,,Galler
+768,Italy,,İtalya
+769,Hungary,,Macaristan
+770,Czech Republic,,Çekya
+771,Northern Ireland,,Kuzey İrlanda
+772,Ukraine,,Ukrayna
+773,Slovakia,,Slovakya
+774,Romania,,Romanya
+775,Austria,,Avusturya
+776,Rep. Of Ireland,,İrlanda
+777,Türkiye,,Türkiye
+778,Albania,,Arnavutluk
 780,Ankaraspor,,Ankaraspor
 781,Rapid Vienna,,Rapid Vienna
 784,Würzburger Kickers,,Würzburger Kickers
@@ -328,6 +372,35 @@ ApiId,ApiName,League,Cup
 1014,Lausanne,,Lausanne Sports
 1026,Lask Linz,,LASK Linz
 1063,Saint Etienne,St Etienne,Saint-Étienne
+1090,Norway,,Norveç
+1091,Slovenia,,Slovenya
+1092,Latvia,,Letonya
+1093,Gibraltar,,Cebelitarık
+1094,Armenia,,Ermenistan
+1095,Kazakhstan,,Kazakistan
+1096,Azerbaijan,,Azerbaycan
+1097,Lithuania,,Litvanya
+1098,Faroe Islands,,Faroe Adaları
+1099,Finland,,Finlandiya
+1100,Belarus,,Belarus
+1101,Estonia,,Estonya
+1102,Luxembourg,,Lüksemburg
+1103,Bulgaria,,Bulgaristan
+1104,Georgia,,Gürcistan
+1105,FYR Macedonia,,Kuzey Makedonya
+1106,Cyprus,,Güney Kıbrıs
+1107,Liechtenstein,,Lihtenştayn
+1108,Scotland,,İskoçya
+1109,Montenegro,,Karadağ
+1110,Andorra,,Andorra Milli Takımı
+1111,Kosovo,,Kosova
+1112,Malta,,Malta
+1113,Bosnia & Herzegovina,,Bosna-Hersek
+1114,Moldova,,Moldova
+1115,San Marino,,San Marino
+1116,Israel,,İsrail
+1117,Greece,,Yunanistan
+1118,Netherlands,,Hollanda
 1120,Spartak Trnava,,FC Spartak Trnava
 1122,FK Jablonec,,Jablonec
 1124,OFI,,OFI Crete
@@ -409,6 +482,65 @@ ApiId,ApiName,League,Cup
 1380,Macclesfield,,Macclesfield FC
 1381,Tranmere,,Tranmere Rovers
 1393,Union St. Gilloise,,Union St.-Gilloise
+1489,Tanzania,,Tanzanya
+1490,Madagascar,,Madagaskar
+1491,Mauritania,,Moritanya
+1492,Gambia,,Gambiya
+1493,Namibia,,Namibya
+1494,Sao Tome and Principe,,São Tomé ve Príncipe
+1499,Sierra Leone,,Sierra Leone
+1500,Mali,,Mali
+1501,Ivory Coast,,Fildişi Sahili
+1502,Burkina Faso,,Burkina Faso
+1503,Gabon,,Gabon
+1504,Ghana,,Gana
+1505,Niger,,Nijer
+1507,Zambia,,Zambiya
+1508,Congo DR,,Demokratik Kongo
+1509,Guinea,,Gine
+1510,Sudan,,Sudan
+1511,Kenya,,Kenya
+1512,Mozambique,,Mozambik
+1514,Rwanda,,Ruanda
+1516,Benin,,Benin
+1518,Lesotho,,Lesotho
+1519,Uganda,,Uganda
+1520,Botswana,,Botsvana
+1521,Equatorial Guinea,,Ekvator Ginesi
+1522,Zimbabwe,,Zimbabve
+1524,Comoros,,Komorlar
+1525,Liberia,,Liberya
+1527,Central African Republic,,Orta Afrika Cumhuriyeti
+1528,Burundi,,Burundi
+1529,Angola,,Angola
+1530,Cameroon,,Kamerun
+1531,South Africa,,Güney Afrika
+1532,Algeria,,Cezayir
+1533,Cape Verde Islands,,Yeşil Burun Adaları
+1536,Tajikistan,,Tacikistan
+1537,India,,Hindistan
+1538,Malaysia,,Malezya
+1539,Turkmenistan,,Türkmenistan
+1542,Vietnam,,Vietnam
+1543,Cambodia,,Kamboçya
+1546,Singapore,,Singapur
+1547,Bahrain,,Bahreyn
+1548,Jordan,,Ürdün
+1551,Lebanon,,Lübnan
+1552,Oman,,Umman
+1554,Kyrgyzstan,,Kırgızistan
+1560,Bangladesh,,Bangladeş
+1561,North Korea,,Kuzey Kore
+1562,Palestine,,Filistin
+1563,United Arab Emirates,,Birleşik Arap Emirlikleri
+1564,Thailand,,Tayland
+1565,Syria,,Suriye
+1566,China,,Çin
+1567,Iraq,,Irak
+1568,Uzbekistan,,Özbekistan
+1569,Qatar,,Katar
+1570,Kuwait,,Kuveyt
+1571,Indonesia,,Endonezya
 1578,Sudtirol,Sudtirol,Sudtirol
 1579,Monza,Monza,Monza
 1580,Catania,,Catania
@@ -466,8 +598,17 @@ ApiId,ApiName,League,Cup
 2247,Apoel Nicosia,,Apoel Nicosia
 2250,Sigma Olomouc,,Sigma Olomouc
 2271,Petrocub,,Petrocub
+2379,Venezuela,,Venezuela
+2380,Paraguay,,Paraguay
+2381,Bolivia,,Bolivya
+2382,Ecuador,,Ekvador
+2383,Chile,,Şili
+2384,USA,,ABD
+2385,Jamaica,,Jamaika
+2386,Haiti,,Haiti
 2646,TSC Backa Topola,,FK TSC
 2656,Cukaricki,,Cukaricki Belgrade
+2995,Eswatini,,Esvatini
 3008,Aiglon,,Aiglon
 3010,Anglet Genets,,Anglet Genets
 3012,Annecy,Annecy,Annecy
@@ -610,9 +751,12 @@ ApiId,ApiName,League,Cup
 4360,Celje,,NK Celje
 4394,Gosier,,AS Le Gosier
 4397,Siroco Les Abymes,,Siroco Les Abymes
+4460,Hong Kong,,Hong Kong
 4626,Hamrun Spartans,,Hamrun Spartans
 4665,Racing Santander,Santander,Racing Santander
 4666,Hércules,,Hercules
+4672,Honduras,,Honduras
+4673,New Zealand,,Yeni Zelanda
 4677,Alfreton Town,,Alfreton Town
 4684,Oxford City,,Oxford City
 4685,Slough Town,,Slough Town
@@ -631,6 +775,13 @@ ApiId,ApiName,League,Cup
 4708,St Albans City,,St Albans City
 4799,Torreense,,Torreense
 4907,Ponferradina,,Ponferradina
+5158,Bermuda,,Bermuda
+5159,El Salvador,,El Salvador
+5161,Guatemala,,Guatemala
+5162,Guyana,,Guyana
+5163,New Caledonia,,Yeni Kaledonya
+5164,Nicaragua,,Nikaragua
+5168,Trinidad and Tobago,,Trinidad ve Tobago
 5250,Badalona,,Badalona
 5251,Barakaldo,,Barakaldo
 5253,CF Talavera,,Talavera
@@ -660,6 +811,13 @@ ApiId,ApiName,League,Cup
 5282,Villanovense,,Villanovense
 5283,Yeclano,,Yeclano Deportivo
 5354,Larne,,Larne
+5529,Canada,,Kanada
+5530,Curaçao,,Curaçao
+5532,Dominican Republic,,Dominik Cumhuriyeti
+5533,Grenada,,Grenada
+5534,Mongolia,,Moğolistan
+5536,St. Kitts and Nevis,,Saint Kitts ve Nevis
+5539,Puerto Rico,,Porto Riko
 5914,Rochefort,,Rochefort FC
 6338,Bayburt İÖİ,,Bayburt Özel İdare Spor
 6339,Ergene Velimeşespor,,Ergene Velimeşe Spor
@@ -758,6 +916,10 @@ ApiId,ApiName,League,Cup
 7761,Worthing,,Worthing
 8151,Andratx,,Andratx
 8157,FC Andorra,Andorra,FC Andorra
+8167,Aruba,,Aruba
+8168,British Virgin Islands,,Britanya Virjin Adaları
+8169,Cayman Islands,,Cayman Adaları
+8171,Suriname,,Surinam
 8654,Kettering Town,,Kettering Town
 8660,Hemel Hempstead Town,,Hemel Hempstead Town
 8662,Tonbridge Angels,,Tonbridge Angels

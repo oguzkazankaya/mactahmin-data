@@ -1,0 +1,49 @@
+Group,Rank,Team,TeamId,P,W,D,L,GF,GA,Pts,Note
+group-a,1,Meksika,16,3,3,0,0,6,0,9,Son 32
+group-a,2,Güney Afrika,1531,3,1,1,1,2,3,4,Son 32
+group-a,3,Güney Kore,17,3,1,0,2,2,3,3,
+group-a,4,Çekya,770,3,0,1,2,2,6,1,
+group-b,1,İsviçre,15,3,2,1,0,7,3,7,Son 32
+group-b,2,Kanada,5529,3,1,1,1,8,3,4,Son 32
+group-b,3,Bosna-Hersek,1113,3,1,1,1,5,6,4,Son 32
+group-b,4,Katar,1569,3,0,1,2,2,10,1,
+group-c,1,Brezilya,6,3,2,1,0,7,1,7,Son 32
+group-c,2,Fas,31,3,2,1,0,6,3,7,Son 32
+group-c,3,İskoçya,1108,3,1,0,2,1,4,3,
+group-c,4,Haiti,2386,3,0,0,3,2,8,0,
+group-d,1,ABD,2384,3,2,0,1,8,4,6,Son 32
+group-d,2,Avustralya,20,3,1,1,1,2,2,4,Son 32
+group-d,3,Paraguay,2380,3,1,1,1,2,4,4,Son 32
+group-d,4,Türkiye,777,3,1,0,2,3,5,3,
+group-e,1,Almanya,25,3,2,0,1,10,4,6,Son 32
+group-e,2,Fildişi Sahili,1501,3,2,0,1,4,2,6,Son 32
+group-e,3,Ekvador,2382,3,1,1,1,2,2,4,Son 32
+group-e,4,Curaçao,5530,3,0,1,2,1,9,1,
+group-f,1,Hollanda,1118,3,2,1,0,10,4,7,Son 32
+group-f,2,Japonya,12,3,1,2,0,7,3,5,Son 32
+group-f,3,İsveç,5,3,1,1,1,7,7,4,Son 32
+group-f,4,Tunus,28,3,0,0,3,2,12,0,
+group-g,1,Belçika,1,3,1,2,0,6,2,5,Son 32
+group-g,2,Mısır,32,3,1,2,0,5,3,5,Son 32
+group-g,3,İran,22,3,0,3,0,3,3,3,
+group-g,4,Yeni Zelanda,4673,3,0,1,2,4,10,1,
+group-h,1,İspanya,9,3,2,1,0,5,0,7,Son 32
+group-h,2,Yeşil Burun Adaları,1533,3,0,3,0,2,2,3,Son 32
+group-h,3,Uruguay,7,3,0,2,1,3,4,2,
+group-h,4,Suudi Arabistan,23,3,0,2,1,1,5,2,
+group-i,1,Fransa,2,3,3,0,0,10,2,9,Son 32
+group-i,2,Norveç,1090,3,2,0,1,8,7,6,Son 32
+group-i,3,Senegal,13,3,1,0,2,8,6,3,Son 32
+group-i,4,Irak,1567,3,0,0,3,1,12,0,
+group-j,1,Arjantin,26,3,3,0,0,8,1,9,Son 32
+group-j,2,Avusturya,775,3,1,1,1,6,6,4,Son 32
+group-j,3,Cezayir,1532,3,1,1,1,5,7,4,Son 32
+group-j,4,Ürdün,1548,3,0,0,3,3,8,0,
+group-k,1,Kolombiya,8,3,2,1,0,4,1,7,Son 32
+group-k,2,Portekiz,27,3,1,2,0,6,1,5,Son 32
+group-k,3,Demokratik Kongo,1508,3,1,1,1,4,3,4,Son 32
+group-k,4,Özbekistan,1568,3,0,0,3,2,11,0,
+group-l,1,İngiltere,10,3,2,1,0,6,2,7,Son 32
+group-l,2,Hırvatistan,3,3,2,0,1,5,5,6,Son 32
+group-l,3,Gana,1504,3,1,1,1,2,2,4,Son 32
+group-l,4,Panama,11,3,0,0,3,0,4,0,
