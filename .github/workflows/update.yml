@@ -58,8 +58,17 @@ jobs:
           git add data apif/teams.csv logos
           if git diff --cached --quiet; then echo "Degisiklik yok"; exit 0; fi
           git commit -m "Veri guncellemesi $(date -u +%Y-%m-%d)"
-          git pull --rebase --autostash origin main || true
-          git push
+          # öbür iş (veri güncellemesi / maç öncesi) arada aynı bülten dosyalarını yazdıysa çakışmada bu çalışmanın
+          # yeni ürettiği sürüm geçerli olur (eskiden rebase yarım kalıp push "not on a branch" hatasıyla düşüyordu)
+          for i in 1 2 3; do
+            if ! git pull --rebase --autostash -X theirs origin main; then
+              git rebase --abort 2>/dev/null || true
+              git pull --no-rebase --no-edit -X ours origin main
+            fi
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((i * 10))
+          done
+          exit 1
       - name: Ham kaydi gizli depoya yaz
         if: steps.store.outcome == 'success'
         working-directory: apif/store
