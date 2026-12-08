@@ -69,7 +69,6 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 20/09/2026,17:30,Villarreal,Levante,post,1
 20/09/2026,20:00,Valencia,Sociedad,post,1
 09/10/2026,20:00,Malaga,Espanol,post,1
-10/10/2026,13:00,Vallecano,Ath Bilbao,in,1
 10/10/2026,15:15,Alaves,Ath Madrid,post,1
 10/10/2026,17:30,Barcelona,Getafe,post,1
 10/10/2026,20:00,Real Madrid,Villarreal,post,1
@@ -151,36 +150,37 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 06/12/2026,17:30,Getafe,Valencia,post,1
 06/12/2026,20:00,Ath Madrid,Betis,post,1
 07/12/2026,20:00,Sevilla,Malaga,post,1
-13/12/2026,16:00,Ath Madrid,Valencia,pre,1
-13/12/2026,16:00,Betis,Santander,pre,1
-13/12/2026,16:00,La Coruna,Ath Bilbao,pre,1
-13/12/2026,16:00,Elche,Sevilla,pre,1
-13/12/2026,16:00,Espanol,Celta,pre,1
-13/12/2026,16:00,Levante,Alaves,pre,1
-13/12/2026,16:00,Malaga,Barcelona,pre,1
-13/12/2026,16:00,Real Madrid,Osasuna,pre,1
-13/12/2026,16:00,Sociedad,Getafe,pre,1
-13/12/2026,16:00,Villarreal,Vallecano,pre,1
-20/12/2026,16:00,Alaves,Elche,pre,1
-20/12/2026,16:00,Ath Bilbao,Betis,pre,1
-20/12/2026,16:00,Barcelona,Sociedad,pre,1
-20/12/2026,16:00,Celta,Ath Madrid,pre,1
-20/12/2026,16:00,La Coruna,Real Madrid,pre,1
-20/12/2026,16:00,Getafe,Levante,pre,1
-20/12/2026,16:00,Osasuna,Villarreal,pre,1
-20/12/2026,16:00,Vallecano,Malaga,pre,1
-20/12/2026,16:00,Sevilla,Santander,pre,1
-20/12/2026,16:00,Valencia,Espanol,pre,1
-03/01/2027,16:00,Betis,Alaves,pre,1
-03/01/2027,16:00,Celta,La Coruna,pre,1
-03/01/2027,16:00,Espanol,Barcelona,pre,1
-03/01/2027,16:00,Levante,Valencia,pre,1
-03/01/2027,16:00,Malaga,Elche,pre,1
-03/01/2027,16:00,Santander,Ath Bilbao,pre,1
-03/01/2027,16:00,Vallecano,Ath Madrid,pre,1
-03/01/2027,16:00,Real Madrid,Getafe,pre,1
-03/01/2027,16:00,Sociedad,Osasuna,pre,1
-03/01/2027,16:00,Villarreal,Sevilla,pre,1
+09/12/2026,19:00,Vallecano,Ath Bilbao,pre,1
+11/12/2026,20:00,Elche,Sevilla,pre,1
+12/12/2026,13:00,Levante,Alaves,pre,1
+12/12/2026,15:15,Villarreal,Vallecano,pre,1
+12/12/2026,17:30,Malaga,Barcelona,pre,1
+12/12/2026,20:00,Betis,Santander,pre,1
+13/12/2026,13:00,Ath Madrid,Valencia,pre,1
+13/12/2026,15:15,La Coruna,Ath Bilbao,pre,1
+13/12/2026,17:30,Sociedad,Getafe,pre,1
+13/12/2026,20:00,Real Madrid,Osasuna,pre,1
+14/12/2026,20:00,Espanol,Celta,pre,1
+19/12/2026,13:00,Sevilla,Santander,pre,1
+19/12/2026,15:15,Valencia,Espanol,pre,1
+19/12/2026,17:30,Osasuna,Villarreal,pre,1
+19/12/2026,20:00,Barcelona,Sociedad,pre,1
+20/12/2026,13:00,Vallecano,Malaga,pre,1
+20/12/2026,15:15,Celta,Ath Madrid,pre,1
+20/12/2026,17:30,Alaves,Elche,pre,1
+20/12/2026,17:30,Getafe,Levante,pre,1
+20/12/2026,20:00,La Coruna,Real Madrid,pre,1
+21/12/2026,20:00,Ath Bilbao,Betis,pre,1
+02/01/2027,13:00,Vallecano,Ath Madrid,pre,1
+02/01/2027,15:15,Levante,Valencia,pre,1
+02/01/2027,17:30,Sociedad,Osasuna,pre,1
+02/01/2027,20:00,Espanol,Barcelona,pre,1
+03/01/2027,13:00,Villarreal,Sevilla,pre,1
+03/01/2027,15:15,Real Madrid,Getafe,pre,1
+03/01/2027,17:30,Malaga,Elche,pre,1
+03/01/2027,17:30,Santander,Ath Bilbao,pre,1
+03/01/2027,20:00,Celta,La Coruna,pre,1
+04/01/2027,20:00,Betis,Alaves,pre,1
 10/01/2027,16:00,Alaves,Sociedad,pre,1
 10/01/2027,16:00,Ath Bilbao,Villarreal,pre,1
 10/01/2027,16:00,Ath Madrid,Santander,pre,1

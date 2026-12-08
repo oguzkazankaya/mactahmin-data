@@ -159,76 +159,76 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 09/12/2026,19:00,Catanzaro,Virtus Entella,pre,1
 09/12/2026,19:00,Empoli,Sudtirol,pre,1
 09/12/2026,19:00,Palermo,Cremonese,pre,1
-12/12/2026,14:00,Avellino,Empoli,pre,1
-12/12/2026,14:00,Cesena,Palermo,pre,1
-12/12/2026,14:00,Cremonese,Carrarese,pre,1
-12/12/2026,14:00,Virtus Entella,Arezzo,pre,1
 12/12/2026,14:00,Juve Stabia,Padova,pre,1
 12/12/2026,14:00,Mantova,Benevento,pre,1
-12/12/2026,14:00,Modena,Catanzaro,pre,1
 12/12/2026,14:00,Pisa,Ascoli,pre,1
-12/12/2026,14:00,Sampdoria,Vicenza,pre,1
-12/12/2026,14:00,Sudtirol,Verona,pre,1
-19/12/2026,14:00,Ascoli,Modena,pre,1
+12/12/2026,16:15,Cesena,Palermo,pre,1
+12/12/2026,18:30,Sampdoria,Vicenza,pre,1
+13/12/2026,14:00,Cremonese,Carrarese,pre,1
+13/12/2026,14:00,Virtus Entella,Arezzo,pre,1
+13/12/2026,14:00,Sudtirol,Verona,pre,1
+13/12/2026,16:15,Avellino,Empoli,pre,1
+13/12/2026,18:30,Modena,Catanzaro,pre,1
+18/12/2026,19:30,Verona,Cremonese,pre,1
 19/12/2026,14:00,Benevento,Pisa,pre,1
 19/12/2026,14:00,Carrarese,Avellino,pre,1
-19/12/2026,14:00,Catanzaro,Arezzo,pre,1
-19/12/2026,14:00,Empoli,Sampdoria,pre,1
 19/12/2026,14:00,Juve Stabia,Mantova,pre,1
 19/12/2026,14:00,Vicenza,Sudtirol,pre,1
 19/12/2026,14:00,Padova,Cesena,pre,1
-19/12/2026,14:00,Palermo,Virtus Entella,pre,1
-19/12/2026,14:00,Verona,Cremonese,pre,1
+19/12/2026,16:15,Empoli,Sampdoria,pre,1
+19/12/2026,18:30,Ascoli,Modena,pre,1
+20/12/2026,14:00,Catanzaro,Arezzo,pre,1
+20/12/2026,16:15,Palermo,Virtus Entella,pre,1
+26/12/2026,16:15,Avellino,Juve Stabia,pre,1
+27/12/2026,11:30,Modena,Palermo,pre,1
 27/12/2026,14:00,Arezzo,Vicenza,pre,1
-27/12/2026,14:00,Avellino,Juve Stabia,pre,1
 27/12/2026,14:00,Catanzaro,Empoli,pre,1
-27/12/2026,14:00,Cesena,Pisa,pre,1
 27/12/2026,14:00,Cremonese,Ascoli,pre,1
 27/12/2026,14:00,Virtus Entella,Benevento,pre,1
 27/12/2026,14:00,Mantova,Padova,pre,1
-27/12/2026,14:00,Modena,Palermo,pre,1
-27/12/2026,14:00,Sampdoria,Verona,pre,1
 27/12/2026,14:00,Sudtirol,Carrarese,pre,1
-09/01/2027,14:00,Arezzo,Verona,pre,1
-09/01/2027,14:00,Ascoli,Catanzaro,pre,1
+27/12/2026,16:15,Cesena,Pisa,pre,1
+27/12/2026,18:30,Sampdoria,Verona,pre,1
 09/01/2027,14:00,Cesena,Modena,pre,1
 09/01/2027,14:00,Juve Stabia,Sampdoria,pre,1
 09/01/2027,14:00,Vicenza,Virtus Entella,pre,1
 09/01/2027,14:00,Mantova,Carrarese,pre,1
 09/01/2027,14:00,Padova,Cremonese,pre,1
-09/01/2027,14:00,Palermo,Empoli,pre,1
-09/01/2027,14:00,Pisa,Avellino,pre,1
 09/01/2027,14:00,Sudtirol,Benevento,pre,1
+09/01/2027,16:15,Palermo,Empoli,pre,1
+09/01/2027,18:30,Arezzo,Verona,pre,1
+10/01/2027,14:00,Ascoli,Catanzaro,pre,1
+10/01/2027,16:15,Pisa,Avellino,pre,1
+15/01/2027,19:30,Sampdoria,Mantova,pre,1
 16/01/2027,14:00,Ascoli,Sudtirol,pre,1
 16/01/2027,14:00,Avellino,Virtus Entella,pre,1
 16/01/2027,14:00,Benevento,Arezzo,pre,1
 16/01/2027,14:00,Carrarese,Padova,pre,1
-16/01/2027,14:00,Catanzaro,Cesena,pre,1
-16/01/2027,14:00,Cremonese,Vicenza,pre,1
 16/01/2027,14:00,Empoli,Modena,pre,1
-16/01/2027,14:00,Palermo,Pisa,pre,1
-16/01/2027,14:00,Sampdoria,Mantova,pre,1
-16/01/2027,14:00,Verona,Juve Stabia,pre,1
-23/01/2027,14:00,Arezzo,Empoli,pre,1
-23/01/2027,14:00,Cesena,Benevento,pre,1
-23/01/2027,14:00,Virtus Entella,Sampdoria,pre,1
+16/01/2027,16:15,Catanzaro,Cesena,pre,1
+16/01/2027,18:30,Palermo,Pisa,pre,1
+17/01/2027,14:00,Verona,Juve Stabia,pre,1
+17/01/2027,16:15,Cremonese,Vicenza,pre,1
+22/01/2027,19:30,Cesena,Benevento,pre,1
 23/01/2027,14:00,Juve Stabia,Cremonese,pre,1
-23/01/2027,14:00,Vicenza,Ascoli,pre,1
 23/01/2027,14:00,Mantova,Avellino,pre,1
 23/01/2027,14:00,Modena,Carrarese,pre,1
 23/01/2027,14:00,Padova,Catanzaro,pre,1
-23/01/2027,14:00,Pisa,Verona,pre,1
 23/01/2027,14:00,Sudtirol,Palermo,pre,1
+23/01/2027,16:15,Pisa,Verona,pre,1
+23/01/2027,18:30,Virtus Entella,Sampdoria,pre,1
+24/01/2027,14:00,Vicenza,Ascoli,pre,1
+24/01/2027,16:15,Arezzo,Empoli,pre,1
+29/01/2027,19:30,Verona,Modena,pre,1
 30/01/2027,14:00,Ascoli,Padova,pre,1
 30/01/2027,14:00,Avellino,Cesena,pre,1
-30/01/2027,14:00,Benevento,Sampdoria,pre,1
 30/01/2027,14:00,Carrarese,Vicenza,pre,1
-30/01/2027,14:00,Catanzaro,Juve Stabia,pre,1
-30/01/2027,14:00,Cremonese,Pisa,pre,1
 30/01/2027,14:00,Empoli,Mantova,pre,1
 30/01/2027,14:00,Virtus Entella,Sudtirol,pre,1
-30/01/2027,14:00,Palermo,Arezzo,pre,1
-30/01/2027,14:00,Verona,Modena,pre,1
+30/01/2027,16:15,Cremonese,Pisa,pre,1
+30/01/2027,18:30,Palermo,Arezzo,pre,1
+31/01/2027,14:00,Benevento,Sampdoria,pre,1
+31/01/2027,16:15,Catanzaro,Juve Stabia,pre,1
 06/02/2027,14:00,Benevento,Cremonese,pre,1
 06/02/2027,14:00,Cesena,Verona,pre,1
 06/02/2027,14:00,Juve Stabia,Carrarese,pre,1

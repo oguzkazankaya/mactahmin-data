@@ -186,28 +186,28 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 09/12/2026,20:00,Andorra,Mallorca,pre,1
 09/12/2026,20:00,Castellon,Eibar,pre,1
 09/12/2026,20:00,Granada,Tenerife,pre,1
-13/12/2026,16:00,Almeria,Albacete,pre,1
-13/12/2026,16:00,Cadiz,Sabadell,pre,1
-13/12/2026,16:00,Cordoba,Castellon,pre,1
-13/12/2026,16:00,Eibar,Sp Gijon,pre,1
-13/12/2026,16:00,Eldense,Andorra,pre,1
-13/12/2026,16:00,Granada,Girona,pre,1
-13/12/2026,16:00,Las Palmas,Celta B,pre,1
-13/12/2026,16:00,Leganes,Ceuta,pre,1
-13/12/2026,16:00,Mallorca,Burgos,pre,1
-13/12/2026,16:00,Oviedo,Sociedad B,pre,1
-13/12/2026,16:00,Valladolid,Tenerife,pre,1
-20/12/2026,16:00,Albacete,Mallorca,pre,1
-20/12/2026,16:00,Almeria,Valladolid,pre,1
-20/12/2026,16:00,Andorra,Cadiz,pre,1
-20/12/2026,16:00,Burgos,Girona,pre,1
-20/12/2026,16:00,Castellon,Granada,pre,1
-20/12/2026,16:00,Celta B,Eldense,pre,1
-20/12/2026,16:00,Ceuta,Eibar,pre,1
-20/12/2026,16:00,Sp Gijon,Leganes,pre,1
-20/12/2026,16:00,Sociedad B,Cordoba,pre,1
-20/12/2026,16:00,Sabadell,Las Palmas,pre,1
-20/12/2026,16:00,Tenerife,Oviedo,pre,1
+11/12/2026,19:30,Almeria,Albacete,pre,1
+12/12/2026,13:00,Leganes,Ceuta,pre,1
+12/12/2026,15:15,Cadiz,Sabadell,pre,1
+12/12/2026,17:30,Oviedo,Sociedad B,pre,1
+12/12/2026,20:00,Las Palmas,Celta B,pre,1
+13/12/2026,13:00,Eibar,Sp Gijon,pre,1
+13/12/2026,15:15,Granada,Girona,pre,1
+13/12/2026,17:30,Cordoba,Castellon,pre,1
+13/12/2026,17:30,Mallorca,Burgos,pre,1
+13/12/2026,20:00,Valladolid,Tenerife,pre,1
+14/12/2026,19:30,Eldense,Andorra,pre,1
+19/12/2026,13:00,Sabadell,Las Palmas,pre,1
+19/12/2026,15:15,Ceuta,Eibar,pre,1
+19/12/2026,17:30,Burgos,Girona,pre,1
+19/12/2026,17:30,Sociedad B,Cordoba,pre,1
+19/12/2026,20:00,Almeria,Valladolid,pre,1
+20/12/2026,13:00,Albacete,Mallorca,pre,1
+20/12/2026,15:15,Tenerife,Oviedo,pre,1
+20/12/2026,17:30,Andorra,Cadiz,pre,1
+20/12/2026,17:30,Sp Gijon,Leganes,pre,1
+20/12/2026,20:00,Castellon,Granada,pre,1
+21/12/2026,19:30,Celta B,Eldense,pre,1
 03/01/2027,16:00,Cadiz,Albacete,pre,1
 03/01/2027,16:00,Cordoba,Andorra,pre,1
 03/01/2027,16:00,Eibar,Sociedad B,pre,1
