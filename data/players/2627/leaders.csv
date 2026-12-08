@@ -1951,23 +1951,23 @@ I2,30509,Andrea Belotti,899,7,0,11,545,Modena,22,9,7,5,2,0,2,0,7.3,11
 I2,128478,Walid Cheddira,528,7,0,13,837,US Avellino,33,17,3,10,5,0,0,0,7.01,13
 I2,56427,Raffaele Russo,528,6,2,15,1195,US Avellino,27,15,33,18,13,0,0,0,7.3,15
 I2,341832,Daniele Montevago,899,6,1,13,318,Modena,21,13,9,3,2,0,0,0,7.19,13
+I2,30848,David Okereke,506,5,4,15,990,Benevento,33,11,17,19,28,0,0,0,7.29,15
 I2,986,Joel Pohjanpalo,522,5,3,15,1112,Palermo,28,12,13,5,2,0,0,0,6.9,15
 I2,341912,Giuseppe Ambrosino Di Bruttopilo,899,5,3,15,1254,Modena,56,18,26,10,25,0,4,0,7.15,15
 I2,266331,Filippo Pittarello,801,5,2,13,950,Pisa,25,10,11,6,18,0,3,0,6.95,13
 I2,436271,Tommaso Marras,801,5,1,11,703,Pisa,32,16,17,10,19,0,1,0,7.16,11
 I2,162960,Andrea Silipo,507,5,1,15,956,Ascoli,32,18,25,9,10,0,0,0,7.18,15
 I2,437095,Tommaso Rubino,1581,5,0,11,535,Carrarese,25,10,11,13,16,0,1,0,7.27,11
-I2,325385,Antonis Siatounis,506,5,0,14,917,Benevento,18,7,10,31,8,0,2,0,6.88,14
+I2,325385,Antonis Siatounis,506,5,0,15,941,Benevento,19,7,10,33,8,0,2,0,6.85,15
 I2,281772,Francesco Ruocco,1693,5,0,13,963,Mantova,26,10,14,13,7,0,0,0,7.02,13
 I2,352354,Edoardo Saporiti,511,5,0,15,1189,Empoli,23,12,25,16,19,0,1,0,6.88,15
 I2,20959,Mattéo Tramoni,801,4,5,13,872,Pisa,33,11,34,14,20,0,0,0,7.49,13
 I2,236955,Amin Sarr,504,4,4,15,1116,Hellas Verona,32,15,31,8,14,0,1,0,7.03,15
 I2,331,Lorenzo Insigne,498,4,2,9,545,Sampdoria,18,8,10,9,6,0,3,0,7.04,9
 I2,263480,Giacomo Olzer,899,4,2,14,827,Modena,22,8,16,16,14,0,3,0,6.83,14
-I2,32084,Francesco Salvemini,506,4,1,15,1101,Benevento,31,14,21,5,4,0,3,0,6.75,15
+I2,32084,Francesco Salvemini,506,4,2,16,1191,Benevento,34,14,22,5,4,0,3,0,6.76,16
 I2,91399,Matias Antonini Lui,1687,4,1,15,1287,Catanzaro,11,4,4,34,0,0,4,0,6.8,15
 I2,629024,L. Mezzotero,498,4,0,8,460,Sampdoria,14,5,1,8,4,0,1,0,6.83,8
-I2,30848,David Okereke,506,3,4,14,916,Benevento,28,8,14,19,25,0,0,0,7.13,14
 I2,342011,Michele Besaggio,528,3,1,14,1099,US Avellino,8,4,18,27,8,0,5,0,6.98,14
 I2,31402,Filippo Ranocchia,522,2,3,15,1080,Palermo,21,7,26,40,5,0,2,0,7.24,15
 I2,197788,Aljosa Vasic,1578,2,2,13,798,Sudtirol,14,4,9,20,10,0,2,1,6.49,13
@@ -1975,7 +1975,6 @@ I2,275053,Rareş Ilie,1693,2,2,14,849,Mantova,20,8,25,19,16,0,1,0,6.68,14
 I2,281191,Fabio Abiuso,1581,2,2,15,1171,Carrarese,34,11,16,10,9,0,3,0,6.83,15
 I2,426362,Gabriele Parlanti,1581,2,2,15,1180,Carrarese,9,5,12,49,13,0,3,0,6.77,15
 I2,335101,Jonas Rouhi,1581,2,2,15,1309,Carrarese,9,2,39,34,15,0,3,0,6.99,15
-I2,31271,Antonio Palumbo,522,2,1,6,400,Palermo,11,7,11,13,2,0,1,0,7.34,6
 I2,31996,Giuseppe Sibilli,863,2,1,13,717,Juve Stabia,16,5,10,11,12,0,5,0,6.61,13
 I2,57075,Luigi Cuppone,527,2,1,14,901,Virtus Entella,37,11,7,10,8,0,2,0,6.63,14
 I2,330771,Simone D'Uffizi,507,2,1,15,1255,Ascoli,21,7,30,20,24,0,3,0,6.94,15
@@ -1984,25 +1983,26 @@ I2,351191,Antonio Prisco,506,2,0,12,510,Benevento,6,3,8,11,4,0,4,1,6.62,12
 I2,347393,Antonio Fiori,509,2,0,13,620,Cesena,26,7,9,9,8,0,1,1,6.73,13
 I2,30469,Arturo Calabresi,801,2,0,11,651,Pisa,4,3,0,27,1,0,5,0,6.57,11
 I2,30978,Giuseppe Cuomo,1584,2,0,10,702,Vicenza,4,2,6,24,2,0,3,1,6.6,10
-I2,342042,Luigi Cherubini,506,2,0,14,792,Benevento,21,7,23,18,20,0,1,0,6.97,14
+I2,342042,Luigi Cherubini,506,2,0,15,858,Benevento,24,7,27,18,20,0,2,0,6.94,15
 I2,56848,Andrea Tiritiello,527,2,0,11,897,Virtus Entella,12,6,4,34,3,0,2,1,6.67,11
 I2,47841,Lars Ceesay,511,2,0,14,931,Empoli,15,5,5,11,12,0,0,1,6.38,14
+I2,64023,Christian Pastina,870,2,0,12,1000,Padova,9,3,1,48,1,0,2,0,6.59,12
 I2,30932,Liam Henderson,498,2,0,14,1155,Sampdoria,19,9,14,20,4,0,5,0,6.45,14
 I2,264513,Martin Njøten Palumbo,528,1,5,15,1089,US Avellino,23,6,23,44,6,0,3,0,6.95,15
 I2,427079,Alessio Castellini,1693,1,5,15,1336,Mantova,20,8,17,42,1,0,5,0,6.86,15
 I2,57012,Fabio Maistro,863,1,4,12,701,Juve Stabia,31,8,18,10,20,0,0,0,6.92,12
 I2,1208,Hernani Azevedo Júnior,522,1,3,13,739,Palermo,14,5,12,24,13,0,1,0,6.67,13
 I2,201466,Tjaš Begić,498,1,3,15,945,Sampdoria,18,7,20,23,20,0,1,0,6.81,15
+I2,31399,Christian Kouan Oulaï,506,1,3,14,1109,Benevento,23,8,24,40,8,1,6,0,6.6,14
 I2,302432,Alessandro Bianco,899,1,3,15,1225,Modena,24,8,21,38,12,0,4,0,7.16,15
 I2,333161,Omar Correia,801,1,3,15,1288,Pisa,20,5,15,40,23,0,1,0,6.83,15
 I2,30822,Tommaso Augello,522,1,3,15,1340,Palermo,3,1,27,34,16,0,1,0,7.03,15
 I2,30994,Salvatore Molina,1578,1,3,15,1341,Sudtirol,6,1,24,29,12,0,3,0,6.93,15
 I2,198470,Fahem Benaissa-Yahia,1693,1,3,15,1346,Mantova,5,1,14,47,10,0,2,0,6.76,15
-I2,31399,Christian Kouan Oulaï,506,1,2,13,1019,Benevento,19,6,21,36,8,1,6,0,6.51,13
 I2,431919,Adin Ličina,520,1,1,12,626,Cremonese,12,1,12,14,20,0,3,0,6.53,12
-I2,378799,Giovanni Giunti,870,1,1,11,714,Padova,8,4,6,22,4,0,5,0,6.7,11
+I2,378799,Giovanni Giunti,870,1,1,12,758,Padova,9,5,7,22,6,0,5,0,6.66,12
 I2,30775,Giuseppe Pezzella,520,1,1,10,764,Cremonese,1,1,12,19,2,0,1,1,6.64,10
-I2,106261,Pietro Fusi,870,1,1,13,802,Padova,13,2,15,37,14,0,6,0,6.64,13
+I2,106261,Pietro Fusi,870,1,1,14,862,Padova,13,2,15,41,14,0,6,0,6.58,14
 I2,141861,Vasco Fortes Lopes,1578,1,1,13,863,Sudtirol,23,8,14,19,17,0,3,1,6.75,13
 I2,31071,Nicolò Brighenti,1584,1,1,10,877,Vicenza,2,1,5,36,0,0,5,0,6.63,10
 I2,30753,Mehdi Marcel Léris,801,1,1,14,1079,Pisa,19,8,19,48,14,0,3,1,6.79,14
@@ -2020,9 +2020,9 @@ I2,30840,Luca Vignali,527,0,3,14,878,Virtus Entella,11,2,11,31,2,0,3,0,6.29,14
 I2,31139,Dimitri Bisoli,509,0,3,12,910,Cesena,7,0,10,33,2,0,1,0,6.43,12
 I2,31211,Jari Vandeputte,520,0,3,14,985,Cremonese,11,5,27,12,7,0,3,0,6.53,14
 I2,31738,Jacopo Petriccione,1687,0,3,14,1218,Catanzaro,9,2,23,37,4,0,4,0,7.13,14
-I2,56796,Mattia Maita,506,0,3,15,1290,Benevento,12,2,17,38,4,0,4,0,6.97,15
+I2,56796,Mattia Maita,506,0,3,16,1380,Benevento,13,2,20,39,5,0,4,0,6.99,16
 I2,31517,Gianluca Frabotta,509,0,2,14,832,Cesena,13,2,11,29,10,0,3,1,6.2,14
-I2,32118,Lorenzo Carissoni,870,0,2,14,1103,Padova,3,1,9,29,5,0,1,1,6.43,14
+I2,32118,Lorenzo Carissoni,870,0,2,15,1193,Padova,3,1,9,32,5,0,1,1,6.4,15
 I2,56709,Abdoul Guiébré,507,0,2,14,1245,Ascoli,15,4,17,37,31,0,6,0,6.75,14
 I2,30804,Thomas Battistella,863,0,1,11,439,Juve Stabia,13,3,8,13,7,0,2,1,6.36,11
 I2,126980,Tommaso Barbieri,520,0,1,8,595,Cremonese,4,0,8,28,2,0,1,1,6.57,8
@@ -2056,16 +2056,16 @@ I2,47246,Leandro Chichizola,899,0,0,14,1260,Modena,0,0,2,1,0,32,1,0,6.79,14
 I2,108533,Federico Del Frate,527,0,0,14,1260,Virtus Entella,0,0,1,0,0,36,0,0,6.74,14
 I2,383267,Tommaso Martinelli,528,0,0,15,1350,US Avellino,0,0,0,0,2,42,1,0,7.12,15
 I2,418940,Alessandro Nunziante,876,0,0,15,1350,Arezzo,0,0,0,0,0,41,0,0,6.32,15
-I2,31666,Gianmarco Vannucchi,506,0,0,15,1350,Benevento,0,0,1,0,1,35,1,0,6.76,15
 I2,56405,Filippo Oliana,1581,0,0,15,1350,Carrarese,10,1,2,51,6,0,2,0,6.96,15
 I2,31065,Francesco Bardi,1693,0,0,15,1350,Mantova,0,0,0,0,0,37,1,0,6.62,15
 I2,56270,Alessandro Siano,509,0,0,15,1350,Cesena,0,0,0,0,0,54,1,0,7.05,15
 I2,393947,Jacopo Seghetti,511,0,0,15,1350,Empoli,0,0,1,0,0,55,1,0,6.89,15
 I2,31251,Riccardo Gagno,1584,0,0,15,1350,Vicenza,0,0,0,1,0,59,0,0,6.9,15
 I2,43039,Mirko Pigliacelli,1687,0,0,15,1350,Catanzaro,0,0,2,0,1,52,0,0,6.7,15
-I2,129553,Alessandro Sorrentino,870,0,0,15,1350,Padova,0,0,1,0,0,64,1,0,7.24,15
 I2,1623,Alessandro Plizzari,1578,0,0,15,1350,Sudtirol,0,0,0,0,0,53,0,0,7.2,15
 I2,286472,Samuele Vitale,507,0,0,15,1350,Ascoli,0,0,0,2,0,54,0,0,7.28,15
+I2,31666,Gianmarco Vannucchi,506,0,0,16,1440,Benevento,0,0,1,0,1,37,1,0,6.73,16
+I2,129553,Alessandro Sorrentino,870,0,0,16,1440,Padova,0,0,1,0,0,68,2,0,7.19,16
 SP1,1496,Raphael Dias Belloli,529,21,3,15,1117,Barcelona,44,27,28,7,17,0,1,0,8.22,15
 SP1,278,Kylian Mbappé Lottin,541,14,3,16,1355,Real Madrid,76,41,28,7,42,0,3,0,7.64,16
 SP1,386828,Lamine Yamal Nasraoui Ebana,529,12,11,15,1237,Barcelona,69,26,47,21,63,0,4,0,8.22,15
