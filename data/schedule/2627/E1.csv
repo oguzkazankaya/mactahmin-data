@@ -227,14 +227,14 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 05/12/2026,15:00,Stoke,QPR,post,1
 05/12/2026,15:00,Wolves,Southampton,post,1
 06/12/2026,12:00,Burnley,Preston,post,1
-08/12/2026,19:45,Blackburn,Norwich,pre,1
-08/12/2026,19:45,Millwall,Sheffield United,pre,1
-08/12/2026,19:45,QPR,Wolves,pre,1
-08/12/2026,19:45,Swansea,Bolton,pre,1
-08/12/2026,19:45,West Brom,Cardiff,pre,1
-08/12/2026,19:45,Wrexham,Charlton,pre,1
-08/12/2026,20:00,Birmingham,Watford,pre,1
-08/12/2026,20:00,West Ham,Middlesbrough,pre,1
+08/12/2026,19:45,Blackburn,Norwich,post,1
+08/12/2026,19:45,Millwall,Sheffield United,post,1
+08/12/2026,19:45,QPR,Wolves,post,1
+08/12/2026,19:45,Swansea,Bolton,post,1
+08/12/2026,19:45,West Brom,Cardiff,post,1
+08/12/2026,19:45,Wrexham,Charlton,post,1
+08/12/2026,20:00,Birmingham,Watford,post,1
+08/12/2026,20:00,West Ham,Middlesbrough,post,1
 09/12/2026,19:45,Derby,Bristol City,pre,1
 09/12/2026,19:45,Lincoln,Stoke,pre,1
 09/12/2026,19:45,Preston,Portsmouth,pre,1

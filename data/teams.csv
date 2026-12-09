@@ -92,7 +92,7 @@ Arjantin,Arjantin,26,Arjantin,,https://media.api-sports.io/football/teams/26.png
 Arnavutköy Belediyespor,Arnavutköy Belediyespor,15101,Arnavutköy Belediyespor,,https://media.api-sports.io/football/teams/15101.png,TKF,15101
 Arnavutluk,Arnavutluk,778,Arnavutluk,,https://media.api-sports.io/football/teams/778.png,UNL,778
 Arosa,Arosa,9605,Arosa,,https://media.api-sports.io/football/teams/9605.png,CDR,9605
-Arsenal,Arsenal,42,Arsenal,ARS,https://media.api-sports.io/football/teams/42.png,E0|EFL|UCL,42
+Arsenal,Arsenal,42,Arsenal,ARS,https://media.api-sports.io/football/teams/42.png,E0|EFL|FAC|UCL,42
 Artvin Hopaspor,Artvin Hopaspor,7394,Artvin Hopaspor,,https://media.api-sports.io/football/teams/7394.png,,7394
 Aruba,Aruba,8167,Aruba,,https://media.api-sports.io/football/teams/8167.png,,8167
 Arıt Kayadibi,Arıt Kayadibi,28377,Arıt Kayadibi,,https://media.api-sports.io/football/teams/28377.png,TKF,28377
@@ -105,7 +105,7 @@ Ascoli,Ascoli,507,Ascoli,ASC,https://media.api-sports.io/football/teams/507.png,
 ASD Torres,ASD Torres,9534,ASD Torres,,https://media.api-sports.io/football/teams/9534.png,,9534
 Asptt Dijon,Asptt Dijon,,Asptt Dijon,,,CDF,
 Association Still-Mutzig,Association Still-Mutzig,25324,Association Still-Mutzig,,https://media.api-sports.io/football/teams/25324.png,,25324
-Aston Villa,Aston Villa,66,Aston Villa,AVL,https://media.api-sports.io/football/teams/66.png,E0|EFL|UCL,66
+Aston Villa,Aston Villa,66,Aston Villa,AVL,https://media.api-sports.io/football/teams/66.png,E0|EFL|FAC|UCL,66
 Astur CF,Astur CF,25030,Astur CF,,https://media.api-sports.io/football/teams/25030.png,,25030
 Atalanta,Atalanta,499,Atalanta,ATA,https://media.api-sports.io/football/teams/499.png,CIT|I1|UECL,499
 Ath Bilbao,Athletic Club,531,Athletic,ATH,https://media.api-sports.io/football/teams/531.png,CDR|SP1,531
@@ -186,10 +186,10 @@ Biesheim,Biesheim,3025,Biesheim,,https://media.api-sports.io/football/teams/3025
 Bigaspor,Bigaspor,6512,Bigaspor,,https://media.api-sports.io/football/teams/6512.png,TKF,6512
 Bilecik 1969,Bilecik 1969,20292,Bilecik 1969,,https://media.api-sports.io/football/teams/20292.png,,20292
 Birleşik Arap Emirlikleri,Birleşik Arap Emirlikleri,1563,Birleşik Arap Emirlikleri,,https://media.api-sports.io/football/teams/1563.png,,1563
-Birmingham,Birmingham City,54,Birmingham,BIR,https://media.api-sports.io/football/teams/54.png,E1|EFL,54
+Birmingham,Birmingham City,54,Birmingham,BIR,https://media.api-sports.io/football/teams/54.png,E1|EFL|FAC,54
 Bitlis 1916,Bitlis 1916,6513,Bitlis 1916,,https://media.api-sports.io/football/teams/6513.png,TKF,6513
 BK Häcken,BK Häcken,367,BK Häcken,,https://media.api-sports.io/football/teams/367.png,,367
-Blackburn,Blackburn Rovers,67,Blackburn,BLK,https://media.api-sports.io/football/teams/67.png,E1|EFL,67
+Blackburn,Blackburn Rovers,67,Blackburn,BLK,https://media.api-sports.io/football/teams/67.png,E1|EFL|FAC,67
 Blackpool,Blackpool,1356,Blackpool,,https://media.api-sports.io/football/teams/1356.png,EFL|FAC,1356
 Blois Foot 41,Blois Foot 41,3026,Blois Foot 41,,https://media.api-sports.io/football/teams/3026.png,,3026
 Bobigny AC,Bobigny AC,,Bobigny AC,,,,
@@ -198,7 +198,7 @@ Bodo/Glimt,Bodo/Glimt,327,Bodo/Glimt,,https://media.api-sports.io/football/teams
 Bodrumspor,Bodrum FK,3583,Bodrum,BOD,https://media.api-sports.io/football/teams/3583.png,T2|TKF,3583
 Bolivya,Bolivya,2381,Bolivya,,https://media.api-sports.io/football/teams/2381.png,FRI,2381
 Bologna,Bologna,500,Bologna,BOL,https://media.api-sports.io/football/teams/500.png,CIT|I1,500
-Bolton,Bolton Wanderers,68,Bolton,BOL,https://media.api-sports.io/football/teams/68.png,E1|EFL,68
+Bolton,Bolton Wanderers,68,Bolton,BOL,https://media.api-sports.io/football/teams/68.png,E1|EFL|FAC,68
 Boluspor,Boluspor,3569,Boluspor,,https://media.api-sports.io/football/teams/3569.png,T2|TKF,3569
 Borac Banja Luka,Borac Banja Luka,3364,Borac Banja Luka,,https://media.api-sports.io/football/teams/3364.png,UECL,3364
 Bordeaux,Bordeaux,78,Bordeaux,BOR,https://media.api-sports.io/football/teams/78.png,,78
@@ -211,7 +211,7 @@ Boulazac,Boulazac,,Boulazac,,,CDF,
 Boulogne,Boulogne,1299,Boulogne,BOU,https://media.api-sports.io/football/teams/1299.png,F2,1299
 Bourg-Peronnas,Bourg-Peronnas,430,Bourg-Peronnas,,https://media.api-sports.io/football/teams/430.png,CDF,430
 Bourges Foot,Bourges Foot,,Bourges Foot,,,CDF,
-Bournemouth,AFC Bournemouth,35,Bournemouth,BOU,https://media.api-sports.io/football/teams/35.png,E0|EFL|UEL,35
+Bournemouth,AFC Bournemouth,35,Bournemouth,BOU,https://media.api-sports.io/football/teams/35.png,E0|EFL|FAC|UEL,35
 Boyabat 1868 Spor,Boyabat 1868 Spor,,Boyabat 1868 Spor,,,,
 Bozüyük Vitraspor,Bozüyük Vitraspor,6515,Bozüyük Vitraspor,,https://media.api-sports.io/football/teams/6515.png,,6515
 Brackley Town,Brackley Town,4701,Brackley Town,,https://media.api-sports.io/football/teams/4701.png,,4701
@@ -222,13 +222,13 @@ Braintree Town,Braintree Town,1831,Braintree Town,,https://media.api-sports.io/f
 Braunschweig,TSV Eintracht Braunschweig,744,E Braunschweig,EBS,https://media.api-sports.io/football/teams/744.png,D2|DFB,744
 Breidablik,Breidablik,276,Breidablik,,https://media.api-sports.io/football/teams/276.png,,276
 Bremer SV,Bremer SV,1630,Bremer SV,,https://media.api-sports.io/football/teams/1630.png,,1630
-Brentford,Brentford,55,Brentford,BRE,https://media.api-sports.io/football/teams/55.png,E0|EFL,55
+Brentford,Brentford,55,Brentford,BRE,https://media.api-sports.io/football/teams/55.png,E0|EFL|FAC,55
 Brescia,Brescia,518,Brescia,BRE,https://media.api-sports.io/football/teams/518.png,,518
 Bressuire,Bressuire,3155,Bressuire,,https://media.api-sports.io/football/teams/3155.png,CDF,3155
 Brest,Brest,106,Brest,BRE,https://media.api-sports.io/football/teams/106.png,CDF|F1,106
 Brezilya,Brezilya,6,Brezilya,,https://media.api-sports.io/football/teams/6.png,FRI,6
-Brighton,Brighton & Hove Albion,51,Brighton,BHA,https://media.api-sports.io/football/teams/51.png,E0|EFL|UECL,51
-Bristol City,Bristol City,56,Bristol City,BRC,https://media.api-sports.io/football/teams/56.png,E1|EFL,56
+Brighton,Brighton & Hove Albion,51,Brighton,BHA,https://media.api-sports.io/football/teams/51.png,E0|EFL|FAC|UECL,51
+Bristol City,Bristol City,56,Bristol City,BRC,https://media.api-sports.io/football/teams/56.png,E1|EFL|FAC,56
 Bristol Rovers,Bristol Rovers,1334,Bristol Rovers,,https://media.api-sports.io/football/teams/1334.png,EFL|FAC,1334
 Britanya Virjin Adaları,Britanya Virjin Adaları,8168,Britanya Virjin Adaları,,https://media.api-sports.io/football/teams/8168.png,,8168
 Brive,Brive,,Brive,,,CDF,
@@ -241,7 +241,7 @@ Burdur Mehmet Akif Ersoy Üniv. G.S.K.,Burdur Mehmet Akif Ersoy Üniv. G.S.K.,17
 Burgos,Burgos,9580,Burgos,BUR,https://media.api-sports.io/football/teams/9580.png,CDR|SP2,9580
 Burhaniye Belediyespor,Burhaniye Belediyespor,22442,Burhaniye Belediyespor,,https://media.api-sports.io/football/teams/22442.png,,22442
 Burkina Faso,Burkina Faso,1502,Burkina Faso,,https://media.api-sports.io/football/teams/1502.png,FRI,1502
-Burnley,Burnley,44,Burnley,BUR,https://media.api-sports.io/football/teams/44.png,E1|EFL,44
+Burnley,Burnley,44,Burnley,BUR,https://media.api-sports.io/football/teams/44.png,E1|EFL|FAC,44
 Bursa Yıldırım,Bursa Yıldırım,6517,Bursa Yıldırım,,https://media.api-sports.io/football/teams/6517.png,TKF,6517
 Bursaspor,Bursaspor,1003,Bursaspor,,https://media.api-sports.io/football/teams/1003.png,T2|TKF,1003
 Burton Albion,Burton Albion,748,Burton Albion,,https://media.api-sports.io/football/teams/748.png,EFL|FAC,748
@@ -260,7 +260,7 @@ Cambridge United,Cambridge United,1370,Cambridge United,,https://media.api-sport
 Campanario,Campanario,,Campanario,,,,
 Canet Roussillon FC,Canet Roussillon FC,,Canet Roussillon FC,,,,
 Cankirigucu,Cankirigucu,28382,Cankirigucu,,https://media.api-sports.io/football/teams/28382.png,TKF,28382
-Cardiff,Cardiff City,43,Cardiff,CAR,https://media.api-sports.io/football/teams/43.png,E1|EFL,43
+Cardiff,Cardiff City,43,Cardiff,CAR,https://media.api-sports.io/football/teams/43.png,E1|EFL|FAC,43
 Carlisle United,Carlisle United,1371,Carlisle United,,https://media.api-sports.io/football/teams/1371.png,FAC,1371
 Carrarese,Carrarese,1581,Carrarese,CAR,https://media.api-sports.io/football/teams/1581.png,CIT|I2,1581
 Cartagena,FC Cartagena,5262,FC Cartagena,CAR,https://media.api-sports.io/football/teams/5262.png,CDR,5262
@@ -313,7 +313,7 @@ Chambéry Savoie,Chambéry Savoie,9969,Chambéry Savoie,,https://media.api-sport
 Chambéry SF,Chambéry SF,,Chambéry SF,,,,
 Chamois Niortais FC,Chamois Niortais FC,,Chamois Niortais FC,,,CDF,
 Chantilly,Chantilly,3162,Chantilly,,https://media.api-sports.io/football/teams/3162.png,,3162
-Charlton,Charlton Athletic,1335,Charlton,CHA,https://media.api-sports.io/football/teams/1335.png,E1|EFL,1335
+Charlton,Charlton Athletic,1335,Charlton,CHA,https://media.api-sports.io/football/teams/1335.png,E1|EFL|FAC,1335
 Chassieu Declines FC,Chassieu Declines FC,3036,Chassieu Declines FC,,https://media.api-sports.io/football/teams/3036.png,CDF,3036
 Chateaubriant,Chateaubriant,9272,Chateaubriant,,https://media.api-sports.io/football/teams/9272.png,CDF,9272
 Chateauroux,Chateauroux,107,Chateauroux,,https://media.api-sports.io/football/teams/107.png,,107
@@ -321,7 +321,7 @@ Chatham Town,Chatham Town,,Chatham Town,,,,
 Chatou,Chatou,,Chatou,,,CDF,
 Chauny,Chauny,,Chauny,,,CDF,
 Chelmsford,Chelmsford,4689,Chelmsford,,https://media.api-sports.io/football/teams/4689.png,,4689
-Chelsea,Chelsea,49,Chelsea,CHE,https://media.api-sports.io/football/teams/49.png,E0|EFL,49
+Chelsea,Chelsea,49,Chelsea,CHE,https://media.api-sports.io/football/teams/49.png,E0|EFL|FAC,49
 Cheltenham Town,Cheltenham Town,1372,Cheltenham Town,,https://media.api-sports.io/football/teams/1372.png,EFL|FAC,1372
 Chesham United,Chesham United,4702,Chesham United,,https://media.api-sports.io/football/teams/4702.png,,4702
 Chester FC,Chester FC,1820,Chester FC,,https://media.api-sports.io/football/teams/1820.png,,1820
@@ -353,7 +353,7 @@ Cosenza,Cosenza,10137,Cosenza,COS,https://media.api-sports.io/football/teams/101
 Cottbus,Energie Cottbus,1320,Cottbus,COT,https://media.api-sports.io/football/teams/1320.png,D2|DFB,1320
 Cournon,Cournon,,Cournon,,,CDF,
 Covadonga,Covadonga,9623,Covadonga,,https://media.api-sports.io/football/teams/9623.png,CDR,9623
-Coventry,Coventry City,1346,Coventry,COV,https://media.api-sports.io/football/teams/1346.png,E0|EFL,1346
+Coventry,Coventry City,1346,Coventry,COV,https://media.api-sports.io/football/teams/1346.png,E0|EFL|FAC,1346
 CP Parla Escuela,CP Parla Escuela,25035,CP Parla Escuela,,https://media.api-sports.io/football/teams/25035.png,,25035
 CP Talayuela,CP Talayuela,28414,CP Talayuela,,https://media.api-sports.io/football/teams/28414.png,CDR,28414
 Crawley Town,Crawley Town,1362,Crawley Town,,https://media.api-sports.io/football/teams/1362.png,EFL,1362
@@ -362,7 +362,7 @@ Cray Wanderers,Cray Wanderers,7711,Cray Wanderers,,https://media.api-sports.io/f
 Cremonese,Cremonese,520,Cremonese,CRE,https://media.api-sports.io/football/teams/520.png,CIT|I2,520
 Crewe Alexandra,Crewe Alexandra,1363,Crewe Alexandra,,https://media.api-sports.io/football/teams/1363.png,EFL|FAC,1363
 Crotone,Crotone,501,Crotone,,https://media.api-sports.io/football/teams/501.png,,501
-Crystal Palace,Crystal Palace,52,C Palace,CRY,https://media.api-sports.io/football/teams/52.png,E0|EFL|UEL,52
+Crystal Palace,Crystal Palace,52,C Palace,CRY,https://media.api-sports.io/football/teams/52.png,E0|EFL|FAC|UEL,52
 CS Moulien,CS Moulien,3203,CS Moulien,,https://media.api-sports.io/football/teams/3203.png,,3203
 CS Puertollano,CS Puertollano,9899,CS Puertollano,,https://media.api-sports.io/football/teams/9899.png,CDR,9899
 CSKA Sofia,CSKA Sofia,853,CSKA Sofia,,https://media.api-sports.io/football/teams/853.png,UECL,853
@@ -378,7 +378,7 @@ Demokratik Kongo,Demokratik Kongo,1508,Demokratik Kongo,,https://media.api-sport
 Denizli İdmanyurdu 1959,Denizli İdmanyurdu 1959,26470,Denizli İdmanyurdu 1959,,https://media.api-sports.io/football/teams/26470.png,TKF,26470
 Denizlispor,Denizlispor,3570,Denizlispor,,https://media.api-sports.io/football/teams/3570.png,,3570
 Deportivo Murcia,Deportivo Murcia,22567,Deportivo Murcia,,https://media.api-sports.io/football/teams/22567.png,,22567
-Derby,Derby County,69,Derby,DER,https://media.api-sports.io/football/teams/69.png,E1|EFL,69
+Derby,Derby County,69,Derby,DER,https://media.api-sports.io/football/teams/69.png,E1|EFL|FAC,69
 Dersim Spor,Dersim Spor,6518,Dersim Spor,,https://media.api-sports.io/football/teams/6518.png,TKF,6518
 Diables Noirs,Diables Noirs,3170,Diables Noirs,,https://media.api-sports.io/football/teams/3170.png,CDF,3170
 Dieppe,Dieppe,9274,Dieppe,,https://media.api-sports.io/football/teams/9274.png,,9274
@@ -441,7 +441,7 @@ Espanol,Espanyol,540,Espanyol,ESP,https://media.api-sports.io/football/teams/540
 Estonya,Estonya,1101,Estonya,,https://media.api-sports.io/football/teams/1101.png,UNL,1101
 Esvatini,Esvatini,2995,Esvatini,,https://media.api-sports.io/football/teams/2995.png,FRI,2995
 Etimesgut,Etimesgut,3587,Etimesgut,,https://media.api-sports.io/football/teams/3587.png,TKF,3587
-Everton,Everton,45,Everton,EVE,https://media.api-sports.io/football/teams/45.png,E0|EFL,45
+Everton,Everton,45,Everton,EVE,https://media.api-sports.io/football/teams/45.png,E0|EFL|FAC,45
 Exeter City,Exeter City,1364,Exeter City,,https://media.api-sports.io/football/teams/1364.png,EFL|FAC,1364
 Eyupspor,Eyupspor,3588,Eyupspor,EYU,https://media.api-sports.io/football/teams/3588.png,T1|TKF,3588
 Ezinespor,Ezinespor,,Ezinespor,,,,
@@ -510,7 +510,7 @@ Frejus,Frejus,,Frejus,,,CDF,
 Frosinone,Frosinone,512,Frosinone,FRO,https://media.api-sports.io/football/teams/512.png,CIT|I1,512
 Fréjus St-Raphaël,Fréjus St-Raphaël,3051,Fréjus St-Raphaël,,https://media.api-sports.io/football/teams/3051.png,CDF,3051
 FSV Frankfurt,FSV Frankfurt,1332,FSV Frankfurt,,https://media.api-sports.io/football/teams/1332.png,,1332
-Fulham,Fulham,36,Fulham,FUL,https://media.api-sports.io/football/teams/36.png,E0|EFL,36
+Fulham,Fulham,36,Fulham,FUL,https://media.api-sports.io/football/teams/36.png,E0|EFL|FAC,36
 Furiani-Agliani,Furiani-Agliani,3181,Furiani-Agliani,,https://media.api-sports.io/football/teams/3181.png,CDF,3181
 FV Engers 07,FV Engers 07,,FV Engers 07,,,,
 FV Illertissen,FV Illertissen,9330,FV Illertissen,,https://media.api-sports.io/football/teams/9330.png,,9330
@@ -599,7 +599,7 @@ Horsham,Horsham,7723,Horsham,,https://media.api-sports.io/football/teams/7723.pn
 Hospitalet,Hospitalet,9392,Hospitalet,,https://media.api-sports.io/football/teams/9392.png,,9392
 Huddersfield,Huddersfield Town,37,Huddersfield,HUD,https://media.api-sports.io/football/teams/37.png,EFL,37
 Huesca,Huesca,726,Huesca,,https://media.api-sports.io/football/teams/726.png,CDR,726
-Hull,Hull City,64,Hull,HUL,https://media.api-sports.io/football/teams/64.png,E0|EFL,64
+Hull,Hull City,64,Hull,HUL,https://media.api-sports.io/football/teams/64.png,E0|EFL|FAC,64
 Hırvatistan,Hırvatistan,3,Hırvatistan,,https://media.api-sports.io/football/teams/3.png,UNL,3
 Iberia 1999,Iberia 1999,3502,Iberia 1999,,https://media.api-sports.io/football/teams/3502.png,UECL,3502
 Ibiza Islas Pitiusas,Ibiza Islas Pitiusas,,Ibiza Islas Pitiusas,,,,
@@ -608,7 +608,7 @@ IF Elfsborg,IF Elfsborg,372,IF Elfsborg,,https://media.api-sports.io/football/te
 Inter,Internazionale,505,Inter Milan,INT,https://media.api-sports.io/football/teams/505.png,CIT|I1|UCL,505
 Inter D'Escaldes,Inter D'Escaldes,3342,Inter D'Escaldes,,https://media.api-sports.io/football/teams/3342.png,UECL,3342
 Inter de Valdemoro,Inter de Valdemoro,26732,Inter de Valdemoro,,https://media.api-sports.io/football/teams/26732.png,,26732
-Ipswich,Ipswich Town,57,Ipswich,IPS,https://media.api-sports.io/football/teams/57.png,E0|EFL,57
+Ipswich,Ipswich Town,57,Ipswich,IPS,https://media.api-sports.io/football/teams/57.png,E0|EFL|FAC,57
 Irak,Irak,1567,Irak,,https://media.api-sports.io/football/teams/1567.png,FRI,1567
 Isparta 32,Isparta 32,6523,Isparta 32,,https://media.api-sports.io/football/teams/6523.png,TKF,6523
 Istanbulspor,Istanbulspor,3578,Istanbulspor,IST,https://media.api-sports.io/football/teams/3578.png,T2|TKF,3578
@@ -721,7 +721,7 @@ Le Touquet,Le Touquet,,Le Touquet,,,CDF,
 Lecce,Lecce,867,Lecce,LEC,https://media.api-sports.io/football/teams/867.png,CIT|I1,867
 Lecco,Lecco,6379,Lecco,LEC,https://media.api-sports.io/football/teams/6379.png,,6379
 Lech Poznan,Lech Poznan,347,Lech Poznan,,https://media.api-sports.io/football/teams/347.png,UEL,347
-Leeds,Leeds United,63,Leeds,LEE,https://media.api-sports.io/football/teams/63.png,E0|EFL,63
+Leeds,Leeds United,63,Leeds,LEE,https://media.api-sports.io/football/teams/63.png,E0|EFL|FAC,63
 Leganes,Leganés,537,Leganés,LEG,https://media.api-sports.io/football/teams/537.png,CDR|SP2,537
 Legia Warsaw,Legia Warsaw,339,Legia Warsaw,,https://media.api-sports.io/football/teams/339.png,,339
 Leicester,Leicester City,46,Leicester City,,https://media.api-sports.io/football/teams/46.png,EFL|FAC,46
@@ -742,10 +742,10 @@ Lille,Lille,79,Lille,LILL,https://media.api-sports.io/football/teams/79.png,CDF|
 Lillestrom,Lillestrom,321,Lillestrom,,https://media.api-sports.io/football/teams/321.png,UEL,321
 Linares Deportivo,Linares Deportivo,9398,Linares Deportivo,,https://media.api-sports.io/football/teams/9398.png,,9398
 Linas-Montlhery,Linas-Montlhery,9288,Linas-Montlhery,,https://media.api-sports.io/football/teams/9288.png,CDF,9288
-Lincoln,Lincoln City,1379,Lincoln City,LCN,https://media.api-sports.io/football/teams/1379.png,E1|EFL,1379
+Lincoln,Lincoln City,1379,Lincoln City,LCN,https://media.api-sports.io/football/teams/1379.png,E1|EFL|FAC,1379
 Lincoln Red Imps,Lincoln Red Imps,667,Lincoln Red Imps,,https://media.api-sports.io/football/teams/667.png,UECL,667
 Litvanya,Litvanya,1097,Litvanya,,https://media.api-sports.io/football/teams/1097.png,FRI|UNL,1097
-Liverpool,Liverpool,40,Liverpool,LIV,https://media.api-sports.io/football/teams/40.png,E0|EFL|UCL,40
+Liverpool,Liverpool,40,Liverpool,LIV,https://media.api-sports.io/football/teams/40.png,E0|EFL|FAC|UCL,40
 Llanera,Llanera,9627,Llanera,,https://media.api-sports.io/football/teams/9627.png,CDR,9627
 Lleida,Lleida,5266,Lleida,,https://media.api-sports.io/football/teams/5266.png,,5266
 Llerenense,Llerenense,,Llerenense,,,,
@@ -785,8 +785,8 @@ Mali,Mali,1500,Mali,,https://media.api-sports.io/football/teams/1500.png,FRI,150
 Mallorca,Mallorca,798,Mallorca,MLL,https://media.api-sports.io/football/teams/798.png,CDR|SP2,798
 Malmö FF,Malmö FF,375,Malmö FF,,https://media.api-sports.io/football/teams/375.png,,375
 Malta,Malta,1112,Malta,,https://media.api-sports.io/football/teams/1112.png,FRI|UNL,1112
-Man City,Manchester City,50,Man City,MNC,https://media.api-sports.io/football/teams/50.png,E0|EFL|UCL,50
-Man United,Manchester United,33,Man Utd,MAN,https://media.api-sports.io/football/teams/33.png,E0|EFL|UCL,33
+Man City,Manchester City,50,Man City,MNC,https://media.api-sports.io/football/teams/50.png,E0|EFL|FAC|UCL,50
+Man United,Manchester United,33,Man Utd,MAN,https://media.api-sports.io/football/teams/33.png,E0|EFL|FAC|UCL,33
 Manacor,Manacor,9784,Manacor,,https://media.api-sports.io/football/teams/9784.png,CDR,9784
 Manchego,Manchego,,Manchego,,,,
 Manisa FK,Manisa FK,3597,Manisa FK,,https://media.api-sports.io/football/teams/3597.png,T2|TKF,3597
@@ -811,10 +811,10 @@ Melilla CD,Melilla CD,,Melilla CD,,,,
 Menemen,Menemen,3599,Menemen,,https://media.api-sports.io/football/teams/3599.png,TKF,3599
 Mensajero,Mensajero,,Mensajero,,,,
 Metz,Metz,112,Metz,METZ,https://media.api-sports.io/football/teams/112.png,F2,112
-Middlesbrough,Middlesbrough,70,Boro,MID,https://media.api-sports.io/football/teams/70.png,E1|EFL,70
+Middlesbrough,Middlesbrough,70,Boro,MID,https://media.api-sports.io/football/teams/70.png,E1|EFL|FAC,70
 Mijas Las Lagunas,Mijas Las Lagunas,22569,Mijas Las Lagunas,,https://media.api-sports.io/football/teams/22569.png,CDR,22569
 Milan,AC Milan,489,Milan,MIL,https://media.api-sports.io/football/teams/489.png,CIT|I1|UEL,489
-Millwall,Millwall,58,Millwall,MIL,https://media.api-sports.io/football/teams/58.png,E1|EFL,58
+Millwall,Millwall,58,Millwall,MIL,https://media.api-sports.io/football/teams/58.png,E1|EFL|FAC,58
 Milton Keynes Dons,Milton Keynes Dons,1348,Milton Keynes Dons,,https://media.api-sports.io/football/teams/1348.png,EFL|FAC,1348
 Mirandes,Mirandés,799,Mirandés,,https://media.api-sports.io/football/teams/799.png,CDR,799
 Mjällby AIF,Mjällby AIF,2240,Mjällby AIF,,https://media.api-sports.io/football/teams/2240.png,UECL,2240
@@ -852,7 +852,7 @@ Negreira,Negreira,26735,Negreira,,https://media.api-sports.io/football/teams/267
 Neslois,Neslois,3095,Neslois,,https://media.api-sports.io/football/teams/3095.png,CDF,3095
 Neuvillette-Jamin,Neuvillette-Jamin,28629,Neuvillette-Jamin,,https://media.api-sports.io/football/teams/28629.png,CDF,28629
 Nevşehir Belediyespor,Nevşehir Belediyespor,,Nevşehir Belediyespor,,,,
-Newcastle,Newcastle United,34,Newcastle,NEW,https://media.api-sports.io/football/teams/34.png,E0|EFL,34
+Newcastle,Newcastle United,34,Newcastle,NEW,https://media.api-sports.io/football/teams/34.png,E0|EFL|FAC,34
 Newport County,Newport County,1367,Newport County,,https://media.api-sports.io/football/teams/1367.png,EFL|FAC,1367
 Nice,Nice,84,Nice,NICE,https://media.api-sports.io/football/teams/84.png,CDF|F1,84
 Nijer,Nijer,1505,Nijer,,https://media.api-sports.io/football/teams/1505.png,FRI,1505
@@ -863,8 +863,8 @@ Niğde Belediyespor,Niğde Belediyespor,22445,Niğde Belediyespor,,https://media
 NK Celje,NK Celje,4360,NK Celje,,https://media.api-sports.io/football/teams/4360.png,UEL,4360
 Northampton Town,Northampton Town,1337,Northampton Town,,https://media.api-sports.io/football/teams/1337.png,EFL,1337
 Norveç,Norveç,1090,Norveç,,https://media.api-sports.io/football/teams/1090.png,UNL,1090
-Norwich,Norwich City,71,Norwich City,NOR,https://media.api-sports.io/football/teams/71.png,E1|EFL,71
-Nott'm Forest,Nottingham Forest,65,Nottm Forest,NFO,https://media.api-sports.io/football/teams/65.png,E0|EFL,65
+Norwich,Norwich City,71,Norwich City,NOR,https://media.api-sports.io/football/teams/71.png,E1|EFL|FAC,71
+Nott'm Forest,Nottingham Forest,65,Nottm Forest,NFO,https://media.api-sports.io/football/teams/65.png,E0|EFL|FAC,65
 Notts County,Notts County,1376,Notts County,,https://media.api-sports.io/football/teams/1376.png,EFL|FAC,1376
 Nueillaubiers,Nueillaubiers,9297,Nueillaubiers,,https://media.api-sports.io/football/teams/9297.png,CDF,9297
 Numancia,Numancia,717,Numancia,,https://media.api-sports.io/football/teams/717.png,CDR,717
@@ -933,17 +933,17 @@ Pontevedra,Pontevedra,9407,Pontevedra,,https://media.api-sports.io/football/team
 Port Vale,Port Vale,1351,Port Vale,,https://media.api-sports.io/football/teams/1351.png,EFL|FAC,1351
 Portekiz,Portekiz,27,Portekiz,,https://media.api-sports.io/football/teams/27.png,UNL,27
 Porto Riko,Porto Riko,5539,Porto Riko,,https://media.api-sports.io/football/teams/5539.png,,5539
-Portsmouth,Portsmouth,1355,Portsmouth,POR,https://media.api-sports.io/football/teams/1355.png,E1|EFL,1355
+Portsmouth,Portsmouth,1355,Portsmouth,POR,https://media.api-sports.io/football/teams/1355.png,E1|EFL|FAC,1355
 Portugalete,Portugalete,9408,Portugalete,,https://media.api-sports.io/football/teams/9408.png,CDR,9408
 Potenza,Potenza,1710,Potenza,,https://media.api-sports.io/football/teams/1710.png,CIT,1710
-Preston,Preston North End,59,Preston,PNE,https://media.api-sports.io/football/teams/59.png,E1|EFL,59
+Preston,Preston North End,59,Preston,PNE,https://media.api-sports.io/football/teams/59.png,E1|EFL|FAC,59
 Preußen Münster,Preußen Münster,1313,Preußen Münster,PRM,https://media.api-sports.io/football/teams/1313.png,DFB,1313
 Promesas EDF,Promesas EDF,25037,Promesas EDF,,https://media.api-sports.io/football/teams/25037.png,,25037
 PSV Eindhoven,PSV Eindhoven,197,PSV Eindhoven,,https://media.api-sports.io/football/teams/197.png,UCL,197
 Puente Genil,Puente Genil,,Puente Genil,,,,
 Puerto De Vega,Puerto De Vega,26734,Puerto De Vega,,https://media.api-sports.io/football/teams/26734.png,,26734
 Puissalicon Magalas,Puissalicon Magalas,28641,Puissalicon Magalas,,https://media.api-sports.io/football/teams/28641.png,CDF,28641
-QPR,Queens Park Rangers,72,QPR,QPR,https://media.api-sports.io/football/teams/72.png,E1|EFL,72
+QPR,Queens Park Rangers,72,QPR,QPR,https://media.api-sports.io/football/teams/72.png,E1|EFL|FAC,72
 Quevilly Rouen,US Quevilly,431,US Quevilly,USQR,https://media.api-sports.io/football/teams/431.png,CDF,431
 Quintanar del Rey,Quintanar del Rey,,Quintanar del Rey,,,,
 Racing Besancon,Racing Besancon,9974,Racing Besancon,,https://media.api-sports.io/football/teams/9974.png,CDF,9974
@@ -1067,7 +1067,7 @@ Seyssinet,Seyssinet,,Seyssinet,,,CDF,
 SG Sonnenhof Großaspch,SG Sonnenhof Großaspch,1317,SG Sonnenhof Großaspch,,https://media.api-sports.io/football/teams/1317.png,DFB,1317
 Shakhtar Donetsk,Shakhtar Donetsk,550,Shakhtar Donetsk,,https://media.api-sports.io/football/teams/550.png,UCL,550
 Shamrock Rovers,Shamrock Rovers,652,Shamrock Rovers,,https://media.api-sports.io/football/teams/652.png,,652
-Sheffield United,Sheffield United,62,Sheffield Utd,SHU,https://media.api-sports.io/football/teams/62.png,E1|EFL,62
+Sheffield United,Sheffield United,62,Sheffield Utd,SHU,https://media.api-sports.io/football/teams/62.png,E1|EFL|FAC,62
 Sheffield Weds,Sheffield Wednesday,74,Sheffield Wed,SHW,https://media.api-sports.io/football/teams/74.png,EFL,74
 Shelbourne,Shelbourne,3854,Shelbourne,,https://media.api-sports.io/football/teams/3854.png,,3854
 Sheppey United,Sheppey United,8928,Sheppey United,,https://media.api-sports.io/football/teams/8928.png,,8928
@@ -1099,7 +1099,7 @@ Sociedad B,Real Sociedad II,9585,Real Sociedad II,RSO2,https://media.api-sports.
 Solihull Moors,Solihull Moors,1834,Solihull Moors,,https://media.api-sports.io/football/teams/1834.png,,1834
 Somaspor,Somaspor,6538,Somaspor,,https://media.api-sports.io/football/teams/6538.png,TKF,6538
 South Shields,South Shields,7746,South Shields,,https://media.api-sports.io/football/teams/7746.png,,7746
-Southampton,Southampton,41,Southampton,SOU,https://media.api-sports.io/football/teams/41.png,E1|EFL,41
+Southampton,Southampton,41,Southampton,SOU,https://media.api-sports.io/football/teams/41.png,E1|EFL|FAC,41
 Southend United,Southend United,,Southend United,,,,
 Sp Gijon,Sporting Gijón,731,Gijón,RSG,https://media.api-sports.io/football/teams/731.png,CDR|SP2,731
 Sparta Prague,Sparta Prague,628,Sparta Prague,,https://media.api-sports.io/football/teams/628.png,UEL,628
@@ -1132,7 +1132,7 @@ Stade Sotteville,Stade Sotteville,28637,Stade Sotteville,,https://media.api-spor
 Stafford Rangers,Stafford Rangers,7748,Stafford Rangers,,https://media.api-sports.io/football/teams/7748.png,FAC,7748
 Stevenage,Stevenage,1368,Stevenage,,https://media.api-sports.io/football/teams/1368.png,EFL|FAC,1368
 Stockport County,Stockport County,4686,Stockport County,,https://media.api-sports.io/football/teams/4686.png,EFL|FAC,4686
-Stoke,Stoke City,75,Stoke,STK,https://media.api-sports.io/football/teams/75.png,E1|EFL,75
+Stoke,Stoke City,75,Stoke,STK,https://media.api-sports.io/football/teams/75.png,E1|EFL|FAC,75
 Strasbourg,Strasbourg,95,Strasbourg,STR,https://media.api-sports.io/football/teams/95.png,CDF|F1,95
 Strasbourg Koenigshoffen,Strasbourg Koenigshoffen,,Strasbourg Koenigshoffen,,,CDF,
 Stuttgart,VfB Stuttgart,172,Stuttgart,VFB,https://media.api-sports.io/football/teams/172.png,D1|DFB|UCL,172
@@ -1140,7 +1140,7 @@ SU Dives-Cabourg,SU Dives-Cabourg,3261,SU Dives-Cabourg,,https://media.api-sport
 Sudan,Sudan,1510,Sudan,,https://media.api-sports.io/football/teams/1510.png,,1510
 Sudtirol,Sudtirol,1578,Sudtirol,SUD,https://media.api-sports.io/football/teams/1578.png,CIT|I2,1578
 Sultanbeyli Belediye Spor,Sultanbeyli Belediye Spor,,Sultanbeyli Belediye Spor,,,,
-Sunderland,Sunderland,746,Sunderland,SUN,https://media.api-sports.io/football/teams/746.png,E0|EFL|UEL,746
+Sunderland,Sunderland,746,Sunderland,SUN,https://media.api-sports.io/football/teams/746.png,E0|EFL|FAC|UEL,746
 Sundhoffen,Sundhoffen,,Sundhoffen,,,CDF,
 Surinam,Surinam,8171,Surinam,,https://media.api-sports.io/football/teams/8171.png,FRI,8171
 Suriye,Suriye,1565,Suriye,,https://media.api-sports.io/football/teams/1565.png,FRI,1565
@@ -1150,7 +1150,7 @@ SV Atlas Delmenhorst,SV Atlas Delmenhorst,4260,SV Atlas Delmenhorst,,https://med
 SV Meppen,SV Meppen,1318,SV Meppen,,https://media.api-sports.io/football/teams/1318.png,,1318
 SV Sandhausen,SV Sandhausen,189,SV Sandhausen,,https://media.api-sports.io/football/teams/189.png,,189
 SV Waldhof Mannheim,SV Waldhof Mannheim,4268,SV Waldhof Mannheim,,https://media.api-sports.io/football/teams/4268.png,DFB,4268
-Swansea,Swansea City,76,Swansea,SWA,https://media.api-sports.io/football/teams/76.png,E1|EFL,76
+Swansea,Swansea City,76,Swansea,SWA,https://media.api-sports.io/football/teams/76.png,E1|EFL|FAC,76
 Swindon Town,Swindon Town,1353,Swindon Town,,https://media.api-sports.io/football/teams/1353.png,EFL,1353
 Sámano,Sámano,,Sámano,,,,
 São Tomé ve Príncipe,São Tomé ve Príncipe,1494,São Tomé ve Príncipe,,https://media.api-sports.io/football/teams/1494.png,FRI,1494
@@ -1187,7 +1187,7 @@ Torino,Torino,503,Torino,TOR,https://media.api-sports.io/football/teams/503.png,
 Torreense,Torreense,4799,Torreense,,https://media.api-sports.io/football/teams/4799.png,UEL,4799
 Torrent,Torrent,15348,Torrent,,https://media.api-sports.io/football/teams/15348.png,,15348
 Torul Belediye,Torul Belediye,28384,Torul Belediye,,https://media.api-sports.io/football/teams/28384.png,TKF,28384
-Tottenham,Tottenham Hotspur,47,Spurs,TOT,https://media.api-sports.io/football/teams/47.png,E0|EFL,47
+Tottenham,Tottenham Hotspur,47,Spurs,TOT,https://media.api-sports.io/football/teams/47.png,E0|EFL|FAC,47
 Toulouse,Toulouse,96,Toulouse,TOU,https://media.api-sports.io/football/teams/96.png,CDF|F1,96
 Tourcoing,Tourcoing,,Tourcoing,,,CDF,
 Tours,Tours,,Tours,,,,
@@ -1287,12 +1287,12 @@ Vitre,Vitre,,Vitre,,,CDF,
 Vitória de Guimaraes,Vitória de Guimaraes,224,Vitória de Guimaraes,,https://media.api-sports.io/football/teams/224.png,,224
 VSG Altglienicke,VSG Altglienicke,9349,VSG Altglienicke,,https://media.api-sports.io/football/teams/9349.png,DFB,9349
 Walsall,Walsall,1342,Walsall,,https://media.api-sports.io/football/teams/1342.png,EFL,1342
-Watford,Watford,38,Watford,WAT,https://media.api-sports.io/football/teams/38.png,E1|EFL,38
+Watford,Watford,38,Watford,WAT,https://media.api-sports.io/football/teams/38.png,E1|EFL|FAC,38
 Wealdstone,Wealdstone,8663,Wealdstone,,https://media.api-sports.io/football/teams/8663.png,FAC,8663
 Wehen,SV Wehen Wiesbaden,1319,Wiesbaden,WEH,https://media.api-sports.io/football/teams/1319.png,DFB,1319
 Werder Bremen,Werder Bremen,162,Bremen,SVW,https://media.api-sports.io/football/teams/162.png,D1|DFB,162
-West Brom,West Bromwich Albion,60,West Brom,WBA,https://media.api-sports.io/football/teams/60.png,E1|EFL,60
-West Ham,West Ham United,48,West Ham,WHU,https://media.api-sports.io/football/teams/48.png,E1|EFL,48
+West Brom,West Bromwich Albion,60,West Brom,WBA,https://media.api-sports.io/football/teams/60.png,E1|EFL|FAC,60
+West Ham,West Ham United,48,West Ham,WHU,https://media.api-sports.io/football/teams/48.png,E1|EFL|FAC,48
 Westfalia Rhynern,Westfalia Rhynern,14826,Westfalia Rhynern,,https://media.api-sports.io/football/teams/14826.png,DFB,14826
 Weston-super-Mare,Weston-super-Mare,4687,Weston-super-Mare,,https://media.api-sports.io/football/teams/4687.png,,4687
 Whitby Town,Whitby Town,7757,Whitby Town,,https://media.api-sports.io/football/teams/7757.png,,7757
@@ -1300,11 +1300,11 @@ Wigan Athletic,Wigan Athletic,61,Wigan Athletic,,https://media.api-sports.io/foo
 Wimborne Town,Wimborne Town,7758,Wimborne Town,,https://media.api-sports.io/football/teams/7758.png,FAC,7758
 Woking,Woking,,Woking,,,,
 Wolfsburg,VfL Wolfsburg,161,Wolfsburg,WOB,https://media.api-sports.io/football/teams/161.png,D2|DFB,161
-Wolves,Wolverhampton Wanderers,39,Wolves,WOL,https://media.api-sports.io/football/teams/39.png,E1|EFL,39
+Wolves,Wolverhampton Wanderers,39,Wolves,WOL,https://media.api-sports.io/football/teams/39.png,E1|EFL|FAC,39
 Worcester City,Worcester City,,Worcester City,,,FAC,
 Worksop Town,Worksop Town,,Worksop Town,,,,
 Worthing,Worthing,,Worthing,,,,
-Wrexham,Wrexham,1837,Wrexham,WXM,https://media.api-sports.io/football/teams/1837.png,E1|EFL,1837
+Wrexham,Wrexham,1837,Wrexham,WXM,https://media.api-sports.io/football/teams/1837.png,E1|EFL|FAC,1837
 Wycombe Wanderers,Wycombe Wanderers,1358,Wycombe Wanderers,,https://media.api-sports.io/football/teams/1358.png,EFL|FAC,1358
 Würzburger Kickers,Würzburger Kickers,784,Würzburger Kickers,,https://media.api-sports.io/football/teams/784.png,DFB,784
 Xerez,Xerez,9770,Xerez,,https://media.api-sports.io/football/teams/9770.png,CDR,9770
