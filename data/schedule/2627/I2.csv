@@ -154,11 +154,11 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 08/12/2026,14:00,Vicenza,Mantova,post,1
 08/12/2026,16:15,Ascoli,Juve Stabia,post,1
 08/12/2026,18:30,Sampdoria,Modena,post,1
-09/12/2026,18:00,Verona,Avellino,in,1
-09/12/2026,19:00,Arezzo,Cesena,in,1
-09/12/2026,19:00,Catanzaro,Virtus Entella,in,1
-09/12/2026,19:00,Empoli,Sudtirol,in,1
-09/12/2026,19:00,Palermo,Cremonese,in,1
+09/12/2026,18:00,Verona,Avellino,post,1
+09/12/2026,19:00,Arezzo,Cesena,post,1
+09/12/2026,19:00,Catanzaro,Virtus Entella,post,1
+09/12/2026,19:00,Empoli,Sudtirol,post,1
+09/12/2026,19:00,Palermo,Cremonese,post,1
 12/12/2026,14:00,Juve Stabia,Padova,pre,1
 12/12/2026,14:00,Mantova,Benevento,pre,1
 12/12/2026,14:00,Pisa,Ascoli,pre,1
