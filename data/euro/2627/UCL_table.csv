@@ -1,37 +1,37 @@
 Rank,Team,P,W,D,L,GF,GA,GD,Pts,Note
-1,Barcelona,6,5,0,1,20,8,12,15,Qualifies for round of 16
-2,Real Madrid,5,5,0,0,18,8,10,15,Qualifies for round of 16
+1,Real Madrid,6,6,0,0,22,10,12,18,Qualifies for round of 16
+2,Barcelona,6,5,0,1,20,8,12,15,Qualifies for round of 16
 3,Paris Saint-Germain,6,4,2,0,23,8,15,14,Qualifies for round of 16
 4,Como,6,4,1,1,20,6,14,13,Qualifies for round of 16
 5,Real Betis,6,4,1,1,10,6,4,13,Qualifies for round of 16
-6,Liverpool,5,4,0,1,17,10,7,12,Qualifies for round of 16
-7,Arsenal,5,3,2,0,9,4,5,11,Qualifies for round of 16
+6,Borussia Dortmund,6,4,1,1,10,7,3,13,Qualifies for round of 16
+7,Liverpool,6,4,0,2,18,12,6,12,Qualifies for round of 16
 8,Sporting CP,6,3,2,1,10,6,4,11,Qualifies for round of 16
-9,Aston Villa,6,3,1,2,13,8,5,10,Knockout phase playoffs - seeded
-10,Manchester City,6,3,1,2,15,11,4,10,Knockout phase playoffs - seeded
-11,Borussia Dortmund,5,3,1,1,8,6,2,10,Knockout phase playoffs - seeded
+9,Arsenal,6,3,2,1,11,8,3,11,Knockout phase playoffs - seeded
+10,Aston Villa,6,3,1,2,13,8,5,10,Knockout phase playoffs - seeded
+11,Manchester City,6,3,1,2,15,11,4,10,Knockout phase playoffs - seeded
 12,Galatasaray,6,3,1,2,12,12,0,10,Knockout phase playoffs - seeded
-13,Internazionale,5,3,0,2,10,6,4,9,Knockout phase playoffs - seeded
-14,Club Brugge,6,3,0,3,12,12,0,9,Knockout phase playoffs - seeded
-15,Villarreal,6,3,0,3,13,16,-3,9,Knockout phase playoffs - seeded
-16,Bayern Munich,6,2,2,2,16,12,4,8,Knockout phase playoffs - seeded
-17,Manchester United,6,2,2,2,11,11,0,8,Knockout phase playoffs - unseeded
-18,Fenerbahce,5,2,2,1,7,11,-4,8,Knockout phase playoffs - unseeded
-19,Shakhtar Donetsk,6,2,1,3,7,5,2,7,Knockout phase playoffs - unseeded
-20,VfB Stuttgart,5,2,1,2,7,6,1,7,Knockout phase playoffs - unseeded
-21,Atlético Madrid,5,2,1,2,6,5,1,7,Knockout phase playoffs - unseeded
-22,Viking FK,6,2,1,3,12,14,-2,7,Knockout phase playoffs - unseeded
-23,Napoli,6,2,1,3,10,14,-4,7,Knockout phase playoffs - unseeded
-24,RB Leipzig,6,2,1,3,9,13,-4,7,Knockout phase playoffs - unseeded
-25,Bodo/Glimt,5,2,1,2,5,9,-4,7,Eliminated
-26,AS Roma,6,1,3,2,12,10,2,6,Eliminated
-27,LASK Linz,5,2,0,3,10,10,0,6,Eliminated
-28,FC Porto,5,2,0,3,7,7,0,6,Eliminated
-29,Slavia Prague,6,1,1,4,10,13,-3,4,Eliminated
-30,Lille,5,1,1,3,6,11,-5,4,Eliminated
-31,PSV Eindhoven,5,1,1,3,4,9,-5,4,Eliminated
-32,AEK Athens,6,1,1,4,8,15,-7,4,Eliminated
-33,Feyenoord Rotterdam,6,1,0,5,6,15,-9,3,Eliminated
-34,Sabah FK,6,1,0,5,7,18,-11,3,Eliminated
-35,Lens,5,1,0,4,5,19,-14,3,Eliminated
+13,Internazionale,6,3,0,3,11,8,3,9,Knockout phase playoffs - seeded
+14,FC Porto,6,3,0,3,9,8,1,9,Knockout phase playoffs - seeded
+15,Club Brugge,6,3,0,3,12,12,0,9,Knockout phase playoffs - seeded
+16,Villarreal,6,3,0,3,13,16,-3,9,Knockout phase playoffs - seeded
+17,Fenerbahce,6,2,3,1,9,13,-4,9,Knockout phase playoffs - unseeded
+18,Bayern Munich,6,2,2,2,16,12,4,8,Knockout phase playoffs - unseeded
+19,Atlético Madrid,6,2,2,2,7,6,1,8,Knockout phase playoffs - unseeded
+20,Manchester United,6,2,2,2,11,11,0,8,Knockout phase playoffs - unseeded
+21,Shakhtar Donetsk,6,2,1,3,7,5,2,7,Knockout phase playoffs - unseeded
+22,LASK Linz,6,2,1,3,12,12,0,7,Knockout phase playoffs - unseeded
+23,VfB Stuttgart,6,2,1,3,7,7,0,7,Knockout phase playoffs - unseeded
+24,Viking FK,6,2,1,3,12,14,-2,7,Knockout phase playoffs - unseeded
+25,Napoli,6,2,1,3,10,14,-4,7,Eliminated
+26,RB Leipzig,6,2,1,3,9,13,-4,7,Eliminated
+27,Lille,6,2,1,3,7,11,-4,7,Eliminated
+28,Bodo/Glimt,6,2,1,3,5,13,-8,7,Eliminated
+29,AS Roma,6,1,3,2,12,10,2,6,Eliminated
+30,Lens,6,2,0,4,9,19,-10,6,Eliminated
+31,PSV Eindhoven,6,1,2,3,5,10,-5,5,Eliminated
+32,Slavia Prague,6,1,1,4,10,13,-3,4,Eliminated
+33,AEK Athens,6,1,1,4,8,15,-7,4,Eliminated
+34,Feyenoord Rotterdam,6,1,0,5,6,15,-9,3,Eliminated
+35,Sabah FK,6,1,0,5,7,18,-11,3,Eliminated
 36,Slovan Bratislava,6,0,0,6,1,22,-21,0,Eliminated
