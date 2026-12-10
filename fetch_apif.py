@@ -71,7 +71,7 @@ CUP_FIELDS = ["Id", "Div", "Date", "Time", "HomeTeam", "AwayTeam", "FTHG", "FTAG
               "HS", "AS", "HST", "AST", "HC", "AC", "HY", "AY", "HR", "AR", "Status",
               "HomeElo", "AwayElo", "PH", "PD", "PA", "POver25",
               "Stage", "Leg", "AggHome", "AggAway", "Advance", "Note", "Neutral", "ET", "RegHG", "RegAG", "Pv",
-              "HomeId", "AwayId", "Mk", "Mk12"]
+              "HomeId", "AwayId", "Mk", "Mk12", "Pk"]
 
 
 def season_code(y):
@@ -770,6 +770,8 @@ def summarize_odds(item, teams=None, season=None):
     mk = market_book(item, teams, season)
     if mk:
         out["Mk"] = mk
+    # hep yazılır (boş da olsa): Pk'si olmayan eski kayıt beklemeden yeniden istenir (extras legacy)
+    out["Pk"] = pick_book(item, teams, season)
     out = {k: v for k, v in out.items() if v is not None}
     out["t"] = item.get("update")
     return out
@@ -954,6 +956,117 @@ def market_book(item, teams=None, season=None):
     return " ".join(f"{k}={_avg(xs):g}" for k, xs in sorted(acc.items()) if _avg(xs) and _keep(k, _avg(xs)))
 
 
+# Forumda paylaşılabilen tahminler ("Pk"): maçta oranı açılmış seçeneklerin kodları (uygulama data/ForumPick.kt, site pick.js
+# ile aynı kodlar), boşlukla. Oranı açılmamış seçenek seçicide gösterilmez (kullanıcı kuralı); ek istek yok, aynı oran yanıtından.
+_PK_RES = {"Home": "1", "Draw": "X", "Away": "2"}
+_PK_DC = {"Home/Draw": "1X", "Home/Away": "12", "Draw/Away": "X2"}
+_PK_YN = {"Yes": "1", "No": "0"}
+_PK_LINES = {5: ("", (0.5, 1.5, 2.5, 3.5, 4.5, 5.5, 6.5)), 6: ("I", (0.5, 1.5, 2.5)), 26: ("2", (0.5, 1.5, 2.5)),
+             16: ("E", (0.5, 1.5, 2.5, 3.5)), 17: ("D", (0.5, 1.5, 2.5, 3.5)),
+             45: ("C", (7.5, 8.5, 9.5, 10.5, 11.5)), 80: ("K", (2.5, 3.5, 4.5, 5.5))}
+_PK_TEAM = {37: "HY.E", 53: "HY.D", 29: "GY.E", 30: "GY.D", 27: "KS.E", 28: "KS.D", 122: "YK.E", 123: "YK.D"}
+_PK_SCORE = re.compile(r"(\d+):(\d+)$")
+
+
+def _pick_codes(bid, v, raw):
+    """Bir bahis seçeneğinin forum tahmini kodları ([raw]: aynı bahsin bütün seçenekleri, birleşik aralıklar için)"""
+    if bid == 1:
+        return [_PK_RES.get(v)]
+    if bid == 12:
+        return [_PK_DC.get(v)]
+    if bid == 8:
+        return [{"Yes": "BY", "No": "BN"}.get(v)]
+    if bid in _PK_LINES:
+        pre, lines = _PK_LINES[bid]
+        m = _OU.match(v)
+        return [f"{pre}{m.group(1)[0]}{m.group(2)}"] if m and float(m.group(2)) in lines else []
+    if bid in (13, 3):
+        return [("IY." if bid == 13 else "2Y.") + _PK_RES[v]] if v in _PK_RES else []
+    if bid == 20:
+        return ["IYC." + _PK_DC[v]] if v in _PK_DC else []
+    if bid == 7:
+        a, _, b = v.partition("/")
+        return [f"IM.{_PK_RES[a]}{_PK_RES[b]}"] if a in _PK_RES and b in _PK_RES else []
+    if bid == 34:
+        return ["IKG." + _PK_YN[v]] if v in _PK_YN else []
+    if bid in (31, 10):
+        m = _PK_SCORE.match(v)
+        if not m:
+            return []
+        x, y = int(m.group(1)), int(m.group(2))
+        if bid == 31:
+            return [f"IS{x}-{y}"] if x <= 2 and y <= 2 else []
+        return [f"S{x}-{y}"] if x <= 4 and y <= 4 else []
+    if bid == 11:
+        return [{"1st Half": "CY.1", "Draw": "CY.X", "2nd Half": "CY.2"}.get(v)]
+    if bid == 39:
+        return [{"Home": "YK.E1", "Away": "YK.D1"}.get(v)]
+    if bid in _PK_TEAM:
+        return [_PK_TEAM[bid] + _PK_YN[v]] if v in _PK_YN else []
+    if bid == 21:
+        return [{"Odd": "TEK", "Even": "CIFT"}.get(v)]
+    if bid == 14:
+        return [{"Home": "IG.1", "No goal": "IG.0", "Away": "IG.2"}.get(v)]
+    if bid == 349:
+        return [{"Under 2 goals": "TA01", "2 or 3 goals": "TA23"}.get(v)]
+    if bid == 186:
+        return [{"0-1": "TA01", "2-3": "TA23", "4-5": "TA45", "6+": "TA6"}.get(v.replace(" ", ""))]
+    if bid == 38:
+        # kesin gol sayısı: aralığın bütün sayılarının oranı açıksa aralık da açık
+        have = set(raw)
+        out = [c for c, need in (("TA01", ("0", "1")), ("TA23", ("2", "3")), ("TA45", ("4", "5"))) if all(n in have for n in need)]
+        if "6" in have and any(x.startswith("more") for x in have):
+            out.append("TA6")
+        return out if v == raw[0] else []
+    if bid == 47:
+        m = re.match(r"([12]) by (\d)", v)
+        if m:
+            return [f"FK.{'E' if m.group(1) == '1' else 'D'}{min(int(m.group(2)), 3)}"]
+        return ["FK.0"] if v == "Draw" else []
+    if bid == 9:
+        # Handicap Result: sayı ev sahibinin çizgisi ("Home -1" = ev 1 gol geriden başlar = İddaa (0:1) 1)
+        m = re.match(r"(Home|Draw|Away)\s*([+-])(\d)$", v)
+        if not m or not 1 <= int(m.group(3)) <= 3:
+            return []
+        n = m.group(3)
+        return [("HC0" + n if m.group(2) == "-" else "HC" + n + "0") + "." + _PK_RES[m.group(1)]]
+    if bid == 55:
+        return [{"Home": "CR.1", "Draw": "CR.X", "Away": "CR.2"}.get(v)]
+    if bid == 86:
+        return [{"Yes": "KK.1", "No": "KK.0"}.get(v)]
+    if bid == 163:
+        return [{"Yes": "PN.1", "No": "PN.0"}.get(v)]
+    return []
+
+
+def pick_book(item, teams=None, season=None):
+    """Maçta oranı açılmış forum tahmini seçenekleri ("kod kod ..."); oyuncular: "K<kimlik>" kart görür (bet 350; gol atar
+    "G<kimlik>" zaten Mk'de)"""
+    out = set()
+    cards = set()
+    for b in item.get("bookmakers") or []:
+        for bt in b.get("bets") or []:
+            bid = bt.get("id")
+            vals = []
+            for v in bt.get("values") or []:
+                try:
+                    x = float(v.get("odd"))
+                except (TypeError, ValueError):
+                    continue
+                if math.isfinite(x) and 1.0 < x < 1000 and v.get("value") is not None:
+                    vals.append(str(v.get("value")).strip())
+            if not vals:
+                continue
+            if bid == 350:
+                cards.update(vals)
+                continue
+            for v in vals:
+                out.update(c for c in _pick_codes(bid, v, vals) if c)
+    if cards and teams and season:
+        out.update("K" + pid for pid in scorer_ids(sorted(cards), teams, season).values())
+    return " ".join(sorted(out))
+
+
 def extras(client, cur, comps, stores, now, log):
     """Oranlar, puan durumu, kadrolar ve oyuncu bilgileri. İstek tasarrufu için her birinin kendi tazelenme aralığı var:
       oranlar: lig başına 6 saatte bir; ligde 3 saat içinde başlayacak maç varsa 90 dakikada bir (kapanış oranı)
@@ -980,7 +1093,8 @@ def extras(client, cur, comps, stores, now, log):
                 continue
             last = odds.setdefault("_t", {}).get(code)
             # tam oran defteri (Mk) olmadan saklanmış yaklaşan maç varsa (eski kayıt) beklemeden yeniden istenir
-            legacy = any("Mk" not in odds.get(str(r["id"]), {"Mk": 1}) for r in soon)
+            # Pk (forumda açık seçenekler) olmayan eski kayıt da
+            legacy = any(not {"Mk", "Pk"} <= set(odds.get(str(r["id"]), {"Mk": 1, "Pk": 1})) for r in soon)
             if last and not legacy:
                 ago = now - datetime.fromisoformat(last)
                 closing = any(kickoff(r) < now + timedelta(hours=3) for r in soon)
@@ -1719,6 +1833,9 @@ def export(stores, names, out_dir, log, odds=None):
                 mk12 = ((odds or {}).get(str(r["id"])) or {}).get("Mk12")
                 if mk12:
                     row["Mk12"] = mk12
+                pk = ((odds or {}).get(str(r["id"])) or {}).get("Pk")
+                if pk and not fin:
+                    row["Pk"] = pk
                 if fin:
                     hg, ag = r["g"]
                     et = r["st"] in ("AET",) or (r["st"] == "PEN" and not (code in NO_EXTRA_TIME and stg != "final"))

@@ -27,7 +27,9 @@ ODDS_FIELDS = ["AvgH", "AvgD", "AvgA", "Avg>2.5", "Avg<2.5", "AHh", "AvgAHH", "A
                "B365H", "B365D", "B365A", "B365>2.5", "B365<2.5", "B365AHH", "B365AHA",
                # motorun piyasa beklentisi ve öneri süzgeci: bütün pazarların ortalama oranları (fetch_apif.market_book);
                # Mk12: maç günü oranları (maça 12 saatten az kala alınan ilk defter, fetch_apif.keep_matchday)
-               "Mk", "Mk12"]
+               "Mk", "Mk12",
+               # Pk: forumda paylaşılabilen, oranı açılmış seçenekler (fetch_apif.pick_book); yalnızca oynanmamış maçta
+               "Pk"]
 LEAGUE_OUT = A.LEAGUE_FIELDS + ODDS_FIELDS
 POS = {"goalkeeper": "G", "defender": "D", "midfielder": "M", "attacker": "F", "g": "G", "d": "D", "m": "M", "f": "F"}
 MEDIA = "https://media.api-sports.io/football"
@@ -111,6 +113,7 @@ def write_leagues(stores, names, cur, data, odds, now, log):
                     if r["det"]["ev"] or r["det"]["s"]:
                         hy, ay, hr, ar = A.cards(r, False)
                         row.update({"HY": hy, "AY": ay, "HR": hr, "AR": ar})
+                row.pop("Pk", None)
                 played.append(row)
             elif r["st"] not in A.DEAD and today - timedelta(days=1) <= loc.date() <= today + timedelta(days=8):
                 fixtures.append(row)
