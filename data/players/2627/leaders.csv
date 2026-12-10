@@ -2812,26 +2812,28 @@ UECL,180982,Alexander Lind Rasmussen,398,2,1,3,252,FC Nordsjælland,6,4,4,1,1,0,
 UECL,90590,Georginio Rutter,51,2,1,3,269,Brighton & Hove Albion,9,5,3,3,6,0,1,0,7.23,3
 UECL,323785,Vicente Taborda,617,2,1,4,274,Panathinaikos,5,5,11,5,1,0,1,0,7.08,4
 UECL,70535,Ibrahim Hassan,398,2,1,4,289,FC Nordsjælland,7,3,8,6,11,0,1,0,7.91,4
-UECL,47067,Marc Gual Huguet,664,2,1,4,315,Kairat Almaty,14,5,3,4,8,0,1,0,7.22,4
+UECL,47067,Marc Gual Huguet,664,2,1,5,405,Kairat Almaty,17,5,4,6,14,0,1,0,6.94,5
 UECL,66817,Nikola Krstović,499,2,0,3,73,Atalanta,5,2,3,0,1,0,0,0,7.61,3
 UECL,1274,Andreas Cornelius,400,2,0,2,74,F.C. København,2,2,0,0,0,0,0,0,,2
 UECL,581145,B. Arellano,3342,2,0,4,107,Inter D'Escaldes,6,3,0,1,0,0,0,0,6.77,4
 UECL,135775,Anssumane Fati Vieira,91,2,0,2,109,AS Monaco,3,3,1,3,0,0,1,0,,2
 UECL,18946,Mohamed Elyounoussi,400,2,0,4,177,F.C. København,3,2,5,2,2,0,0,0,7.27,4
 UECL,305817,Gabriel Teixeira Aragão,3403,2,0,3,195,Pafos,6,4,3,3,0,0,0,0,7.49,3
-UECL,190548,Assad Al Islam Al Hamlawi,632,2,0,3,200,Universitatea Craiova,7,5,4,1,1,0,0,0,7.27,3
 UECL,25321,Davy Klaassen,194,2,0,3,212,Ajax Amsterdam,7,4,2,2,1,0,0,0,7.0,3
 UECL,567431,M. Deket,3364,2,0,4,259,Borac Banja Luka,7,3,2,2,0,0,0,0,7.05,4
 UECL,140971,Ildi Gruda,3327,2,0,3,261,Egnatia,11,7,5,3,2,0,0,0,7.48,3
+UECL,190548,Assad Al Islam Al Hamlawi,632,2,0,4,268,Universitatea Craiova,8,5,6,1,3,0,0,0,7.01,4
 UECL,17789,Timi Elšnik,598,2,0,3,270,Red Star Belgrade,7,2,8,9,1,0,0,0,7.65,3
 UECL,47729,Anders Bergström,2240,2,0,3,270,Mjällby AIF,7,5,4,0,2,0,0,0,6.93,3
 UECL,122428,Kings Kangwa,617,2,0,4,277,Panathinaikos,9,4,6,12,6,0,1,0,7.59,4
+UECL,119077,Ștefan Baiaram,632,2,0,5,335,Universitatea Craiova,5,3,1,5,4,0,0,0,7.14,5
 UECL,278358,Santiago Godoy,853,2,0,4,343,CSKA Sofia,13,5,3,8,2,0,0,0,7.07,4
 UECL,263530,Pau Victor Delgado,217,1,3,4,287,Braga,8,6,7,3,3,0,0,0,7.59,4
+UECL,196480,Carlos Mora Montoya,632,1,3,4,360,Universitatea Craiova,4,2,7,9,10,0,0,0,7.44,4
+UECL,43050,Alexandru Cicâldău,632,1,3,5,371,Universitatea Craiova,6,3,8,9,4,0,2,0,7.17,5
 UECL,329715,Oscar Gloukh,194,1,2,3,167,Ajax Amsterdam,5,3,8,1,4,0,0,0,8.07,3
 UECL,303004,Daniel Dos Santos Correia,606,1,2,4,225,FC Lugano,6,2,4,4,2,0,0,0,7.23,4
 UECL,515967,A. Ouazane,194,1,2,4,247,Ajax Amsterdam,6,5,4,4,6,0,0,0,7.45,4
-UECL,43050,Alexandru Cicâldău,632,1,2,4,326,Universitatea Craiova,6,3,7,7,3,0,2,0,7.13,4
 UECL,128717,Luka Juričić,3364,1,2,4,342,Borac Banja Luka,8,5,4,4,4,0,1,0,6.99,4
 UECL,30543,Giacomo Raspadori,499,1,1,2,79,Atalanta,6,3,3,1,0,0,0,0,,2
 UECL,427373,Adriano Jagušić,617,1,1,3,82,Panathinaikos,5,1,2,2,2,0,1,0,6.95,3
@@ -2857,10 +2859,10 @@ UECL,26239,Lukas Kübler,160,1,1,4,351,SC Freiburg,6,2,3,18,0,0,0,0,6.51,4
 UECL,31054,Rade Krunić,598,1,1,4,351,Red Star Belgrade,9,5,7,15,0,0,2,0,7.51,4
 UECL,161935,Tiago Alves Araújo,631,1,1,4,357,KAA Gent,4,2,5,9,3,0,0,0,7.62,4
 UECL,381316,Robert-Jan Vanwesemael,735,1,1,4,359,Sint-Truidense,2,2,9,19,2,0,1,0,7.72,4
-UECL,43048,Nicușor Bancu,632,1,1,4,360,Universitatea Craiova,3,2,8,12,8,0,1,0,7.33,4
 UECL,491074,Matej Gashtarov,598,1,1,4,360,Red Star Belgrade,5,2,8,15,11,0,3,0,7.01,4
 UECL,25416,Wout Weghorst,415,1,1,4,360,FC Twente,10,5,7,2,2,0,1,0,6.66,4
 UECL,356714,Nelson Ishiwatari,735,1,1,4,360,Sint-Truidense,5,3,3,21,5,0,2,0,7.52,4
+UECL,43048,Nicușor Bancu,632,1,1,5,450,Universitatea Craiova,3,2,9,15,11,0,1,0,7.14,5
 UECL,350153,Leanderson da Silva Genésio,3403,1,0,3,158,Pafos,7,3,1,1,2,0,2,1,6.3,3
 UECL,16126,Mileta Rajović,397,1,0,3,171,FC Midtjylland,11,6,1,1,0,0,0,0,6.99,3
 UECL,380434,M. Dorgeles,217,1,0,4,193,Braga,11,5,2,5,2,0,0,0,7.3,4
@@ -2877,9 +2879,9 @@ UECL,129047,Ramiz Zerrouki,415,1,0,4,347,FC Twente,6,3,6,23,1,0,0,0,7.65,4
 UECL,342652,Ilias Sebaoui,735,1,0,4,348,Sint-Truidense,12,5,4,10,3,0,1,0,7.27,4
 UECL,24550,Jemali-Giorgi Jinjolava,3502,1,0,4,360,Iberia 1999,6,2,2,19,1,0,1,0,6.95,4
 UECL,494106,Ruud Nijstad,415,1,0,4,360,FC Twente,2,1,0,6,0,0,2,0,7.18,4
+UECL,46136,Nikola Stevanović,632,1,0,5,444,Universitatea Craiova,2,1,1,20,0,0,1,0,6.74,5
 UECL,30535,Stefano Sensi,853,0,3,4,339,CSKA Sofia,4,3,17,13,0,0,2,0,6.97,4
 UECL,342918,Andrews Tetteh,617,0,2,4,202,Panathinaikos,0,0,6,0,0,0,0,0,6.53,4
-UECL,196480,Carlos Mora Montoya,632,0,2,3,270,Universitatea Craiova,3,1,5,8,6,0,0,0,6.92,3
 UECL,579114,Y. Ibrahim,51,0,1,1,23,Brighton & Hove Albion,0,0,2,0,1,0,0,0,,1
 UECL,146008,Muhammed Cham Saračević,598,0,1,2,54,Red Star Belgrade,0,0,3,1,4,0,0,0,,2
 UECL,202722,Omar-Šarif Sijarić,3364,0,1,1,57,Borac Banja Luka,0,0,1,2,0,0,1,0,,1
@@ -2916,7 +2918,6 @@ UECL,443849,Ákos Markgráf,400,0,1,4,237,F.C. København,0,0,1,3,0,0,2,1,6.18,4
 UECL,94322,Callum McCowatt,406,0,1,4,238,AGF,2,1,4,7,3,0,0,0,7.05,4
 UECL,331087,Matties Volckaert,631,0,1,3,246,KAA Gent,1,0,5,3,0,0,0,0,6.88,3
 UECL,340393,Jonas Tviberg Torsvik,319,0,1,4,252,SK Brann,5,3,2,10,3,0,0,0,6.85,4
-UECL,301363,Edmilson de Paula Santos Filho,664,0,1,4,254,Kairat Almaty,3,1,7,3,0,0,0,0,6.97,4
 UECL,187926,Tomás Pereira Santos Händel,598,0,1,4,261,Red Star Belgrade,3,1,6,3,1,0,0,0,6.75,4
 UECL,294684,Youri Baas,194,0,1,4,265,Ajax Amsterdam,2,0,5,8,1,0,1,0,7.33,4
 UECL,416964,Behruzjon Karimov,606,0,1,4,268,FC Lugano,3,0,3,6,4,0,0,0,6.86,4
@@ -2931,7 +2932,7 @@ UECL,204037,João Loureiro da Costa,51,0,1,4,315,Brighton & Hove Albion,4,1,4,4,
 UECL,108490,Kristian Malt Arnstad,406,0,1,4,324,AGF,1,0,8,14,3,0,1,0,7.04,4
 UECL,157998,Altin Kryeziu,3327,0,1,4,324,Egnatia,5,3,4,9,2,0,2,0,6.71,4
 UECL,634358,D. Adjessa,3327,0,1,4,324,Egnatia,10,3,3,3,0,0,0,0,6.54,4
-UECL,265528,Aleksandr Shirobokov,664,0,1,4,328,Kairat Almaty,3,1,1,8,0,0,0,0,6.64,4
+UECL,301363,Edmilson de Paula Santos Filho,664,0,1,5,339,Kairat Almaty,3,1,8,4,0,0,0,0,6.83,5
 UECL,361421,Juho Lähteenmäki,398,0,1,4,351,FC Nordsjælland,0,0,5,11,0,0,1,0,6.63,4
 UECL,66284,Jiří Sláma,1122,0,1,4,354,Jablonec,3,1,10,9,1,0,2,0,6.89,4
 UECL,332316,Pablo Molina Serafín,3342,0,1,4,356,Inter D'Escaldes,0,0,2,11,3,0,1,0,6.46,4
@@ -2943,6 +2944,7 @@ UECL,37370,Bart van Rooij,415,0,1,4,360,FC Twente,1,0,7,18,0,0,1,0,7.96,4
 UECL,45128,Jamie McCart,254,0,1,4,360,Heart of Midlothian,2,1,3,16,0,0,1,0,6.86,4
 UECL,425830,Noah Hesselund Markmann,398,0,1,4,360,FC Nordsjælland,1,1,1,11,4,0,2,0,6.25,4
 UECL,72502,Maksims Toņiševs,10124,0,1,4,360,Riga FC,1,0,3,13,2,0,2,0,6.71,4
+UECL,265528,Aleksandr Shirobokov,664,0,1,5,418,Kairat Almaty,3,1,2,10,0,0,0,0,6.7,5
 UECL,137447,Abel Pascual Urbón,3364,0,0,1,8,Borac Banja Luka,0,0,0,0,0,0,0,1,,1
 UECL,50910,Aleksandar Katai,598,0,0,1,35,Red Star Belgrade,1,0,0,0,0,0,0,1,,1
 UECL,422597,Ibrahim Diabaté,3327,0,0,4,39,Egnatia,0,0,1,1,2,0,2,0,6.74,3
@@ -2964,6 +2966,7 @@ UECL,183974,Domingo Berlanga Ouggouti,3342,0,0,3,197,Inter D'Escaldes,5,3,0,4,4,
 UECL,134756,Neraysho Kasanwirjo,319,0,0,3,203,SK Brann,0,0,1,10,0,0,1,1,6.06,3
 UECL,292336,Lucas Oliveira Brune,3502,0,0,4,204,Iberia 1999,3,1,0,14,2,0,3,0,6.5,3
 UECL,284072,Cheikh Mbacké Dieng,598,0,0,3,205,Red Star Belgrade,14,2,0,2,0,0,0,0,6.12,3
+UECL,490788,Azamat Tuyakbayev,664,0,0,5,219,Kairat Almaty,0,0,3,6,8,0,0,0,6.44,5
 UECL,323491,Nelson Okeke,1122,0,0,4,229,Jablonec,0,0,1,9,1,0,2,0,6.65,4
 UECL,419587,Hunor Németh,400,0,0,4,231,F.C. København,2,0,1,4,0,0,2,0,6.25,4
 UECL,984,Julian Brandt,194,0,0,3,238,Ajax Amsterdam,4,2,12,3,1,0,0,0,7.03,3
@@ -2985,7 +2988,6 @@ UECL,69948,Tomas Švedkauskas,3872,0,0,3,270,Kauno Zalgiris,0,0,0,0,0,13,0,0,7.1
 UECL,495936,Stefan Gudelj,598,0,0,3,270,Red Star Belgrade,3,0,2,6,1,0,2,1,6.49,3
 UECL,37729,Nordin Bakker,397,0,0,3,270,FC Midtjylland,0,0,0,0,0,14,0,0,6.43,3
 UECL,443703,S. Johannesen,397,0,0,4,274,FC Midtjylland,1,1,9,5,4,0,0,0,7.24,4
-UECL,323820,Aleksandr Mrynskiy,664,0,0,4,276,Kairat Almaty,1,1,1,11,1,0,2,0,6.5,4
 UECL,1324,Ivan Šunjić,3403,0,0,4,280,Pafos,1,0,1,11,1,0,2,0,6.74,4
 UECL,303107,Saidou Alioum Moubarak,1122,0,0,4,283,Jablonec,7,2,0,0,8,0,0,0,6.21,4
 UECL,7577,Dario Marešić,608,0,0,4,292,Hajduk Split,2,1,1,13,1,0,2,0,6.64,4
@@ -3002,13 +3004,11 @@ UECL,56115,Kenan Pirić,10124,0,0,4,315,Riga FC,0,0,1,0,0,9,0,1,6.72,4
 UECL,405801,Andrey Yago,3327,0,0,4,318,Egnatia,3,1,4,19,0,0,1,0,6.94,4
 UECL,299972,Mathias Delorge-Knieper,631,0,0,4,320,KAA Gent,4,1,9,6,1,0,1,0,7.25,4
 UECL,47720,Viktor Gustafson,2240,0,0,4,320,Mjällby AIF,0,0,1,8,2,0,2,0,6.51,4
-UECL,55911,Mattias Käit,1012,0,0,4,333,FC Thun,1,1,3,18,0,0,0,0,7.05,4
-UECL,37671,Joedrick Pupe,735,0,0,4,333,Sint-Truidense,1,0,4,18,3,0,0,0,7.28,4
 UECL,410304,Nikoloz Dadiani,3502,0,0,4,336,Iberia 1999,2,1,2,8,5,0,2,0,6.59,4
 UECL,77040,Amer Hiroš,3364,0,0,4,344,Borac Banja Luka,5,0,2,14,6,0,2,0,6.58,4
-UECL,43071,Tudor Băluță,632,0,0,4,352,Universitatea Craiova,4,1,2,18,1,0,0,0,6.7,4
 UECL,6936,Armando Sosa Peña,667,0,0,4,354,Lincoln Red Imps,1,0,0,21,3,0,0,0,6.55,4
 UECL,326088,Khalil Fayad,608,0,0,4,354,Hajduk Split,5,2,4,19,7,0,0,0,7.12,4
+UECL,323820,Aleksandr Mrynskiy,664,0,0,5,355,Kairat Almaty,1,1,2,11,3,0,2,0,6.22,5
 UECL,109542,Sebastián Herrera Cardona,3364,0,0,4,358,Borac Banja Luka,5,3,3,29,2,0,2,1,6.46,4
 UECL,122740,Jilmar Torres Martínez,3342,0,0,4,359,Inter D'Escaldes,0,0,3,20,3,0,2,0,6.84,4
 UECL,526,André Onana Onana,998,0,0,4,360,Trabzonspor,0,0,0,0,0,16,0,0,7.46,4
@@ -3016,15 +3016,11 @@ UECL,3588,Mario Dajsinani,3327,0,0,4,360,Egnatia,0,0,0,0,0,13,0,0,7.04,4
 UECL,127,Marc-André ter Stegen,194,0,0,4,360,Ajax Amsterdam,0,0,0,0,1,14,1,0,7.88,4
 UECL,163139,Niklas Steffen,1012,0,0,4,360,FC Thun,0,0,0,0,0,16,0,0,6.96,4
 UECL,40384,Radosław Majecki,3403,0,0,4,360,Pafos,0,0,0,0,0,23,0,0,7.54,4
-UECL,265533,Temirlan Anarbekov,664,0,0,4,360,Kairat Almaty,0,0,0,1,0,21,0,0,7.87,4
-UECL,2074,Aleksandr Martynovich,664,0,0,4,360,Kairat Almaty,1,0,0,21,0,0,1,0,6.72,4
 UECL,446130,Mladen Jurkas,3364,0,0,4,360,Borac Banja Luka,0,0,0,0,0,18,0,0,7.58,4
 UECL,37578,Bart Meijers,3364,0,0,4,360,Borac Banja Luka,0,0,1,9,1,0,2,0,6.62,4
 UECL,7060,Johannes Kreidl,1165,0,0,4,360,KuPS Kuopio,0,0,0,2,0,22,0,0,7.36,4
 UECL,91426,Oliva Rutjens,667,0,0,4,360,Lincoln Red Imps,4,1,2,8,2,0,2,0,6.85,4
 UECL,134458,Graeme Lee Torrilla,667,0,0,4,360,Lincoln Red Imps,1,0,2,22,0,0,1,0,6.5,4
-UECL,172883,Oleksandr Romanchuk,632,0,0,4,360,Universitatea Craiova,2,1,1,15,0,0,3,0,6.7,4
-UECL,43040,Iulian Popescu,632,0,0,4,360,Universitatea Craiova,0,0,0,0,0,16,0,0,7.0,4
 UECL,2034,Javier Díaz Sánchez,3342,0,0,4,360,Inter D'Escaldes,0,0,0,2,0,16,0,0,7.35,4
 UECL,325077,Fedor Lapoukhov,853,0,0,4,360,CSKA Sofia,0,0,0,1,0,20,0,0,7.55,4
 UECL,41379,Giorgi Makaridze,3502,0,0,4,360,Iberia 1999,0,0,0,0,0,14,1,0,7.04,4
@@ -3033,6 +3029,12 @@ UECL,386438,Mathieu Acapandié,608,0,0,4,360,Hajduk Split,1,0,2,22,5,0,1,0,6.71,
 UECL,105474,Visar Musliu,735,0,0,4,360,Sint-Truidense,1,0,0,12,1,0,0,0,7.81,4
 UECL,38811,Beau Reus,254,0,0,4,360,Heart of Midlothian,0,0,0,1,0,13,0,0,6.58,4
 UECL,16105,Andreas Hansen,398,0,0,4,360,FC Nordsjælland,0,0,0,0,0,20,1,0,7.59,4
+UECL,19349,Jaakko Oksanen,664,0,0,5,420,Kairat Almaty,0,0,5,19,0,0,1,0,6.68,5
+UECL,43071,Tudor Băluță,632,0,0,5,439,Universitatea Craiova,4,1,2,23,1,0,0,0,6.63,5
+UECL,265533,Temirlan Anarbekov,664,0,0,5,450,Kairat Almaty,0,0,0,1,0,21,0,0,7.33,5
+UECL,2074,Aleksandr Martynovich,664,0,0,5,450,Kairat Almaty,1,0,0,24,0,0,1,0,6.67,5
+UECL,172883,Oleksandr Romanchuk,632,0,0,5,450,Universitatea Craiova,2,1,1,21,0,0,4,0,6.72,5
+UECL,43040,Iulian Popescu,632,0,0,5,450,Universitatea Craiova,0,0,0,0,1,16,0,0,6.84,5
 UEL,50120,Tjaronn Chefren Chery,413,4,1,5,424,NEC Nijmegen,14,7,7,3,2,0,0,0,7.14,5
 UEL,37134,Bryan Linssen,413,4,1,5,434,NEC Nijmegen,14,6,6,5,0,0,0,0,7.41,5
 UEL,407806,Rayan Simplício Rocha,35,4,0,5,159,AFC Bournemouth,7,5,3,4,4,0,0,0,7.54,5
@@ -3053,6 +3055,7 @@ UEL,184226,Yeremy Pino Santos,52,3,0,5,417,Crystal Palace,10,5,10,12,10,0,4,0,7.
 UEL,362755,Gianluca Prestianni Gross,211,2,2,4,159,Benfica,12,6,10,5,7,0,1,0,8.18,4
 UEL,37155,Orkun Kökçü,549,2,2,4,220,Besiktas,7,5,13,2,2,0,1,0,7.68,4
 UEL,199779,Bamidele Yusuf,651,2,2,4,235,Ferencvaros,7,3,6,1,3,0,1,1,6.97,4
+UEL,109987,Svit Sešlar,4360,2,2,6,540,NK Celje,8,6,12,12,8,0,0,0,7.21,6
 UEL,335633,Weslley Pinto Batista,201,2,1,3,146,AZ Alkmaar,4,3,1,4,7,0,1,0,6.97,3
 UEL,21613,Lenny Joseph,651,2,1,3,149,Ferencvaros,7,6,1,3,2,0,0,0,7.37,3
 UEL,152856,Francisco de Lima Barbosa,35,2,1,4,236,AFC Bournemouth,9,6,5,6,0,0,1,0,7.3,4
@@ -3061,7 +3064,6 @@ UEL,162037,Malik Tillman,168,2,1,5,326,Bayer Leverkusen,6,4,12,9,4,0,0,0,7.54,5
 UEL,398190,Mihajlo Cvetković,554,2,1,5,397,Anderlecht,10,5,1,4,2,0,1,0,6.9,5
 UEL,9650,Reinaldo Nascimento Satorno,646,2,1,5,426,Levski Sofia,6,4,5,4,6,0,0,0,6.96,5
 UEL,350850,Besfort Zeneli,1393,2,1,5,429,Union St.-Gilloise,7,5,12,14,7,0,0,0,7.84,5
-UEL,109987,Svit Sešlar,4360,2,1,5,450,NK Celje,7,5,11,10,8,0,0,0,7.3,5
 UEL,340646,Patrik Vydra,628,2,0,3,142,Sparta Prague,9,5,2,2,2,0,0,0,7.17,3
 UEL,270201,Raul Florucz,1393,2,0,2,153,Union St.-Gilloise,12,7,1,0,3,0,0,0,,2
 UEL,39323,Thomas Lehne Olsen,321,2,0,4,154,Lillestrom,9,3,5,0,1,0,0,0,6.72,4
@@ -3088,8 +3090,10 @@ UEL,343202,Álvaro Rodríguez Muñoz,35,2,0,5,314,AFC Bournemouth,9,5,0,3,4,0,1,
 UEL,286961,Manuel Pozo Guerrero,4799,2,0,5,343,Torreense,3,3,3,9,4,0,1,0,7.08,5
 UEL,794,Patrik Schick,168,2,0,5,345,Bayer Leverkusen,10,4,6,3,4,0,0,0,6.96,5
 UEL,202614,Marten Winkler,554,2,0,5,362,Anderlecht,6,4,4,8,4,0,2,0,7.32,5
+UEL,2183,Benjamin Verbič,4360,2,0,6,369,NK Celje,6,6,3,11,11,0,1,0,7.04,6
 UEL,2601,Daichi Kamada,52,2,0,5,372,Crystal Palace,4,3,3,7,6,0,0,0,7.16,5
 UEL,314145,Guilherme da Silva Carvalho,1393,2,0,5,414,Union St.-Gilloise,10,5,6,18,10,0,2,0,7.46,5
+UEL,141901,João Ferreira Silva,553,2,0,5,432,Olympiacos,18,6,12,15,4,0,2,0,7.15,5
 UEL,384135,Javier Rodríguez Galiano,538,2,0,5,434,Celta Vigo,5,3,3,15,1,0,1,0,7.11,5
 UEL,41969,Bruno Valdez Wilson,3683,2,0,5,450,Ararat-Armenia,3,2,1,18,1,0,3,0,6.83,5
 UEL,38820,Peer Koopmeiners,201,2,0,5,450,AZ Alkmaar,4,3,1,15,3,0,1,0,7.26,5
@@ -3116,11 +3120,9 @@ UEL,200994,Jorge Aguirre de Céspedes,4799,1,0,1,25,Torreense,1,1,0,1,0,0,0,1,,1
 UEL,352525,Ebrima Singhateh,628,1,0,4,174,Sparta Prague,5,2,2,2,11,0,2,0,6.88,4
 UEL,380587,Ibrahim Maza,168,1,0,4,257,Bayer Leverkusen,3,2,6,12,9,0,0,0,7.45,4
 UEL,417830,Abdelhamid Aït Boudlal,94,1,0,4,272,Stade Rennais,4,1,1,16,2,0,3,0,6.67,4
-UEL,2183,Benjamin Verbič,4360,1,0,5,311,NK Celje,5,5,3,10,10,0,1,0,6.86,5
 UEL,65477,Karen Muradyan,3683,1,0,5,317,Ararat-Armenia,2,2,2,9,3,0,3,0,6.62,5
-UEL,195929,Santiago Hezze,553,1,0,4,319,Olympiacos,3,2,2,22,2,0,1,0,7.52,4
 UEL,15286,Mousa Sulaiman Al Tamari,94,1,0,5,328,Stade Rennais,9,5,6,3,11,0,0,0,6.97,5
-UEL,141901,João Ferreira Silva,553,1,0,4,342,Olympiacos,12,4,8,15,4,0,2,0,7.02,4
+UEL,195929,Santiago Hezze,553,1,0,5,336,Olympiacos,3,2,2,22,2,0,1,0,7.26,5
 UEL,28382,Haris Tabaković,571,1,0,4,343,RB Salzburg,6,3,4,2,1,0,2,0,6.83,4
 UEL,276184,Mamadou Sarr,548,1,0,5,360,Real Sociedad,2,1,2,13,1,0,2,0,6.77,5
 UEL,304026,Amankwah Forson,563,1,0,5,390,Hapoel Be'er,7,5,6,15,5,0,2,0,6.74,5
@@ -3134,8 +3136,8 @@ UEL,41436,David Bruno,4799,0,2,4,156,Torreense,0,0,3,1,1,0,1,0,6.8,4
 UEL,286784,Damir Redzic,571,0,2,5,172,RB Salzburg,2,1,8,5,4,0,1,0,6.96,5
 UEL,38745,Enric Llansana Beuse,554,0,2,4,217,Anderlecht,2,1,5,12,1,0,1,0,7.07,4
 UEL,45804,Veljko Birmančević,651,0,2,3,257,Ferencvaros,4,3,4,12,3,0,0,0,7.9,3
-UEL,2807,Remo Freuler,553,0,2,4,293,Olympiacos,4,1,5,8,0,0,1,0,6.97,4
 UEL,288102,Adam Wharton,52,0,2,4,347,Crystal Palace,1,0,11,12,3,0,2,1,7.08,4
+UEL,2807,Remo Freuler,553,0,2,5,383,Olympiacos,4,1,6,9,0,0,1,0,6.91,5
 UEL,310442,Nicolaos Athanasiou,1124,0,2,5,450,OFI Crete,2,0,6,18,2,0,2,0,7.14,5
 UEL,47317,Ander Barrenetxea Muguruza,548,0,1,3,173,Real Sociedad,2,0,4,4,3,0,2,0,6.53,3
 UEL,1146,Nordi Mukiele Mulere,746,0,1,3,184,Sunderland,6,1,8,9,1,0,2,0,7.2,3
@@ -3155,9 +3157,9 @@ UEL,367528,Maicon Araújo dos Santos,646,0,1,5,376,Levski Sofia,1,1,3,24,7,0,0,0
 UEL,127803,Souffian El Karouani,211,0,1,5,384,Benfica,2,1,9,10,1,0,2,0,7.08,5
 UEL,269533,Artur Serobyan,3683,0,1,5,390,Ararat-Armenia,10,4,8,15,9,0,1,0,6.82,5
 UEL,47516,Aleix García Serrano,168,0,1,5,422,Bayer Leverkusen,9,3,13,11,1,0,1,0,7.66,5
-UEL,278810,Milot Avdyli,4360,0,1,5,433,NK Celje,3,0,4,23,6,0,1,0,6.84,5
 UEL,330315,Noé Lebreton,413,0,1,5,436,NEC Nijmegen,9,3,2,18,3,0,2,0,6.69,5
 UEL,11292,Svetoslav Velislavov Vutsov,646,0,1,5,450,Levski Sofia,0,0,2,0,0,21,0,0,7.32,5
+UEL,278810,Milot Avdyli,4360,0,1,6,523,NK Celje,3,0,5,35,7,0,1,0,6.87,6
 UEL,413072,Nuha Jatta,4799,0,0,2,47,Torreense,0,0,0,1,0,0,2,1,,2
 UEL,367637,Ümit Akdağ,549,0,0,2,78,Besiktas,1,0,0,2,0,0,1,1,,1
 UEL,25916,Moussa Niakhaté,80,0,0,2,90,Lyon,0,0,0,1,0,0,2,0,,2
@@ -3167,6 +3169,7 @@ UEL,1088,Albert Vallci,637,0,0,4,153,SK Sturm Graz,0,0,1,8,0,0,2,0,6.29,3
 UEL,264472,Filippo Terracciano,489,0,0,4,174,AC Milan,1,1,1,5,0,0,0,1,6.58,4
 UEL,193501,Abdoul Meité,81,0,0,2,180,Marseille,0,0,0,5,1,0,2,0,,2
 UEL,310135,Lukas Kačavenda,620,0,0,5,214,Dinamo Zagreb,3,1,0,11,0,0,2,0,6.66,5
+UEL,1609,Konstantinos Fortounis,553,0,0,4,216,Olympiacos,3,0,13,2,4,0,0,0,7.05,4
 UEL,119121,Trai Hume,746,0,0,5,243,Sunderland,6,1,3,9,1,0,3,0,6.48,5
 UEL,383670,Nohim Chibani,1393,0,0,4,247,Union St.-Gilloise,1,0,2,12,0,0,2,0,6.9,4
 UEL,163004,Esteban Lepaul,94,0,0,3,248,Stade Rennais,16,6,2,2,1,0,0,0,6.42,3
@@ -3195,25 +3198,26 @@ UEL,323899,Martin Suchomel,628,0,0,4,331,Sparta Prague,2,2,4,15,5,0,2,0,6.2,4
 UEL,296455,Mario Stroeykens,554,0,0,4,341,Anderlecht,0,0,3,12,1,0,2,0,7.38,4
 UEL,141575,João Donna Bravim,3683,0,0,4,346,Ararat-Armenia,0,0,0,0,0,10,0,1,5.68,4
 UEL,25287,Kevin Danso,746,0,0,4,354,Sunderland,4,1,1,10,0,0,2,0,6.55,4
-UEL,278196,Sopuruchukwu Onyemaechi,553,0,0,5,356,Olympiacos,3,0,2,16,2,0,2,0,6.7,5
 UEL,331832,António Silva,35,0,0,4,360,AFC Bournemouth,2,0,3,11,0,0,0,0,8.03,4
 UEL,44829,Ofir Marciano,563,0,0,4,360,Hapoel Be'er,0,0,0,0,0,18,0,0,6.53,4
 UEL,129054,Gonzalo Crettaz,413,0,0,4,360,NEC Nijmegen,0,0,1,0,1,17,0,0,7.75,4
 UEL,277166,Bernardo Cardoso Vital,336,0,0,4,360,Jagiellonia Bialystok,1,0,1,8,2,0,2,0,6.97,4
 UEL,386310,Guilherme Serrão Montóia,336,0,0,4,360,Jagiellonia Bialystok,1,1,3,17,4,0,2,0,6.07,4
 UEL,221605,Florian Wiegele,567,0,0,4,360,Viktoria Plzen,0,0,0,0,0,17,1,0,7.85,4
+UEL,278196,Sopuruchukwu Onyemaechi,553,0,0,6,363,Olympiacos,4,1,2,17,2,0,2,0,6.62,6
 UEL,412759,Jaydee Canvot,52,0,0,5,365,Crystal Palace,1,0,0,23,1,0,1,0,6.89,5
 UEL,451314,Colby Donovan,247,0,0,5,366,Celtic,2,2,2,24,2,0,1,0,6.51,5
 UEL,19041,Jon Gorenc Stankovič,637,0,0,5,369,SK Sturm Graz,7,1,2,15,2,0,2,0,6.56,5
 UEL,451425,Jacob Hödl,637,0,0,5,374,SK Sturm Graz,5,3,2,6,9,0,0,0,6.33,5
 UEL,405073,Jon Martín Vicente,548,0,0,5,386,Real Sociedad,2,0,0,12,0,0,0,1,7.04,5
+UEL,27157,Emmanouil Saliakas,553,0,0,6,404,Olympiacos,5,0,2,25,3,0,0,0,6.93,6
 UEL,317825,Sampson Kargeoh Dweh Jr.,567,0,0,5,405,Viktoria Plzen,6,3,3,22,2,0,1,0,6.96,5
 UEL,162141,Koni De Winter,489,0,0,5,413,AC Milan,2,0,2,15,4,0,3,0,6.8,5
 UEL,531341,G. Nyheim,321,0,0,5,419,Lillestrom,6,4,3,15,5,0,3,0,6.8,5
 UEL,422408,Luís Balbo Vieira,637,0,0,5,428,SK Sturm Graz,2,1,0,11,1,0,2,0,6.54,5
 UEL,47770,Karl Ottosson,321,0,0,5,436,Lillestrom,2,2,7,21,1,0,0,0,6.9,5
-UEL,971,Panagiotis Retsos,553,0,0,5,442,Olympiacos,5,1,3,22,1,0,2,0,7.06,5
 UEL,26300,Ozan Kabak,167,0,0,5,445,TSG Hoffenheim,4,0,1,18,0,0,3,0,6.83,5
+UEL,118,Gelson Batalha Martins,553,0,0,6,446,Olympiacos,7,5,11,11,13,0,2,0,6.85,6
 UEL,30765,Ionuț Radu,538,0,0,5,450,Celta Vigo,0,0,0,1,0,15,0,0,6.42,5
 UEL,702,Oliver Baumann,167,0,0,5,450,TSG Hoffenheim,0,0,1,0,0,14,0,0,6.58,5
 UEL,390586,Leon Avdullahu,167,0,0,5,450,TSG Hoffenheim,1,1,2,33,1,0,0,0,7.05,5
@@ -3221,10 +3225,13 @@ UEL,36827,Jeffrey de Lange,81,0,0,5,450,Marseille,0,0,0,1,0,14,0,0,7.3,5
 UEL,675,Anatolii Trubin,211,0,0,5,450,Benfica,0,0,0,0,0,25,0,0,7.5,5
 UEL,8469,Colin Coosemans,554,0,0,5,450,Anderlecht,0,0,0,0,0,15,0,0,7.36,5
 UEL,8470,Jari De Busser,201,0,0,5,450,AZ Alkmaar,0,0,1,1,0,14,0,0,6.82,5
-UEL,284326,Žan-Luk Leban,4360,0,0,5,450,NK Celje,0,0,0,0,0,23,0,0,7.3,5
 UEL,325384,Artemijus Tutyškinas,4360,0,0,5,450,NK Celje,0,0,1,21,0,0,4,0,7.3,5
 UEL,40165,Mateusz Lis,347,0,0,5,450,Lech Poznan,0,0,0,0,0,37,0,0,7.62,5
 UEL,524,Dominik Kotarski,620,0,0,5,450,Dinamo Zagreb,0,0,1,0,0,16,0,0,7.24,5
 UEL,14343,Darko Nejašmić,413,0,0,5,450,NEC Nijmegen,1,1,6,27,3,0,0,0,7.11,5
 UEL,341375,Sławomir Abramowicz,336,0,0,5,450,Jagiellonia Bialystok,0,0,1,1,0,21,0,0,6.96,5
 UEL,18790,Pontus Dahlberg,321,0,0,5,450,Lillestrom,0,0,0,0,0,25,0,0,6.94,5
+UEL,163053,Łukasz Bejger,4360,0,0,6,467,NK Celje,1,0,0,6,1,0,2,0,6.54,6
+UEL,971,Panagiotis Retsos,553,0,0,6,529,Olympiacos,5,1,4,27,1,0,2,0,7.08,6
+UEL,284326,Žan-Luk Leban,4360,0,0,6,540,NK Celje,0,0,0,0,0,31,0,0,7.55,6
+UEL,25004,Stefan Ortega Moreno,553,0,0,6,540,Olympiacos,0,0,0,0,0,15,0,0,7.05,6
