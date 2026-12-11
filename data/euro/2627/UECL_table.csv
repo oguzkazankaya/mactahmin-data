@@ -1,37 +1,37 @@
 Rank,Team,P,W,D,L,GF,GA,GD,Pts,Note
-1,AS Monaco,4,4,0,0,10,3,7,12,Qualifies for round of 16
-2,Brighton & Hove Albion,4,3,1,0,9,0,9,10,Qualifies for round of 16
-3,Sint-Truidense,4,3,1,0,6,1,5,10,Qualifies for round of 16
-4,Universitatea Craiova,5,3,1,1,9,6,3,10,Qualifies for round of 16
-5,Ajax Amsterdam,4,3,0,1,13,3,10,9,Qualifies for round of 16
-6,Panathinaikos,4,3,0,1,11,6,5,9,Qualifies for round of 16
-7,FC Lugano,4,3,0,1,11,6,5,9,Qualifies for round of 16
-8,FC Twente,4,3,0,1,9,4,5,9,Qualifies for round of 16
-9,Trabzonspor,4,3,0,1,8,4,4,9,Knockout phase playoffs - seeded
-10,SC Freiburg,4,3,0,1,6,6,0,9,Knockout phase playoffs - seeded
-11,Braga,4,2,1,1,6,3,3,7,Knockout phase playoffs - seeded
-12,Mjällby AIF,4,2,1,1,5,2,3,7,Knockout phase playoffs - seeded
-13,F.C. København,4,2,1,1,7,5,2,7,Knockout phase playoffs - seeded
-14,SK Brann,4,2,1,1,8,7,1,7,Knockout phase playoffs - seeded
-15,Atalanta,4,2,1,1,7,6,1,7,Knockout phase playoffs - seeded
-16,Hajduk Split,4,2,0,2,3,4,-1,6,Knockout phase playoffs - seeded
-17,AGF,4,1,2,1,5,3,2,5,Knockout phase playoffs - unseeded
-18,Jablonec,4,1,2,1,5,4,1,5,Knockout phase playoffs - unseeded
-19,Red Star Belgrade,4,1,2,1,7,7,0,5,Knockout phase playoffs - unseeded
-20,FC Nordsjælland,4,1,2,1,6,7,-1,5,Knockout phase playoffs - unseeded
-21,Egnatia,4,1,2,1,4,5,-1,5,Knockout phase playoffs - unseeded
-22,KAA Gent,4,1,2,1,2,3,-1,5,Knockout phase playoffs - unseeded
-23,Kairat Almaty,5,1,2,2,4,10,-6,5,Knockout phase playoffs - unseeded
-24,Iberia 1999,4,1,1,2,3,5,-2,4,Knockout phase playoffs - unseeded
-25,FC Midtjylland,4,1,1,2,4,8,-4,4,Eliminated
-26,Borac Banja Luka,4,1,0,3,5,7,-2,3,Eliminated
-27,Riga FC,4,0,3,1,3,5,-2,3,Eliminated
-28,Inter D'Escaldes,4,1,0,3,4,7,-3,3,Eliminated
-29,Lincoln Red Imps,4,1,0,3,4,8,-4,3,Eliminated
-30,FC Thun,4,1,0,3,3,7,-4,3,Eliminated
-31,Kauno Zalgiris,4,1,0,3,3,11,-8,3,Eliminated
-32,CSKA Sofia,4,0,1,3,5,8,-3,1,Eliminated
-33,Heart of Midlothian,4,0,1,3,4,9,-5,1,Eliminated
-34,Getafe,4,0,1,3,3,8,-5,1,Eliminated
-35,Pafos,4,0,1,3,3,9,-6,1,Eliminated
-36,KuPS Kuopio,4,0,1,3,2,10,-8,1,Eliminated
+1,AS Monaco,5,4,1,0,12,5,7,13,Qualifies for round of 16
+2,Sint-Truidense,5,4,1,0,8,1,7,13,Qualifies for round of 16
+3,Trabzonspor,5,4,0,1,10,4,6,12,Qualifies for round of 16
+4,SC Freiburg,5,4,0,1,8,7,1,12,Qualifies for round of 16
+5,Brighton & Hove Albion,5,3,2,0,11,2,9,11,Qualifies for round of 16
+6,Atalanta,5,3,1,1,13,7,6,10,Qualifies for round of 16
+7,FC Lugano,5,3,1,1,12,7,5,10,Qualifies for round of 16
+8,Universitatea Craiova,5,3,1,1,9,6,3,10,Qualifies for round of 16
+9,SK Brann,5,3,1,1,9,7,2,10,Knockout phase playoffs - seeded
+10,Ajax Amsterdam,5,3,0,2,13,5,8,9,Knockout phase playoffs - seeded
+11,Panathinaikos,5,3,0,2,12,8,4,9,Knockout phase playoffs - seeded
+12,FC Twente,5,3,0,2,9,5,4,9,Knockout phase playoffs - seeded
+13,FC Nordsjælland,5,2,2,1,10,7,3,8,Knockout phase playoffs - seeded
+14,AGF,5,2,2,1,6,3,3,8,Knockout phase playoffs - seeded
+15,F.C. København,5,2,2,1,8,6,2,8,Knockout phase playoffs - seeded
+16,Red Star Belgrade,5,2,2,1,8,7,1,8,Knockout phase playoffs - seeded
+17,Egnatia,5,2,2,1,7,6,1,8,Knockout phase playoffs - unseeded
+18,KAA Gent,5,2,2,1,5,5,0,8,Knockout phase playoffs - unseeded
+19,Braga,5,2,1,2,6,4,2,7,Knockout phase playoffs - unseeded
+20,Mjällby AIF,5,2,1,2,5,3,2,7,Knockout phase playoffs - unseeded
+21,FC Midtjylland,5,2,1,2,8,8,0,7,Knockout phase playoffs - unseeded
+22,Hajduk Split,5,2,0,3,3,8,-5,6,Knockout phase playoffs - unseeded
+23,Jablonec,5,1,2,2,5,6,-1,5,Knockout phase playoffs - unseeded
+24,Kairat Almaty,5,1,2,2,4,10,-6,5,Knockout phase playoffs - unseeded
+25,Getafe,5,1,1,3,7,9,-2,4,Eliminated
+26,CSKA Sofia,5,1,1,3,6,8,-2,4,Eliminated
+27,Iberia 1999,5,1,1,3,3,6,-3,4,Eliminated
+28,Heart of Midlothian,5,1,1,3,5,9,-4,4,Eliminated
+29,Pafos,5,1,1,3,4,9,-5,4,Eliminated
+30,Borac Banja Luka,5,1,0,4,5,8,-3,3,Eliminated
+31,FC Thun,5,1,0,4,5,10,-5,3,Eliminated
+32,Inter D'Escaldes,5,1,0,4,5,11,-6,3,Eliminated
+33,Riga FC,5,0,3,2,4,11,-7,3,Eliminated
+34,Lincoln Red Imps,5,1,0,4,4,12,-8,3,Eliminated
+35,Kauno Zalgiris,5,1,0,4,4,14,-10,3,Eliminated
+36,KuPS Kuopio,5,0,1,4,2,11,-9,1,Eliminated

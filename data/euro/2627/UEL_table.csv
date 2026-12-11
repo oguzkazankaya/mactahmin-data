@@ -1,37 +1,37 @@
 Rank,Team,P,W,D,L,GF,GA,GD,Pts,Note
-1,AFC Bournemouth,5,5,0,0,13,3,10,15,Qualifies for round of 16
-2,Juventus,5,4,1,0,15,5,10,13,Qualifies for round of 16
-3,Ferencvaros,5,4,1,0,11,3,8,13,Qualifies for round of 16
-4,Bayer Leverkusen,5,4,0,1,10,1,9,12,Qualifies for round of 16
-5,Benfica,5,4,0,1,13,7,6,12,Qualifies for round of 16
-6,Union St.-Gilloise,5,3,2,0,12,4,8,11,Qualifies for round of 16
-7,Besiktas,5,3,1,1,13,9,4,10,Qualifies for round of 16
-8,NEC Nijmegen,5,3,1,1,11,10,1,10,Qualifies for round of 16
-9,Olympiacos,5,3,1,1,6,5,1,10,Knockout phase playoffs - seeded
-10,AZ Alkmaar,5,3,0,2,11,6,5,9,Knockout phase playoffs - seeded
-11,Anderlecht,5,3,0,2,9,4,5,9,Knockout phase playoffs - seeded
-12,Crystal Palace,5,2,2,1,11,7,4,8,Knockout phase playoffs - seeded
-13,Sunderland,5,2,2,1,5,5,0,8,Knockout phase playoffs - seeded
-14,Lyon,5,2,2,1,6,7,-1,8,Knockout phase playoffs - seeded
-15,TSG Hoffenheim,5,2,1,2,9,7,2,7,Knockout phase playoffs - seeded
-16,Levski Sofia,5,2,1,2,4,4,0,7,Knockout phase playoffs - seeded
-17,Dinamo Zagreb,5,2,1,2,5,6,-1,7,Knockout phase playoffs - unseeded
-18,RB Salzburg,5,2,1,2,5,8,-3,7,Knockout phase playoffs - unseeded
-19,Viktoria Plzen,5,2,0,3,7,7,0,6,Knockout phase playoffs - unseeded
-20,AC Milan,5,2,0,3,8,9,-1,6,Knockout phase playoffs - unseeded
-21,OFI Crete,5,2,0,3,6,7,-1,6,Knockout phase playoffs - unseeded
-22,Stade Rennais,5,1,3,1,5,6,-1,6,Knockout phase playoffs - unseeded
-23,Torreense,5,2,0,3,8,11,-3,6,Knockout phase playoffs - unseeded
-24,Marseille,5,2,0,3,3,6,-3,6,Knockout phase playoffs - unseeded
-25,Celtic,5,2,0,3,8,12,-4,6,Eliminated
-26,Omonia Nicosia,5,2,0,3,7,11,-4,6,Eliminated
-27,Real Sociedad,5,1,2,2,10,6,4,5,Eliminated
-28,NK Celje,5,1,2,2,5,9,-4,5,Eliminated
-29,Sparta Prague,5,1,1,3,8,10,-2,4,Eliminated
-30,Jagiellonia Bialystok,5,1,1,3,5,8,-3,4,Eliminated
-31,SK Sturm Graz,5,1,1,3,4,9,-5,4,Eliminated
-32,Celta Vigo,5,1,0,4,5,8,-3,3,Eliminated
-33,Lillestrom,5,0,2,3,2,10,-8,2,Eliminated
-34,Lech Poznan,5,0,2,3,4,14,-10,2,Eliminated
-35,Hapoel Be'er,5,0,1,4,2,10,-8,1,Eliminated
-36,Ararat-Armenia,5,0,0,5,4,16,-12,0,Eliminated
+1,Juventus,6,5,1,0,20,6,14,16,Qualifies for round of 16
+2,Bayer Leverkusen,6,5,0,1,14,1,13,15,Qualifies for round of 16
+3,Benfica,6,5,0,1,19,8,11,15,Qualifies for round of 16
+4,AFC Bournemouth,6,5,0,1,15,6,9,15,Qualifies for round of 16
+5,Ferencvaros,6,4,1,1,12,5,7,13,Qualifies for round of 16
+6,NEC Nijmegen,6,4,1,1,14,12,2,13,Qualifies for round of 16
+7,Union St.-Gilloise,6,3,3,0,14,6,8,12,Qualifies for round of 16
+8,AZ Alkmaar,6,4,0,2,12,6,6,12,Qualifies for round of 16
+9,Olympiacos,6,3,2,1,7,6,1,11,Knockout phase playoffs - seeded
+10,TSG Hoffenheim,6,3,1,2,13,8,5,10,Knockout phase playoffs - seeded
+11,Besiktas,6,3,1,2,13,13,0,10,Knockout phase playoffs - seeded
+12,RB Salzburg,6,3,1,2,6,8,-2,10,Knockout phase playoffs - seeded
+13,Crystal Palace,6,2,3,1,13,9,4,9,Knockout phase playoffs - seeded
+14,AC Milan,6,3,0,3,11,9,2,9,Knockout phase playoffs - seeded
+15,Anderlecht,6,3,0,3,10,8,2,9,Knockout phase playoffs - seeded
+16,Viktoria Plzen,6,3,0,3,10,9,1,9,Knockout phase playoffs - seeded
+17,Stade Rennais,6,2,3,1,7,7,0,9,Knockout phase playoffs - unseeded
+18,Lyon,6,2,3,1,8,9,-1,9,Knockout phase playoffs - unseeded
+19,Celtic,6,3,0,3,11,14,-3,9,Knockout phase playoffs - unseeded
+20,Real Sociedad,6,2,2,2,13,8,5,8,Knockout phase playoffs - unseeded
+21,Levski Sofia,6,2,2,2,7,7,0,8,Knockout phase playoffs - unseeded
+22,Sunderland,6,2,2,2,5,8,-3,8,Knockout phase playoffs - unseeded
+23,Dinamo Zagreb,6,2,1,3,6,8,-2,7,Knockout phase playoffs - unseeded
+24,Marseille,6,2,1,3,4,7,-3,7,Knockout phase playoffs - unseeded
+25,Torreense,6,2,0,4,10,14,-4,6,Eliminated
+26,NK Celje,6,1,3,2,6,10,-4,6,Eliminated
+27,Omonia Nicosia,6,2,0,4,9,14,-5,6,Eliminated
+28,OFI Crete,6,2,0,4,7,13,-6,6,Eliminated
+29,Jagiellonia Bialystok,6,1,2,3,7,10,-3,5,Eliminated
+30,Lech Poznan,6,1,2,3,6,15,-9,5,Eliminated
+31,Sparta Prague,6,1,1,4,8,11,-3,4,Eliminated
+32,Celta Vigo,6,1,1,4,6,9,-3,4,Eliminated
+33,SK Sturm Graz,6,1,1,4,4,10,-6,4,Eliminated
+34,Lillestrom,6,0,3,3,5,13,-8,3,Eliminated
+35,Hapoel Be'er,6,0,1,5,3,15,-12,1,Eliminated
+36,Ararat-Armenia,6,0,0,6,6,19,-13,0,Eliminated
