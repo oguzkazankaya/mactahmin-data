@@ -956,94 +956,129 @@ def market_book(item, teams=None, season=None):
     return " ".join(f"{k}={_avg(xs):g}" for k, xs in sorted(acc.items()) if _avg(xs) and _keep(k, _avg(xs)))
 
 
-# Forumda paylaşılabilen tahminler ("Pk"): maçta oranı açılmış seçeneklerin kodları (uygulama data/ForumPick.kt, site pick.js
-# ile aynı kodlar), boşlukla. Oranı açılmamış seçenek seçicide gösterilmez (kullanıcı kuralı); ek istek yok, aynı oran yanıtından.
+# Forumda paylaşılabilen tahminler ("Pk"): maçta oranı açılmış seçeneklerin kodları (uygulama data/ForumPick.kt, site pick.js,
+# sunucu forum_v59.sql ile aynı kodlar), boşlukla. Oranı açılmamış seçenek seçicide gösterilmez (kullanıcı kuralı); ek istek
+# yok, aynı oran yanıtından. Katalogda olmayan çizgi / sayı yazılsa da istemci göstermez. Sonucu resmi veriden kesin
+# hesaplanamayan pazarlar (Asya handikabı, gol yöntemi, korner dakikaları, ilk yarı kornerleri, oyuncu tekli / üçlü …) yok.
 _PK_RES = {"Home": "1", "Draw": "X", "Away": "2"}
 _PK_DC = {"Home/Draw": "1X", "Home/Away": "12", "Draw/Away": "X2"}
 _PK_YN = {"Yes": "1", "No": "0"}
-_PK_LINES = {5: ("", (0.5, 1.5, 2.5, 3.5, 4.5, 5.5, 6.5)), 6: ("I", (0.5, 1.5, 2.5)), 26: ("2", (0.5, 1.5, 2.5)),
-             16: ("E", (0.5, 1.5, 2.5, 3.5)), 17: ("D", (0.5, 1.5, 2.5, 3.5)),
-             45: ("C", (7.5, 8.5, 9.5, 10.5, 11.5)), 80: ("K", (2.5, 3.5, 4.5, 5.5))}
-_PK_TEAM = {37: "HY.E", 53: "HY.D", 29: "GY.E", 30: "GY.D", 27: "KS.E", 28: "KS.D", 122: "YK.E", 123: "YK.D"}
+_PK_HALF = {"1st Half": "1", "Draw": "X", "2nd Half": "2"}
+# alt / üst: bahis -> kod öneki
+_PK_OU = {5: "", 50: "", 6: "I", 72: "I", 26: "2", 16: "E", 17: "D", 105: "IE", 106: "ID", 107: "2E", 108: "2D",
+          45: "C", 57: "EC", 58: "DC", 80: "K", 82: "EK", 83: "DK", 150: "ESK", 151: "DSK",
+          211: "ST", 221: "EST", 220: "DST", 87: "SO", 88: "ESO", 243: "ESO", 89: "DSO", 244: "DSO",
+          173: "FL", 171: "EFL", 170: "DFL", 164: "OF", 167: "EOF", 168: "DOF", 315: "SV", 318: "ESV", 319: "DSV"}
+# 1 X 2: bahis -> kod öneki
+_PK_1X2 = {1: "", 13: "IY.", 3: "2Y.", 55: "CR.", 158: "SKR.", 340: "STR.", 176: "SOR.", 175: "FLR.", 165: "OFR.", 316: "SVR.",
+           54: "D10.", 136: "D15.", 139: "D30.", 137: "D60.", 138: "D75."}
+_PK_DC2 = {12: "", 20: "IYC.", 33: "2YC.", 339: "CRC."}
+# evet / hayır: bahis -> kod öneki (+ "1" / "0")
+_PK_YESNO = {34: "IKG.", 35: "2KG.", 110: "SD.", 113: "KGY.", 184: "IYG.", 111: "TYG.E", 112: "TYG.D", 59: "OG.", 86: "KK.",
+             163: "PN.", 252: "KKG.", 300: "KK2.", 37: "HY.E", 53: "HY.D", 29: "GY.E", 30: "GY.D", 27: "KS.E", 28: "KS.D",
+             122: "YK.E", 123: "YK.D"}
+# takım seçenekli (Home / Away): bahis -> (ev kodu, deplasman kodu)
+_PK_SIDE = {2: ("DNB.1", "DNB.2"), 109: ("IDNB.1", "IDNB.2"), 182: ("2DNB.1", "2DNB.2"), 39: ("YK.E1", "YK.D1"),
+            36: ("GY.E1", "GY.D1"), 32: ("HY.E1", "HY.D1"), 48: ("TYG.E1", "TYG.D1"), 99: ("PNG.E", "PNG.D"),
+            100: ("PNK.E", "PNK.D"), 222: ("GB.E", "GB.D")}
+# ilk / son gol, ilk kart (Home / No goal / Away)
+_PK_FIRST = {14: "IG.", 15: "SG.", 185: "IIG.", 250: "IK."}
+_PK_HALFMOST = {11: "CY.", 192: "ECY.", 193: "DCY."}
+_PK_ODD = {21: "", 22: "I", 63: "2", 23: "E", 60: "D", 338: "C"}
+_PK_EXACT = {38: "TG", 46: "ITG", 42: "2TG", 40: "ETG", 41: "DTG"}
+_PK_SCORE_BETS = {10: ("S", 9), 31: ("IS", 5), 62: ("2S", 5)}
+# handikaplı sonuç: sayı ev sahibinin çizgisi ("Home -1" = ev 1 gol geriden başlar = İddaa (0:1) 1)
+_PK_HC = {9: ("HC", 4), 18: ("IHC", 3), 181: ("2HC", 2), 239: ("CHC", 3), 79: ("KHC", 2)}
+# oyuncu pazarları: bahis -> (tür, eşikli mi)
+_PK_PLAYER = {92: ("G", False), 218: ("G", False), 231: ("G", False), 350: ("K", False),
+              93: ("PF", False), 219: ("PF", False), 232: ("PF", False), 94: ("PL", False), 226: ("PL", False), 233: ("PL", False),
+              354: ("PA", False), 255: ("PA", False), 256: ("PA", False), 257: ("PB", False), 258: ("PB", False), 259: ("PB", False),
+              240: ("PS", True), 241: ("PS", True), 242: ("PT", True), 264: ("PT", True), 269: ("PT", True), 275: ("PT", True),
+              266: ("PU", True), 271: ("PU", True), 277: ("PU", True), 267: ("PV", True), 268: ("PV", True), 274: ("PV", True)}
 _PK_SCORE = re.compile(r"(\d+):(\d+)$")
+_PK_LINE = re.compile(r"(Home|Draw|Away)\s*([+-])(\d)$")
+_PK_PN = re.compile(r"(.+?)\s+-\s+(\d+)$")
 
 
 def _pick_codes(bid, v, raw):
     """Bir bahis seçeneğinin forum tahmini kodları ([raw]: aynı bahsin bütün seçenekleri, birleşik aralıklar için)"""
-    if bid == 1:
-        return [_PK_RES.get(v)]
-    if bid == 12:
-        return [_PK_DC.get(v)]
+    if bid in _PK_OU:
+        m = _OU.match(v)
+        return [f"{_PK_OU[bid]}{m.group(1)[0]}{m.group(2)}"] if m else []
+    if bid in (43, 44):
+        return [("E" if bid == 43 else "D") + {"Yes": "O0.5", "No": "U0.5"}.get(v, "")] if v in _PK_YN else []
+    if bid in _PK_1X2:
+        return [_PK_1X2[bid] + _PK_RES[v]] if v in _PK_RES else []
+    if bid in _PK_DC2:
+        return [_PK_DC2[bid] + _PK_DC[v]] if v in _PK_DC else []
     if bid == 8:
         return [{"Yes": "BY", "No": "BN"}.get(v)]
-    if bid in _PK_LINES:
-        pre, lines = _PK_LINES[bid]
-        m = _OU.match(v)
-        return [f"{pre}{m.group(1)[0]}{m.group(2)}"] if m and float(m.group(2)) in lines else []
-    if bid in (13, 3):
-        return [("IY." if bid == 13 else "2Y.") + _PK_RES[v]] if v in _PK_RES else []
-    if bid == 20:
-        return ["IYC." + _PK_DC[v]] if v in _PK_DC else []
+    if bid in _PK_YESNO:
+        return [_PK_YESNO[bid] + _PK_YN[v]] if v in _PK_YN else []
+    if bid in _PK_SIDE:
+        return [{"Home": _PK_SIDE[bid][0], "Away": _PK_SIDE[bid][1]}.get(v)]
+    if bid in _PK_FIRST:
+        return [_PK_FIRST[bid] + {"Home": "1", "Away": "2", "No goal": "0", "Draw": "0"}[v]] if v in ("Home", "Away", "No goal", "Draw") else []
+    if bid in _PK_HALFMOST:
+        return [_PK_HALFMOST[bid] + _PK_HALF[v]] if v in _PK_HALF else []
+    if bid in _PK_ODD:
+        return [_PK_ODD[bid] + {"Odd": "TEK", "Even": "CIFT"}[v]] if v in ("Odd", "Even") else []
     if bid == 7:
         a, _, b = v.partition("/")
         return [f"IM.{_PK_RES[a]}{_PK_RES[b]}"] if a in _PK_RES and b in _PK_RES else []
-    if bid == 34:
-        return ["IKG." + _PK_YN[v]] if v in _PK_YN else []
-    if bid in (31, 10):
+    if bid in _PK_SCORE_BETS:
+        pre, top = _PK_SCORE_BETS[bid]
         m = _PK_SCORE.match(v)
-        if not m:
+        if not m or int(m.group(1)) > top or int(m.group(2)) > top:
             return []
-        x, y = int(m.group(1)), int(m.group(2))
-        if bid == 31:
-            return [f"IS{x}-{y}"] if x <= 2 and y <= 2 else []
-        return [f"S{x}-{y}"] if x <= 4 and y <= 4 else []
-    if bid == 11:
-        return [{"1st Half": "CY.1", "Draw": "CY.X", "2nd Half": "CY.2"}.get(v)]
-    if bid == 39:
-        return [{"Home": "YK.E1", "Away": "YK.D1"}.get(v)]
-    if bid in _PK_TEAM:
-        return [_PK_TEAM[bid] + _PK_YN[v]] if v in _PK_YN else []
-    if bid == 21:
-        return [{"Odd": "TEK", "Even": "CIFT"}.get(v)]
-    if bid == 14:
-        return [{"Home": "IG.1", "No goal": "IG.0", "Away": "IG.2"}.get(v)]
+        return [f"{pre}{int(m.group(1))}-{int(m.group(2))}"]
+    if bid in _PK_EXACT:
+        out = [_PK_EXACT[bid] + v] if v.isdigit() else []
+        if bid == 38 and v == raw[0]:
+            # kesin gol sayısı: aralığın bütün sayılarının oranı açıksa aralık da açık
+            have = set(raw)
+            out += [c for c, need in (("TA01", ("0", "1")), ("TA23", ("2", "3")), ("TA45", ("4", "5"))) if all(n in have for n in need)]
+            if "6" in have and any(x.startswith("more") for x in have):
+                out.append("TA6")
+        return out
     if bid == 349:
-        return [{"Under 2 goals": "TA01", "2 or 3 goals": "TA23"}.get(v)]
+        return [{"Under 2 goals": "TA01", "2 or 3 goals": "TA23", "Over 3 goals": "TA4"}.get(v)]
     if bid == 186:
         return [{"0-1": "TA01", "2-3": "TA23", "4-5": "TA45", "6+": "TA6"}.get(v.replace(" ", ""))]
-    if bid == 38:
-        # kesin gol sayısı: aralığın bütün sayılarının oranı açıksa aralık da açık
-        have = set(raw)
-        out = [c for c, need in (("TA01", ("0", "1")), ("TA23", ("2", "3")), ("TA45", ("4", "5"))) if all(n in have for n in need)]
-        if "6" in have and any(x.startswith("more") for x in have):
-            out.append("TA6")
-        return out if v == raw[0] else []
     if bid == 47:
-        m = re.match(r"([12]) by (\d)", v)
+        m = re.match(r"([12]) by (\d)(\+?)", v)
         if m:
-            return [f"FK.{'E' if m.group(1) == '1' else 'D'}{min(int(m.group(2)), 3)}"]
-        return ["FK.0"] if v == "Draw" else []
-    if bid == 9:
-        # Handicap Result: sayı ev sahibinin çizgisi ("Home -1" = ev 1 gol geriden başlar = İddaa (0:1) 1)
-        m = re.match(r"(Home|Draw|Away)\s*([+-])(\d)$", v)
-        if not m or not 1 <= int(m.group(3)) <= 3:
+            side, n = "E" if m.group(1) == "1" else "D", int(m.group(2))
+            out = [f"FK.{side}{min(n, 3)}"]
+            if n == 3 and not m.group(3):
+                out.append(f"FM.{side}3")
+            if n >= 4:
+                out.append(f"FM.{side}4")
+            return out
+        return {"Draw": ["FK.0"], "Score Draw": ["SD.1"]}.get(v, [])
+    if bid in _PK_HC:
+        pre, top = _PK_HC[bid]
+        m = _PK_LINE.match(v)
+        if not m or not 1 <= int(m.group(3)) <= top:
             return []
         n = m.group(3)
-        return [("HC0" + n if m.group(2) == "-" else "HC" + n + "0") + "." + _PK_RES[m.group(1)]]
-    if bid == 55:
-        return [{"Home": "CR.1", "Draw": "CR.X", "Away": "CR.2"}.get(v)]
-    if bid == 86:
-        return [{"Yes": "KK.1", "No": "KK.0"}.get(v)]
-    if bid == 163:
-        return [{"Yes": "PN.1", "No": "PN.0"}.get(v)]
+        return [(f"{pre}0{n}" if m.group(2) == "-" else f"{pre}{n}0") + "." + _PK_RES[m.group(1)]]
+    if bid == 85:
+        m = re.match(r"(Exactly|Over|Under)\s+(\d+)$", v)
+        if not m:
+            return []
+        n = int(m.group(2))
+        return [{"Exactly": f"CE{n}", "Over": f"CO{n}.5", "Under": f"CU{n - 1}.5"}[m.group(1)]] if n >= 1 else []
+    if bid == 295:
+        return [{"Under 6": "CA05", "6 - 8": "CA68", "9 - 11": "CA911", "12 - 14": "CA1214", "Over 14": "CA15"}.get(v)]
     return []
 
 
 def pick_book(item, teams=None, season=None):
-    """Maçta oranı açılmış forum tahmini seçenekleri ("kod kod ..."); oyuncular: "K<kimlik>" kart görür (bet 350; gol atar
-    "G<kimlik>" zaten Mk'de)"""
+    """Maçta oranı açılmış forum tahmini seçenekleri ("kod kod ..."); oyuncular "G<kimlik>" gol atar, "K<kimlik>" kart görür,
+    "PF.<kimlik>" ilk golü atar, "PS2.<kimlik>" 2+ şut … (eşikli pazarda "Ad - N")"""
     out = set()
-    cards = set()
+    players = {}  # (tür, eşik) -> adlar
     for b in item.get("bookmakers") or []:
         for bt in b.get("bets") or []:
             bid = bt.get("id")
@@ -1057,13 +1092,26 @@ def pick_book(item, teams=None, season=None):
                     vals.append(str(v.get("value")).strip())
             if not vals:
                 continue
-            if bid == 350:
-                cards.update(vals)
+            if bid in _PK_PLAYER:
+                kind, thr = _PK_PLAYER[bid]
+                for v in vals:
+                    m = _PK_PN.match(v)
+                    if thr:
+                        name, n = (m.group(1), int(m.group(2))) if m else (v, 1 if kind == "PT" else 0)
+                        if 1 <= n <= 9:
+                            players.setdefault((kind, n), set()).add(name)
+                    elif not m:
+                        players.setdefault((kind, 0), set()).add(v)
                 continue
             for v in vals:
                 out.update(c for c in _pick_codes(bid, v, vals) if c)
-    if cards and teams and season:
-        out.update("K" + pid for pid in scorer_ids(sorted(cards), teams, season).values())
+    if players and teams and season:
+        ids = scorer_ids(sorted({n for ns in players.values() for n in ns}), teams, season)
+        for (kind, n), names in players.items():
+            for name in names:
+                pid = ids.get(name)
+                if pid:
+                    out.add(f"{kind}{pid}" if kind in ("G", "K") else f"{kind}{n or ''}.{pid}")
     return " ".join(sorted(out))
 
 
