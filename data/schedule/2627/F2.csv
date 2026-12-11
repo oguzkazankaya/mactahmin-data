@@ -125,11 +125,11 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 05/12/2026,13:00,Dunkerque,Red Star,post,1
 05/12/2026,19:45,St Etienne,Nancy,post,1
 07/12/2026,19:45,Rodez,Reims,post,1
-11/12/2026,19:00,Boulogne,Rodez,pre,1
-11/12/2026,19:00,Guingamp,Dijon,pre,1
-11/12/2026,19:00,Laval,Dunkerque,pre,1
-11/12/2026,19:00,Nancy,Clermont,pre,1
-11/12/2026,19:00,Nantes,Annecy,pre,1
+11/12/2026,19:00,Boulogne,Rodez,in,1
+11/12/2026,19:00,Guingamp,Dijon,in,1
+11/12/2026,19:00,Laval,Dunkerque,in,1
+11/12/2026,19:00,Nancy,Clermont,in,1
+11/12/2026,19:00,Nantes,Annecy,in,1
 12/12/2026,13:00,Pau FC,St Etienne,pre,1
 12/12/2026,13:00,Red Star,Grenoble,pre,1
 12/12/2026,19:00,Metz,Reims,pre,1
