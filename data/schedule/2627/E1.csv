@@ -240,16 +240,16 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 09/12/2026,19:45,Preston,Portsmouth,post,1
 09/12/2026,20:00,Southampton,Burnley,post,1
 11/12/2026,20:00,Bolton,Wrexham,post,1
-12/12/2026,12:30,Preston,Middlesbrough,in,1
-12/12/2026,12:30,QPR,Watford,in,1
-12/12/2026,12:30,Stoke,West Brom,in,1
-12/12/2026,15:00,Blackburn,Derby,pre,1
-12/12/2026,15:00,Cardiff,Southampton,pre,1
-12/12/2026,15:00,Charlton,Swansea,pre,1
-12/12/2026,15:00,Portsmouth,Birmingham,pre,1
-12/12/2026,15:00,Sheffield United,Burnley,pre,1
-12/12/2026,15:00,West Ham,Bristol City,pre,1
-12/12/2026,15:00,Wolves,Millwall,pre,1
+12/12/2026,12:30,Preston,Middlesbrough,post,1
+12/12/2026,12:30,QPR,Watford,post,1
+12/12/2026,12:30,Stoke,West Brom,post,1
+12/12/2026,15:00,Blackburn,Derby,in,1
+12/12/2026,15:00,Cardiff,Southampton,in,1
+12/12/2026,15:00,Charlton,Swansea,in,1
+12/12/2026,15:00,Portsmouth,Birmingham,in,1
+12/12/2026,15:00,Sheffield United,Burnley,in,1
+12/12/2026,15:00,West Ham,Bristol City,in,1
+12/12/2026,15:00,Wolves,Millwall,in,1
 13/12/2026,14:00,Lincoln,Norwich,pre,1
 18/12/2026,20:00,West Brom,Sheffield United,pre,1
 19/12/2026,12:30,Birmingham,West Ham,pre,1

@@ -108,10 +108,10 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 06/12/2026,14:30,Schalke 04,Dortmund,post,1
 06/12/2026,16:30,Elversberg,Stuttgart,post,1
 11/12/2026,19:30,Hamburg,Schalke 04,post,1
-12/12/2026,14:30,Dortmund,Augsburg,pre,1
-12/12/2026,14:30,Stuttgart,Union Berlin,pre,1
-12/12/2026,14:30,FC Koln,RB Leipzig,pre,1
-12/12/2026,14:30,Paderborn,Elversberg,pre,1
+12/12/2026,14:30,Dortmund,Augsburg,in,1
+12/12/2026,14:30,Stuttgart,Union Berlin,in,1
+12/12/2026,14:30,FC Koln,RB Leipzig,in,1
+12/12/2026,14:30,Paderborn,Elversberg,in,1
 12/12/2026,17:30,M'gladbach,Ein Frankfurt,pre,1
 13/12/2026,14:30,Mainz,Freiburg,pre,1
 13/12/2026,16:30,Hoffenheim,Bayern Munich,pre,1

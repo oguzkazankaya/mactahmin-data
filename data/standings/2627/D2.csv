@@ -1,5 +1,5 @@
 Team,P,W,D,L,GF,GA,Pts,Deductions,Zone
-Hertha,14,12,2,0,36,12,38,0,pro
+Hertha,15,12,3,0,37,13,39,0,pro
 Magdeburg,15,9,3,3,33,17,30,0,pro
 Kaiserslautern,15,7,5,3,17,16,26,0,propo
 Nurnberg,15,7,4,4,30,22,25,0,
@@ -7,13 +7,13 @@ Wolfsburg,14,6,5,3,30,20,23,0,
 Bielefeld,15,5,5,5,21,20,20,0,
 Bochum,14,6,2,6,16,16,20,0,
 Heidenheim,14,5,4,5,24,26,19,0,
-Hannover,14,5,4,5,18,22,19,0,
+Hannover,15,5,4,6,18,26,19,0,
+Braunschweig,15,5,3,7,23,23,18,0,
 St Pauli,14,4,6,4,18,19,18,0,
+Holstein Kiel,15,4,5,6,19,17,17,0,
 Dresden,14,4,4,6,19,23,16,0,
-Braunschweig,14,4,3,7,19,21,15,0,
-Darmstadt,14,4,3,7,13,24,15,0,
-Holstein Kiel,14,3,5,6,15,17,14,0,
+Darmstadt,15,4,4,7,14,25,16,0,
 Cottbus,14,3,5,6,21,27,14,0,
 Greuther Furth,14,3,4,7,16,24,13,0,relpo
 Osnabruck,14,3,3,8,15,21,12,0,rel
-Karlsruhe,14,3,3,8,15,29,12,0,rel
+Karlsruhe,15,3,3,9,17,33,12,0,rel
