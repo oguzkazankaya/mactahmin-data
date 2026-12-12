@@ -1,21 +1,21 @@
 Team,P,W,D,L,GF,GA,Pts,Deductions,Zone
 Arsenal,14,9,4,1,21,11,31,0,ucl
 Man City,14,8,3,3,27,17,27,0,ucl
-Liverpool,14,7,4,3,21,15,25,0,ucl
-Brighton,14,7,3,4,26,10,24,0,ucl
-Leeds,14,6,5,3,19,12,23,0,uel
-Brentford,14,5,7,2,26,13,22,0,
+Liverpool,15,7,5,3,21,15,26,0,ucl
+Brentford,15,6,7,2,28,13,25,0,ucl
+Brighton,14,7,3,4,26,10,24,0,uel
+Leeds,15,6,6,3,19,12,24,0,
 Chelsea,14,7,1,6,27,24,22,0,
 Bournemouth,14,6,4,4,20,17,22,0,
+Newcastle,15,6,4,5,21,20,22,0,
 Hull,14,5,6,3,19,14,21,0,
 Tottenham,14,5,5,4,16,13,20,0,
 Aston Villa,14,4,7,3,21,23,19,0,
-Newcastle,14,5,4,5,18,20,19,0,
 Everton,14,4,6,4,16,19,18,0,
 Coventry,14,5,0,9,16,27,15,0,
 Nott'm Forest,14,3,5,6,13,18,14,0,
-Fulham,14,2,7,5,15,18,13,0,
-Ipswich,14,3,3,8,18,28,12,0,
-Sunderland,14,3,3,8,10,21,12,0,rel
+Fulham,15,2,7,6,15,20,13,0,
+Sunderland,14,3,3,8,10,21,12,0,
+Ipswich,15,3,3,9,18,31,12,0,rel
 Man United,14,2,5,7,18,30,11,0,rel
 Crystal Palace,14,2,2,10,18,35,8,0,rel

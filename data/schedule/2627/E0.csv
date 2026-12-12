@@ -139,10 +139,10 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 06/12/2026,14:00,Everton,Fulham,post,1
 06/12/2026,14:00,Newcastle,Sunderland,post,1
 06/12/2026,16:30,Tottenham,Arsenal,post,1
-12/12/2026,15:00,Fulham,Brentford,in,1
-12/12/2026,15:00,Ipswich,Newcastle,in,1
-12/12/2026,15:00,Liverpool,Leeds,in,1
-12/12/2026,17:30,Man City,Chelsea,pre,1
+12/12/2026,15:00,Fulham,Brentford,post,1
+12/12/2026,15:00,Ipswich,Newcastle,post,1
+12/12/2026,15:00,Liverpool,Leeds,post,1
+12/12/2026,17:30,Man City,Chelsea,in,1
 13/12/2026,14:00,Arsenal,Bournemouth,pre,1
 13/12/2026,14:00,Brighton,Everton,pre,1
 13/12/2026,14:00,Sunderland,Nott'm Forest,pre,1
