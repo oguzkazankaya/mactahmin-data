@@ -240,9 +240,9 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 09/12/2026,19:45,Preston,Portsmouth,post,1
 09/12/2026,20:00,Southampton,Burnley,post,1
 11/12/2026,20:00,Bolton,Wrexham,post,1
-12/12/2026,12:30,Preston,Middlesbrough,pre,1
-12/12/2026,12:30,QPR,Watford,pre,1
-12/12/2026,12:30,Stoke,West Brom,pre,1
+12/12/2026,12:30,Preston,Middlesbrough,in,1
+12/12/2026,12:30,QPR,Watford,in,1
+12/12/2026,12:30,Stoke,West Brom,in,1
 12/12/2026,15:00,Blackburn,Derby,pre,1
 12/12/2026,15:00,Cardiff,Southampton,pre,1
 12/12/2026,15:00,Charlton,Swansea,pre,1
