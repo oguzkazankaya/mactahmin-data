@@ -118,10 +118,10 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 06/12/2026,19:45,Marseille,Nice,post,1
 11/12/2026,19:45,Auxerre,Toulouse,post,1
 12/12/2026,16:15,Paris SG,Paris FC,post,1
-12/12/2026,19:45,Angers,Strasbourg,pre,1
-12/12/2026,19:45,Brest,Troyes,pre,1
-12/12/2026,19:45,Le Havre,Le Mans,pre,1
-12/12/2026,19:45,Nice,Lens,pre,1
+12/12/2026,19:45,Angers,Strasbourg,post,1
+12/12/2026,19:45,Brest,Troyes,post,1
+12/12/2026,19:45,Le Havre,Le Mans,post,1
+12/12/2026,19:45,Nice,Lens,post,1
 13/12/2026,14:00,Lorient,Lille,pre,1
 13/12/2026,16:15,Rennes,Monaco,pre,1
 13/12/2026,19:45,Lyon,Marseille,pre,1
