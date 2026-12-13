@@ -131,9 +131,9 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 12/12/2026,12:00,Hertha,Darmstadt,post,1
 12/12/2026,12:00,Holstein Kiel,Hannover,post,1
 12/12/2026,19:30,Dresden,Cottbus,post,1
-13/12/2026,12:30,Bochum,Heidenheim,in,1
-13/12/2026,12:30,Greuther Furth,Wolfsburg,in,1
-13/12/2026,12:30,Osnabruck,St Pauli,in,1
+13/12/2026,12:30,Bochum,Heidenheim,post,1
+13/12/2026,12:30,Greuther Furth,Wolfsburg,post,1
+13/12/2026,12:30,Osnabruck,St Pauli,post,1
 18/12/2026,17:30,Cottbus,Holstein Kiel,pre,1
 18/12/2026,17:30,Nurnberg,Osnabruck,pre,1
 19/12/2026,12:00,Karlsruhe,Dresden,pre,1
