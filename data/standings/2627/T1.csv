@@ -1,8 +1,8 @@
 Team,P,W,D,L,GF,GA,Pts,Deductions,Zone
 Galatasaray,15,12,2,1,37,19,38,0,ucl
 Trabzonspor,15,11,1,3,32,11,34,0,uclq
-Amedspor,15,9,3,3,35,19,30,0,uelq
-Besiktas,14,9,2,3,34,17,29,0,ueclq
+Besiktas,15,10,2,3,37,18,32,0,uelq
+Amedspor,15,9,3,3,35,19,30,0,ueclq
 Fenerbahce,15,8,3,4,39,15,27,0,
 Kasimpasa,15,7,6,2,23,16,27,0,
 Kocaelispor,15,8,3,4,20,14,27,0,
@@ -15,5 +15,5 @@ Erzurumspor,15,4,3,8,12,24,15,0,
 Konyaspor,15,4,2,9,13,22,14,0,
 Alanyaspor,15,3,4,8,13,25,13,0,
 Samsunspor,15,4,1,10,19,36,13,0,rel
-Gaziantep,14,2,2,10,10,24,8,0,rel
+Gaziantep,15,2,2,11,11,27,8,0,rel
 Eyupspor,15,1,1,13,4,40,4,0,rel
