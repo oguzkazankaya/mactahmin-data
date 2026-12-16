@@ -1,9 +1,12 @@
 Comp,Player,Name,Team,Goals,Assists,Games,Minutes,TeamName,Shots,OnTarget,KeyPasses,Tackles,Dribbles,Saves,Yellow,Red,Rating,Rated
 CDR,548745,Khalid Noureddine,593,4,0,2,210,CE Europa,7,6,2,0,0,0,0,0,,2
 CDR,327536,Robert Ure,536,3,1,2,162,Sevilla,5,5,6,2,0,0,0,0,,2
+CDR,143,Carles Aleña Castillo,542,3,1,2,180,Alavés,5,4,6,4,2,0,0,0,,2
 CDR,91745,Alexandre Zurawski,728,3,0,2,210,Rayo Vallecano,5,4,3,5,1,0,1,0,,2
 CDR,136117,Rodrigo Riquelme Reche,543,3,0,3,236,Real Betis,14,8,5,0,3,0,0,0,7.4,3
 CDR,760,Mariano Díaz Mejía,542,2,1,1,75,Alavés,3,2,2,0,0,0,0,0,,1
+CDR,192434,Miguel Rodríguez Vidal,542,2,1,2,162,Alavés,6,3,4,1,1,0,0,0,,2
+CDR,181698,Álvaro García Arana,5254,2,0,1,79,Castellón,3,3,0,1,0,0,0,0,,1
 CDR,643,Gabriel de Jesus,529,2,0,1,84,Barcelona,3,3,1,0,0,0,0,0,,1
 CDR,18906,Ayoze Pérez Gutiérrez,533,2,0,2,158,Villarreal,4,3,2,0,1,0,1,0,,2
 CDR,286593,Nicolás Serrano Galdeano,531,2,0,2,169,Athletic Club,6,2,8,2,5,0,0,0,,2
@@ -15,24 +18,23 @@ CDR,560980,T. Vizcay,531,1,1,2,63,Athletic Club,3,2,3,0,1,0,0,0,,2
 CDR,2214,Romain Del Castillo,727,1,1,1,65,Osasuna,3,1,3,2,2,0,0,0,,1
 CDR,185398,Isaac Romero Bernal,536,1,1,1,67,Sevilla,4,2,1,1,1,0,0,0,,1
 CDR,37616,Zakaria Eddahchouri,544,1,1,1,69,Deportivo,3,1,1,0,1,0,0,0,,1
-CDR,18740,Jonathan Castro Otto,542,1,1,1,90,Alavés,1,1,3,3,0,0,0,0,,1
-CDR,143,Carles Aleña Castillo,542,1,1,1,90,Alavés,3,2,3,3,0,0,0,0,,1
 CDR,47182,José Morente Oliva,797,1,1,1,120,Elche,8,6,3,3,1,0,1,0,,1
 CDR,459051,Varo,5271,1,1,1,120,CD Artistico Navalcarnero,3,1,3,2,0,0,1,0,,1
 CDR,162126,Gerard Fernández Castellano,536,1,1,2,135,Sevilla,5,2,2,1,4,0,1,0,,2
 CDR,309127,Teto Martín,593,1,1,2,154,CE Europa,2,1,3,7,0,0,1,0,,2
 CDR,119234,Pau Miguélez,9413,1,1,2,168,Sestao,1,1,6,4,5,0,1,0,,2
 CDR,84086,Roberto Navarro Muñoz,531,1,1,2,176,Athletic Club,4,1,12,2,4,0,0,0,,2
+CDR,18740,Jonathan Castro Otto,542,1,1,2,180,Alavés,1,1,3,5,1,0,0,0,,2
 CDR,300885,Nelson Deossa Suárez,543,1,1,2,180,Real Betis,4,2,1,8,1,0,0,0,,2
 CDR,1707,Gerard Moreno Balagueró,533,1,1,2,200,Villarreal,3,2,6,3,4,0,0,0,,2
 CDR,568156,S. Sanchez,531,1,0,1,7,Athletic Club,1,1,1,0,0,0,0,0,,1
 CDR,128985,Iker Losada Aragunde,543,1,0,1,7,Real Betis,1,1,1,0,0,0,0,0,,1
 CDR,678042,Lucas Castro,9605,1,0,1,14,Arosa,1,1,0,0,0,0,0,0,,1
 CDR,546879,T. Kpebane,536,1,0,1,24,Sevilla,3,2,0,0,0,0,0,0,,1
-CDR,330440,Aitor Mañas Buenadicha,542,1,0,1,25,Alavés,1,1,0,1,2,0,0,0,,1
 CDR,567714,C. Mitogo,531,1,0,1,30,Athletic Club,1,1,0,0,4,0,0,0,,1
 CDR,400949,Rodrigo Marina Parra,543,1,0,1,44,Real Betis,1,1,0,0,1,0,0,0,,1
 CDR,7334,Karim-David Adeyemi,529,1,0,1,45,Barcelona,1,1,1,1,0,0,0,0,,1
+CDR,330440,Aitor Mañas Buenadicha,542,1,0,2,50,Alavés,2,1,0,1,3,0,0,0,,2
 CDR,415089,Gabriel Moscardo de Salles,540,1,0,1,56,Espanyol,2,1,1,0,0,0,0,0,,1
 CDR,560951,Kensley Vázquez,5271,1,0,1,58,CD Artistico Navalcarnero,1,1,0,0,0,0,1,0,,1
 CDR,287680,Maroan Sannadi Harrouch,531,1,0,1,60,Athletic Club,4,2,0,1,0,0,0,0,,1
@@ -45,8 +47,10 @@ CDR,612,Ezequiel Ponce Martínez,797,1,0,1,75,Elche,3,2,1,0,0,0,0,0,,1
 CDR,18821,Grady Diangana,797,1,0,1,75,Elche,1,1,1,0,0,0,0,0,,1
 CDR,1825,Lucas Torró Marset,727,1,0,1,90,Osasuna,3,1,0,3,1,0,0,0,,1
 CDR,146751,Raúl García de Haro,727,1,0,1,90,Osasuna,4,2,2,1,0,0,0,0,,1
+CDR,199044,Jon Aramburu Mejías,548,1,0,1,90,Real Sociedad,2,1,2,5,0,0,0,0,,1
+CDR,61774,Orri Óskarsson,548,1,0,1,90,Real Sociedad,2,1,4,0,0,0,0,0,,1
 CDR,107210,Ricardo Rodríguez Gil Carcedo,544,1,0,1,90,Deportivo,2,2,1,0,0,0,0,0,,1
-CDR,192434,Miguel Rodríguez Vidal,542,1,0,1,90,Alavés,3,2,3,1,0,0,0,0,,1
+CDR,338508,Ilias Kostis,5254,1,0,1,90,Castellón,3,2,0,2,0,0,0,0,,1
 CDR,332251,Matías Oscar Pezzolesi,9791,1,0,1,90,Atlético Paso,1,1,0,3,0,0,1,0,,1
 CDR,47037,Giovanni Zarfino,24612,1,0,1,90,CD Extremadura,2,1,0,2,0,0,0,0,,1
 CDR,128582,Jorge de Frutos Sebastián,728,1,0,2,93,Rayo Vallecano,3,2,3,0,2,0,0,0,,2
@@ -66,7 +70,6 @@ CDR,189759,Imanol Baz,5262,1,0,2,240,FC Cartagena,5,2,0,7,0,0,1,0,,2
 CDR,855,João Cavaco Cancelo,529,0,3,1,66,Barcelona,0,0,4,0,0,0,0,1,,1
 CDR,47543,Álvaro García Rivera,728,0,2,1,63,Rayo Vallecano,1,0,7,1,0,0,1,0,,1
 CDR,162057,Eneko Delgado Ginés,9413,0,2,2,75,Sestao,1,0,3,2,0,0,0,0,,2
-CDR,47181,Antonio Martínez López,542,0,1,1,15,Alavés,0,0,1,0,0,0,0,0,,1
 CDR,47309,Ander Guevara Lajo,542,0,1,1,15,Alavés,0,0,1,1,0,0,0,0,,1
 CDR,329729,Lulo Dasilva,9410,0,1,1,34,Recreativo Huelva,0,0,1,3,0,0,0,0,,1
 CDR,131546,Isaac Palazón Camacho,728,0,1,1,45,Rayo Vallecano,0,0,1,0,0,0,1,0,,1
@@ -74,17 +77,20 @@ CDR,689849,Enrique Castano,9791,0,1,1,45,Atlético Paso,0,0,1,4,0,0,0,0,,1
 CDR,47582,Juan Hernández Suárez,543,0,1,2,50,Real Betis,1,0,1,0,2,0,0,0,,2
 CDR,286639,Bryan Zaragoza Martínez,540,0,1,1,56,Espanyol,1,0,1,0,0,0,0,0,,1
 CDR,46933,Luis Rioja González,532,0,1,1,58,Valencia,0,0,1,3,0,0,0,0,,1
-CDR,331369,Angel Pérez Hidalgo,542,0,1,1,65,Alavés,2,0,2,0,0,0,0,0,,1
 CDR,381197,Asier Osambela Larraya,727,0,1,1,65,Osasuna,0,0,4,3,0,0,0,0,,1
 CDR,46667,Enrique Barja Alfonso,727,0,1,1,65,Osasuna,1,0,4,0,1,0,0,0,,1
+CDR,376416,Hamza Bellari,5254,0,1,1,66,Castellón,0,0,1,4,0,0,0,0,,1
 CDR,609836,Mamadou Sarr,9736,0,1,1,71,Real Ávila,1,0,1,1,2,0,0,0,,1
 CDR,288106,Marc Jurado,5262,0,1,1,79,FC Cartagena,0,0,2,0,0,0,0,0,,1
+CDR,47181,Antonio Martínez López,542,0,1,2,80,Alavés,1,0,1,1,0,0,0,0,,2
+CDR,290106,Pablo Marín Tejada,548,0,1,1,81,Real Sociedad,1,1,3,3,2,0,0,0,,1
 CDR,47360,Joaquín Navarro Jiménez,544,0,1,1,90,Deportivo,1,0,2,0,1,0,0,0,,1
 CDR,178974,Carlos Torrado,9605,0,1,1,90,Arosa,0,0,1,2,0,0,0,0,,1
 CDR,285270,Alex Macías,24612,0,1,1,90,CD Extremadura,1,1,2,5,0,0,0,0,,1
 CDR,1561,Marc Bartra Aregall,543,0,1,2,108,Real Betis,2,0,2,5,0,0,1,0,,2
 CDR,408135,Marcos Moreno,5262,0,1,2,109,FC Cartagena,4,0,2,0,0,0,0,0,,2
 CDR,436785,Matia Barzic Gutiérrez,797,0,1,1,120,Elche,0,0,2,2,0,0,0,0,,1
+CDR,331369,Angel Pérez Hidalgo,542,0,1,2,124,Alavés,2,0,4,2,1,0,0,0,,2
 CDR,614088,Gonzalo Zorrilla,9413,0,1,2,126,Sestao,2,1,2,2,2,0,0,0,,2
 CDR,566957,Adriá Padillo,593,0,1,2,133,CE Europa,3,1,1,5,1,0,0,0,,2
 CDR,149551,Troy Parrott,543,0,1,2,134,Real Betis,2,1,2,0,1,0,0,0,,2
@@ -102,9 +108,14 @@ CDR,18895,Florian Claude Lejeune,728,0,0,1,6,Rayo Vallecano,0,0,0,0,0,0,0,1,,1
 CDR,641317,Aaron Mayol,532,0,0,1,12,Valencia,0,0,0,0,0,0,1,0,,1
 CDR,104943,Óscar Lozano,5274,0,0,1,13,Real Jaen CF,4,0,1,0,0,0,0,0,,1
 CDR,548886,Marc Anglès,593,0,0,1,15,CE Europa,0,0,0,0,0,0,1,0,,1
+CDR,276184,Mamadou Sarr,548,0,0,1,18,Real Sociedad,0,0,0,0,0,0,1,0,,1
 CDR,51016,Tajon Buchanan,533,0,0,1,19,Villarreal,1,1,0,1,0,0,1,0,,1
 CDR,612262,José Rivera,9605,0,0,1,20,Arosa,0,0,0,1,0,0,1,0,,1
+CDR,334573,Martín Conde Gómez,5254,0,0,1,21,Castellón,0,0,0,1,0,0,0,1,,1
+CDR,2061,Bryan Gil Salvatierra,547,0,0,1,32,Girona,2,2,1,0,2,0,0,0,,1
+CDR,348539,Unai Hernández Lorenzo,547,0,0,1,32,Girona,1,1,1,2,0,0,1,0,,1
 CDR,47007,Ruíz de Galarreta,531,0,0,1,33,Athletic Club,0,0,1,1,0,0,1,0,,1
+CDR,2060,Munir El Haddadi Mohamed,722,0,0,1,37,Albacete,0,0,1,0,1,0,1,0,,1
 CDR,570260,Iker Vadillo,732,0,0,1,39,Real Zaragoza,0,0,1,0,0,0,1,0,,1
 CDR,208103,Roan Riera,9410,0,0,1,41,Recreativo Huelva,1,0,0,1,0,0,0,1,,1
 CDR,371738,Charbel Wehbe,9410,0,0,1,42,Recreativo Huelva,0,0,0,2,0,0,1,0,,1
@@ -117,11 +128,13 @@ CDR,8746,Bambo Diaby Diaby,797,0,0,1,45,Elche,0,0,0,0,0,0,1,0,,1
 CDR,564053,Imanol Aranburu,9408,0,0,1,45,Portugalete,1,1,1,0,0,0,1,0,,1
 CDR,619508,I. Alonso Martin,728,0,0,1,46,Rayo Vallecano,0,0,1,2,1,0,1,0,,1
 CDR,22254,Youssouf Fofana,536,0,0,1,48,Sevilla,2,2,1,0,1,0,0,0,,1
+CDR,663045,F. Garcia,722,0,0,1,53,Albacete,0,0,1,0,1,0,1,0,,1
 CDR,322560,Lucas Stassin,536,0,0,1,56,Sevilla,2,2,0,0,0,0,0,0,,1
 CDR,184420,Carlos Romero Serrano,533,0,0,2,57,Villarreal,0,0,2,5,3,0,0,0,,1
 CDR,162931,Francisco Pérez Martínez,728,0,0,1,57,Rayo Vallecano,1,0,0,1,3,0,0,0,,1
 CDR,437776,Abdoulaye Faye,538,0,0,1,57,Celta Vigo,2,1,0,2,1,0,1,0,,1
 CDR,358600,Abiel Osorio,797,0,0,1,57,Elche,0,0,1,0,1,0,1,0,,1
+CDR,123061,Agustín Medina Delgado,722,0,0,1,60,Albacete,0,0,1,2,1,0,1,0,,1
 CDR,641507,Jaime Tobajas,732,0,0,1,60,Real Zaragoza,0,0,1,1,0,0,1,0,,1
 CDR,296695,Haitam Abaida El Achhab,535,0,0,1,62,Málaga,3,2,2,1,0,0,0,0,,1
 CDR,670695,J. Fernandez,535,0,0,1,62,Málaga,0,0,0,3,1,0,1,0,,1
@@ -132,6 +145,7 @@ CDR,185281,Iker Burgos,24612,0,0,1,63,CD Extremadura,2,0,0,1,0,0,1,0,,1
 CDR,388495,Francisco Hernandez Coarasa,540,0,0,1,64,Espanyol,1,0,2,1,0,0,1,0,,1
 CDR,273732,Tyrhys Dolan,540,0,0,1,64,Espanyol,0,0,0,1,0,0,1,0,,1
 CDR,286271,Isra Dominguez,9742,0,0,2,64,Antequera CF,1,0,1,2,1,0,1,0,,2
+CDR,183751,Abderrahmane Rebbach,542,0,0,1,65,Alavés,2,1,2,2,1,0,1,0,,1
 CDR,290740,Ilias Akhomach Chakkour,533,0,0,1,65,Villarreal,4,2,2,2,4,0,0,0,,1
 CDR,187289,Víctor Charlez,717,0,0,1,65,Numancia,0,0,1,0,0,0,1,0,,1
 CDR,484474,Jean Valou,546,0,0,1,66,Getafe,0,0,0,3,0,0,1,0,,1
@@ -139,6 +153,9 @@ CDR,462992,Ángel Arcos Cadilla,538,0,0,1,66,Celta Vigo,0,0,5,2,6,0,0,0,,1
 CDR,669800,Mady Macalou,546,0,0,1,67,Getafe,0,0,1,1,1,0,1,0,,1
 CDR,354754,Jonathan Asp Jensen,544,0,0,1,69,Deportivo,1,0,0,1,4,0,0,0,,1
 CDR,46654,Aridane Hernández,9791,0,0,1,70,Atlético Paso,1,1,0,1,0,0,1,0,,1
+CDR,182546,Jon Pacheco Dozagarat,548,0,0,1,72,Real Sociedad,0,0,0,1,0,0,1,0,,1
+CDR,46929,José Corpas Serna,722,0,0,1,73,Albacete,1,0,0,3,3,0,0,0,,1
+CDR,646488,Alya Camara,22136,0,0,1,73,Reus FC Reddis,0,0,1,0,1,0,1,0,,1
 CDR,18753,Adama Traoré Diarra,544,0,0,1,75,Deportivo,0,0,2,3,6,0,1,0,,1
 CDR,135749,Félix Andrade Sanches Correia,536,0,0,1,75,Sevilla,3,1,7,1,1,0,0,0,,1
 CDR,1578,Giovani Lo Celso,543,0,0,1,76,Real Betis,1,0,1,2,1,0,1,0,,1
@@ -159,8 +176,9 @@ CDR,311773,Álvaro Mouriño González,533,0,0,1,90,Villarreal,0,0,0,7,0,0,1,0,,1
 CDR,47472,Borja Mayoral Moya,546,0,0,1,90,Getafe,3,2,0,1,0,0,0,0,,1
 CDR,560924,U. Santos,727,0,0,1,90,Osasuna,0,0,0,9,0,0,1,0,,1
 CDR,47478,Fernando Calero Villa,535,0,0,1,90,Málaga,0,0,1,3,0,0,1,0,,1
-CDR,162170,Hugo Novoa Ramos,542,0,0,1,90,Alavés,3,2,1,5,2,0,0,0,,1
 CDR,491103,Axel Tape-Kobrissa,539,0,0,1,90,Levante,1,0,0,1,3,0,0,0,,1
+CDR,182686,Iván Morante Ruiz,547,0,0,1,90,Girona,0,0,1,0,1,0,1,0,,1
+CDR,182164,José Sánchez Martínez,722,0,0,1,90,Albacete,1,0,1,3,0,0,1,0,,1
 CDR,682068,Chema Leobalde,9605,0,0,1,90,Arosa,0,0,0,0,0,6,0,0,,1
 CDR,673917,Hugo Torres,9605,0,0,1,90,Arosa,0,0,1,4,0,0,1,0,,1
 CDR,632737,Hugo Garcia,9605,0,0,1,90,Arosa,0,0,0,4,0,0,1,0,,1
@@ -176,6 +194,7 @@ CDR,66491,Jiří Letáček,546,0,0,1,90,Getafe,0,0,0,0,0,4,0,0,,1
 CDR,670698,I. K. Danfakha,546,0,0,1,90,Getafe,4,1,1,0,0,0,0,0,,1
 CDR,344746,Carlos López Nogueras,535,0,0,1,90,Málaga,0,0,0,0,0,4,0,0,,1
 CDR,183777,Unai Dufur,9418,0,0,1,90,Zamora CF,0,0,2,4,1,0,1,0,,1
+CDR,70532,Amir Saipi,5254,0,0,1,90,Castellón,0,0,0,0,0,2,1,0,,1
 CDR,579343,Ander Castillo,9413,0,0,2,96,Sestao,0,0,0,3,2,0,1,0,,2
 CDR,52,Sergio Camello Pérez,728,0,0,2,105,Rayo Vallecano,4,0,2,0,3,0,0,0,,2
 CDR,21997,Logan Evans Costa,533,0,0,2,105,Villarreal,0,0,0,1,1,0,1,0,,2
@@ -188,6 +207,7 @@ CDR,47378,Pedro Bigas Rigo,797,0,0,1,120,Elche,2,1,1,1,2,0,1,0,,1
 CDR,47249,Leandro Cabrera Sasía,540,0,0,1,120,Espanyol,2,2,1,4,0,0,1,0,,1
 CDR,610152,Álvaro Calado,5271,0,0,1,120,CD Artistico Navalcarnero,0,0,0,0,0,8,0,0,,1
 CDR,351874,Luca Lohr,5262,0,0,1,120,FC Cartagena,1,0,0,1,0,0,1,0,,1
+CDR,162170,Hugo Novoa Ramos,542,0,0,2,121,Alavés,3,2,1,7,3,0,0,0,,2
 CDR,119795,Giorgi Kochorashvili,536,0,0,2,123,Sevilla,2,1,3,8,2,0,0,0,,2
 CDR,316519,Facundo Bernal Cruz,543,0,0,2,132,Real Betis,2,0,1,6,2,0,1,0,,2
 CDR,355994,Alexander Freeman,533,0,0,2,140,Villarreal,1,1,2,8,3,0,0,0,,2
@@ -195,6 +215,7 @@ CDR,566964,Youssef Zayzoun,593,0,0,2,144,CE Europa,4,1,1,0,3,0,0,0,,2
 CDR,182617,Beñat Prados Díaz,531,0,0,2,145,Athletic Club,0,0,0,9,0,0,2,0,,2
 CDR,344838,Johaneko Louis-Jean,531,0,0,2,150,Athletic Club,4,3,0,6,2,0,0,0,,2
 CDR,70500,Sergi Cardona Bermúdez,533,0,0,2,154,Villarreal,1,1,2,8,1,0,2,0,,2
+CDR,6085,Carlos Benavídez Protesoni,542,0,0,2,155,Alavés,0,0,1,7,0,0,1,0,,2
 CDR,181811,David Cuenca,9742,0,0,2,155,Antequera CF,0,0,1,9,0,0,1,0,,2
 CDR,685317,Adrian Perez,536,0,0,2,161,Sevilla,1,0,1,8,1,0,0,0,,2
 CDR,135356,Josemi Castañeda,9413,0,0,2,163,Sestao,1,1,1,8,0,0,2,0,,2
@@ -1247,7 +1268,7 @@ EFL,2939,Callum Wilson,55,3,0,3,198,Brentford,7,5,2,0,3,0,0,0,7.65,3
 EFL,1469,Daniel Tackie Mensah Welbeck,49,3,0,3,231,Chelsea,7,4,0,1,1,0,0,0,7.7,3
 EFL,20091,C. Evans,1336,3,0,4,272,Fleetwood Town,5,4,2,1,2,0,1,0,7.27,4
 EFL,156477,Mathis Cherki,50,2,4,3,215,Manchester City,9,3,10,2,9,0,0,0,8.59,3
-EFL,2032,Jørgen Strand Larsen,52,2,1,1,73,Crystal Palace,3,2,1,0,0,0,0,0,,1
+EFL,2032,Jørgen Strand Larsen,52,2,1,2,144,Crystal Palace,3,2,3,1,1,0,0,0,,2
 EFL,19428,Jarrod Bowen,48,2,1,3,168,West Ham United,5,3,7,2,4,0,0,0,7.79,3
 EFL,16046,Victor Torp Overgaard,1346,2,1,2,180,Coventry City,6,3,4,10,1,0,0,0,,2
 EFL,247,Cody Gakpo,40,2,1,2,180,Liverpool,3,3,3,4,1,0,0,0,,2
@@ -1284,6 +1305,7 @@ EFL,2287,Ross Barkley,66,1,1,2,110,Aston Villa,3,2,2,2,1,0,1,0,,2
 EFL,2380,Chuba Akpom,57,1,1,2,119,Ipswich Town,4,3,1,2,1,0,0,0,,2
 EFL,355226,Harry Whitwell,60,1,1,2,125,West Bromwich Albion,3,2,3,8,4,0,0,0,,2
 EFL,179685,Hayden Hackney,45,1,1,2,142,Everton,4,2,2,5,1,0,1,0,,2
+EFL,1468,Edward Keddar Nketiah,52,1,1,2,142,Crystal Palace,2,2,1,2,0,0,0,0,,2
 EFL,202086,Jeremy Sarmiento Morante,70,1,1,2,157,Middlesbrough,2,1,2,5,4,0,0,0,,2
 EFL,290717,Paddy Lane,53,1,1,3,157,Reading,2,1,2,3,2,0,0,0,7.03,3
 EFL,19993,Thomas Bayliss,1379,1,1,2,162,Lincoln City,1,1,2,2,2,0,0,0,,2
@@ -1319,9 +1341,9 @@ EFL,343576,Ben Gannon Doak,35,0,2,2,141,AFC Bournemouth,6,2,7,0,4,0,1,0,,2
 EFL,138793,Harvey White,1357,0,2,2,149,Plymouth Argyle,4,1,4,4,0,0,0,0,,2
 EFL,284797,Dango Ouattara,55,0,2,3,153,Brentford,5,2,3,2,3,0,0,0,6.82,3
 EFL,271539,Jaouen Hadjam,51,0,2,2,164,Brighton & Hove Albion,0,0,3,6,3,0,1,0,,2
-EFL,492528,Djiamgone Bi,746,0,2,2,179,Sunderland,3,2,3,3,2,0,0,0,,2
 EFL,162712,Óscar Mingueza García,52,0,2,2,180,Crystal Palace,0,0,3,11,1,0,0,0,,2
 EFL,7318,Amar Dedić,34,0,2,3,225,Newcastle United,3,0,5,7,1,0,0,0,6.49,3
+EFL,492528,Djiamgone Bi,746,0,2,3,269,Sunderland,4,2,4,7,4,0,0,0,6.87,3
 EFL,288118,Lewis Orford,48,0,2,3,272,West Ham United,1,1,6,17,0,0,0,0,7.05,3
 EFL,19689,Callum Connolly,1343,0,2,5,308,Bradford City,1,1,8,10,0,0,1,0,6.86,5
 EFL,153431,M. Helm,1336,0,2,4,311,Fleetwood Town,2,1,5,0,3,0,0,0,6.98,4
@@ -1343,7 +1365,6 @@ EFL,403065,Jayden Luker,1359,0,1,1,48,Luton Town,1,0,1,0,0,0,0,0,,1
 EFL,19119,Leif Davis,57,0,1,2,49,Ipswich Town,0,0,3,1,0,0,0,0,,2
 EFL,389315,Joshua King,36,0,1,2,53,Fulham,1,0,1,2,1,0,0,0,,2
 EFL,282260,C. Taylor,747,0,1,2,53,Barnsley,1,1,2,1,1,0,0,0,,2
-EFL,264,Thomas Meunier,746,0,1,2,55,Sunderland,0,0,1,2,0,0,0,0,,2
 EFL,17929,T. Conlon,1381,0,1,1,61,Tranmere Rovers,1,0,2,1,0,0,0,0,,1
 EFL,623779,Shaquille Gwengwe,1367,0,1,1,73,Newport County,2,1,1,1,1,0,0,0,,1
 EFL,17777,J. Turnbull,1381,0,1,1,76,Tranmere Rovers,0,0,1,2,0,0,0,0,,1
@@ -1398,6 +1419,7 @@ EFL,194498,Reece Smith,1342,0,1,2,134,Walsall,1,1,4,5,2,0,0,0,,2
 EFL,19072,Todd Cantwell,67,0,1,2,135,Blackburn Rovers,7,3,6,5,1,0,1,0,,2
 EFL,364566,George Hemmings,66,0,1,2,137,Aston Villa,5,0,1,3,5,0,0,0,,2
 EFL,475575,Caleb Yirenkyi,1346,0,1,2,143,Coventry City,1,0,3,3,1,0,1,0,,2
+EFL,264,Thomas Meunier,746,0,1,3,145,Sunderland,0,0,1,2,0,0,0,0,6.21,3
 EFL,201713,Sebastian Berhalter,70,0,1,2,147,Middlesbrough,4,1,5,8,0,0,0,0,,2
 EFL,657,Kenny Tete,36,0,1,2,148,Fulham,5,0,4,5,0,0,1,0,,2
 EFL,2909,Seung-Ho Paik,54,0,1,2,148,Birmingham City,0,0,1,5,1,0,0,0,,2
@@ -1446,14 +1468,12 @@ EFL,1422,Jérémy Doku,50,0,0,1,29,Manchester City,0,0,1,0,7,0,0,0,,1
 EFL,334734,James Debayo,1353,0,0,1,32,Swindon Town,0,0,0,1,0,0,2,1,,1
 EFL,152952,Xavier Simons,68,0,0,1,56,Bolton Wanderers,0,0,0,2,1,0,0,1,,1
 EFL,18013,Sam Stubbs,1352,0,0,1,73,Shrewsbury Town,0,0,0,1,0,0,2,1,,1
-EFL,348726,Owen Mason,1347,0,0,1,90,Gillingham,0,0,0,0,0,8,0,0,,1
-EFL,304301,Jake Thomas Batty,1336,0,0,1,90,Fleetwood Town,0,0,0,12,0,0,1,0,,1
 EFL,19071,Emiliano Buendía Stati,66,0,0,2,96,Aston Villa,5,0,4,2,2,0,2,0,,2
-EFL,312267,Ethan Pye,4686,0,0,1,96,Stockport County,2,2,1,12,1,0,0,0,,1
 EFL,17398,Will Aimson,1844,0,0,1,97,Salford City,3,2,0,0,0,0,0,1,,1
 EFL,399906,Othmane Maamma,38,0,0,2,101,Watford,3,2,4,7,6,0,0,0,,2
 EFL,153424,Lewis Gibson,59,0,0,2,111,Preston North End,0,0,0,1,0,0,0,1,,2
 EFL,18120,Carl Piergianni,1368,0,0,2,135,Stevenage,2,0,1,5,0,0,2,0,,2
+EFL,137303,Evann Guessand,52,0,0,2,138,Crystal Palace,2,1,0,6,1,0,2,0,,2
 EFL,283276,Zachary Ashworth,1356,0,0,2,142,Blackpool,0,0,0,6,0,0,2,1,,2
 EFL,400336,Arkell Jude-Boyd,1352,0,0,2,145,Shrewsbury Town,1,0,1,5,1,0,2,0,,2
 EFL,237819,Kevin Santos Lopes de Macedo,36,0,0,3,150,Fulham,1,1,2,6,9,0,0,0,6.76,3
@@ -1462,20 +1482,15 @@ EFL,470046,Isaac Moore,1342,0,0,2,154,Walsall,2,1,2,8,1,0,2,0,,2
 EFL,286505,A. Adeyemo,1362,0,0,2,166,Crawley Town,1,0,0,14,2,0,0,0,,2
 EFL,19541,Christian Walton,57,0,0,2,180,Ipswich Town,0,0,0,0,0,9,0,0,,2
 EFL,180308,Myles Spencer Peart-Harris,70,0,0,2,180,Middlesbrough,1,0,4,3,2,0,2,0,,2
-EFL,20384,Michael Cooper,62,0,0,2,180,Sheffield United,0,0,0,1,0,8,0,0,,2
 EFL,449076,Nils Ramming,1339,0,0,2,180,Rochdale,0,0,0,0,0,12,0,0,,2
 EFL,275102,C. Barker,1362,0,0,2,180,Crawley Town,2,1,0,3,0,0,2,0,,2
 EFL,51146,V. Mannone,1362,0,0,2,180,Crawley Town,0,0,0,0,0,12,0,0,,2
-EFL,291022,Josh Keeley,1359,0,0,2,180,Luton Town,0,0,1,0,0,8,0,0,,2
 EFL,19115,Bailey Peacock-Farrell,1356,0,0,2,180,Blackpool,0,0,1,0,0,12,0,0,,2
-EFL,322628,Noah Phillips,1373,0,0,2,180,Leyton Orient,0,0,0,0,0,8,0,0,,2
-EFL,24760,Giorgi Mamardashvili,40,0,0,2,180,Liverpool,0,0,1,0,0,8,0,0,,2
 EFL,459436,Rogan Ravenhill,747,0,0,2,185,Barnsley,0,0,0,0,0,14,1,0,,2
 EFL,19701,Luca Connell,747,0,0,2,185,Barnsley,6,4,4,3,0,0,0,0,,2
 EFL,308676,Jed Ward,1342,0,0,2,185,Walsall,0,0,0,0,0,15,0,0,,2
 EFL,126530,Daniel Peretz,41,0,0,2,186,Southampton,0,0,0,0,0,9,0,0,,2
-EFL,152970,Jakub Stolarczyk,46,0,0,2,189,Leicester City,0,0,0,0,0,8,0,0,,2
-EFL,20319,Nathan Bishop,1333,0,0,2,190,AFC Wimbledon,0,0,1,0,0,8,0,0,,2
+EFL,2490,Jefferson Lerma Solís,52,0,0,3,197,Crystal Palace,0,0,0,2,1,0,2,0,6.29,3
 EFL,167660,James Morris,1373,0,0,3,198,Leyton Orient,1,1,2,14,0,0,0,0,6.79,3
 EFL,297641,Jenson Metcalfe,58,0,0,3,201,Millwall,1,0,1,14,1,0,1,0,6.85,3
 EFL,441271,Jannik Schuster,55,0,0,3,209,Brentford,2,1,0,1,2,0,2,0,6.53,3
@@ -1485,10 +1500,10 @@ EFL,17421,Callum Brittain,70,0,0,3,213,Middlesbrough,2,1,3,2,7,0,0,0,6.67,3
 EFL,19192,Jacob Ramsey,34,0,0,3,218,Newcastle United,3,0,4,12,0,0,2,0,6.51,3
 EFL,498379,Lucca Mendonça,1350,0,0,4,249,Peterborough United,0,0,0,20,0,0,2,0,6.05,4
 EFL,2932,Jordan Pickford,45,0,0,3,270,Everton,0,0,0,0,0,11,1,0,7.41,3
-EFL,366735,Joshua Acheampong,49,0,0,3,270,Chelsea,1,0,1,12,2,0,1,0,6.71,3
+EFL,453906,Honest Ahanor,52,0,0,3,270,Crystal Palace,0,0,1,13,0,0,0,0,7.12,3
 EFL,19341,Daniel Bentley,1346,0,0,3,270,Coventry City,0,0,0,0,0,12,0,0,7.37,3
 EFL,138937,Filip Marschall,58,0,0,3,270,Millwall,0,0,0,0,0,9,0,0,7.03,3
-EFL,192346,Solomon Brynn,70,0,0,3,270,Middlesbrough,0,0,0,0,0,8,0,0,7.13,3
+EFL,278454,Melker Ellborg,746,0,0,3,270,Sunderland,0,0,0,0,0,9,0,0,6.63,3
 EFL,315767,Patrick Kelly,747,0,0,3,275,Barnsley,8,2,11,12,9,0,0,0,6.74,3
 EFL,19728,Matthew Pennington,1343,0,0,4,277,Bradford City,3,1,0,15,0,0,0,1,6.57,4
 EFL,8522,Joel Pereira,53,0,0,3,281,Reading,0,0,0,0,0,13,0,0,7.2,3
