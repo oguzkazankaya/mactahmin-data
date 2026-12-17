@@ -17,6 +17,8 @@ CDR,331607,Manuel Bueno Sebastián,536,2,0,2,210,Sevilla,7,4,2,4,1,0,1,0,,2
 CDR,39121,Chidera Ejuke,536,1,3,2,192,Sevilla,5,1,8,1,13,0,0,0,,2
 CDR,383780,Mikel Jauregizar Alboniga,531,1,2,2,180,Athletic Club,5,2,6,7,1,0,0,0,,2
 CDR,47119,Aitor Ruibal García,543,1,2,2,201,Real Betis,3,1,5,3,1,0,2,1,,2
+CDR,185533,Antonio Casas Marín,731,1,1,1,46,Sporting Gijón,3,2,2,1,1,0,0,0,,1
+CDR,163076,César Gelabert Piña,731,1,1,1,62,Sporting Gijón,2,1,7,0,1,0,0,0,,1
 CDR,560980,T. Vizcay,531,1,1,2,63,Athletic Club,3,2,3,0,1,0,0,0,,2
 CDR,2214,Romain Del Castillo,727,1,1,1,65,Osasuna,3,1,3,2,2,0,0,0,,1
 CDR,185398,Isaac Romero Bernal,536,1,1,1,67,Sevilla,4,2,1,1,1,0,0,0,,1
@@ -40,14 +42,18 @@ CDR,7334,Karim-David Adeyemi,529,1,0,1,45,Barcelona,1,1,1,1,0,0,0,0,,1
 CDR,30776,Cristian Romero,530,1,0,1,45,Atlético Madrid,1,1,1,3,0,0,0,0,,1
 CDR,330440,Aitor Mañas Buenadicha,542,1,0,2,50,Alavés,2,1,0,1,3,0,0,0,,2
 CDR,415089,Gabriel Moscardo de Salles,540,1,0,1,56,Espanyol,2,1,1,0,0,0,0,0,,1
+CDR,437971,Antonio Cordero Campillo,724,1,0,1,56,Cádiz,4,4,1,1,1,0,0,0,,1
 CDR,574733,B. Nsongo,544,1,0,2,57,Deportivo,4,1,1,0,1,0,0,0,,2
 CDR,560951,Kensley Vázquez,5271,1,0,1,58,CD Artistico Navalcarnero,1,1,0,0,0,0,1,0,,1
 CDR,287680,Maroan Sannadi Harrouch,531,1,0,1,60,Athletic Club,4,2,0,1,0,0,0,0,,1
 CDR,285263,Ale Marín,9410,1,0,1,60,Recreativo Huelva,1,1,0,1,1,0,1,0,,1
 CDR,585498,Paolo Romero,9410,1,0,1,60,Recreativo Huelva,1,1,1,1,0,0,0,0,,1
+CDR,335335,Julian Rijkhoff,8157,1,0,1,69,FC Andorra,2,2,2,0,0,0,0,0,,1
 CDR,312990,Roberto Fernández Jaén,540,1,0,1,75,Espanyol,3,2,1,0,0,0,0,0,,1
 CDR,612,Ezequiel Ponce Martínez,797,1,0,1,75,Elche,3,2,1,0,0,0,0,0,,1
 CDR,18821,Grady Diangana,797,1,0,1,75,Elche,1,1,1,0,0,0,0,0,,1
+CDR,277883,Christian Louis Gomis,719,1,0,1,75,Tenerife,2,1,0,0,0,0,1,0,,1
+CDR,486472,Álvaro García Pascual,724,1,0,1,76,Cádiz,3,1,0,1,3,0,1,0,,1
 CDR,1825,Lucas Torró Marset,727,1,0,1,90,Osasuna,3,1,0,3,1,0,0,0,,1
 CDR,199044,Jon Aramburu Mejías,548,1,0,1,90,Real Sociedad,2,1,2,5,0,0,0,0,,1
 CDR,61774,Orri Óskarsson,548,1,0,1,90,Real Sociedad,2,1,4,0,0,0,0,0,,1
@@ -62,6 +68,7 @@ CDR,122657,Randy Nteka,728,1,0,2,100,Rayo Vallecano,2,1,0,1,0,0,0,0,,2
 CDR,330432,Adri Carrión,9413,1,0,2,114,Sestao,2,1,0,3,2,0,0,0,,2
 CDR,347885,Marcos Fernández Sánchez,540,1,0,1,120,Espanyol,3,1,1,0,1,0,0,0,,1
 CDR,104795,Mujaid Sadick Aliu,728,1,0,1,120,Rayo Vallecano,1,1,0,0,0,0,0,0,,1
+CDR,384262,Aimar Duñabeitia Madariaga,731,1,0,1,120,Sporting Gijón,2,1,1,2,0,0,1,0,,1
 CDR,182625,Marcelo dos Santos,5262,1,0,2,131,FC Cartagena,2,1,0,0,1,0,1,0,,2
 CDR,227,José Esmoris Tasende,544,1,0,2,151,Deportivo,2,2,1,3,0,0,0,0,,2
 CDR,19035,Harvey Elliott,532,1,0,2,155,Valencia,5,2,5,0,1,0,0,0,,2
@@ -87,10 +94,12 @@ CDR,162122,Adrià Altimira Reynaldos,544,0,1,1,36,Deportivo,0,0,2,1,0,0,0,0,,1
 CDR,131546,Isaac Palazón Camacho,728,0,1,1,45,Rayo Vallecano,0,0,1,0,0,0,1,0,,1
 CDR,689849,Enrique Castano,9791,0,1,1,45,Atlético Paso,0,0,1,4,0,0,0,0,,1
 CDR,47582,Juan Hernández Suárez,543,0,1,2,50,Real Betis,1,0,1,0,2,0,0,0,,2
+CDR,435682,Efe Aghama,724,0,1,1,53,Cádiz,1,0,1,2,0,0,0,0,,1
 CDR,286639,Bryan Zaragoza Martínez,540,0,1,1,56,Espanyol,1,0,1,0,0,0,0,0,,1
 CDR,8489,Jonathan David,530,0,1,1,66,Atlético Madrid,2,2,2,1,1,0,0,0,,1
 CDR,376416,Hamza Bellari,5254,0,1,1,66,Castellón,0,0,1,4,0,0,0,0,,1
 CDR,46933,Luis Rioja González,532,0,1,2,68,Valencia,0,0,1,3,0,0,0,0,,2
+CDR,135875,Jordi Cano Jiménez,8157,0,1,1,69,FC Andorra,1,1,3,0,5,0,0,0,,1
 CDR,609836,Mamadou Sarr,9736,0,1,1,71,Real Ávila,1,0,1,1,2,0,0,0,,1
 CDR,288106,Marc Jurado,5262,0,1,1,79,FC Cartagena,0,0,2,0,0,0,0,0,,1
 CDR,47181,Antonio Martínez López,542,0,1,2,80,Alavés,1,0,1,1,0,0,0,0,,2
@@ -102,6 +111,9 @@ CDR,180239,Iñaki Álvarez,5277,0,1,1,90,Sant Andreu,0,0,1,0,0,4,0,0,,1
 CDR,1561,Marc Bartra Aregall,543,0,1,2,108,Real Betis,2,0,2,5,0,0,1,0,,2
 CDR,408135,Marcos Moreno,5262,0,1,2,109,FC Cartagena,4,0,2,0,0,0,0,0,,2
 CDR,436785,Matia Barzic Gutiérrez,797,0,1,1,120,Elche,0,0,2,2,0,0,0,0,,1
+CDR,384267,Ibon Sánchez Océn,724,0,1,1,120,Cádiz,0,0,5,2,1,0,0,0,,1
+CDR,286801,Diego Sánchez Pérez,731,0,1,1,120,Sporting Gijón,1,0,2,1,0,0,1,0,,1
+CDR,128445,Roko Jureškin,719,0,1,1,120,Tenerife,0,0,1,1,0,0,0,0,,1
 CDR,331369,Angel Pérez Hidalgo,542,0,1,2,124,Alavés,2,0,4,2,1,0,0,0,,2
 CDR,614088,Gonzalo Zorrilla,9413,0,1,2,126,Sestao,2,1,2,2,2,0,0,0,,2
 CDR,381197,Asier Osambela Larraya,727,0,1,2,128,Osasuna,0,0,4,3,0,0,1,0,,2
@@ -124,6 +136,7 @@ CDR,125579,David Del Pozo,861,0,0,1,12,Rayo Majadahonda,1,1,0,0,0,0,1,0,,1
 CDR,548886,Marc Anglès,593,0,0,1,15,CE Europa,0,0,0,0,0,0,1,0,,1
 CDR,276184,Mamadou Sarr,548,0,0,1,18,Real Sociedad,0,0,0,0,0,0,1,0,,1
 CDR,51016,Tajon Buchanan,533,0,0,1,19,Villarreal,1,1,0,1,0,0,1,0,,1
+CDR,456612,Borja Vazquez Doña,724,0,0,1,19,Cádiz,0,0,0,1,0,0,0,1,,1
 CDR,334573,Martín Conde Gómez,5254,0,0,1,21,Castellón,0,0,0,1,0,0,0,1,,1
 CDR,288821,Gonzalo Calçada,861,0,0,1,22,Rayo Majadahonda,0,0,0,0,0,0,1,0,,1
 CDR,348539,Unai Hernández Lorenzo,547,0,0,1,32,Girona,1,1,1,2,0,0,1,0,,1
@@ -134,6 +147,8 @@ CDR,570260,Iker Vadillo,732,0,0,1,39,Real Zaragoza,0,0,1,0,0,0,1,0,,1
 CDR,208103,Roan Riera,9410,0,0,1,41,Recreativo Huelva,1,0,0,1,0,0,0,1,,1
 CDR,371738,Charbel Wehbe,9410,0,0,1,42,Recreativo Huelva,0,0,0,2,0,0,1,0,,1
 CDR,609774,Mario Jiménez,5271,0,0,1,44,CD Artistico Navalcarnero,2,0,0,5,3,0,1,0,,1
+CDR,184609,Jorge Moreno San Vidal,719,0,0,1,45,Tenerife,0,0,0,2,0,0,1,0,,1
+CDR,47080,Jorge Sáenz de Miera Colmeiro,731,0,0,1,45,Sporting Gijón,1,0,0,1,0,0,1,0,,1
 CDR,609795,H. Nakoha,539,0,0,1,45,Levante,0,0,0,1,0,0,1,0,,1
 CDR,585459,Fran Rivera,9791,0,0,1,45,Atlético Paso,0,0,0,3,2,0,1,0,,1
 CDR,600950,Imanol Barace,24612,0,0,1,45,CD Extremadura,0,0,0,2,0,0,1,0,,1
@@ -142,6 +157,7 @@ CDR,8746,Bambo Diaby Diaby,797,0,0,1,45,Elche,0,0,0,0,0,0,1,0,,1
 CDR,564053,Imanol Aranburu,9408,0,0,1,45,Portugalete,1,1,1,0,0,0,1,0,,1
 CDR,619508,I. Alonso Martin,728,0,0,1,46,Rayo Vallecano,0,0,1,2,1,0,1,0,,1
 CDR,612262,José Rivera,9605,0,0,2,46,Arosa,1,0,0,2,0,0,1,0,,2
+CDR,441384,Stefan Golubovic,8157,0,0,1,51,FC Andorra,0,0,0,1,0,0,1,0,,1
 CDR,663045,F. Garcia,722,0,0,1,53,Albacete,0,0,1,0,1,0,1,0,,1
 CDR,437776,Abdoulaye Faye,538,0,0,1,57,Celta Vigo,2,1,0,2,1,0,1,0,,1
 CDR,358600,Abiel Osorio,797,0,0,1,57,Elche,0,0,1,0,1,0,1,0,,1
@@ -154,6 +170,7 @@ CDR,50132,Altay Bayındır,538,0,0,1,63,Celta Vigo,0,0,0,0,0,3,0,1,,1
 CDR,185281,Iker Burgos,24612,0,0,1,63,CD Extremadura,2,0,0,1,0,0,1,0,,1
 CDR,388495,Francisco Hernandez Coarasa,540,0,0,1,64,Espanyol,1,0,2,1,0,0,1,0,,1
 CDR,273732,Tyrhys Dolan,540,0,0,1,64,Espanyol,0,0,0,1,0,0,1,0,,1
+CDR,286796,Damián Rodríguez Sousa,724,0,0,1,64,Cádiz,0,0,0,2,0,0,1,0,,1
 CDR,286271,Isra Dominguez,9742,0,0,2,64,Antequera CF,1,0,1,2,1,0,1,0,,2
 CDR,183751,Abderrahmane Rebbach,542,0,0,1,65,Alavés,2,1,2,2,1,0,1,0,,1
 CDR,290740,Ilias Akhomach Chakkour,533,0,0,1,65,Villarreal,4,2,2,2,4,0,0,0,,1
@@ -167,7 +184,12 @@ CDR,182546,Jon Pacheco Dozagarat,548,0,0,1,72,Real Sociedad,0,0,0,1,0,0,1,0,,1
 CDR,560946,Daniel Gallardo,861,0,0,1,72,Rayo Majadahonda,0,0,0,2,0,0,1,0,,1
 CDR,646488,Alya Camara,22136,0,0,1,73,Reus FC Reddis,0,0,1,0,1,0,1,0,,1
 CDR,135749,Félix Andrade Sanches Correia,536,0,0,1,75,Sevilla,3,1,7,1,1,0,0,0,,1
+CDR,47581,Enrique Gallego Puigsech,719,0,0,1,75,Tenerife,1,0,1,1,0,0,1,0,,1
+CDR,104871,Pablo Vázquez Pérez,731,0,0,1,75,Sporting Gijón,1,1,0,1,0,0,1,0,,1
+CDR,162053,Nikita Iosifov,731,0,0,1,75,Sporting Gijón,1,0,2,2,2,0,1,0,,1
 CDR,1578,Giovani Lo Celso,543,0,0,1,76,Real Betis,1,0,1,2,1,0,1,0,,1
+CDR,215900,Randy Schneider,8157,0,0,1,78,FC Andorra,2,0,0,3,0,0,1,0,,1
+CDR,401837,Alejandro Calvo Mata,8157,0,0,1,79,FC Andorra,4,4,1,0,4,0,0,0,,1
 CDR,287675,Julen Aramendi,15340,0,0,1,80,Anaitasuna,0,0,0,2,2,0,1,0,,1
 CDR,187318,Marc Aguado Pallares,797,0,0,1,81,Elche,1,1,0,2,0,0,1,0,,1
 CDR,184407,José Salinas Morán,535,0,0,1,83,Málaga,1,0,0,2,4,0,0,0,,1
@@ -181,27 +203,32 @@ CDR,311773,Álvaro Mouriño González,533,0,0,1,90,Villarreal,0,0,0,7,0,0,1,0,,1
 CDR,47478,Fernando Calero Villa,535,0,0,1,90,Málaga,0,0,1,3,0,0,1,0,,1
 CDR,182686,Iván Morante Ruiz,547,0,0,1,90,Girona,0,0,1,0,1,0,1,0,,1
 CDR,182164,José Sánchez Martínez,722,0,0,1,90,Albacete,1,0,1,3,0,0,1,0,,1
+CDR,458210,Iker Martínez Martínez,731,0,0,1,90,Sporting Gijón,1,1,1,5,1,0,1,0,,1
 CDR,136815,Eduardo Loscos,9791,0,0,1,90,Atlético Paso,0,0,0,0,0,5,0,0,,1
 CDR,47482,Javi Moyano,5274,0,0,1,90,Real Jaen CF,0,0,0,1,0,0,1,0,,1
 CDR,632722,Marcos Lopes,717,0,0,1,90,Numancia,0,0,2,4,1,0,1,0,,1
 CDR,148115,Moustapha Gning,717,0,0,1,90,Numancia,1,0,1,11,0,0,1,0,,1
-CDR,181467,Álvaro Cortés,9736,0,0,1,90,Real Ávila,0,0,0,0,0,4,0,0,,1
 CDR,125076,Diego Gonzalez,9736,0,0,1,90,Real Ávila,1,1,1,7,0,0,1,0,,1
-CDR,66491,Jiří Letáček,546,0,0,1,90,Getafe,0,0,0,0,0,4,0,0,,1
-CDR,344746,Carlos López Nogueras,535,0,0,1,90,Málaga,0,0,0,0,0,4,0,0,,1
 CDR,183777,Unai Dufur,9418,0,0,1,90,Zamora CF,0,0,2,4,1,0,1,0,,1
 CDR,70532,Amir Saipi,5254,0,0,1,90,Castellón,0,0,0,0,0,2,1,0,,1
 CDR,46961,Édgar Badía,799,0,0,1,90,Mirandés,0,0,0,0,0,6,0,0,,1
 CDR,354754,Jonathan Asp Jensen,544,0,0,2,93,Deportivo,1,0,0,1,4,0,0,0,,2
 CDR,579343,Ander Castillo,9413,0,0,2,96,Sestao,0,0,0,3,2,0,1,0,,2
+CDR,107132,Sergio Molina Beloqui,8157,0,0,1,100,FC Andorra,0,0,2,3,0,0,1,0,,1
 CDR,641317,Aaron Mayol,532,0,0,2,102,Valencia,1,0,1,5,0,0,1,0,,2
 CDR,21997,Logan Evans Costa,533,0,0,2,105,Villarreal,0,0,0,1,1,0,1,0,,2
+CDR,293612,Fabricio de Souza Barbosa,719,0,0,1,109,Tenerife,0,0,0,5,1,0,1,0,,1
 CDR,47541,Santiago Comesaña Veiga,533,0,0,2,112,Villarreal,0,0,0,4,0,0,1,0,,2
 CDR,450716,Roger Hinojo Estrada,540,0,0,1,117,Espanyol,0,0,2,8,0,0,0,0,,1
 CDR,2813,Marko Dmitrović,540,0,0,1,120,Espanyol,0,0,0,0,0,5,0,0,,1
 CDR,286601,Omar El Hilali,540,0,0,1,120,Espanyol,0,0,0,1,2,0,1,0,,1
 CDR,47378,Pedro Bigas Rigo,797,0,0,1,120,Elche,2,1,1,1,2,0,1,0,,1
 CDR,47249,Leandro Cabrera Sasía,540,0,0,1,120,Espanyol,2,2,1,4,0,0,1,0,,1
+CDR,192024,Lautaro Spatz,8157,0,0,1,120,FC Andorra,0,0,0,2,0,0,1,0,,1
+CDR,125,Jokin Ezkieta Mendiburu,724,0,0,1,120,Cádiz,0,0,0,0,0,7,0,0,,1
+CDR,208117,David Rodríguez Ramos,719,0,0,1,120,Tenerife,1,0,0,6,0,0,1,0,,1
+CDR,384,Mamadou Loum N'Diaye,731,0,0,1,120,Sporting Gijón,3,1,2,3,5,0,0,0,,1
+CDR,315766,Gabriel Lozano de Vuyst,719,0,0,1,120,Tenerife,0,0,0,0,0,6,0,0,,1
 CDR,610152,Álvaro Calado,5271,0,0,1,120,CD Artistico Navalcarnero,0,0,0,0,0,8,0,0,,1
 CDR,351874,Luca Lohr,5262,0,0,1,120,FC Cartagena,1,0,0,1,0,0,1,0,,1
 CDR,119795,Giorgi Kochorashvili,536,0,0,2,123,Sevilla,2,1,3,8,2,0,0,0,,2
@@ -232,7 +259,6 @@ CDR,546857,I. Munoz,536,0,0,2,192,Sevilla,1,0,0,8,0,0,0,0,,2
 CDR,333292,Pelayo Fernández Balboa,728,0,0,2,195,Rayo Vallecano,1,0,1,0,0,0,1,0,,2
 CDR,278619,Luíz Reis Júnior,533,0,0,2,210,Villarreal,0,0,0,0,0,5,0,0,,2
 CDR,386870,Julio del Romo,536,0,0,2,210,Sevilla,3,1,0,8,1,0,1,0,,2
-CDR,122956,Diego Conde Alcolado,543,0,0,2,210,Real Betis,0,0,0,0,0,4,0,0,,2
 CDR,182640,Ander Iru,9413,0,0,2,210,Sestao,0,0,0,0,0,5,0,0,,2
 CDR,271671,Anton Efremov,9413,0,0,2,210,Sestao,0,0,0,7,0,0,1,0,,2
 CDR,364357,Fernando Perez,9742,0,0,2,210,Antequera CF,0,0,0,0,0,9,0,0,,2
