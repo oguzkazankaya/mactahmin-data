@@ -1,4 +1,29 @@
 Comp,Player,Name,Team,Goals,Assists,Games,Minutes,TeamName,Shots,OnTarget,KeyPasses,Tackles,Dribbles,Saves,Yellow,Red,Rating,Rated
+CDF,508069,Sion Oppong,96,1,0,1,32,Toulouse,1,1,0,2,0,0,0,0,,1
+CDF,49583,Ali El Abdi,84,1,0,1,76,Nice,1,1,0,2,0,0,0,0,,1
+CDF,107,Sofiane Diop,84,1,0,1,77,Nice,3,2,1,1,1,0,0,0,,1
+CDF,39115,Aron Dønnum,96,0,1,1,70,Toulouse,1,1,2,0,1,0,0,0,,1
+CDF,25008,Jonathan Clauss,84,0,1,1,92,Nice,1,0,1,2,0,0,0,0,,1
+CDF,200139,Mohammed Amoura,84,0,1,1,92,Nice,0,0,4,0,1,0,0,0,,1
+CDF,20,Axel Lambert Witsel,84,0,0,1,24,Nice,0,0,0,1,0,0,0,0,,1
+CDF,437174,Ismail Diallo,96,0,0,1,45,Toulouse,0,0,0,2,0,0,0,0,,1
+CDF,334952,Rafik Messali,96,0,0,1,47,Toulouse,0,0,1,2,1,0,0,0,,1
+CDF,362741,Santiago Hidalgo Massa,96,0,0,1,60,Toulouse,0,0,0,2,0,0,0,0,,1
+CDF,514464,Alexis Vossah,96,0,0,1,60,Toulouse,0,0,0,1,1,0,0,0,,1
+CDF,1914,Morgan Sanson,84,0,0,1,68,Nice,1,0,0,1,2,0,0,0,,1
+CDF,162707,Sepe Wahi,84,0,0,1,83,Nice,3,2,2,0,0,0,0,0,,1
+CDF,196187,Alidu Seidu,84,0,0,1,83,Nice,0,0,0,5,0,0,0,0,,1
+CDF,668717,X. Mandza Tsiendi,84,0,0,1,92,Nice,1,0,1,1,0,0,0,0,,1
+CDF,196343,Mohamed Mohamed Ahmed,84,0,0,1,92,Nice,0,0,1,6,0,0,0,0,,1
+CDF,50735,Mark McKenzie,96,0,0,1,92,Toulouse,0,0,0,5,0,0,0,0,,1
+CDF,472266,Christ Tapé,96,0,0,1,92,Toulouse,0,0,0,3,1,0,0,0,,1
+CDF,50956,Cristian Cásseres Yepes Jr.,96,0,0,1,92,Toulouse,2,2,0,5,0,0,0,0,,1
+CDF,386277,Thomas Jørgensen,96,0,0,1,92,Toulouse,1,1,1,3,1,0,0,0,,1
+CDF,489905,Seny Koumbassa,96,0,0,1,92,Toulouse,0,0,0,3,0,0,0,0,,1
+CDF,162703,Casper Tengstedt,96,0,0,1,92,Toulouse,3,2,0,0,0,0,0,0,,1
+CDF,551204,M. Niflore,96,0,0,1,92,Toulouse,0,0,0,0,0,3,0,0,,1
+CDF,4399,Hicham Boudaoui,84,0,0,1,92,Nice,0,0,1,2,0,0,0,0,,1
+CDF,175171,Teddy Boulhendi,84,0,0,1,92,Nice,0,0,0,0,0,6,0,0,,1
 CDR,183948,Arnau Ortiz Sánchez,530,4,0,1,90,Atlético Madrid,7,5,1,1,2,0,0,0,,1
 CDR,548745,Khalid Noureddine,593,4,0,2,210,CE Europa,7,6,2,0,0,0,0,0,,2
 CDR,327536,Robert Ure,536,3,1,2,162,Sevilla,5,5,6,2,0,0,0,0,,2
@@ -2390,84 +2415,84 @@ SP2,178932,Jon Magunagoitia Blasco,545,0,0,18,1620,Eibar,0,0,1,0,0,70,0,0,6.99,1
 SP2,47248,Orlando Yáñez Alabart,731,0,0,18,1620,Sporting Gijón,0,0,1,0,0,50,1,0,6.88,18
 SP2,182713,Diego Lázaro Fuoli,9593,0,0,18,1620,CD Sabadell,0,0,4,1,0,42,0,0,6.64,18
 SP2,122389,Romain Matthys,5254,0,0,18,1620,Castellón,0,0,0,0,2,46,1,0,7.13,18
-T1,368260,Gift Orban,3579,14,4,15,1193,Amed SFK,39,22,12,10,7,0,3,0,7.46,15
+T1,368260,Gift Orban,3579,16,4,16,1284,Amed SFK,41,24,13,10,8,0,3,0,7.55,16
 T1,30415,Dušan Vlahović,549,14,0,13,1039,Besiktas,38,28,12,4,5,0,2,0,7.63,13
 T1,306,Mohamed Salah,998,11,4,15,1232,Trabzonspor,36,21,52,11,22,0,2,0,7.76,15
-T1,897,Mason Greenwood,611,10,5,14,1065,Fenerbahce,49,29,26,15,20,0,3,0,7.91,14
+T1,897,Mason Greenwood,611,10,5,15,1155,Fenerbahce,51,29,34,16,20,0,4,0,7.88,15
 T1,2780,Victor Osimhen,645,9,3,8,555,Galatasaray,50,25,9,1,2,0,1,0,7.92,8
-T1,180916,Juan Santos da Silva,994,9,2,15,1064,Goztepe,31,19,22,19,17,0,3,0,7.18,15
-T1,40592,Adrian Benedyczak,1004,9,2,15,1310,Kasimpasa,36,18,10,7,2,0,1,0,6.96,15
+T1,180916,Juan Santos da Silva,994,9,2,16,1150,Goztepe,32,19,22,19,17,0,3,0,7.11,16
+T1,40592,Adrian Benedyczak,1004,9,2,16,1400,Kasimpasa,37,18,11,7,2,0,2,0,6.92,16
 T1,53535,Eldor Azamat Shomurodov,564,9,1,15,1280,Istanbul Basaksehir,32,13,18,15,10,0,0,0,7.03,15
-T1,50048,Vedat Muriqi,611,8,1,15,760,Fenerbahce,35,19,4,2,1,0,1,0,7.1,15
+T1,50048,Vedat Muriqi,611,8,1,16,850,Fenerbahce,40,20,7,2,1,0,1,0,7.05,16
+T1,12939,Diaa Sabia,3579,7,4,15,1303,Amed SFK,31,17,41,16,14,0,4,0,7.56,15
 T1,103958,Jesús Ramírez Díaz,6343,7,1,15,1210,Çorum FK,34,15,7,6,5,0,1,1,6.82,15
-T1,12939,Diaa Sabia,3579,6,3,14,1213,Amed SFK,30,16,37,16,13,0,4,0,7.46,14
 T1,264627,Berkan Kutlu,7411,6,3,15,1278,Kocaelispor,21,13,30,47,9,0,2,0,7.3,15
 T1,237847,André da Silva Martins,994,6,2,15,822,Goztepe,24,11,10,12,4,0,1,0,6.94,15
 T1,152609,Samuel Ballet,3579,6,1,12,960,Amed SFK,31,14,16,28,22,0,4,1,7.13,12
 T1,11012,Ali Sowe,1007,6,0,15,1102,Caykur Rizespor,26,13,7,8,9,0,1,0,6.69,15
-T1,49857,İrfan Kahveci,611,5,4,14,879,Fenerbahce,15,6,23,21,13,0,2,0,7.31,14
+T1,49857,İrfan Kahveci,611,5,4,15,942,Fenerbahce,16,6,23,22,13,0,2,0,7.27,15
 T1,34710,Hyeon-Gyu Oh,549,5,2,12,348,Besiktas,17,11,5,2,6,0,0,0,7.01,11
 T1,63274,Barış Yılmaz,645,5,2,14,1039,Galatasaray,23,10,16,21,17,0,3,0,7.15,14
 T1,24288,Mohamed Bayo,3603,5,1,11,887,Samsunspor,21,10,10,7,11,0,0,0,7.09,11
 T1,31499,Gennaro Borrelli,1007,5,0,7,252,Caykur Rizespor,10,7,2,2,1,0,2,0,6.93,7
-T1,134590,Oğuz Aydın,611,4,6,15,961,Fenerbahce,21,12,32,26,7,0,2,0,7.34,15
 T1,3638,Ernest Muçi,998,4,6,14,1031,Trabzonspor,31,18,29,22,13,0,2,0,7.28,14
+T1,134590,Oğuz Aydın,611,4,6,16,1051,Fenerbahce,23,12,35,28,7,0,2,0,7.33,16
 T1,68213,Alexandros Kyziridis,6343,4,4,13,1091,Çorum FK,25,13,40,11,25,0,1,1,7.24,13
 T1,383860,Emrecan Bulut,1007,4,3,15,619,Caykur Rizespor,13,5,11,9,19,0,1,0,7.06,15
 T1,113581,Tanguy Coulibaly,3603,4,3,10,748,Samsunspor,10,6,8,27,7,0,1,0,6.79,10
-T1,340625,Franculino Gluda Djú,998,4,2,6,375,Trabzonspor,12,9,4,4,11,0,0,0,7.32,6
+T1,340625,Franculino Gluda Djú,998,4,2,6,375,Trabzonspor,12,9,4,4,11,0,0,0,,6
 T1,785,Cengiz Ünder,6343,4,2,10,684,Çorum FK,15,9,16,7,6,0,2,0,7.1,10
 T1,20953,Qazim Laçi,1007,4,2,14,1142,Caykur Rizespor,21,12,47,35,6,0,2,0,7.41,14
 T1,49925,Eren Tozlu,1009,4,1,15,1007,Erzurum BB,24,10,9,10,5,0,2,0,6.86,15
 T1,68483,Bertuğ Yıldırım,564,4,0,13,472,Istanbul Basaksehir,13,5,2,8,2,0,1,0,6.81,13
-T1,198,Milan Škriniar,611,4,0,15,1329,Fenerbahce,14,7,4,37,2,0,3,0,7.21,15
+T1,198,Milan Škriniar,611,4,0,16,1419,Fenerbahce,14,7,4,37,2,0,3,0,7.21,16
 T1,80552,Gabriel Gomes Sara,645,3,7,15,999,Galatasaray,28,12,43,37,6,0,1,0,7.21,15
 T1,1946,Leandro Trossard,549,3,5,13,1097,Besiktas,30,14,23,14,22,0,4,0,7.6,13
 T1,401073,Aleksey Batrakov,645,3,4,13,828,Galatasaray,17,8,30,9,4,0,0,0,7.05,13
-T1,10563,Cláudio Winck Neto,1004,3,3,14,1255,Kasimpasa,20,8,13,47,11,0,4,0,6.95,14
+T1,10563,Cláudio Winck Neto,1004,3,3,15,1345,Kasimpasa,20,8,13,51,12,0,4,0,6.89,15
 T1,15916,Andreas Skov Olsen,564,3,2,15,1098,Istanbul Basaksehir,20,8,27,16,11,0,0,0,6.95,15
 T1,454,Yunus Akgün,645,3,2,15,1102,Galatasaray,17,7,34,20,21,0,1,0,7.13,15
 T1,340173,Ermin Mahmić,6343,3,1,12,454,Çorum FK,21,13,6,11,3,0,2,0,6.53,12
-T1,50067,Haris Hajradinović,1004,2,4,11,696,Kasimpasa,6,4,19,20,6,0,1,0,7.19,11
+T1,50067,Haris Hajradinović,1004,2,4,12,786,Kasimpasa,6,4,23,24,6,0,2,0,7.16,12
 T1,37155,Orkun Kökçü,549,2,4,11,925,Besiktas,18,10,32,5,4,0,6,0,7.32,11
 T1,49942,Ozan Tufan,998,2,3,15,753,Trabzonspor,12,5,8,21,3,0,0,0,6.84,15
 T1,1462,Lucas Torreira di Pascua,645,2,3,14,1051,Galatasaray,9,3,13,38,3,0,1,1,6.93,14
 T1,61939,Oğulcan Ülgün,997,2,2,14,1076,Genclerbirligi,15,6,8,25,2,0,4,0,6.65,14
-T1,393977,Adam Arous,1004,2,1,13,967,Kasimpasa,6,2,3,31,2,0,4,0,6.79,11
 T1,158065,Tiago Antunes Gouveia,997,2,1,13,975,Genclerbirligi,21,10,20,19,19,0,1,0,6.83,13
+T1,393977,Adam Arous,1004,2,1,14,994,Kasimpasa,6,2,3,31,2,0,4,0,6.79,12
 T1,43194,Deian Sorescu,3573,2,1,15,1236,Gaziantep FK,29,6,25,28,16,0,3,0,6.76,15
 T1,458,Mbaye Diagne,3579,2,0,9,299,Amed SFK,9,4,0,3,0,0,0,1,6.36,8
 T1,388461,Ahmed Abdullahi,3588,2,0,10,687,Eyupspor,11,6,4,6,7,0,1,1,6.3,10
 T1,61837,Abdülkerim Bardakcı,645,2,0,12,945,Galatasaray,13,6,5,19,1,0,1,1,6.93,12
-T1,142959,Muhammed Aktürkoğlu,611,1,5,14,636,Fenerbahce,14,3,18,7,4,0,2,0,6.73,14
+T1,142959,Muhammed Aktürkoğlu,611,1,5,15,663,Fenerbahce,14,3,19,8,4,0,2,0,6.72,15
 T1,50126,Deniz Türüç,607,1,5,14,1103,Konyaspor,21,7,26,21,16,0,6,0,6.95,14
-T1,907,Romelu Lukaku Bolingoli,611,1,3,13,554,Fenerbahce,10,5,10,5,1,0,2,0,6.47,13
-T1,50239,Furkan Soyalp,3579,1,3,13,804,Amed SFK,11,4,15,35,1,0,3,0,6.79,13
-T1,48607,Alexis Antunes Gomez,994,1,3,13,832,Goztepe,19,4,20,26,12,0,3,0,6.87,13
+T1,907,Romelu Lukaku Bolingoli,611,1,3,14,567,Fenerbahce,12,7,10,5,1,0,2,0,6.48,14
+T1,50239,Furkan Soyalp,3579,1,3,14,894,Amed SFK,13,5,15,41,1,0,3,0,6.77,14
+T1,48607,Alexis Antunes Gomez,994,1,3,14,922,Goztepe,21,4,22,34,13,0,4,0,6.84,14
 T1,2973,Michael Murillo Bermúdez,549,1,3,14,1145,Besiktas,8,1,13,23,10,0,3,0,6.7,14
 T1,180644,Ibrahim Olawoyin,1007,1,3,15,1174,Caykur Rizespor,14,6,23,32,21,0,1,0,6.93,15
 T1,332056,Wagner Cardoso Pina,998,1,3,14,1189,Trabzonspor,4,2,19,44,16,0,0,0,6.98,14
 T1,21447,Umut Bozok,564,1,2,9,302,Istanbul Basaksehir,11,4,5,3,0,0,0,1,6.58,9
-T1,271921,Ermal Krasniqi,3579,1,2,12,973,Amed SFK,13,2,17,38,24,0,3,0,6.98,12
 T1,199638,Mohammed Diomandé,6343,1,2,14,1002,Çorum FK,7,2,16,18,6,0,4,0,6.54,14
+T1,271921,Ermal Krasniqi,3579,1,2,13,1019,Amed SFK,13,2,17,39,24,0,3,0,6.96,13
 T1,310029,Josafat Wooding Mendes,3603,1,2,14,1197,Samsunspor,6,2,15,39,4,0,2,1,6.49,14
 T1,19042,Florent Hadërgjonaj,996,1,2,15,1350,Alanyaspor,5,1,44,17,5,0,2,0,6.96,15
 T1,631912,Ousmane Diabate,997,1,1,12,904,Genclerbirligi,10,4,8,40,10,0,6,0,6.77,12
 T1,168,Davinson Sánchez Mina,645,1,1,13,1130,Galatasaray,9,2,8,27,4,0,4,0,6.86,13
 T1,371027,Chibuike Nwaiwu,998,1,1,14,1253,Trabzonspor,8,4,3,45,7,0,4,0,7.17,14
-T1,289618,Alex Matos,994,1,0,10,424,Goztepe,6,1,3,19,7,0,4,0,6.42,10
+T1,289618,Alex Matos,994,1,0,11,514,Goztepe,6,1,4,22,9,0,4,0,6.44,11
 T1,158431,Melih Kabasakal,998,1,0,12,544,Trabzonspor,2,1,1,27,4,0,1,1,6.51,12
-T1,54699,Rhaldney Simião Gomes,994,1,0,15,1149,Goztepe,10,4,23,46,11,0,3,0,6.84,15
 T1,1379,Leo Abena,3573,1,0,14,1202,Gaziantep FK,10,1,3,35,0,0,5,0,6.83,14
+T1,54699,Rhaldney Simião Gomes,994,1,0,16,1225,Goztepe,10,4,24,48,11,0,3,0,6.78,16
 T1,282946,Nuno Reis Lima,996,1,0,14,1259,Alanyaspor,3,1,4,35,0,0,4,0,6.75,14
 T1,39,Stefan Savić,998,1,0,14,1259,Trabzonspor,8,4,7,26,0,0,5,0,6.99,14
-T1,328155,Arda Kurtulan,994,1,0,15,1336,Goztepe,5,1,24,57,26,0,3,0,6.89,15
+T1,328155,Arda Kurtulan,994,1,0,16,1412,Goztepe,8,2,25,65,28,0,3,0,6.85,16
 T1,14602,Ivan Brnić,564,0,6,13,832,Istanbul Basaksehir,23,9,21,6,7,0,0,0,6.89,13
 T1,127609,Münir Mercan,611,0,3,10,622,Fenerbahce,2,1,10,20,4,0,1,0,7.09,10
 T1,162418,Adedire Awokoya-Mebude,1007,0,3,12,756,Caykur Rizespor,6,2,16,14,7,0,2,0,6.73,12
-T1,161661,Archibald Brown,611,0,3,11,887,Fenerbahce,6,3,14,35,2,0,2,1,6.93,11
 T1,197784,Jakub Kałuziński,564,0,3,14,894,Istanbul Basaksehir,4,1,25,14,4,0,4,0,7.03,14
-T1,20586,Rayan Raveloson,3579,0,3,15,1327,Amed SFK,8,2,13,32,13,0,3,0,6.76,15
+T1,161661,Archibald Brown,611,0,3,12,964,Fenerbahce,6,3,15,38,2,0,2,1,6.93,12
+T1,20586,Rayan Raveloson,3579,0,3,16,1396,Amed SFK,9,2,13,35,13,0,3,0,6.73,16
 T1,62158,Gökhan Sazdağı,6343,0,2,10,870,Çorum FK,1,1,9,31,8,0,4,0,6.83,10
 T1,25921,Alexandru Maxim,3573,0,2,14,928,Gaziantep FK,10,5,33,15,7,0,0,0,6.95,14
 T1,717,Kerem Demirbay,1004,0,2,13,1047,Kasimpasa,11,3,18,34,3,0,4,0,7.01,13
@@ -2475,50 +2500,51 @@ T1,151943,Mithat Pala,1007,0,2,15,1350,Caykur Rizespor,8,1,12,54,27,0,3,0,6.93,1
 T1,19047,Juninho Bacuna,3573,0,1,8,419,Gaziantep FK,6,2,8,23,4,0,2,1,6.75,8
 T1,130262,Afonso de Pinho Sousa,3603,0,1,9,446,Samsunspor,6,2,2,12,5,0,0,1,6.5,9
 T1,2140,Mustafa Yumlu,1009,0,1,11,759,Erzurum BB,4,1,4,22,0,0,2,1,6.68,10
-T1,461,Ali Kol,1004,0,1,12,825,Kasimpasa,16,7,17,15,30,0,4,0,6.83,12
+T1,461,Ali Kol,1004,0,1,13,840,Kasimpasa,17,8,17,16,30,0,4,0,6.83,13
 T1,64190,Yahia Fofana,1007,0,1,10,900,Caykur Rizespor,0,0,1,0,1,29,0,0,6.79,10
-T1,14590,Lumbardh Dellova,3579,0,1,11,957,Amed SFK,4,0,10,42,6,0,5,0,7.04,11
 T1,427076,David Costa,3588,0,1,14,1006,Eyupspor,8,0,9,22,8,0,3,1,6.46,14
+T1,14590,Lumbardh Dellova,3579,0,1,12,1047,Amed SFK,4,0,10,45,7,0,5,0,7.03,12
 T1,135068,Emmanuel Djedje Agbadou Badobre,549,0,1,14,1173,Besiktas,5,0,6,51,6,0,1,0,7.25,14
 T1,50029,Orhan Ovacıklı,1009,0,1,15,1260,Erzurum BB,1,1,16,52,10,0,1,0,7.14,15
-T1,19828,Anfernee Dijksteel,7411,0,1,14,1260,Kocaelispor,2,1,7,45,6,0,1,0,7.02,14
 T1,24807,Salih Özcan,549,0,1,15,1262,Besiktas,5,2,8,63,2,0,3,0,6.97,15
 T1,48211,Fidan Aliti,996,0,1,15,1350,Alanyaspor,7,1,6,33,4,0,4,0,6.73,15
 T1,62137,İrfan Eğribayat,997,0,1,15,1350,Genclerbirligi,0,0,3,0,2,65,2,0,7.41,15
-T1,134564,Ogün Bayrak,994,0,0,4,118,Goztepe,0,0,1,5,1,0,0,1,,3
+T1,134564,Ogün Bayrak,994,0,0,5,132,Goztepe,0,0,1,7,2,0,0,1,,4
 T1,270508,Lesley Ugochukwu,645,0,0,8,164,Galatasaray,0,0,1,11,0,0,0,1,6.21,8
-T1,43056,Valentin Mihăilă,1007,0,0,6,211,Caykur Rizespor,7,3,4,2,7,0,1,1,6.48,6
+T1,43056,Valentin Mihăilă,1007,0,0,6,211,Caykur Rizespor,7,3,4,2,7,0,1,1,,6
 T1,338815,Arif Boşluk,607,0,0,4,276,Konyaspor,0,0,2,11,1,0,0,1,,4
 T1,47461,Enis Bardhi,607,0,0,13,297,Konyaspor,5,1,4,5,0,0,1,1,6.21,13
 T1,3034,Meschack Elia Lina,996,0,0,10,404,Alanyaspor,7,3,3,5,7,0,4,0,6.48,10
-T1,451702,Amadou Cissé,3579,0,0,9,405,Amed SFK,2,0,2,20,1,0,2,1,6.5,8
 T1,670,Lenny Pintor,3588,0,0,11,443,Eyupspor,8,5,2,8,6,0,0,1,6.52,11
+T1,451702,Amadou Cissé,3579,0,0,10,449,Amed SFK,2,0,2,21,1,0,2,1,6.5,9
 T1,50176,Tayfur Bingöl,7411,0,0,8,458,Kocaelispor,7,1,5,14,5,0,4,0,6.52,7
 T1,22239,Cheikh Niasse,997,0,0,7,539,Genclerbirligi,3,0,8,27,4,0,4,0,6.68,7
 T1,162000,Metehan Baltacı,997,0,0,12,683,Genclerbirligi,2,0,2,18,0,0,3,1,6.27,11
 T1,91424,Drissa Gui Camara,3573,0,0,14,799,Gaziantep FK,21,8,9,19,25,0,3,0,6.53,14
 T1,50217,Okan Kocuk,3603,0,0,9,810,Samsunspor,0,0,0,1,0,35,0,0,6.56,9
 T1,20661,Modibo Sagnan,1007,0,0,13,977,Caykur Rizespor,9,3,2,40,4,0,4,0,6.8,13
-T1,380253,Ayberk Karapo,1004,0,0,14,980,Kasimpasa,4,2,5,45,3,0,4,0,6.94,14
 T1,49991,Mahmut Taşkıran,1009,0,0,11,990,Erzurum BB,0,0,0,0,0,40,0,0,6.99,11
 T1,328097,Mahamadou Susoho Sissoho,7411,0,0,13,1004,Kocaelispor,11,4,8,41,8,0,4,0,6.82,13
-T1,50165,Arda Özçimen,994,0,0,12,1035,Goztepe,0,0,0,1,0,40,0,0,7.03,12
 T1,299,Fábio Tavares,998,0,0,13,1050,Trabzonspor,4,1,8,45,8,0,4,0,6.86,13
+T1,380253,Ayberk Karapo,1004,0,0,15,1070,Kasimpasa,4,2,5,47,3,0,4,0,6.92,15
 T1,50218,Muhammed Şengezer,564,0,0,12,1080,Istanbul Basaksehir,0,0,1,0,0,38,1,0,6.98,12
+T1,50165,Arda Özçimen,994,0,0,13,1125,Goztepe,0,0,0,1,0,46,0,0,6.99,13
+T1,2290,N'Golo Kanté,611,0,0,16,1128,Fenerbahce,4,0,21,48,10,0,2,0,6.92,16
 T1,21010,Elisha Owusu,1009,0,0,14,1128,Erzurum BB,1,0,7,46,5,0,2,0,6.52,14
 T1,50202,Taylan Antalyalı,1007,0,0,15,1132,Caykur Rizespor,7,2,10,48,3,0,0,0,6.89,15
-T1,401646,Richard Akonnor,994,0,0,14,1137,Goztepe,9,2,13,26,26,0,2,0,6.61,14
 T1,353540,Zakaria Ariss,1007,0,0,14,1163,Caykur Rizespor,14,4,14,56,6,0,3,0,6.45,14
+T1,401646,Richard Akonnor,994,0,0,15,1223,Goztepe,11,3,14,26,29,0,3,0,6.6,15
 T1,49866,Uğurcan Çakır,645,0,0,14,1260,Galatasaray,0,0,0,0,0,36,0,0,6.98,14
 T1,10298,Marcos de Freitas Monteiro,6343,0,0,14,1260,Çorum FK,0,0,1,0,0,41,0,0,6.64,14
-T1,1588,Andreas Gianniotis,1004,0,0,14,1260,Kasimpasa,0,0,0,0,1,46,1,0,7.0,14
-T1,617,Ederson Santana de Moraes,611,0,0,14,1260,Fenerbahce,0,0,2,1,0,54,2,0,7.49,14
+T1,50223,Cengiz Meraş,3579,0,0,16,1301,Amed SFK,5,1,7,47,3,0,3,0,6.75,16
 T1,75,Brandon Baiye,1009,0,0,15,1339,Erzurum BB,6,4,11,50,2,0,1,0,6.7,15
-T1,30393,Alban-Marc Lafont,3579,0,0,15,1350,Amed SFK,0,0,0,0,2,44,3,0,6.77,15
 T1,302863,Serhat Öztaşdelen,7411,0,0,15,1350,Kocaelispor,0,0,2,1,0,44,2,0,6.93,15
 T1,399,Alexander Nübel,549,0,0,15,1350,Besiktas,0,0,0,0,0,39,0,0,6.8,15
 T1,10476,Paulo de Mileo Vidotti,996,0,0,15,1350,Alanyaspor,0,0,0,1,1,45,1,0,7.02,15
+T1,1588,Andreas Gianniotis,1004,0,0,15,1350,Kasimpasa,0,0,0,0,1,49,1,0,7.02,15
 T1,526,André Onana Onana,998,0,0,15,1350,Trabzonspor,0,0,2,2,0,64,2,0,7.82,15
+T1,617,Ederson Santana de Moraes,611,0,0,15,1350,Fenerbahce,0,0,2,1,0,57,2,0,7.47,15
+T1,30393,Alban-Marc Lafont,3579,0,0,16,1440,Amed SFK,0,0,0,0,2,49,3,0,6.8,16
 T2,2778,Kelechi Ịheanachọ,1003,22,4,18,1552,Bursaspor,58,34,19,6,8,0,1,0,7.77,18
 T2,13595,Daniel Moreno Mosquera,1001,13,4,18,1283,Kayserispor,51,25,23,11,12,0,1,0,7.44,18
 T2,48698,Taulant Seferi,1001,12,2,18,1499,Kayserispor,38,23,23,25,19,0,2,0,7.27,18
