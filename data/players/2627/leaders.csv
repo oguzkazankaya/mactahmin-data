@@ -1,29 +1,110 @@
 Comp,Player,Name,Team,Goals,Assists,Games,Minutes,TeamName,Shots,OnTarget,KeyPasses,Tackles,Dribbles,Saves,Yellow,Red,Rating,Rated
+CDF,561010,J. Ortega,95,4,1,1,80,Strasbourg,6,5,2,0,1,0,0,0,,1
+CDF,226803,Algot Nanasi,95,2,1,1,45,Strasbourg,2,2,3,0,3,0,0,0,,1
+CDF,608028,M. Kone,97,2,1,1,45,Lorient,2,2,1,0,0,0,0,0,,1
+CDF,412784,Abdellah Baallal,99,2,0,1,88,Clermont Foot,4,2,3,2,1,0,1,0,,1
+CDF,584181,E. Cantero,99,1,0,1,9,Clermont Foot,2,2,0,0,1,0,0,0,,1
+CDF,578403,P. Ouattara,93,1,0,1,24,Stade de Reims,1,1,0,1,0,0,0,0,,1
 CDF,508069,Sion Oppong,96,1,0,1,32,Toulouse,1,1,0,2,0,0,0,0,,1
+CDF,72457,Aiyegun Tosin,97,1,0,1,45,Lorient,1,1,1,0,1,0,0,0,,1
+CDF,20608,Rominigue Kouamé N'Guessan,99,1,0,1,45,Clermont Foot,2,2,2,1,0,0,0,0,,1
+CDF,21653,Malik Tchokounté,3221,1,0,1,54,Rouen,1,1,1,0,0,0,0,0,,1
+CDF,359386,Becket Godo,95,1,0,1,56,Strasbourg,7,5,0,0,4,0,0,0,,1
+CDF,289670,Isak Steiner Jensen,97,1,0,1,75,Lorient,1,1,0,0,2,0,0,0,,1
 CDF,49583,Ali El Abdi,84,1,0,1,76,Nice,1,1,0,2,0,0,0,0,,1
 CDF,107,Sofiane Diop,84,1,0,1,77,Nice,3,2,1,1,1,0,0,0,,1
+CDF,86012,Cedric Odzoumo,3131,1,0,1,86,Versailles 78,2,2,1,0,0,0,0,0,,1
+CDF,483118,Gabin Bernardeau,97,1,0,1,90,Lorient,1,1,2,0,2,0,0,0,,1
+CDF,350189,Ibrahim Coulibaly,99,1,0,1,90,Clermont Foot,1,1,0,1,1,0,0,0,,1
+CDF,20898,Kévin Cabral,104,1,0,1,90,Red Star FC 93,3,1,0,1,0,0,0,0,,1
+CDF,647904,Charif Benhamza,92,1,0,1,90,Nimes,1,1,1,3,1,0,1,0,,1
+CDF,191507,Raphael Gerbeaud,9932,1,0,1,90,AS Cannes,2,1,1,0,2,0,0,0,,1
+CDF,136167,Shelton Guillaume,3131,1,0,1,91,Versailles 78,5,2,2,0,0,0,0,0,,1
+CDF,418190,Ange Tia,93,1,0,1,96,Stade de Reims,3,1,3,5,3,0,0,0,,1
+CDF,191193,Issiaka Karamoko,3221,1,0,1,96,Rouen,6,5,3,3,1,0,0,0,,1
+CDF,21307,Jérémi Santini,3131,0,2,1,74,Versailles 78,0,0,3,2,0,0,0,0,,1
+CDF,274271,Maïdine Douane,99,0,2,1,90,Clermont Foot,1,1,3,0,3,0,0,0,,1
+CDF,355256,Mateo Del Blanco,95,0,1,1,24,Strasbourg,0,0,3,2,0,0,0,0,,1
+CDF,613207,Marouane Admar,99,0,1,1,45,Clermont Foot,0,0,2,1,1,0,0,0,,1
+CDF,23599,Cedric Goncalves,9932,0,1,1,45,AS Cannes,1,0,1,4,0,0,0,0,,1
+CDF,463613,Lucas Leaudais,97,0,1,1,45,Lorient,0,0,1,1,0,0,0,0,,1
+CDF,174703,Théo Le Bris,97,0,1,1,64,Lorient,0,0,1,0,0,0,0,0,,1
 CDF,39115,Aron Dønnum,96,0,1,1,70,Toulouse,1,1,2,0,1,0,0,0,,1
+CDF,396193,Lucas Høgsberg,95,0,1,1,80,Strasbourg,0,0,2,4,1,0,0,0,,1
+CDF,614368,Najib Bennour,92,0,1,1,80,Nimes,0,0,1,0,2,0,0,0,,1
+CDF,276548,Kémo Cissé,104,0,1,1,81,Red Star FC 93,2,2,1,6,2,0,0,0,,1
+CDF,85773,Alec Georgen,97,0,1,1,90,Lorient,0,0,1,2,3,0,0,0,,1
 CDF,25008,Jonathan Clauss,84,0,1,1,92,Nice,1,0,1,2,0,0,0,0,,1
 CDF,200139,Mohammed Amoura,84,0,1,1,92,Nice,0,0,4,0,1,0,0,0,,1
-CDF,20,Axel Lambert Witsel,84,0,0,1,24,Nice,0,0,0,1,0,0,0,0,,1
-CDF,437174,Ismail Diallo,96,0,0,1,45,Toulouse,0,0,0,2,0,0,0,0,,1
-CDF,334952,Rafik Messali,96,0,0,1,47,Toulouse,0,0,1,2,1,0,0,0,,1
-CDF,362741,Santiago Hidalgo Massa,96,0,0,1,60,Toulouse,0,0,0,2,0,0,0,0,,1
-CDF,514464,Alexis Vossah,96,0,0,1,60,Toulouse,0,0,0,1,1,0,0,0,,1
+CDF,302868,Daouda Guindo,93,0,1,1,96,Stade de Reims,1,0,4,1,0,0,0,0,,1
+CDF,162768,Théo Leoni,93,0,1,1,96,Stade de Reims,0,0,2,2,1,0,0,0,,1
+CDF,384923,Salim Diaby,3221,0,1,1,96,Rouen,1,1,3,3,2,0,1,0,,1
+CDF,249768,Maxime Corain,92,0,0,1,10,Nimes,0,0,0,1,0,0,1,0,,1
+CDF,493675,Amara Touré,3221,0,0,1,25,Rouen,1,0,2,5,0,0,0,0,,1
+CDF,37442,Youssef El Kachati,93,0,0,1,45,Stade de Reims,0,0,1,0,1,0,1,0,,1
+CDF,696723,Gaëtan Lacroix,3228,0,0,1,45,Stade Bordelais,0,0,0,1,0,0,1,0,,1
+CDF,191250,Killian Corredor,83,0,0,1,46,Nantes,1,0,1,0,2,0,0,0,,1
+CDF,384489,Yaya Fofana,93,0,0,1,51,Stade de Reims,3,1,0,2,1,0,0,0,,1
+CDF,341453,Joaquín Martínez Gauna,95,0,0,1,56,Strasbourg,1,0,3,0,2,0,0,0,,1
+CDF,2993,Cheikh N'Doye,9932,0,0,1,57,AS Cannes,3,2,0,2,0,0,1,0,,1
+CDF,127546,Matthieu Huard,104,0,0,1,62,Red Star FC 93,0,0,2,1,0,0,0,0,,1
+CDF,166807,Samuel Renel,104,0,0,1,62,Red Star FC 93,1,1,2,1,1,0,0,0,,1
+CDF,647825,I. Despotovic,104,0,0,1,62,Red Star FC 93,0,0,2,0,0,0,0,0,,1
+CDF,629601,Mathieu Blasco,3228,0,0,1,64,Stade Bordelais,1,0,0,6,2,0,0,0,,1
 CDF,1914,Morgan Sanson,84,0,0,1,68,Nice,1,0,0,1,2,0,0,0,,1
+CDF,388779,Dehmaine Tabibou Assoumani,83,0,0,1,71,Nantes,1,0,0,5,1,0,0,0,,1
+CDF,193952,Johann Lepenant,83,0,0,1,72,Nantes,0,0,0,1,0,0,1,0,,1
+CDF,606194,S. Dembele,93,0,0,1,72,Stade de Reims,1,1,1,1,3,0,0,0,,1
+CDF,163301,Malhory Noc,9932,0,0,1,73,AS Cannes,1,0,1,2,1,0,1,0,,1
+CDF,20693,Romain Basque,3131,0,0,1,74,Versailles 78,0,0,0,5,1,0,0,0,,1
+CDF,354839,Islamdine Halifa,104,0,0,1,75,Red Star FC 93,1,0,0,3,2,0,1,0,,1
+CDF,362285,Melvin Borne,3221,0,0,1,78,Rouen,0,0,0,5,1,0,0,0,,1
+CDF,286616,Filip Jörgensen,95,0,0,1,80,Strasbourg,0,0,0,0,0,1,0,0,,1
+CDF,369544,Gessime Yassine,95,0,0,1,80,Strasbourg,0,0,5,3,8,0,0,0,,1
+CDF,588425,Tyrese Noubissie,95,0,0,1,80,Strasbourg,2,0,2,4,1,0,0,0,,1
+CDF,640323,Bissourou Touré,92,0,0,1,80,Nimes,3,0,0,1,1,0,0,0,,1
+CDF,693811,Jordan Zacher,3279,0,0,1,80,Oberlauterbach,0,0,0,5,1,0,0,0,,1
+CDF,551212,Lucas Da Silva,3279,0,0,1,80,Oberlauterbach,0,0,0,6,1,0,0,0,,1
+CDF,191368,Florian Bianchini,99,0,0,1,81,Clermont Foot,0,0,0,3,3,0,1,0,,1
 CDF,162707,Sepe Wahi,84,0,0,1,83,Nice,3,2,2,0,0,0,0,0,,1
 CDF,196187,Alidu Seidu,84,0,0,1,83,Nice,0,0,0,5,0,0,0,0,,1
-CDF,668717,X. Mandza Tsiendi,84,0,0,1,92,Nice,1,0,1,1,0,0,0,0,,1
+CDF,86636,Oualid Orinel,92,0,0,1,89,Nimes,1,0,0,6,0,0,0,0,,1
+CDF,461421,Ivan M'Bahia,99,0,0,1,90,Clermont Foot,0,0,0,3,1,0,1,0,,1
+CDF,444662,Ethan Kabeya,99,0,0,1,90,Clermont Foot,0,0,0,0,2,0,0,0,,1
+CDF,416579,Jean Grillot,99,0,0,1,90,Clermont Foot,0,0,0,1,0,0,1,0,,1
+CDF,628215,John Otomewo,93,0,0,1,90,Stade de Reims,0,0,1,6,2,0,0,0,,1
+CDF,343322,Elyaz Zidane Fernández,104,0,0,1,90,Red Star FC 93,0,0,0,5,0,0,0,0,,1
+CDF,86549,Damien Durand,104,0,0,1,90,Red Star FC 93,1,0,0,2,2,0,1,0,,1
+CDF,279104,Leonardo Ulineia Buta,104,0,0,1,90,Red Star FC 93,1,0,3,2,2,0,0,0,,1
+CDF,488254,Yanis Benchaouch Marty,104,0,0,1,90,Red Star FC 93,0,0,0,0,0,3,0,0,,1
+CDF,328447,Massamba Ndiaye,99,0,0,1,90,Clermont Foot,0,0,0,0,1,3,0,0,,1
+CDF,668719,Mickael Salamone,92,0,0,1,90,Nimes,0,0,0,0,0,3,0,0,,1
+CDF,402238,Pierre Mbemba,92,0,0,1,90,Nimes,0,0,1,5,0,0,0,0,,1
+CDF,23610,Karim Tlili,92,0,0,1,90,Nimes,0,0,2,0,2,0,0,0,,1
+CDF,175101,Yanis Hadjem,9932,0,0,1,90,AS Cannes,0,0,2,3,1,0,0,0,,1
+CDF,191458,Loup Hervieu,9932,0,0,1,90,AS Cannes,0,0,1,4,0,0,1,0,,1
+CDF,23413,Ludovic Gasparotto,3228,0,0,1,90,Stade Bordelais,3,1,2,1,0,0,0,0,,1
+CDF,22241,Bingourou Kamara,97,0,0,1,90,Lorient,0,0,0,0,0,4,0,0,,1
+CDF,22134,Kelvin Amian Adou,83,0,0,1,91,Nantes,1,0,2,0,0,0,0,0,,1
+CDF,21079,Maxime Dupé,83,0,0,1,91,Nantes,0,0,0,0,0,4,0,0,,1
+CDF,22260,Ibrahima Sissoko,83,0,0,1,91,Nantes,1,1,1,7,0,0,1,0,,1
+CDF,174743,Ryad Hachem,83,0,0,1,91,Nantes,0,0,1,5,1,0,0,0,,1
+CDF,21020,Thomas Robinet,83,0,0,1,91,Nantes,4,2,0,1,0,0,0,0,,1
+CDF,191232,Nathan Yavorsky,3131,0,0,1,91,Versailles 78,0,0,0,0,0,4,0,0,,1
+CDF,7317,Abdourahmane Barry,3131,0,0,1,91,Versailles 78,0,0,0,2,0,0,1,0,,1
+CDF,85683,Jordan Leborgne,3131,0,0,1,91,Versailles 78,2,1,3,2,3,0,0,0,,1
+CDF,343783,Emric Goumot,3131,0,0,1,91,Versailles 78,0,0,1,10,1,0,1,0,,1
 CDF,196343,Mohamed Mohamed Ahmed,84,0,0,1,92,Nice,0,0,1,6,0,0,0,0,,1
 CDF,50735,Mark McKenzie,96,0,0,1,92,Toulouse,0,0,0,5,0,0,0,0,,1
-CDF,472266,Christ Tapé,96,0,0,1,92,Toulouse,0,0,0,3,1,0,0,0,,1
 CDF,50956,Cristian Cásseres Yepes Jr.,96,0,0,1,92,Toulouse,2,2,0,5,0,0,0,0,,1
-CDF,386277,Thomas Jørgensen,96,0,0,1,92,Toulouse,1,1,1,3,1,0,0,0,,1
-CDF,489905,Seny Koumbassa,96,0,0,1,92,Toulouse,0,0,0,3,0,0,0,0,,1
 CDF,162703,Casper Tengstedt,96,0,0,1,92,Toulouse,3,2,0,0,0,0,0,0,,1
 CDF,551204,M. Niflore,96,0,0,1,92,Toulouse,0,0,0,0,0,3,0,0,,1
-CDF,4399,Hicham Boudaoui,84,0,0,1,92,Nice,0,0,1,2,0,0,0,0,,1
 CDF,175171,Teddy Boulhendi,84,0,0,1,92,Nice,0,0,0,0,0,6,0,0,,1
+CDF,280429,Tom Hülsmann,93,0,0,1,96,Stade de Reims,0,0,0,1,0,5,0,0,,1
+CDF,23009,Didier Desprez,3221,0,0,1,96,Rouen,0,0,0,0,0,4,0,0,,1
+CDF,21058,Formose Mendy,3221,0,0,1,96,Rouen,0,0,0,3,2,0,1,0,,1
+CDF,23027,Bakari Camara,3221,0,0,1,96,Rouen,1,0,1,7,0,0,0,0,,1
+CDF,334892,Guiry Egny,3221,0,0,1,96,Rouen,0,0,1,0,2,0,0,0,,1
 CDR,183948,Arnau Ortiz Sánchez,530,4,0,1,90,Atlético Madrid,7,5,1,1,2,0,0,0,,1
 CDR,548745,Khalid Noureddine,593,4,0,2,210,CE Europa,7,6,2,0,0,0,0,0,,2
 CDR,327536,Robert Ure,536,3,1,2,162,Sevilla,5,5,6,2,0,0,0,0,,2
@@ -536,11 +617,11 @@ CIT,325855,Mattia Fortin,522,0,0,3,265,Palermo,0,0,0,0,0,14,0,0,7.11,3
 CIT,882,David de Gea Quintana,502,0,0,3,270,Fiorentina,0,0,0,0,0,9,0,0,6.66,3
 CIT,127802,Cas Odenthal,488,0,0,3,270,Sassuolo,4,1,0,4,1,0,1,0,6.59,3
 D1,794,Patrik Schick,168,13,2,12,893,Bayer Leverkusen,46,22,10,8,5,0,1,0,7.41,12
-D1,25391,Niclas Füllkrug,162,11,1,13,1106,Werder Bremen,46,26,22,17,5,0,2,0,7.26,13
+D1,25391,Niclas Füllkrug,162,11,1,14,1196,Werder Bremen,47,27,22,18,5,0,2,0,7.2,14
 D1,409190,Younes Ebnoutalib,169,8,2,13,919,Eintracht Frankfurt,31,14,11,9,18,0,2,0,7.05,13
 D1,202696,Igor Matanović,160,8,1,13,931,SC Freiburg,40,22,8,25,21,0,3,0,7.48,13
 D1,26171,Phillip Tietz,164,8,0,13,1003,Mainz,33,18,9,4,7,0,1,0,7.0,13
-D1,19617,Michael Olise,157,7,3,11,881,Bayern Munich,40,22,43,20,24,0,1,0,7.88,11
+D1,19617,Michael Olise,157,7,3,12,971,Bayern Munich,41,22,43,21,26,0,1,0,7.8,12
 D1,25297,Michael Gregoritsch,170,7,0,12,706,FC Augsburg,30,19,10,6,1,0,0,0,7.22,12
 D1,637,Felix Nmecha,165,7,0,13,1019,Borussia Dortmund,28,13,13,40,19,0,5,0,7.4,13
 D1,269,Christopher Nkunku,173,6,3,11,646,RB Leipzig,18,11,12,5,5,0,0,0,7.09,11
@@ -551,6 +632,7 @@ D1,199143,Yuito Suzuki,160,6,0,12,900,SC Freiburg,16,9,16,8,14,0,3,1,7.03,12
 D1,314511,Antonio Eromonsele Nordby Nusa,173,5,7,13,957,RB Leipzig,28,15,29,13,37,0,2,0,7.25,13
 D1,342170,Maurice Krattenmacher,1660,5,2,13,595,SV Elversberg,18,10,8,17,15,0,1,0,6.78,13
 D1,21393,Serhou Guirassy,165,5,2,11,921,Borussia Dortmund,29,16,13,0,3,0,1,0,7.03,11
+D1,2489,Luis Díaz Marulanda,157,5,1,10,701,Bayern Munich,22,12,17,8,16,0,0,0,7.27,10
 D1,46930,Ermedin Demirović,172,5,1,13,764,VfB Stuttgart,31,15,6,9,5,0,2,0,6.83,13
 D1,328235,Stefano Marino,185,5,0,13,830,SC Paderborn 07,18,9,5,3,11,0,1,0,6.77,13
 D1,184,Harry Kane,157,4,8,10,735,Bayern Munich,31,11,22,7,6,0,0,0,7.4,10
@@ -560,11 +642,11 @@ D1,22244,Anthony Caci,164,4,3,13,1025,Mainz,9,7,21,46,9,0,3,0,6.99,13
 D1,129791,Fábio Soares Silva,165,4,2,12,606,Borussia Dortmund,19,7,9,6,6,0,1,0,7.05,12
 D1,501906,Wael Mohya,163,4,2,13,895,Borussia Mönchengladbach,20,10,17,21,26,0,1,0,6.93,13
 D1,392254,Francis-Ikechukwu Onyeka,1660,4,1,11,583,SV Elversberg,18,11,10,12,8,0,3,0,6.89,10
-D1,2489,Luis Díaz Marulanda,157,4,1,9,611,Bayern Munich,18,10,14,4,12,0,0,0,7.16,9
 D1,66019,Adam Hložek,167,4,1,13,734,TSG Hoffenheim,32,14,9,9,13,0,0,0,6.94,13
-D1,202526,Eren Dinkçi,162,4,1,13,895,Werder Bremen,20,6,8,16,4,0,0,0,6.63,13
+D1,202526,Eren Dinkçi,162,4,1,14,981,Werder Bremen,20,6,8,19,5,0,0,0,6.54,14
 D1,715,Christoph Baumgartner,173,4,0,7,244,RB Leipzig,12,6,2,4,1,0,0,0,6.8,7
 D1,25242,Marius Bülter,192,4,0,12,691,FC Cologne,16,11,12,5,5,0,1,0,7.06,11
+D1,1149,Dayotchanculle Upamecano,157,4,0,12,1015,Bayern Munich,13,8,6,47,8,0,3,0,7.26,12
 D1,2917,Maximilian Eggestein,160,4,0,13,1170,SC Freiburg,13,6,8,34,5,0,2,0,6.75,13
 D1,383665,Tidiam Gomis,173,3,4,13,600,RB Leipzig,25,10,10,3,17,0,0,0,6.7,13
 D1,380587,Ibrahim Maza,168,3,4,12,1040,Bayer Leverkusen,37,11,28,22,21,0,3,0,7.29,12
@@ -574,7 +656,7 @@ D1,345388,Afonso Bastardo Moreira,168,3,2,13,977,Bayer Leverkusen,25,14,15,12,9,
 D1,279993,Anton Kade,170,3,1,10,755,FC Augsburg,32,17,13,20,11,0,0,0,6.85,10
 D1,380690,Mikey Moore,192,3,1,12,808,FC Cologne,27,10,8,9,27,0,2,0,6.95,12
 D1,26249,Janik Haberer,182,3,0,13,898,1. FC Union Berlin,14,6,5,33,2,0,4,0,6.38,13
-D1,7073,Marco Grüll,162,2,6,11,909,Werder Bremen,18,6,23,35,13,0,2,0,7.12,11
+D1,7073,Marco Grüll,162,2,6,12,999,Werder Bremen,19,6,25,39,14,0,2,0,7.05,12
 D1,286710,Derry Scherhant,160,2,4,11,852,SC Freiburg,19,7,18,20,9,0,0,0,6.94,11
 D1,37938,Sheraldo Becker,164,2,4,13,865,Mainz,21,12,22,7,7,0,2,0,7.04,13
 D1,202501,Fisnik Asllani,167,2,3,11,678,TSG Hoffenheim,28,10,12,22,11,0,1,0,6.85,11
@@ -585,8 +667,8 @@ D1,25638,Florian Neuhaus,163,2,1,10,794,Borussia Mönchengladbach,16,7,24,22,4,0
 D1,24798,Chris Führich,172,2,1,12,813,VfB Stuttgart,13,6,32,15,18,0,0,0,6.96,12
 D1,25342,Maximilian Mittelstädt,172,2,1,11,857,VfB Stuttgart,9,5,27,56,13,0,3,0,7.77,11
 D1,328033,Aleksandar Pavlović,157,2,1,12,994,Bayern Munich,7,3,21,31,6,0,1,0,7.34,12
-D1,38124,Ludovit Reis,162,2,1,13,1119,Werder Bremen,16,7,8,60,6,0,2,0,6.79,13
 D1,280070,Felix Keidel,1660,2,1,13,1128,SV Elversberg,9,3,29,41,8,0,4,0,6.89,13
+D1,38124,Ludovit Reis,162,2,1,14,1209,Werder Bremen,17,8,9,65,8,0,2,0,6.75,14
 D1,449509,Abdulai Bah,170,2,0,7,505,FC Augsburg,8,3,3,32,3,0,1,1,6.32,7
 D1,5973,Nicolás Capaldo Taboas,175,2,0,9,731,Hamburg SV,8,3,5,46,5,0,4,0,6.33,9
 D1,137129,Adil Aouchiche,174,2,0,12,902,Schalke 04,27,10,23,18,7,0,2,0,6.79,12
@@ -609,14 +691,14 @@ D1,162219,Raphael Onyedika Nwadike,169,1,0,13,1149,Eintracht Frankfurt,9,4,8,38,
 D1,390586,Leon Avdullahu,167,1,0,13,1150,TSG Hoffenheim,4,1,8,49,2,0,4,0,6.88,13
 D1,25314,Marco Friedl,162,1,0,13,1154,Werder Bremen,7,2,5,28,2,0,1,1,6.74,13
 D1,363156,Santiago Castañeda,185,1,0,13,1170,SC Paderborn 07,17,6,8,53,4,0,1,0,6.83,13
+D1,325975,Tom Bischof,157,0,4,13,706,Bayern Munich,14,5,15,25,5,0,0,0,7.07,13
 D1,404891,Konstantinos Karetsas,165,0,3,9,392,Borussia Dortmund,11,6,10,8,15,0,0,0,6.82,9
-D1,325975,Tom Bischof,157,0,3,12,616,Bayern Munich,13,4,11,23,4,0,0,0,7.02,12
+D1,509,Alphonso Davies,157,0,3,10,622,Bayern Munich,3,1,19,17,23,0,0,0,7.02,10
 D1,37749,Joey Veerman,165,0,3,12,776,Borussia Dortmund,7,1,16,26,2,0,2,0,6.92,12
 D1,26303,Borna Sosa,192,0,3,10,809,FC Cologne,4,3,18,50,2,0,2,0,6.9,10
-D1,331004,Iván San José Cantalejo,162,0,3,13,948,Werder Bremen,19,8,17,18,4,0,2,0,6.57,13
+D1,331004,Iván San José Cantalejo,162,0,3,14,952,Werder Bremen,19,8,17,18,5,0,2,0,6.53,14
 D1,714,Nadiem Amiri,164,0,3,13,1122,Mainz,16,3,39,15,14,0,3,0,6.8,13
 D1,2915,Matthias Ginter,160,0,3,13,1170,SC Freiburg,14,2,13,31,3,0,2,0,7.09,13
-D1,509,Alphonso Davies,157,0,2,9,537,Bayern Munich,3,1,18,13,21,0,0,0,7.04,9
 D1,326757,Jobe Bellingham,165,0,2,13,933,Borussia Dortmund,13,4,13,37,6,0,4,0,6.63,13
 D1,711,Stefan Posch,164,0,2,11,988,Mainz,8,4,6,35,3,0,2,1,6.56,11
 D1,1231,Vladimír Coufal,167,0,2,12,1059,TSG Hoffenheim,1,0,26,29,8,0,1,0,6.78,12
@@ -625,8 +707,8 @@ D1,33889,Kaishu Sano,164,0,2,13,1145,Mainz,5,0,12,55,5,0,1,0,6.6,13
 D1,37153,Wouter Burger,167,0,1,10,826,TSG Hoffenheim,10,3,16,34,5,0,5,0,6.86,10
 D1,382492,Elias Baum,169,0,1,12,885,Eintracht Frankfurt,7,2,10,47,8,0,2,1,6.3,12
 D1,25368,Waldemar Riptsov Anton,165,0,1,12,997,Borussia Dortmund,3,0,3,47,2,0,3,0,6.88,12
-D1,169295,Karl Hein,162,0,1,13,1170,Werder Bremen,0,0,3,2,0,41,0,0,7.05,13
 D1,178768,Noah Atubolu,169,0,1,13,1170,Eintracht Frankfurt,1,0,1,0,0,48,1,0,6.92,13
+D1,169295,Karl Hein,162,0,1,14,1260,Werder Bremen,0,0,3,2,0,48,0,0,7.08,14
 D1,478991,Samuele Inácio Piá,165,0,0,2,6,Borussia Dortmund,0,0,0,0,0,0,0,1,,2
 D1,88140,Ron Schallenberg,174,0,0,3,95,Schalke 04,1,1,0,2,0,0,0,1,,3
 D1,26256,Tim Kleindienst,163,0,0,6,257,Borussia Mönchengladbach,6,1,3,3,2,0,3,1,6.34,6
@@ -646,7 +728,6 @@ D1,1156,Tom Krauß,192,0,0,13,998,FC Cologne,5,2,8,72,2,0,4,0,6.73,13
 D1,25282,Gregor Kobel,165,0,0,12,1080,Borussia Dortmund,0,0,0,0,0,36,0,0,6.81,12
 D1,15871,Marvin Schwäbe,192,0,0,12,1080,FC Cologne,0,0,1,0,0,48,0,0,7.41,12
 D1,1798,Frederik Riis Rønnow,182,0,0,12,1080,1. FC Union Berlin,0,0,0,1,0,55,1,0,6.83,12
-D1,25011,Amos Pieper,162,0,0,13,1088,Werder Bremen,5,2,4,48,0,0,2,0,6.8,13
 D1,334331,Mattes Hansen,185,0,0,13,1101,SC Paderborn 07,4,0,6,55,3,1,2,0,6.78,13
 D1,81164,Hasan Kuruçay,174,0,0,13,1126,Schalke 04,2,0,3,53,3,0,3,0,7.0,13
 D1,1972,Loris Karius,174,0,0,13,1132,Schalke 04,0,0,0,2,0,59,2,0,7.25,13
@@ -657,19 +738,20 @@ D1,178194,Nicolas Kristof,1660,0,0,13,1170,SV Elversberg,0,0,0,1,0,32,2,0,6.84,1
 D1,26232,Mark Flekken,168,0,0,13,1170,Bayer Leverkusen,0,0,0,0,0,33,0,0,6.67,13
 D1,702,Oliver Baumann,167,0,0,13,1170,TSG Hoffenheim,0,0,0,1,0,35,0,0,6.93,13
 D1,203329,Nahuel Noll,185,0,0,13,1170,SC Paderborn 07,0,0,1,0,0,54,0,0,7.37,13
-D2,202514,Phil Harres,191,9,5,15,1324,Holstein Kiel,51,22,15,2,10,0,1,0,7.05,15
+D1,25011,Amos Pieper,162,0,0,14,1178,Werder Bremen,5,2,4,50,0,0,2,0,6.79,14
+D2,202514,Phil Harres,191,9,5,16,1403,Holstein Kiel,52,22,15,2,10,0,1,0,7.03,16
 D2,2762,Josip Brekalo,159,8,8,15,1333,Hertha Berlin,28,13,59,13,28,0,4,0,7.54,15
 D2,24641,Budu Zivzivadze,180,8,0,13,1086,1. FC Heidenheim 1846,42,20,16,4,12,0,1,0,7.18,13
 D2,25108,Emmanuel Edosa  Iyoha,179,8,0,15,1251,1. FC Magdeburg,24,13,13,28,13,0,0,0,7.23,15
 D2,25167,Fabian Reese,161,7,7,15,1298,VfL Wolfsburg,50,15,47,33,19,0,2,0,7.65,15
 D2,15776,Sebastian Grønning Andersen,159,7,2,14,931,Hertha Berlin,33,16,13,13,0,0,1,0,7.27,14
+D2,162945,Justin Butler,1320,7,2,15,1027,Energie Cottbus,30,17,9,8,16,0,3,0,6.82,15
 D2,87801,Joel Grodowski,188,7,2,14,1197,Arminia Bielefeld,26,13,11,6,15,0,2,0,7.02,14
 D2,25411,Felix Klaus,178,7,1,14,1219,SpVgg Greuther Fürth,43,25,23,10,11,0,2,0,7.0,14
 D2,338355,Mohamed Zoma,171,7,0,8,643,1. FC Nürnberg,19,13,14,9,17,0,2,0,7.44,8
 D2,40460,Mateusz Żukowski,179,7,0,14,1192,1. FC Magdeburg,54,26,12,7,6,0,4,0,6.85,14
 D2,26287,Philipp Hofmann,176,7,0,15,1351,VfL Bochum,37,19,18,9,0,0,3,0,7.19,15
-D2,162945,Justin Butler,1320,6,2,14,937,Energie Cottbus,28,15,9,8,15,0,3,0,6.85,14
-D2,511974,Piet Scobel,171,6,2,15,1159,1. FC Nürnberg,44,19,11,8,5,0,1,0,6.73,15
+D2,511974,Piet Scobel,171,6,2,16,1182,1. FC Nürnberg,44,19,11,8,5,0,1,0,6.72,16
 D2,362619,Yann Sturm,744,6,2,15,1283,TSV Eintracht Braunschweig,41,22,20,16,21,0,1,0,7.1,15
 D2,24914,Robert-Nesta Glatzel,161,6,1,12,803,VfL Wolfsburg,24,13,11,4,9,0,1,0,6.98,12
 D2,363479,Oluwaseun Adewumi,159,6,0,15,928,Hertha Berlin,27,18,6,20,19,0,2,0,7.02,14
@@ -677,19 +759,19 @@ D2,15755,Jón Þorsteinsson,159,5,3,15,1094,Hertha Berlin,25,13,20,21,11,0,3,0,7
 D2,90692,Tolcay Ciğerci,1320,5,3,15,1098,Energie Cottbus,39,16,37,17,16,0,3,0,7.12,15
 D2,47696,Alexander Bernhardsson,161,5,3,15,1189,VfL Wolfsburg,25,12,35,24,19,0,0,0,7.07,15
 D2,474789,Abdoulie Ceesay,186,5,1,13,889,St. Pauli,34,15,8,14,11,0,3,0,6.74,13
+D2,387361,Adam Marhiev,171,4,4,16,1440,1. FC Nürnberg,22,7,26,58,21,0,3,0,7.5,16
 D2,161886,Christian Kjelder Rasmussen,176,4,2,15,956,VfL Bochum,31,16,16,11,16,0,0,0,7.01,15
 D2,405112,Shio Fukuda,785,4,2,13,1106,Karlsruher SC,28,13,13,12,7,0,0,0,6.89,13
 D2,287932,Ben Bobzien,183,4,2,15,1154,Dynamo Dresden,16,10,23,15,30,0,3,0,6.96,15
+D2,177661,Julian Justvan,171,4,2,16,1291,1. FC Nürnberg,32,14,38,17,12,0,1,0,7.04,16
 D2,127619,Jan Schöppner,180,4,2,15,1316,1. FC Heidenheim 1846,21,10,15,56,9,0,4,0,6.87,15
-D2,371637,Jonas Torrissen Therkelsen,191,4,1,13,769,Holstein Kiel,13,6,10,21,15,0,5,1,6.7,13
 D2,428913,Jan Urbich,744,4,1,15,788,TSV Eintracht Braunschweig,21,13,9,7,8,0,2,0,6.72,15
+D2,371637,Jonas Torrissen Therkelsen,191,4,1,14,859,Holstein Kiel,15,7,11,22,15,0,5,1,6.61,14
 D2,328262,Muhammed Damar,161,4,1,15,1065,VfL Wolfsburg,33,19,24,19,9,0,4,0,6.96,15
-D2,177688,Robin Meißner,1324,4,1,14,1158,VfL Osnabruck,28,14,16,8,9,0,1,0,6.37,14
-D2,177661,Julian Justvan,171,4,1,15,1201,1. FC Nürnberg,29,12,35,15,11,0,1,0,6.99,15
+D2,177688,Robin Meißner,1324,4,1,15,1226,VfL Osnabruck,30,15,16,9,9,0,1,0,6.38,15
 D2,362568,Milan Smit,181,4,0,13,1145,SV Darmstadt 98,19,8,9,9,7,0,5,0,6.64,13
 D2,28714,Stefán Þórðarson,166,4,0,14,1159,Hannover 96,26,12,11,17,2,0,4,0,6.99,14
 D2,26107,Marvin Wanitzek,785,3,6,15,1350,Karlsruher SC,29,10,61,22,13,0,1,0,7.11,15
-D2,387361,Adam Marhiev,171,3,4,15,1350,1. FC Nürnberg,19,6,24,55,19,0,3,0,7.48,15
 D2,125714,Alexander Nollenberger,179,3,3,14,1132,1. FC Magdeburg,14,5,15,30,18,0,2,0,6.88,14
 D2,24850,Marcel Hartel,166,3,3,14,1196,Hannover 96,14,5,27,26,11,0,1,0,6.99,14
 D2,568154,T. Fidjeu-Tazemeta,745,3,0,14,770,Kaiserslautern,25,14,10,17,30,0,1,0,6.8,14
@@ -701,9 +783,9 @@ D2,304140,Mário Sauer,745,2,3,12,790,Kaiserslautern,12,5,19,19,8,0,1,0,6.72,12
 D2,24800,Niklas Hauptmann,183,2,2,15,1129,Dynamo Dresden,15,7,12,30,24,0,0,0,6.66,15
 D2,24884,Aaron Opoku-Tiawiah,744,2,2,15,1162,TSV Eintracht Braunschweig,20,6,32,24,14,0,0,0,6.67,15
 D2,10169,Vinicius de Souza Costa,161,2,2,14,1162,VfL Wolfsburg,3,2,10,52,5,0,5,0,6.87,14
-D2,311376,Guillermo Balzi,191,2,1,14,1051,Holstein Kiel,26,9,28,35,20,0,4,0,6.89,14
+D2,311376,Guillermo Balzi,191,2,1,15,1141,Holstein Kiel,27,9,28,39,21,0,4,0,6.81,15
 D2,25161,Paul Seguin,159,2,1,14,1212,Hertha Berlin,6,2,20,23,3,0,6,1,7.04,14
-D2,125723,Thomas Keller,183,2,0,6,396,Dynamo Dresden,5,2,0,9,0,0,4,1,6.93,6
+D2,125723,Thomas Keller,183,2,0,6,396,Dynamo Dresden,5,2,0,9,0,0,4,1,,6
 D2,282953,Oualid Mhamdi,180,2,0,13,811,1. FC Heidenheim 1846,19,8,10,21,5,0,5,0,6.47,13
 D2,119771,Florian Flick,744,2,0,15,1342,TSV Eintracht Braunschweig,12,4,3,54,4,0,5,0,6.8,15
 D2,25126,Barış Atik,179,1,8,14,1231,1. FC Magdeburg,20,7,40,19,20,0,3,0,7.24,14
@@ -713,69 +795,72 @@ D2,327935,Max Marie,744,1,4,14,1230,TSV Eintracht Braunschweig,12,6,29,48,16,0,3
 D2,19087,Dennis Srbeny,178,1,3,15,782,SpVgg Greuther Fürth,11,4,14,14,7,0,3,0,6.44,15
 D2,25232,Marcel Costly,180,1,3,13,998,1. FC Heidenheim 1846,16,5,30,27,6,0,0,0,6.53,13
 D2,178089,Semih Şahin,745,1,3,12,1079,Kaiserslautern,15,5,20,39,11,0,1,0,7.13,12
+D2,618443,J. Fernandez,171,1,3,15,1232,1. FC Nürnberg,22,7,13,38,19,0,1,1,6.78,15
 D2,328213,Luka-Mikael Hyryläinen,179,1,3,15,1235,1. FC Magdeburg,10,4,9,72,4,0,2,0,6.94,15
 D2,148448,Arkadiusz Pyrka,186,1,3,15,1239,St. Pauli,8,6,24,38,26,0,4,1,7.04,15
 D2,119158,Herbert Bockhorn,179,1,1,13,727,1. FC Magdeburg,3,1,8,36,8,0,0,1,6.58,13
 D2,585698,T. Meyer,176,1,1,13,902,VfL Bochum,6,2,10,41,3,0,5,0,6.62,13
 D2,25246,Tobias Müller,179,1,1,14,1048,1. FC Magdeburg,3,1,3,29,3,0,5,1,6.94,14
-D2,427025,King Manu,1320,1,1,13,1162,Energie Cottbus,9,3,3,47,5,0,5,0,6.94,13
+D2,427025,King Manu,1320,1,1,14,1252,Energie Cottbus,9,3,3,54,6,0,6,0,6.91,14
 D2,24909,Kevin Sessa,159,1,1,15,1327,Hertha Berlin,34,10,14,43,5,0,3,0,6.77,15
 D2,7649,David Nemeth,186,1,1,15,1350,St. Pauli,11,1,4,58,5,0,4,0,6.9,15
+D2,374734,Robin Fabinski,1324,1,1,15,1357,VfL Osnabruck,3,1,6,65,5,0,5,0,6.78,15
 D2,48358,Marcus Klingenberg Mathisen,186,1,0,8,685,St. Pauli,5,2,3,43,5,0,1,0,7.35,8
 D2,318056,Alex Murphy,745,1,0,10,716,Kaiserslautern,4,2,1,22,7,0,2,1,6.8,10
 D2,307929,Tomoya Ando,186,1,0,9,741,St. Pauli,10,5,2,23,1,0,4,1,6.57,9
 D2,128343,Jean Hugonet,166,1,0,10,881,Hannover 96,10,2,5,37,1,0,5,0,6.84,10
 D2,146586,Joel Fujita,186,1,0,12,1032,St. Pauli,12,3,13,47,15,0,5,0,6.64,12
 D2,25365,Leo Weinkauf,166,1,0,14,1260,Hannover 96,1,1,0,0,0,60,0,0,6.98,14
-D2,374734,Robin Fabinski,1324,1,0,14,1267,VfL Osnabruck,3,1,5,62,5,0,5,0,6.79,14
-D2,420292,Hiroki Sekine,191,1,0,15,1349,Holstein Kiel,15,3,7,54,7,0,2,0,6.54,15
-D2,67956,Niklas Wiemann,1324,1,0,15,1357,VfL Osnabruck,8,2,4,55,0,0,1,0,6.68,15
+D2,420292,Hiroki Sekine,191,1,0,16,1439,Holstein Kiel,15,3,7,56,7,0,2,0,6.58,16
+D2,67956,Niklas Wiemann,1324,1,0,16,1447,VfL Osnabruck,9,2,4,59,0,0,2,0,6.65,16
 D2,1930,Joakim Mæhle Pedersen,161,0,4,13,1169,VfL Wolfsburg,15,4,16,47,13,0,2,0,6.64,13
-D2,478854,Eric Porstner,171,0,4,15,1258,1. FC Nürnberg,5,0,25,33,9,0,3,0,6.66,15
-D2,178092,Konrad Faber,1324,0,3,12,414,VfL Osnabruck,2,0,12,11,3,0,2,0,6.52,12
+D2,478854,Eric Porstner,171,0,4,16,1348,1. FC Nürnberg,5,0,25,35,9,0,3,0,6.64,16
+D2,178092,Konrad Faber,1324,0,3,13,437,VfL Osnabruck,2,0,12,11,4,0,2,0,6.5,13
 D2,25645,Torben Müsel,179,0,3,9,600,1. FC Magdeburg,9,2,10,20,3,0,0,0,6.89,9
 D2,25307,Marco Richter,181,0,3,11,767,SV Darmstadt 98,19,2,22,12,11,0,1,0,6.56,11
 D2,1827,Branimir Hrgota,186,0,3,13,833,St. Pauli,13,7,30,19,21,0,1,0,6.83,13
 D2,24958,Arne Sicker,188,0,3,13,1000,Arminia Bielefeld,3,0,11,55,1,0,2,0,6.82,13
-D2,716,Leonardo Loureiro Bittencourt,1320,0,3,14,1063,Energie Cottbus,8,1,18,49,8,0,3,0,6.73,14
-D2,618443,J. Fernandez,171,0,3,14,1209,1. FC Nürnberg,21,6,13,38,19,0,1,1,6.73,14
+D2,716,Leonardo Loureiro Bittencourt,1320,0,3,15,1131,Energie Cottbus,8,1,19,52,8,0,4,0,6.7,15
 D2,26073,Kai Klefisch,181,0,3,14,1241,SV Darmstadt 98,8,3,12,56,6,0,4,1,6.94,14
 D2,620686,S. Gouram,159,0,2,11,316,Hertha Berlin,7,2,7,7,8,0,0,1,6.35,10
-D2,449714,Mathys Angély,161,0,1,6,518,VfL Wolfsburg,2,0,3,17,7,0,3,1,6.61,6
+D2,449714,Mathys Angély,161,0,1,6,518,VfL Wolfsburg,2,0,3,17,7,0,3,1,,6
 D2,202558,Franz Roggow,166,0,1,12,614,Hannover 96,9,3,10,18,4,0,5,0,6.33,12
+D2,177526,Moritz Hannemann,1320,0,1,15,847,Energie Cottbus,10,2,11,17,18,0,2,0,6.37,15
+D2,433609,Kasper Stie Davidsen,191,0,1,13,952,Holstein Kiel,11,4,14,38,3,0,5,0,6.57,13
 D2,336224,Mats Pannewig,176,0,1,12,961,VfL Bochum,14,2,11,46,8,0,4,1,6.61,12
 D2,48375,Raoul Petretta,181,0,1,14,1044,SV Darmstadt 98,0,0,4,43,5,0,5,0,6.39,13
 D2,202636,Louis Oppie,186,0,1,12,1056,St. Pauli,11,2,14,29,6,0,0,1,6.65,12
 D2,583659,F. Muller,183,0,1,14,1080,Dynamo Dresden,6,1,3,37,3,0,1,1,6.51,14
 D2,314851,Michael Heule,180,0,1,13,1156,1. FC Heidenheim 1846,16,2,22,84,13,0,2,0,6.79,13
-D2,313222,Alexandros Kalogeropoulos,171,0,1,14,1236,1. FC Nürnberg,14,1,5,50,0,0,5,0,6.89,14
 D2,25401,Gian-Luca Itter,178,0,1,14,1244,SpVgg Greuther Fürth,9,1,21,54,6,0,0,0,6.65,14
 D2,108604,Jonas Kersken,188,0,1,15,1321,Arminia Bielefeld,0,0,1,0,0,35,2,0,6.51,15
+D2,313222,Alexandros Kalogeropoulos,171,0,1,15,1326,1. FC Nürnberg,14,1,5,54,0,0,5,0,6.89,15
 D2,25151,Maximilian Wittek,176,0,1,15,1329,VfL Bochum,10,3,30,39,6,0,3,0,6.8,15
 D2,1140,Julian Krahl,745,0,1,15,1355,Kaiserslautern,0,0,2,0,0,77,0,0,7.47,15
-D2,382491,Fousseny Doumbia,1320,0,0,12,465,Energie Cottbus,4,1,1,18,2,0,1,1,5.99,11
+D2,382491,Fousseny Doumbia,1320,0,0,13,487,Energie Cottbus,4,1,1,19,2,0,1,1,6.01,12
 D2,340067,Cleiton Santana dos Santos,161,0,0,8,582,VfL Wolfsburg,1,0,1,11,3,0,2,1,6.81,8
 D2,41578,David Zec,191,0,0,10,705,Holstein Kiel,2,1,3,15,0,0,3,1,6.24,10
 D2,36776,Timon Wellenreuther,161,0,0,8,720,VfL Wolfsburg,0,0,0,1,0,29,2,0,7.25,8
 D2,334178,Hendry Blank,178,0,0,11,803,SpVgg Greuther Fürth,4,1,2,28,3,0,0,1,6.78,11
 D2,25802,Hannes Grill,183,0,0,9,810,Dynamo Dresden,0,0,0,0,0,33,0,0,7.15,9
+D2,420457,Leon Parduzi,191,0,0,14,837,Holstein Kiel,5,1,4,39,4,0,5,0,6.64,14
 D2,25169,Marcel Schuhen,181,0,0,13,1170,SV Darmstadt 98,1,0,0,2,0,49,2,0,6.88,13
 D2,125620,Maxwell Gyamfi,745,0,0,14,1186,Kaiserslautern,3,0,3,42,0,0,5,0,6.71,14
 D2,520,Paul Will,178,0,0,15,1281,SpVgg Greuther Fürth,6,0,11,58,7,0,3,0,6.68,15
 D2,48790,Jan Elvedi,745,0,0,15,1297,Kaiserslautern,10,3,5,62,2,0,3,0,6.84,15
 D2,496,Ron-Thorben Hoffmann,744,0,0,15,1331,TSV Eintracht Braunschweig,0,0,3,1,0,45,1,0,6.96,15
-D2,25121,Jannik Müller,1324,0,0,15,1342,VfL Osnabruck,2,1,2,55,4,0,2,0,6.66,15
 D2,286711,Linus Gechter,159,0,0,15,1346,Hertha Berlin,10,2,7,62,6,0,4,0,6.98,15
-D2,162502,Marcel Lotka,1320,0,0,15,1350,Energie Cottbus,0,0,0,1,0,55,2,0,7.05,15
-D2,24952,Timon Weiner,191,0,0,15,1350,Holstein Kiel,0,0,0,1,0,41,1,0,6.8,15
 D2,15842,Hans Bernat,785,0,0,15,1350,Karlsruher SC,1,1,2,0,0,62,0,0,6.62,15
 D2,24951,Dominik Reimann,179,0,0,15,1350,1. FC Magdeburg,0,0,4,0,0,47,1,0,7.38,15
-D2,25651,Jan Reichert,171,0,0,15,1350,1. FC Nürnberg,0,0,0,2,0,53,0,0,7.07,15
 D2,119167,Ben Voll,186,0,0,15,1350,St. Pauli,0,0,1,0,0,43,0,0,6.79,15
 D2,409750,Florian Hellstern,178,0,0,15,1350,SpVgg Greuther Fürth,0,0,1,1,0,61,0,0,6.92,15
 D2,25334,Marius Gersbeck,159,0,0,15,1353,Hertha Berlin,0,0,2,3,0,42,0,0,7.03,15
-D2,287792,Jonas Krumrey,1324,0,0,15,1357,VfL Osnabruck,0,0,0,0,0,56,0,0,7.07,15
 D2,24785,Timo Horn,176,0,0,15,1358,VfL Bochum,0,0,0,1,0,46,1,0,6.84,15
+D2,25121,Jannik Müller,1324,0,0,16,1432,VfL Osnabruck,2,1,3,58,4,0,2,0,6.66,16
+D2,162502,Marcel Lotka,1320,0,0,16,1440,Energie Cottbus,0,0,0,1,0,57,2,0,7.03,16
+D2,24952,Timon Weiner,191,0,0,16,1440,Holstein Kiel,0,0,0,1,0,42,2,0,6.79,16
+D2,25651,Jan Reichert,171,0,0,16,1440,1. FC Nürnberg,0,0,0,2,0,55,0,0,7.04,16
+D2,287792,Jonas Krumrey,1324,0,0,16,1447,VfL Osnabruck,0,0,0,0,0,61,0,0,7.07,16
 DFB,19617,Michael Olise,157,4,2,3,245,Bayern Munich,14,10,17,3,11,0,0,0,8.7,3
 DFB,202696,Igor Matanović,160,4,1,3,137,SC Freiburg,8,4,1,5,3,0,0,0,8.34,3
 DFB,409190,Younes Ebnoutalib,169,4,0,2,108,Eintracht Frankfurt,6,5,1,2,4,0,0,0,,2
@@ -1861,45 +1946,46 @@ F2,1896,Florian Escales,3012,0,0,15,1350,Annecy,0,0,0,1,0,38,1,0,6.63,15
 F2,20763,Mehdi Jeannin,115,0,0,15,1350,Sochaux,0,0,0,1,0,53,0,0,6.84,15
 I1,249,Donyell Malen,497,14,3,14,922,AS Roma,51,27,21,4,23,0,2,1,7.69,14
 I1,340547,Gustavo Pereira de Sousa Varela,1579,12,1,14,1208,Monza,39,21,14,7,12,0,1,0,7.31,14
+I1,21509,Marcus Thuram-Ulien,505,10,3,14,1000,Internazionale,43,19,15,12,12,0,1,0,7.74,14
 I1,66817,Nikola Krstović,499,10,2,15,1066,Atalanta,44,24,10,10,10,0,1,0,7.34,15
-I1,21509,Marcus Thuram-Ulien,505,9,3,13,972,Internazionale,42,18,15,12,12,0,1,0,7.77,13
-I1,345808,Francesco Esposito,505,8,1,15,811,Internazionale,26,16,18,6,2,0,2,0,7.23,14
-I1,314254,Antonio Raimondo,512,8,0,12,801,Frosinone,27,11,5,5,0,0,3,0,7.0,12
-I1,133729,Tijjani Noslin,487,7,5,14,977,Lazio,27,10,13,5,7,0,0,0,7.15,14
-I1,217,Lautaro Martínez,505,7,3,9,597,Internazionale,33,10,18,9,5,0,2,0,7.61,9
+I1,345808,Francesco Esposito,505,9,2,16,887,Internazionale,27,17,19,6,2,0,2,0,7.3,15
+I1,314254,Antonio Raimondo,512,9,0,13,835,Frosinone,28,12,5,5,1,0,3,0,7.04,13
+I1,217,Lautaro Martínez,505,7,5,10,659,Internazionale,35,12,20,9,7,0,2,0,7.68,10
+I1,133729,Tijjani Noslin,487,7,5,15,1053,Lazio,27,10,15,5,8,0,0,0,7.1,15
 I1,26845,Anastasios Douvikas,895,7,1,15,1211,Como,34,18,7,0,5,0,0,0,6.9,15
 I1,272,Adrien Rabiot-Provost,489,6,6,12,914,AC Milan,15,8,14,22,3,0,2,0,7.55,12
+I1,135519,Gustav Tang Isaksen,487,6,4,16,1018,Lazio,28,12,13,7,13,0,1,0,7.28,15
 I1,17,Christian Pulišić,489,6,1,12,892,AC Milan,19,10,18,11,15,0,2,0,7.36,12
 I1,66761,Milutin Osmajić,495,6,1,14,1154,Genoa,25,11,12,3,2,0,0,0,6.88,14
+I1,31173,Davide Frattesi,487,6,1,16,1251,Lazio,27,11,13,30,10,0,0,0,6.91,16
 I1,359100,Alphadjo Cissè,489,6,0,13,522,AC Milan,16,9,6,4,9,0,2,0,6.94,13
 I1,19524,Ché Adams,503,6,0,13,934,Torino,22,10,8,4,4,0,0,0,6.97,13
 I1,292172,Mateo Pellegrino Casalánguida,502,6,0,15,1150,Fiorentina,32,14,20,5,6,0,2,0,7.01,15
-I1,135519,Gustav Tang Isaksen,487,5,3,15,953,Lazio,24,9,11,7,9,0,1,0,7.16,14
+I1,30937,Mattia Zaccagni,487,5,7,14,1133,Lazio,32,15,34,27,23,0,4,0,7.47,14
 I1,323936,Matías Soulé Malvano,497,5,3,15,984,AS Roma,30,16,29,13,31,0,3,0,7.39,15
-I1,32011,Giacomo Calò,512,5,2,15,1280,Frosinone,33,14,60,20,3,0,1,0,7.35,15
+I1,32011,Giacomo Calò,512,5,2,16,1347,Frosinone,35,16,64,20,3,0,1,0,7.31,16
 I1,404097,Rodrigo Mora de Carvalho,497,5,1,13,624,AS Roma,20,9,15,5,11,0,0,0,7.06,13
 I1,134926,Daniel Maldini,490,5,1,15,1023,Cagliari,18,7,18,23,20,0,2,0,6.85,15
-I1,31173,Davide Frattesi,487,5,0,15,1209,Lazio,25,10,11,29,10,0,0,0,6.87,15
-I1,30937,Mattia Zaccagni,487,4,7,13,1068,Lazio,28,14,32,25,22,0,3,0,7.42,13
 I1,350037,Nicolás Paz Martínez,895,4,5,14,1126,Como,52,17,22,39,23,0,1,0,7.42,14
 I1,335056,Diego da Silva Moreira,489,4,4,11,846,AC Milan,18,11,16,27,26,0,2,0,7.42,11
+I1,7562,Romano Schmid,512,4,4,16,1264,Frosinone,17,9,38,20,8,0,2,0,6.81,16
+I1,30558,Nicolò Barella,505,4,3,15,1220,Internazionale,27,10,27,28,11,0,3,0,7.17,15
 I1,629,Kevin De Bruyne,492,4,2,13,761,Napoli,13,6,30,14,4,0,0,0,7.06,13
-I1,61211,Tomáš Bobček,512,4,1,6,287,Frosinone,12,6,3,5,1,0,0,0,7.13,6
+I1,61211,Tomáš Bobček,512,4,1,7,363,Frosinone,12,6,3,6,1,0,1,0,6.98,7
 I1,158054,Nick Woltemade,496,4,1,13,692,Juventus,18,8,6,8,6,0,0,0,6.91,13
 I1,1358,Eljif Elmas,499,4,1,13,774,Atalanta,10,6,19,22,5,0,1,1,6.9,13
 I1,903,Scott McTominay,492,4,0,12,985,Napoli,38,16,18,27,4,0,0,0,7.17,12
 I1,449249,Franco Mastantuono,502,4,0,15,1174,Fiorentina,44,15,27,42,31,0,2,0,6.91,15
 I1,386305,Jacobo Naveros,895,4,0,15,1291,Como,19,7,4,41,2,0,1,0,7.25,15
-I1,334915,Farès Ghedjemis,512,3,5,13,1051,Frosinone,43,21,33,7,16,0,0,0,7.32,13
-I1,311251,Giorgi Kvernadze,512,3,4,13,1037,Frosinone,28,9,29,23,35,0,2,0,7.11,13
-I1,7562,Romano Schmid,512,3,4,15,1174,Frosinone,16,8,32,19,8,0,2,0,6.75,15
+I1,334915,Farès Ghedjemis,512,3,5,14,1118,Frosinone,45,22,36,7,16,0,0,0,7.21,14
+I1,311251,Giorgi Kvernadze,512,3,4,14,1093,Frosinone,31,10,30,25,36,0,2,0,7.05,14
 I1,147859,Charles De Ketelaere,499,3,3,15,1127,Atalanta,18,10,31,20,20,0,1,0,7.06,15
 I1,56396,Junior Messias,495,3,1,15,870,Genoa,14,6,15,35,21,0,0,0,7.04,15
 I1,288006,Rasmus Winther Højlund,492,3,0,14,1050,Napoli,33,14,11,0,7,0,0,0,6.7,14
 I1,31273,Tommaso Pobega,500,3,0,14,1072,Bologna,18,8,7,48,2,0,5,0,6.71,14
 I1,48392,Edon Zhegrova,496,2,3,10,345,Juventus,17,10,16,6,16,0,1,0,7.27,10
+I1,144740,Fisayo Dele-Bashiru,487,2,3,11,438,Lazio,8,3,11,2,8,0,0,1,6.88,11
 I1,219,Matteo Politano,492,2,3,15,813,Napoli,16,8,27,8,6,0,1,0,6.91,15
-I1,30558,Nicolò Barella,505,2,3,14,1130,Internazionale,25,8,26,26,11,0,3,0,7.06,14
 I1,330437,Alejandro Jiménez Sánchez,502,2,3,14,1146,Fiorentina,13,5,27,41,20,0,2,0,6.89,14
 I1,41324,Ricardo Chaby Mangas,1579,2,3,15,1251,Monza,11,4,21,32,11,0,1,0,6.58,15
 I1,275394,Antoine Hainaut,517,2,3,15,1276,Venezia,19,5,18,34,9,0,2,0,6.97,15
@@ -1911,24 +1997,23 @@ I1,126690,Kieran Bowie,488,2,0,14,677,Sassuolo,16,5,12,5,5,0,1,1,6.51,14
 I1,6,Leonardo Balerdi Rosa,497,2,0,11,742,AS Roma,11,4,0,44,3,0,4,0,6.99,11
 I1,39143,Kristian Thorstvedt,488,2,0,13,761,Sassuolo,12,7,19,17,4,0,1,1,6.77,13
 I1,2669,Mario Hermoso Canseco,497,2,0,13,968,AS Roma,10,3,9,51,2,0,3,0,7.2,13
-I1,350857,Oliver Provstgaard Nielsen,487,2,0,13,1081,Lazio,6,2,2,29,1,0,4,0,6.84,13
+I1,350857,Oliver Provstgaard Nielsen,487,2,0,14,1171,Lazio,6,2,2,32,1,0,4,0,6.82,14
 I1,57446,Akor Adams,517,2,0,15,1276,Venezia,37,14,14,10,7,0,0,0,6.65,15
 I1,203474,Nicola Zalewski,499,1,7,13,755,Atalanta,13,10,20,34,10,0,0,0,7.31,13
-I1,31219,Alessio Zerbin,512,1,4,13,375,Frosinone,8,6,8,19,3,0,0,0,6.75,13
+I1,31219,Alessio Zerbin,512,1,5,14,409,Frosinone,9,7,9,20,3,0,0,0,6.76,14
+I1,41577,Nuno Varela Tavares,487,1,4,13,925,Lazio,10,3,19,34,10,0,0,0,6.94,13
 I1,303362,Rafik Belghali,503,1,3,11,670,Torino,5,3,9,28,8,0,2,0,6.65,11
-I1,41577,Nuno Varela Tavares,487,1,3,12,835,Lazio,10,3,18,28,10,0,0,0,6.97,12
-I1,144740,Fisayo Dele-Bashiru,487,1,2,10,390,Lazio,6,1,8,2,7,0,0,1,6.69,10
 I1,322630,Giovanni Fabbian,523,1,2,12,527,Parma,6,2,6,5,1,0,1,1,6.4,12
 I1,626704,P. Mendy,490,1,2,14,969,Cagliari,22,8,9,11,11,0,0,1,6.47,14
-I1,281096,Patrizio Masini,512,1,2,13,1017,Frosinone,12,2,6,57,4,0,3,0,6.7,13
+I1,281096,Patrizio Masini,512,1,2,14,1107,Frosinone,12,2,6,61,5,0,3,0,6.67,14
 I1,325,Gianluca Gaetano,499,1,1,10,467,Atalanta,4,2,5,19,4,0,1,1,6.69,10
-I1,379504,Gabriele Bracaglia,512,1,1,13,1013,Frosinone,9,6,8,50,1,0,6,0,6.63,13
-I1,203219,Jamil Siebert,867,1,1,15,1070,Lecce,7,1,5,46,3,0,4,0,6.56,15
-I1,191417,Anthony Zué Oyono Omva Torque,512,1,1,14,1163,Frosinone,14,4,10,61,17,0,3,0,6.57,14
+I1,8643,Konan Jocelyn N’Dri,867,1,1,16,880,Lecce,21,11,12,22,28,0,2,0,6.65,16
+I1,379504,Gabriele Bracaglia,512,1,1,14,1069,Frosinone,10,6,9,52,1,0,6,0,6.56,14
+I1,203219,Jamil Siebert,867,1,1,16,1160,Lecce,7,1,5,46,3,0,4,0,6.48,16
 I1,396637,Pietro Comuzzo,503,1,1,14,1229,Torino,10,3,7,65,2,0,2,1,6.56,14
-I1,345107,Amar Ahmed Fatah,867,1,0,13,622,Lecce,13,6,4,11,28,0,1,0,6.72,13
-I1,291589,Esmevânio Gaspar,867,1,0,9,786,Lecce,6,5,2,34,0,0,5,1,6.84,9
-I1,8643,Konan Jocelyn N’Dri,867,1,0,15,836,Lecce,19,10,11,20,25,0,2,0,6.62,15
+I1,191417,Anthony Zué Oyono Omva Torque,512,1,1,15,1253,Frosinone,15,5,11,65,17,0,3,0,6.51,15
+I1,345107,Amar Ahmed Fatah,867,1,0,14,668,Lecce,15,7,5,12,30,0,1,0,6.71,14
+I1,291589,Esmevânio Gaspar,867,1,0,10,876,Lecce,6,5,4,38,0,0,5,1,6.76,10
 I1,180586,Ilario Monterisi,512,1,0,14,920,Frosinone,11,4,4,43,0,0,5,0,6.47,14
 I1,25414,John Yeboah Zamora,517,1,0,15,1015,Venezia,33,11,24,15,18,0,0,0,6.69,15
 I1,448977,Eddy Kouadio,1579,1,0,14,1089,Monza,4,4,4,64,4,0,4,0,6.53,14
@@ -1939,22 +2024,22 @@ I1,134,Juan Miranda González,500,0,6,12,838,Bologna,7,3,18,30,5,0,1,0,6.84,12
 I1,343189,Gvidas Gineitis,503,0,5,14,753,Torino,4,2,12,20,3,0,3,0,6.5,14
 I1,270509,Andy Diouf,505,0,5,13,843,Internazionale,11,7,21,18,19,0,0,0,6.85,13
 I1,349001,Wesley França Lima,497,0,5,13,854,AS Roma,5,1,26,31,6,0,0,0,6.97,13
+I1,31010,Federico Dimarco,505,0,5,16,1040,Internazionale,25,8,36,25,3,0,0,0,7.07,16
 I1,875,Paulo Dybala,497,0,4,10,766,AS Roma,26,8,39,11,14,0,1,0,7.45,10
 I1,197448,Yan Bueno Couto,895,0,4,14,1132,Como,9,4,20,30,6,0,2,0,6.82,14
 I1,30603,Dany Mota Carvalho,1579,0,3,12,637,Monza,18,7,12,10,9,0,0,0,6.52,12
-I1,31010,Federico Dimarco,505,0,3,15,950,Internazionale,24,8,34,21,3,0,0,0,6.96,15
 I1,30438,Nicolò Cambiaghi,500,0,3,15,1098,Bologna,14,4,19,34,14,0,1,0,6.87,15
-I1,161702,Danilo Melo Veiga,867,0,2,14,1260,Lecce,2,0,20,51,9,0,6,0,6.49,14
+I1,161702,Danilo Melo Veiga,867,0,2,15,1350,Lecce,3,1,21,55,10,0,6,0,6.45,15
 I1,1014,Simon Sohm,517,0,1,14,985,Venezia,4,1,7,18,4,0,4,0,6.5,14
-I1,5,Manuel Akanji,505,0,1,14,1114,Internazionale,15,2,11,53,2,0,2,0,7.08,14
 I1,91358,Emanuele Valeri,523,0,1,14,1200,Parma,5,3,37,44,9,0,2,0,6.86,14
+I1,5,Manuel Akanji,505,0,1,15,1204,Internazionale,15,2,11,56,3,0,2,0,7.1,15
 I1,321744,Adam Obert,490,0,1,14,1251,Cagliari,6,2,13,57,10,0,0,1,6.66,14
 I1,428237,Mariano Troilo,523,0,1,15,1345,Parma,8,2,6,42,6,0,4,0,6.65,15
 I1,388547,Luca Marianucci,492,0,0,3,132,Napoli,1,0,1,3,0,0,0,1,,3
-I1,203483,Abdoulaye Niakhate N'Diaye,523,0,0,6,414,Parma,2,1,0,18,2,0,2,1,6.28,6
+I1,203483,Abdoulaye Niakhate N'Diaye,523,0,0,6,414,Parma,2,1,0,18,2,0,2,1,,6
 I1,193328,Noel Törnqvist,1579,0,0,7,630,Monza,0,0,0,0,0,32,0,0,6.72,7
 I1,335117,Giovanni Daffara,523,0,0,7,630,Parma,0,0,0,0,0,34,0,0,7.19,7
-I1,162570,Giorgio Cittadini,512,0,0,12,760,Frosinone,3,1,1,69,3,0,3,0,6.48,12
+I1,162570,Giorgio Cittadini,512,0,0,13,850,Frosinone,4,1,1,69,3,0,4,0,6.41,13
 I1,342018,Lorenzo Lucchesi,1579,0,0,13,888,Monza,6,4,3,37,6,0,3,1,6.34,13
 I1,421807,Matías Moreno,517,0,0,13,911,Venezia,6,0,2,28,3,0,4,0,6.48,13
 I1,30417,Marco Carnesecchi,499,0,0,11,990,Atalanta,0,0,2,1,0,47,0,0,7.22,11
@@ -1962,25 +2047,25 @@ I1,774,Juan Nunes Jesus,517,0,0,12,1011,Venezia,7,1,3,39,0,0,4,0,6.59,12
 I1,18967,Leo Skiri Østigård,495,0,0,12,1056,Genoa,9,5,2,30,0,0,4,0,7.05,12
 I1,30561,Alessandro Deiola,490,0,0,14,1063,Cagliari,9,0,5,28,0,0,5,0,6.59,14
 I1,15881,Morten Wetche Frendrup,495,0,0,14,1066,Genoa,3,1,7,51,3,0,0,0,6.57,14
-I1,353613,Gabriele Calvani,512,0,0,14,1076,Frosinone,6,0,4,56,5,0,2,0,6.46,14
 I1,616,Arijanet Murić,488,0,0,12,1080,Sassuolo,0,0,1,0,0,54,0,0,7.3,12
 I1,415155,Juan Rodríguez Camejo,490,0,0,15,1155,Cagliari,4,1,3,58,1,0,3,0,6.67,15
+I1,353613,Gabriele Calvani,512,0,0,15,1166,Frosinone,7,0,5,61,6,0,2,0,6.43,15
 I1,2998,Łukasz Skorupski,500,0,0,13,1170,Bologna,0,0,0,0,0,33,0,0,6.75,13
 I1,80296,Lucas Estella Perri,503,0,0,13,1170,Torino,0,0,1,0,0,41,0,0,6.65,13
 I1,882,David de Gea Quintana,502,0,0,15,1304,Fiorentina,0,0,1,0,0,45,1,0,6.68,15
 I1,308836,Lamine Keita,523,0,0,15,1314,Parma,8,2,11,55,15,0,1,0,6.65,15
-I1,26644,Christos Mandas,487,0,0,15,1350,Lazio,0,0,0,1,2,54,0,0,7.45,15
-I1,327774,Lorenzo Palmisani,512,0,0,15,1350,Frosinone,0,0,2,0,0,61,0,0,6.85,15
 I1,37137,Justin Bijlow,495,0,0,15,1350,Genoa,0,0,2,1,0,48,0,0,6.74,15
 I1,30420,Enrico Del Prato,523,0,0,15,1350,Parma,14,1,6,37,3,0,4,0,6.32,15
 I1,30731,Elia Caprile,490,0,0,15,1350,Cagliari,0,0,0,1,0,64,0,0,7.33,15
 I1,22221,Mike Maignan,489,0,0,15,1350,AC Milan,0,0,0,0,1,49,0,0,7.15,15
 I1,143648,Maduka Okoye,494,0,0,15,1350,Udinese,0,0,0,0,0,60,0,0,6.83,15
 I1,162445,Filip Stanković,517,0,0,15,1350,Venezia,0,0,0,1,0,58,0,0,7.2,15
-I1,56459,Wladimiro Falcone,867,0,0,15,1350,Lecce,0,0,1,1,0,49,1,0,6.76,15
+I1,26644,Christos Mandas,487,0,0,16,1440,Lazio,0,0,0,1,2,60,0,0,7.44,16
+I1,327774,Lorenzo Palmisani,512,0,0,16,1440,Frosinone,0,0,2,0,0,64,0,0,6.78,16
+I1,56459,Wladimiro Falcone,867,0,0,16,1440,Lecce,0,0,1,1,0,51,1,0,6.68,16
 I2,36986,Dennis Tørset Johnsen,522,12,6,17,1339,Palermo,49,23,37,26,23,0,1,0,7.55,17
 I2,325403,Cristian Shpendi,509,12,1,16,1375,Cesena,37,23,19,12,10,0,4,0,7.22,16
-I2,59421,Daniel Mosquera Bonilla,504,11,0,13,896,Hellas Verona,44,21,15,7,36,0,0,0,7.71,13
+I2,59421,Daniel Mosquera Bonilla,504,12,0,14,986,Hellas Verona,48,23,15,7,38,0,0,0,7.73,14
 I2,56486,Antonio Di Nardo,863,11,0,16,1167,Juve Stabia,42,20,12,9,3,0,1,0,7.1,16
 I2,31436,Federico Bonazzoli,520,9,2,14,1013,Cremonese,44,18,11,9,8,0,2,1,7.21,14
 I2,383017,Dominic Vavassori,522,9,2,17,1286,Palermo,38,18,23,8,21,0,1,0,7.27,17
@@ -2009,6 +2094,7 @@ I2,263480,Giacomo Olzer,899,4,2,15,917,Modena,24,8,17,18,15,0,4,0,6.86,15
 I2,281191,Fabio Abiuso,1581,4,2,17,1336,Carrarese,43,13,18,16,12,0,3,0,6.96,17
 I2,290807,Vanja Vlahović,1693,4,1,12,373,Mantova,15,6,7,0,2,0,0,0,6.91,12
 I2,341974,Tommaso Corazza,1584,4,1,14,848,Vicenza,18,6,18,23,9,0,3,0,6.71,14
+I2,325399,Tommaso Berti,520,4,1,18,1228,Cremonese,19,8,13,24,12,0,3,0,6.71,18
 I2,91399,Matias Antonini Lui,1687,4,1,17,1451,Catanzaro,13,4,4,41,0,0,4,0,6.81,17
 I2,629024,L. Mezzotero,498,4,0,10,550,Sampdoria,16,5,1,10,4,0,2,0,6.71,10
 I2,334073,Giacomo Corona,527,4,0,16,612,Virtus Entella,12,6,7,4,3,0,1,0,6.72,16
@@ -2019,11 +2105,11 @@ I2,342011,Michele Besaggio,528,3,2,16,1279,US Avellino,14,5,23,33,11,0,5,0,7.0,1
 I2,330771,Simone D'Uffizi,507,3,2,17,1435,Ascoli,24,9,34,20,26,0,3,0,6.98,17
 I2,31402,Filippo Ranocchia,522,2,3,17,1232,Palermo,25,7,30,48,5,0,3,0,7.13,17
 I2,335101,Jonas Rouhi,1581,2,3,17,1489,Carrarese,10,3,45,37,16,0,4,0,6.99,17
-I2,431919,Adin Ličina,520,2,2,14,739,Cremonese,13,2,15,21,22,0,3,0,6.61,14
+I2,431919,Adin Ličina,520,2,2,15,768,Cremonese,13,2,15,21,22,0,3,0,6.57,15
 I2,197788,Aljosa Vasic,1578,2,2,15,939,Sudtirol,16,4,10,29,10,0,2,1,6.48,15
 I2,31996,Giuseppe Sibilli,863,2,1,14,762,Juve Stabia,18,5,10,11,12,0,6,0,6.59,14
 I2,57075,Luigi Cuppone,527,2,1,16,948,Virtus Entella,38,11,7,10,8,0,2,0,6.6,16
-I2,281291,Edoardo Iannoni,504,2,1,15,1043,Hellas Verona,16,5,19,50,9,0,2,0,6.85,15
+I2,281291,Edoardo Iannoni,504,2,1,16,1133,Hellas Verona,18,5,20,56,10,0,2,0,6.86,16
 I2,30932,Liam Henderson,498,2,1,16,1245,Sampdoria,19,9,15,24,4,0,6,0,6.52,16
 I2,30675,Marco Bellich,863,2,1,14,1260,Juve Stabia,7,2,5,21,1,0,3,1,6.88,14
 I2,351191,Antonio Prisco,506,2,0,12,510,Benevento,6,3,8,11,4,0,4,1,6.62,12
@@ -2047,9 +2133,9 @@ I2,56709,Abdoul Guiébré,507,1,3,16,1425,Ascoli,20,7,19,44,36,0,6,0,6.84,16
 I2,333161,Omar Correia,801,1,3,17,1468,Pisa,23,7,19,44,23,0,1,0,6.77,17
 I2,30822,Tommaso Augello,522,1,3,17,1520,Palermo,3,1,31,43,17,0,2,0,6.93,17
 I2,30994,Salvatore Molina,1578,1,3,17,1521,Sudtirol,7,1,28,40,15,0,3,0,6.9,17
+I2,30775,Giuseppe Pezzella,520,1,2,12,944,Cremonese,2,1,16,21,4,0,2,1,6.64,12
 I2,329401,Gerard Yepes Laut,511,1,2,15,1245,Empoli,9,3,9,49,4,0,4,0,6.91,15
 I2,378799,Giovanni Giunti,870,1,1,13,816,Padova,9,5,7,24,6,0,5,0,6.61,13
-I2,30775,Giuseppe Pezzella,520,1,1,11,854,Cremonese,2,1,14,20,2,0,1,1,6.63,11
 I2,31071,Nicolò Brighenti,1584,1,1,11,922,Vicenza,3,1,5,39,0,0,6,0,6.55,11
 I2,106261,Pietro Fusi,870,1,1,15,952,Padova,15,3,15,43,16,0,7,0,6.54,15
 I2,141861,Vasco Fortes Lopes,1578,1,1,15,991,Sudtirol,25,10,16,20,22,0,3,1,6.74,15
@@ -2067,9 +2153,9 @@ I2,30788,Andrea Favilli,528,0,3,8,331,US Avellino,10,2,4,2,0,0,1,0,6.61,8
 I2,946,Melingo Mbabu,498,0,3,10,651,Sampdoria,0,0,8,37,5,0,3,0,6.55,10
 I2,381149,Daniel Tonoli,899,0,3,10,788,Modena,15,4,17,23,3,0,2,0,6.79,10
 I2,31139,Dimitri Bisoli,509,0,3,12,910,Cesena,7,0,10,33,2,0,1,0,6.43,12
-I2,343287,D. Livramento,504,0,3,17,924,Hellas Verona,21,4,15,16,10,0,4,0,6.49,17
+I2,343287,D. Livramento,504,0,3,18,950,Hellas Verona,23,5,15,16,10,0,4,0,6.51,18
 I2,30840,Luca Vignali,527,0,3,16,991,Virtus Entella,12,2,12,36,2,0,4,0,6.23,16
-I2,31211,Jari Vandeputte,520,0,3,16,1024,Cremonese,12,5,28,12,7,0,4,0,6.46,16
+I2,31211,Jari Vandeputte,520,0,3,17,1085,Cremonese,12,5,29,12,7,0,4,0,6.44,17
 I2,31738,Jacopo Petriccione,1687,0,3,15,1308,Catanzaro,9,2,25,41,4,0,5,0,7.08,15
 I2,56796,Mattia Maita,506,0,3,17,1470,Benevento,14,2,21,39,5,0,4,0,6.93,17
 I2,31517,Gianluca Frabotta,509,0,2,14,832,Cesena,13,2,11,29,10,0,3,1,6.2,14
@@ -2085,7 +2171,7 @@ I2,264481,Patrick Enrici,528,0,1,16,1414,US Avellino,6,2,7,55,2,0,1,0,6.87,16
 I2,277174,Simone Tronchin,1578,0,1,17,1465,Sudtirol,10,1,15,69,8,0,3,0,6.61,17
 I2,31616,Stefano Cella,1693,0,1,17,1513,Mantova,1,0,7,43,5,0,5,0,6.76,17
 I2,383011,Antonio David,509,0,0,5,297,Cesena,0,0,8,11,1,0,0,1,,5
-I2,30551,Nunzio Lella,504,0,0,9,454,Hellas Verona,9,5,3,15,3,0,2,1,6.35,9
+I2,30551,Nunzio Lella,504,0,0,10,464,Hellas Verona,10,5,4,16,3,0,2,1,6.31,10
 I2,327756,Thomas Sandon,1584,0,0,9,578,Vicenza,5,1,7,17,6,0,1,1,6.42,9
 I2,375953,Ruggero Frosinini,1687,0,0,11,593,Catanzaro,9,1,3,34,2,0,1,1,6.51,11
 I2,383001,Giacomo Stabile,1578,0,0,12,794,Sudtirol,3,0,2,27,2,0,4,1,6.48,12
@@ -2099,8 +2185,8 @@ I2,30850,Andrea Fulignati,520,0,0,13,1170,Cremonese,0,0,1,0,0,49,1,0,7.09,13
 I2,56390,Michael Venturi,528,0,0,15,1235,US Avellino,9,0,3,51,6,0,4,0,6.8,15
 I2,31297,Stefano Scognamillo,506,0,0,14,1260,Benevento,6,1,6,34,2,0,5,0,6.63,14
 I2,342045,Steven Nador,899,0,0,15,1312,Modena,3,0,1,55,14,0,0,0,6.96,15
-I2,169297,Andrias Edmundsson,504,0,0,15,1327,Hellas Verona,8,1,3,64,2,0,4,1,6.61,15
 I2,418940,Alessandro Nunziante,876,0,0,15,1350,Arezzo,0,0,0,0,0,41,0,0,6.32,15
+I2,169297,Andrias Edmundsson,504,0,0,16,1372,Hellas Verona,8,1,3,65,2,0,4,1,6.61,16
 I2,31251,Riccardo Gagno,1584,0,0,16,1394,Vicenza,0,0,0,1,0,64,0,0,6.85,16
 I2,47246,Leandro Chichizola,899,0,0,16,1440,Modena,0,0,2,1,0,41,1,0,6.85,16
 I2,129553,Alessandro Sorrentino,870,0,0,16,1440,Padova,0,0,1,0,0,68,2,0,7.19,16
@@ -2545,7 +2631,7 @@ T1,1588,Andreas Gianniotis,1004,0,0,15,1350,Kasimpasa,0,0,0,0,1,49,1,0,7.02,15
 T1,526,André Onana Onana,998,0,0,15,1350,Trabzonspor,0,0,2,2,0,64,2,0,7.82,15
 T1,617,Ederson Santana de Moraes,611,0,0,15,1350,Fenerbahce,0,0,2,1,0,57,2,0,7.47,15
 T1,30393,Alban-Marc Lafont,3579,0,0,16,1440,Amed SFK,0,0,0,0,2,49,3,0,6.8,16
-T2,2778,Kelechi Ịheanachọ,1003,22,4,18,1552,Bursaspor,58,34,19,6,8,0,1,0,7.77,18
+T2,2778,Kelechi Ịheanachọ,1003,22,4,19,1642,Bursaspor,61,35,22,7,8,0,1,0,7.7,19
 T2,13595,Daniel Moreno Mosquera,1001,13,4,18,1283,Kayserispor,51,25,23,11,12,0,1,0,7.44,18
 T2,48698,Taulant Seferi,1001,12,2,18,1499,Kayserispor,38,23,23,25,19,0,2,0,7.27,18
 T2,46725,Rey Manaj,1002,10,2,13,1148,Sivasspor,43,19,10,7,4,0,4,0,7.17,13
@@ -2558,11 +2644,12 @@ T2,207479,Sami Altıparmak,7395,7,1,17,915,Batman Petrolspor,23,11,4,10,6,0,3,0,
 T2,8682,Gianni Bruno,3584,7,0,15,933,Bandırmaspor,28,13,5,7,0,0,2,0,6.69,15
 T2,34525,Aleksandar Pešić,3589,6,2,12,771,Fatih Karagümrük,22,15,11,5,4,0,1,0,6.93,12
 T2,182072,Pedro Oliveira dos Santos,7395,6,0,16,886,Batman Petrolspor,21,10,19,19,8,0,8,0,6.78,16
-T2,469749,Berat Yılmaz,3577,5,4,17,1097,Ümraniyespor,17,12,18,44,10,0,2,1,6.91,17
+T2,469749,Berat Yılmaz,3577,5,4,18,1107,Ümraniyespor,17,12,18,44,10,0,2,1,6.84,18
 T2,62510,Benhur Keser,1001,5,3,16,1075,Kayserispor,25,15,18,30,9,0,1,0,6.79,16
+T2,21320,Amine Boutrah,1003,5,3,17,1384,Bursaspor,36,18,29,21,41,0,1,0,7.36,17
 T2,37182,Sander van de Streek,1005,5,3,18,1506,Antalyaspor,34,11,18,41,10,0,1,0,6.69,18
 T2,66021,Guélor Kanga Kaku,7402,5,2,13,1061,Esenler Erokspor,17,9,22,17,2,0,5,0,7.45,13
-T2,25595,Cèbio Soukou,3577,5,2,14,1167,Ümraniyespor,21,15,22,6,12,0,1,0,6.98,14
+T2,25595,Cèbio Soukou,3577,5,2,15,1257,Ümraniyespor,21,15,22,7,13,0,1,0,6.91,15
 T2,700,Olarenwaju Kayode,6533,5,2,18,1403,Mardin 1969,22,8,11,9,6,0,1,0,6.79,18
 T2,624480,Y. Uzunoglu,7414,5,1,16,834,Muğlaspor,22,10,11,13,4,0,5,0,6.69,16
 T2,505904,Alieu Cham,3578,5,1,18,1165,Istanbulspor,32,14,28,25,15,0,2,0,7.1,18
@@ -2572,7 +2659,6 @@ T2,631627,Traore Ahmed,3589,4,4,17,1299,Fatih Karagümrük,32,12,18,45,23,0,6,0,
 T2,342038,Felix Afena-Gyan,17259,4,3,17,1080,Iğdır FK,27,15,16,33,18,0,3,1,6.86,17
 T2,14346,Tonio Teklić,6533,4,3,17,1088,Mardin 1969,18,6,25,38,11,0,5,0,6.98,17
 T2,83824,Mickaël Biron,7395,4,3,17,1256,Batman Petrolspor,26,14,16,40,23,0,2,0,6.72,17
-T2,21320,Amine Boutrah,1003,4,3,16,1294,Bursaspor,32,16,27,20,36,0,1,0,7.3,16
 T2,182155,Ege Bilsel,3583,4,3,18,1441,Bodrum FK,21,11,19,41,17,0,1,0,6.88,18
 T2,128920,Batuhan Kör,3605,4,2,16,683,Sarıyer,9,6,6,5,3,0,2,0,6.76,15
 T2,118347,Oluwatosin Kehinde,3584,4,2,17,1166,Bandırmaspor,18,7,17,19,25,0,1,0,6.94,17
@@ -2581,10 +2667,10 @@ T2,182759,Mamady Diarra,7414,4,2,18,1295,Muğlaspor,17,10,16,21,14,0,1,0,6.79,18
 T2,50244,Kubilay Kanatsızkuş,7402,4,1,14,848,Esenler Erokspor,27,12,7,13,5,0,0,0,6.99,14
 T2,50180,Serdar Gürler,17259,4,1,13,959,Iğdır FK,21,13,16,14,13,0,3,0,6.71,13
 T2,31237,Giovanni Crociata,17259,4,1,17,1471,Iğdır FK,18,7,28,33,7,0,7,0,6.86,17
-T2,62212,Tomislav Glumac,3577,4,1,17,1530,Ümraniyespor,13,8,6,33,0,0,4,0,7.05,17
+T2,62212,Tomislav Glumac,3577,4,1,18,1620,Ümraniyespor,13,8,6,38,0,0,4,0,7.05,18
 T2,177914,Ahmet Sağat,1005,4,0,15,539,Antalyaspor,10,4,2,6,3,0,1,0,6.72,15
 T2,445457,Berkay Aslan,3583,4,0,10,596,Bodrum FK,13,9,11,9,5,0,0,0,7.04,10
-T2,10497,Lincoln Oliveira dos Santos,1003,3,7,15,1315,Bursaspor,27,12,33,29,7,0,2,1,7.21,15
+T2,10497,Lincoln Oliveira dos Santos,1003,3,8,16,1405,Bursaspor,29,13,39,32,8,0,2,1,7.24,16
 T2,11307,Zdravko Minchev Dimitrov,6533,3,5,18,1499,Mardin 1969,22,14,32,40,26,0,3,0,7.19,18
 T2,50234,Yusuf Erdoğan,7402,3,4,17,1052,Esenler Erokspor,20,12,18,13,4,0,2,0,6.82,17
 T2,636302,A. Badji,3584,3,3,12,641,Bandırmaspor,10,6,7,10,5,0,0,0,6.86,12
@@ -2600,7 +2686,7 @@ T2,27249,Rogerio Conceicao do Rosario,3601,3,1,17,1353,Pendikspor,29,15,11,16,10
 T2,1267,Yassine Benrahou,3597,2,4,18,1454,Manisa FK,24,12,42,25,19,0,4,0,6.97,18
 T2,66976,Driton Camaj,7414,2,3,15,642,Muğlaspor,19,8,8,18,4,0,4,0,6.74,15
 T2,298127,Mamadi Caba Camará,1001,2,3,17,912,Kayserispor,16,7,15,17,7,0,5,0,6.72,17
-T2,40577,Santeri Hostikka,3577,2,3,17,1232,Ümraniyespor,23,13,27,23,15,0,2,0,7.0,17
+T2,40577,Santeri Hostikka,3577,2,3,18,1257,Ümraniyespor,23,13,27,23,15,0,2,0,6.96,18
 T2,575388,K. Donertas,3584,2,2,17,1276,Bandırmaspor,14,8,9,58,8,0,2,0,6.52,17
 T2,443,Emre Akbaba,3589,2,1,18,1475,Fatih Karagümrük,35,14,38,35,18,0,2,0,6.86,18
 T2,62848,Bekir Karadeniz,3601,2,1,17,1492,Pendikspor,23,11,28,63,7,0,5,0,6.98,17
@@ -2609,7 +2695,7 @@ T2,640117,E. Mendy,3578,2,0,16,1259,Istanbulspor,15,4,7,57,3,0,4,0,6.88,16
 T2,368149,Yusuf Sertkaya,3583,2,0,18,1484,Bodrum FK,10,3,9,55,10,0,2,0,6.71,18
 T2,63285,Metehan Mert,7395,2,0,17,1524,Batman Petrolspor,11,4,4,31,2,0,5,1,6.84,17
 T2,49907,Rahman Çağıran,7395,1,4,9,364,Batman Petrolspor,11,2,16,11,1,0,2,0,7.02,8
-T2,161880,Muhammet Taşçı,3577,1,4,14,552,Ümraniyespor,11,4,11,13,16,0,0,0,6.76,14
+T2,161880,Muhammet Taşçı,3577,1,4,15,617,Ümraniyespor,11,4,12,13,17,0,0,0,6.72,15
 T2,70524,Hakan Yeşil,3601,1,4,18,1509,Pendikspor,21,4,31,44,18,0,3,0,6.64,18
 T2,50221,Burak Kapacak,1002,1,3,17,874,Sivasspor,13,3,23,17,12,0,1,0,6.51,16
 T2,41523,Pedro Barbosa Moreira,1005,1,3,16,1361,Antalyaspor,12,3,24,36,5,0,2,0,7.0,16
@@ -2634,9 +2720,10 @@ T2,301479,Furkan Doğan,3601,1,0,12,655,Pendikspor,6,3,7,16,8,0,0,1,6.37,12
 T2,436370,Kamil Fidan,1002,1,0,11,791,Sivasspor,4,2,8,25,6,0,2,1,6.57,11
 T2,2447,Luis Del Pino Mago,7414,1,0,14,1225,Muğlaspor,8,2,5,34,3,0,3,2,6.65,14
 T2,91159,Samuel Abifade,3601,1,0,16,1319,Pendikspor,11,3,9,50,14,0,1,1,6.66,16
-T2,107633,Oğuz Yıldırım,3577,1,0,16,1410,Ümraniyespor,7,3,11,40,12,0,2,1,6.71,16
+T2,107633,Oğuz Yıldırım,3577,1,0,17,1500,Ümraniyespor,7,3,11,43,12,0,2,1,6.68,17
 T2,144592,Mustafa Şengül,6533,1,0,17,1512,Mardin 1969,13,2,10,52,2,0,4,1,6.94,17
 T2,62474,Gökcan Kaya,17259,1,0,18,1531,Iğdır FK,16,4,23,61,11,0,3,0,6.64,18
+T2,119112,Andrej Đokanović,3577,1,0,19,1646,Ümraniyespor,11,5,6,57,9,0,1,0,6.71,19
 T2,364597,Jin-Ho Jo,7395,0,6,17,1467,Batman Petrolspor,9,4,12,46,16,0,5,1,6.61,17
 T2,61999,Erkam Develi,3595,0,5,13,869,Keçiörengücü,12,4,23,15,4,0,1,0,6.89,13
 T2,349486,Joao de Sousa Moreira Cruz,3583,0,5,12,929,Bodrum FK,6,1,27,21,3,0,1,0,6.83,12
@@ -2648,16 +2735,16 @@ T2,50015,Moryké Fofana,3595,0,2,16,663,Keçiörengücü,18,7,16,9,20,0,0,0,6.66
 T2,50059,Çağtay Kurukalıp,3589,0,2,13,874,Fatih Karagümrük,2,1,9,28,3,0,1,1,6.44,13
 T2,128444,Tenton Yenne,6342,0,2,12,1012,Vanspor,27,13,15,21,18,0,1,0,6.63,12
 T2,151964,Kadir Yurdakul,3597,0,2,15,1157,Manisa FK,1,0,15,60,10,0,4,0,6.58,15
-T2,62029,Serkan Göksu,3577,0,2,18,1252,Ümraniyespor,9,2,19,44,2,0,3,1,6.72,18
+T2,62029,Serkan Göksu,3577,0,2,19,1336,Ümraniyespor,9,2,20,45,2,0,4,1,6.7,19
 T2,281283,Dean Liço,3584,0,2,17,1346,Bandırmaspor,17,5,13,58,6,0,6,0,6.74,17
-T2,122703,Juergen Elitim Sepúlveda,1003,0,2,17,1364,Bursaspor,11,2,20,43,15,0,3,0,7.15,17
+T2,122703,Juergen Elitim Sepúlveda,1003,0,2,18,1448,Bursaspor,11,2,21,46,15,0,3,0,7.15,18
 T2,333551,Berşan Yavuzay,3583,0,2,17,1483,Bodrum FK,6,1,8,52,3,0,5,0,6.64,17
 T2,61870,Murat Paluli,1002,0,1,11,873,Sivasspor,1,0,5,33,6,0,1,1,6.32,11
 T2,61816,Rahmetullah Berişbek,1003,0,1,16,985,Bursaspor,1,1,5,40,2,0,1,1,6.72,16
 T2,128972,Kerem Kalafat,3601,0,1,15,1185,Pendikspor,5,1,19,35,5,0,4,1,6.6,15
 T2,61859,Akın Alkan,3584,0,1,15,1350,Bandırmaspor,0,0,1,0,0,39,0,0,6.68,15
 T2,20866,Birama Touré,3597,0,1,17,1440,Manisa FK,11,0,6,49,3,0,5,0,6.67,17
-T2,50022,Cihan Topaloğlu,3577,0,1,18,1620,Ümraniyespor,1,0,1,0,0,54,1,0,6.9,18
+T2,50022,Cihan Topaloğlu,3577,0,1,19,1710,Ümraniyespor,1,0,1,0,0,64,1,0,6.97,19
 T2,182271,Alperen Selvi,17259,0,0,3,138,Iğdır FK,0,0,1,5,0,0,0,1,,3
 T2,347679,Efe-Kaan Sihlaroğlu,17259,0,0,9,186,Iğdır FK,4,1,2,11,7,0,0,1,6.42,9
 T2,490628,Clinton Duodu,1002,0,0,9,255,Sivasspor,1,0,2,9,2,0,1,1,6.28,9
@@ -2671,11 +2758,9 @@ T2,61982,Çağlar Akbaba,7395,0,0,9,810,Batman Petrolspor,0,0,0,0,0,27,0,0,7.13,
 T2,431993,Mamadou Cissokho,7395,0,0,14,848,Batman Petrolspor,4,0,4,38,8,0,0,1,6.46,14
 T2,56114,Emmanouil Siopis,3589,0,0,14,992,Fatih Karagümrük,4,2,10,41,9,0,3,1,6.67,14
 T2,3629,Jurgen Çelhaka,7414,0,0,16,1024,Muğlaspor,0,0,4,26,4,0,7,1,6.44,16
-T2,1179,Đorđe Denić,6533,0,0,17,1040,Mardin 1969,11,2,14,54,7,0,2,0,6.63,17
 T2,8649,Rémi Mulumba,3584,0,0,17,1060,Bandırmaspor,4,1,8,37,5,0,6,0,6.68,17
 T2,62193,Mehmet Özcan,6342,0,0,16,1136,Vanspor,3,0,8,56,3,0,5,0,6.29,16
 T2,162001,Işık Arslan,3605,0,0,15,1173,Sarıyer,4,1,5,65,5,0,3,0,6.76,15
-T2,180736,Emre Kaplan,3583,0,0,17,1177,Bodrum FK,6,0,5,54,3,0,3,0,6.59,17
 T2,351785,Mehmet Erdoğan,3595,0,0,14,1260,Keçiörengücü,0,0,0,0,0,47,2,0,7.34,14
 T2,49839,Mert Çelik,1002,0,0,17,1276,Sivasspor,6,0,3,39,1,0,5,0,6.53,17
 T2,286671,Baba Alhassan,6533,0,0,16,1284,Mardin 1969,13,2,9,53,11,0,5,1,6.6,16
