@@ -252,17 +252,17 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 12/12/2026,15:00,Wolves,Millwall,post,1
 13/12/2026,14:00,Lincoln,Norwich,post,1
 18/12/2026,20:00,West Brom,Sheffield United,post,1
-19/12/2026,12:30,Birmingham,West Ham,in,1
-19/12/2026,12:30,Bristol City,Cardiff,in,1
-19/12/2026,12:30,Millwall,Charlton,in,1
-19/12/2026,12:30,Swansea,Preston,in,1
-19/12/2026,12:30,Watford,Bolton,in,1
-19/12/2026,15:00,Burnley,Stoke,pre,1
-19/12/2026,15:00,Derby,Lincoln,pre,1
-19/12/2026,15:00,Middlesbrough,Portsmouth,pre,1
-19/12/2026,15:00,Norwich,Wolves,pre,1
-19/12/2026,15:00,Southampton,Blackburn,pre,1
-19/12/2026,15:00,Wrexham,QPR,pre,1
+19/12/2026,12:30,Birmingham,West Ham,post,1
+19/12/2026,12:30,Bristol City,Cardiff,post,1
+19/12/2026,12:30,Millwall,Charlton,post,1
+19/12/2026,12:30,Swansea,Preston,post,1
+19/12/2026,12:30,Watford,Bolton,post,1
+19/12/2026,15:00,Burnley,Stoke,in,1
+19/12/2026,15:00,Derby,Lincoln,in,1
+19/12/2026,15:00,Middlesbrough,Portsmouth,in,1
+19/12/2026,15:00,Norwich,Wolves,in,1
+19/12/2026,15:00,Southampton,Blackburn,in,1
+19/12/2026,15:00,Wrexham,QPR,in,1
 26/12/2026,12:30,Bolton,Burnley,pre,1
 26/12/2026,12:30,Sheffield United,Middlesbrough,pre,1
 26/12/2026,15:00,Blackburn,Birmingham,pre,1

@@ -149,10 +149,10 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 13/12/2026,16:30,Coventry,Aston Villa,post,1
 13/12/2026,19:00,Crystal Palace,Man United,post,1
 14/12/2026,20:00,Hull,Tottenham,post,1
-19/12/2026,12:30,Brentford,Newcastle,in,1
-19/12/2026,15:00,Bournemouth,Coventry,pre,1
-19/12/2026,15:00,Leeds,Fulham,pre,1
-19/12/2026,15:00,Man City,Hull,pre,1
+19/12/2026,12:30,Brentford,Newcastle,post,1
+19/12/2026,15:00,Bournemouth,Coventry,in,1
+19/12/2026,15:00,Leeds,Fulham,in,1
+19/12/2026,15:00,Man City,Hull,in,1
 19/12/2026,17:30,Liverpool,Tottenham,pre,1
 20/12/2026,14:00,Brighton,Ipswich,pre,1
 20/12/2026,14:00,Nott'm Forest,Everton,pre,1
