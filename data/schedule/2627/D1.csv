@@ -117,11 +117,11 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 13/12/2026,16:30,Hoffenheim,Bayern Munich,post,1
 13/12/2026,18:30,Werder Bremen,Leverkusen,post,1
 18/12/2026,19:30,Bayern Munich,Werder Bremen,post,1
-19/12/2026,14:30,Leverkusen,Ein Frankfurt,in,1
-19/12/2026,14:30,Augsburg,Paderborn,in,1
-19/12/2026,14:30,Elversberg,Hamburg,in,1
-19/12/2026,14:30,Mainz,FC Koln,in,1
-19/12/2026,17:30,RB Leipzig,Dortmund,pre,1
+19/12/2026,14:30,Leverkusen,Ein Frankfurt,post,1
+19/12/2026,14:30,Augsburg,Paderborn,post,1
+19/12/2026,14:30,Elversberg,Hamburg,post,1
+19/12/2026,14:30,Mainz,FC Koln,post,1
+19/12/2026,17:30,RB Leipzig,Dortmund,in,1
 20/12/2026,14:30,Freiburg,Stuttgart,pre,1
 20/12/2026,16:30,Union Berlin,Hoffenheim,pre,1
 20/12/2026,18:30,Schalke 04,M'gladbach,pre,1
