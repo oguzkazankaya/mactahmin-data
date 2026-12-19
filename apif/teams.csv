@@ -100,7 +100,7 @@ ApiId,ApiName,League,Cup
 101,Grenoble,Grenoble,Grenoble
 102,Nancy,Nancy,AS Nancy Lorraine
 103,Orleans,,Orléans
-104,RED Star FC 93,Red Star,
+104,RED Star FC 93,Red Star,Red Star
 105,Valenciennes,Valenciennes,Valenciennes
 106,Stade Brestois 29,Brest,Brest
 107,Chateauroux,,Chateauroux
@@ -929,6 +929,7 @@ ApiId,ApiName,League,Cup
 8899,Plymouth Parkway,,Plymouth Parkway
 8928,Sheppey United,,Sheppey United
 9010,Worcester City,,Worcester City
+9238,Gobelins,,Gobelins
 9246,Trélissac,,Trelissac FC
 9254,Chasselay MDA,,GOAL FC
 9267,Boulay,,CA Boulay
@@ -1103,6 +1104,7 @@ ApiId,ApiName,League,Cup
 13688,Juventus Papus,,Juventus Papus
 13691,Koetzingue,,Koetzingue
 13710,Saint-Brieuc,,Saint-Brieuc
+13714,Tremblay,,Tremblay
 13723,Corte,,Corte
 13736,Marmande,,Marmande
 13744,Périgny,,FC Périgny
