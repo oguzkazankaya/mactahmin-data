@@ -611,6 +611,7 @@ ApiId,ApiName,League,Cup
 2995,Eswatini,,Esvatini
 3008,Aiglon,,Aiglon
 3010,Anglet Genets,,Anglet Genets
+3011,Angoulême,,Angoulême
 3012,Annecy,Annecy,Annecy
 3016,Avenir Foot Lozère,,Avenir Foot Lozere
 3022,Bergerac,,Bergerac Périgord FC
@@ -630,7 +631,7 @@ ApiId,ApiName,League,Cup
 3067,Lannion,,Lannion
 3068,Le Poiré sur Vie,,Le Poire SV
 3069,Le Puy Foot,,Le Puy
-3071,Limonest,,Nimes
+3071,Limonest,,Limonest
 3073,Louhans-Cuiseaux,,Louhans-Cuiseaux
 3083,Montluçon,,Montlucon Football
 3090,Olympique Marcquois,,Olympique Marcquois
@@ -643,7 +644,7 @@ ApiId,ApiName,League,Cup
 3109,Saint-Omer,,Saint-Omer
 3113,Sarreguemines,,Sarreguemines
 3115,St Maur Lusitanos,,US Lusitanos Saint-Maur
-3117,St-Pryvé St-Hilaire,,Nimes
+3117,St-Pryvé St-Hilaire,,St-Pryvé St-Hilaire
 3119,Stade Pontivy,,Stade Pontivy
 3123,Thaon,,ES Thaon
 3127,USSA Vertou,,Vertou
@@ -673,7 +674,7 @@ ApiId,ApiName,League,Cup
 3218,Racing Colombes 92,,Racing Club de France
 3220,Romorantin,,Romorantin
 3221,Rouen,,Rouen
-3226,Senlis,,Seyssinet-Pariset
+3226,Senlis,,Senlis
 3227,Seyssinet-Pariset,,Seyssinet-Pariset
 3228,Stade Bordelais,,Stade Bordelais
 3229,Stade Briochin,,Stade Briochin
@@ -1112,6 +1113,7 @@ ApiId,ApiName,League,Cup
 13723,Corte,,Corte
 13736,Marmande,,Marmande
 13744,Périgny,,FC Périgny
+13748,Saint-Pauloise,,Saint-Pauloise
 13803,Vesoul,,Vesoul
 13976,Sabah FA,,Sabah FK
 14281,Drita,,Drita Gjilan
@@ -1176,6 +1178,7 @@ ApiId,ApiName,League,Cup
 20440,Atlético Lugones,,Atlético Lugones
 20449,Turégano,,Turégano
 20450,Universitario FC,,Universitario FC
+20573,La Tamponnaise,,La Tamponnaise
 20581,SA Mérignac,,Sport Athlétique Mérignacais
 20601,Le Pays du Valois,,Le Pays Du Valois
 21035,Tokat Bld Plevnespor,,Tokat Belediye
@@ -1303,6 +1306,7 @@ ApiId,ApiName,League,Cup
 28622,Cheruy,,Pont-de-Cheruy
 28623,Claira/Laurent,,Claira/Laurent
 28624,Fecamp,,USF Fecamp
+28625,Contres,,Contres
 28626,Firminy,,Firminy
 28627,Horizon Patho,,Horizon Patho
 28628,Kellermann,,Saint-Die Kellermann
