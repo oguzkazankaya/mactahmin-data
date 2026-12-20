@@ -140,9 +140,9 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 19/12/2026,12:00,St Pauli,Hertha,post,1
 19/12/2026,12:00,Wolfsburg,Bielefeld,post,1
 19/12/2026,19:30,Bochum,Magdeburg,post,1
-20/12/2026,12:30,Darmstadt,Greuther Furth,in,1
-20/12/2026,12:30,Hannover,Kaiserslautern,in,1
-20/12/2026,12:30,Heidenheim,Braunschweig,in,1
+20/12/2026,12:30,Darmstadt,Greuther Furth,post,1
+20/12/2026,12:30,Hannover,Kaiserslautern,post,1
+20/12/2026,12:30,Heidenheim,Braunschweig,post,1
 15/01/2027,17:30,Bielefeld,Hannover,pre,1
 15/01/2027,17:30,Greuther Furth,Karlsruhe,pre,1
 16/01/2027,12:00,Braunschweig,St Pauli,pre,1
