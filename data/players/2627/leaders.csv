@@ -2528,15 +2528,16 @@ SP1,47527,Stole Dimitrievski,532,0,0,17,1530,Valencia,0,0,1,0,0,64,2,0,6.86,17
 SP1,29,Jan Oblak,530,0,0,18,1620,Atlético Madrid,0,0,0,1,0,47,0,0,6.77,18
 SP2,184861,Diego Pertejo Canseco,713,10,4,19,1348,Córdoba,47,22,20,18,13,0,4,0,7.08,19
 SP2,440339,Adrián Arnuncio Baquerín,720,10,1,15,1107,Real Valladolid,22,16,13,13,15,0,0,0,7.25,15
+SP2,554288,A. Marin,9571,10,1,19,1472,RC Celta Fortuna,41,17,12,5,6,0,4,0,6.91,19
 SP2,25717,Israel Suero Fernández,5254,9,3,15,1009,Castellón,27,13,23,19,18,0,1,0,7.55,15
 SP2,47581,Enrique Gallego Puigsech,719,9,1,16,1267,Tenerife,45,15,13,22,7,0,5,1,7.04,16
-SP2,554288,A. Marin,9571,9,1,18,1382,RC Celta Fortuna,39,16,12,5,6,0,3,0,6.87,18
 SP2,47494,Miguel de la Fuente Escudero,723,9,1,19,1496,Almería,41,18,13,14,8,0,1,0,7.05,19
 SP2,437971,Antonio Cordero Campillo,724,7,5,19,1472,Cádiz,40,16,25,21,11,0,2,0,7.03,19
 SP2,161670,Vladyslav Vanat,547,7,2,14,1038,Girona,25,13,10,6,4,0,1,0,7.07,14
 SP2,14488,Adrián Fuentes González,798,7,1,18,1500,Mallorca,31,14,9,2,26,0,3,1,6.75,18
 SP2,162033,Sergio Arribas Calvo,723,6,5,16,1270,Almería,25,11,37,23,13,0,0,0,7.27,16
 SP2,281795,Yáser Asprilla Martínez,547,6,2,16,900,Girona,28,12,29,14,16,0,2,0,7.23,16
+SP2,47321,Roberto López Alcaide,9692,6,1,13,664,Eldense,35,18,13,14,4,0,1,0,7.05,13
 SP2,514913,Hugo López Cortés,8157,6,1,16,966,FC Andorra,26,12,8,17,7,0,0,0,7.01,16
 SP2,290482,Jorge Pascual Medina,715,6,1,18,988,Granada,37,13,11,8,4,0,4,0,6.92,18
 SP2,191151,Ousmane Camara,5254,6,1,14,1202,Castellón,34,19,11,15,15,0,2,0,6.86,14
@@ -2565,7 +2566,6 @@ SP2,46848,Carlos Hernández Alarcón,10139,4,1,18,1543,Ceuta,21,4,6,35,2,0,5,0,6
 SP2,185533,Antonio Casas Marín,731,4,0,7,214,Sporting Gijón,9,5,1,4,2,0,0,0,,7
 SP2,336554,Victor Barberá Romero,720,4,0,14,341,Real Valladolid,17,11,7,5,4,0,1,0,6.84,14
 SP2,402168,Arkaitz Mariezkurrena,9585,4,0,17,542,Real Sociedad II,14,6,5,11,6,0,2,1,6.72,17
-SP2,47321,Roberto López Alcaide,9692,4,0,12,588,Eldense,32,16,11,13,4,0,1,0,6.83,12
 SP2,445025,Víctor Fernández Durán,720,3,7,18,1170,Real Valladolid,31,12,24,33,19,0,4,1,6.95,18
 SP2,20641,Julien Ponceau,720,3,6,18,1486,Real Valladolid,14,6,23,44,11,0,5,0,7.06,18
 SP2,279482,Brian Kibambe Cipenga,723,3,4,17,1134,Almería,17,6,19,29,48,0,2,0,6.9,17
@@ -2577,7 +2577,7 @@ SP2,179153,Javier Martón Ansó,545,3,2,18,790,Eibar,26,14,6,5,2,0,2,0,6.64,18
 SP2,445881,Lander Astiazarán Escabias,9585,3,2,16,1249,Real Sociedad II,38,12,17,29,12,0,3,0,6.61,16
 SP2,481993,Valentín Pezzolesi,534,3,2,17,1525,Las Palmas,12,5,5,76,13,0,5,0,6.88,17
 SP2,47419,José Arnáiz Díaz,715,3,1,17,1144,Granada,23,15,21,11,8,0,0,0,6.78,17
-SP2,554286,O. Marcos,9571,3,1,16,1181,RC Celta Fortuna,30,19,19,16,17,0,5,0,6.77,16
+SP2,554286,O. Marcos,9571,3,1,17,1271,RC Celta Fortuna,30,19,20,17,17,0,5,0,6.73,17
 SP2,201830,Agustín Sienra,5254,3,1,17,1487,Castellón,11,3,5,49,6,0,2,0,7.16,17
 SP2,182522,Guillermo Rosas Alonso,731,3,1,18,1603,Sporting Gijón,17,9,12,74,8,0,5,0,6.86,18
 SP2,403561,Gorka Carrera Zarranz,9585,3,0,16,1080,Real Sociedad II,19,6,1,5,11,0,2,1,6.65,16
@@ -2593,9 +2593,9 @@ SP2,47414,Gerard Gumbau Garriga,715,2,3,18,1527,Granada,21,6,31,61,9,0,5,0,7.13,
 SP2,181218,Álex Sala Herrero,798,2,3,19,1584,Mallorca,40,18,39,33,12,0,3,0,6.9,19
 SP2,288384,Mikel Goti López,718,2,2,15,1148,Real Oviedo,25,13,37,21,28,0,2,0,6.97,15
 SP2,449128,Quim Junyent Casanova,723,2,2,18,1240,Almería,6,5,19,38,13,0,3,1,6.78,18
+SP2,47002,Fidel Chaves de la Torre,9692,2,1,15,1085,Eldense,12,6,37,13,9,0,3,0,6.66,15
 SP2,329911,Albert Orriols Cerarols,9593,2,1,14,1198,CD Sabadell,8,3,14,42,1,0,5,1,6.76,14
 SP2,182166,Ismael Ruiz Sánchez,713,2,1,18,1615,Córdoba,12,5,7,81,3,0,2,1,6.9,18
-SP2,47002,Fidel Chaves de la Torre,9692,2,0,14,1024,Eldense,12,6,33,12,9,0,3,0,6.63,14
 SP2,462992,Ángel Arcos Cadilla,9571,2,0,17,1263,RC Celta Fortuna,29,11,24,14,36,0,1,0,6.73,17
 SP2,181726,Óscar Sanz Naval,9593,2,0,18,1446,CD Sabadell,15,4,6,79,2,0,9,0,6.52,18
 SP2,178941,Rubén González Alves,713,2,0,18,1449,Córdoba,7,3,1,62,1,0,4,0,6.73,18
@@ -2618,22 +2618,21 @@ SP2,128035,Sergio Ortuño Díaz,722,1,1,18,1422,Albacete,10,3,25,44,2,0,5,1,6.78
 SP2,46738,Martin Valjent,798,1,1,16,1428,Mallorca,3,1,5,38,0,0,2,0,7.12,16
 SP2,336557,Aleix Garrido Cañizares,545,1,1,19,1473,Eibar,10,6,21,40,26,0,3,0,7.01,19
 SP2,122567,José Zalazar Martínez,10139,1,1,18,1544,Ceuta,40,13,32,21,22,0,5,0,6.59,18
-SP2,551358,Barri,5254,1,1,19,1554,Castellón,10,2,24,58,15,0,2,0,7.0,19
 SP2,189866,John Nwankwo Donald Okeh,798,1,0,8,559,Mallorca,4,2,4,29,0,0,3,1,7.0,8
 SP2,161968,Cedric Teguia Noubi,10139,1,0,11,655,Ceuta,13,4,10,18,6,0,2,1,6.46,11
-SP2,325140,Justin Smith,9692,1,0,16,1339,Eldense,7,3,12,53,12,0,7,0,6.68,16
 SP2,1565,Edgar González Estrada,9593,1,0,16,1358,CD Sabadell,9,3,2,49,6,0,8,1,6.46,16
 SP2,327489,Marc Domènech Costa,8157,1,0,18,1361,FC Andorra,10,1,23,56,24,0,9,0,6.76,18
 SP2,46733,Antonio Raíllo Arenas,798,1,0,17,1364,Mallorca,12,2,4,40,1,0,4,0,7.18,17
-SP2,440586,Adrià Capdevila Puigmal,9571,1,0,17,1379,RC Celta Fortuna,8,4,8,57,13,0,8,0,6.5,17
 SP2,131535,José Suárez Suárez,534,1,0,16,1391,Las Palmas,5,2,1,36,1,0,6,0,6.69,16
 SP2,410841,Kazunari Kita,9585,1,0,16,1404,Real Sociedad II,5,2,2,34,1,0,3,1,6.62,16
+SP2,440586,Adrià Capdevila Puigmal,9571,1,0,18,1424,RC Celta Fortuna,9,4,10,60,13,0,8,0,6.51,18
+SP2,325140,Justin Smith,9692,1,0,17,1429,Eldense,7,3,13,57,13,0,8,0,6.67,17
 SP2,548670,I. Gonzalez,547,1,0,18,1429,Girona,11,3,17,50,14,0,6,0,6.7,18
 SP2,47485,Rubén Alcaraz Jiménez,715,1,0,18,1478,Granada,18,4,8,62,3,0,5,0,6.8,18
 SP2,298064,David Torres Ortiz,720,1,0,18,1620,Real Valladolid,8,2,4,41,1,0,4,1,6.8,18
 SP2,181222,Ton Ripoll i Molera,9593,0,4,19,1485,CD Sabadell,13,3,36,36,5,0,3,0,6.66,19
 SP2,183107,Kialy Koné,10139,0,3,10,470,Ceuta,8,0,13,6,10,0,2,0,6.74,10
-SP2,162030,Jorge Martín Camuñas,9692,0,3,14,756,Eldense,9,3,25,11,4,0,2,0,6.68,14
+SP2,162030,Jorge Martín Camuñas,9692,0,3,15,846,Eldense,10,3,26,11,4,0,3,0,6.63,15
 SP2,394573,Adrian Liso Lahoz,798,0,3,19,1133,Mallorca,12,2,10,39,11,0,4,0,6.64,19
 SP2,47279,Iñigo Córdoba Querejeta,5254,0,3,17,1176,Castellón,9,3,19,62,6,0,5,0,6.73,17
 SP2,214292,Quadri Liameed,9593,0,3,16,1206,CD Sabadell,9,3,13,47,15,0,3,0,6.58,16
@@ -2641,15 +2640,17 @@ SP2,297869,Iñaki González Zambrano,534,0,2,12,633,Las Palmas,1,0,8,29,1,0,4,1,
 SP2,330436,David Jiménez Corredor,718,0,2,11,668,Real Oviedo,6,1,9,22,0,0,6,0,6.57,11
 SP2,386187,Hugo Solozábal Granados,8157,0,2,13,820,FC Andorra,15,5,9,20,5,0,5,1,6.47,13
 SP2,380261,Marcos Luna Ruiz,723,0,2,18,1064,Almería,5,1,14,39,7,0,6,0,6.68,18
-SP2,284057,Joel López Salguero,9571,0,2,17,1242,RC Celta Fortuna,4,1,17,58,6,0,6,0,6.62,17
 SP2,46929,José Corpas Serna,722,0,2,16,1269,Albacete,27,13,15,33,13,0,2,1,6.52,16
+SP2,284057,Joel López Salguero,9571,0,2,18,1286,RC Celta Fortuna,4,1,17,60,6,0,6,0,6.58,18
 SP2,46824,Iván Alejo Peralta,720,0,2,17,1456,Real Valladolid,6,0,18,72,15,0,10,0,6.6,17
 SP2,548653,J. Priego,9593,0,2,19,1571,CD Sabadell,30,10,30,41,24,0,2,0,6.69,19
 SP2,182622,Aritz Aldasoro Sarriegi,718,0,1,10,591,Real Oviedo,6,0,6,33,5,0,1,1,6.41,10
 SP2,419912,Omar Sadik,10139,0,1,14,730,Ceuta,24,6,12,16,10,0,2,1,6.53,14
 SP2,107148,Ignasi Vilarrasa Palacios,9580,0,1,15,822,Burgos,8,3,5,19,12,0,0,1,6.36,15
+SP2,561063,P. Meixus,9571,0,1,16,854,RC Celta Fortuna,9,4,2,15,4,0,2,2,6.27,16
 SP2,371929,Efe Akman,8157,0,1,18,1152,FC Andorra,11,5,6,31,8,0,7,0,6.7,18
 SP2,47075,Alberto Jiménez Benítez,5254,0,1,17,1469,Castellón,6,0,5,50,3,0,5,0,7.07,17
+SP2,585415,K. Ribes,9571,0,1,18,1484,RC Celta Fortuna,5,1,10,53,10,0,6,0,6.5,18
 SP2,158,Paulo Gazzaniga Farias,547,0,1,19,1636,Girona,0,0,1,0,2,64,0,1,7.05,19
 SP2,46682,Carlos Neva Tey,722,0,1,19,1690,Albacete,5,2,8,64,5,0,3,0,6.44,19
 SP2,162473,Arnau Tenas Ureña,798,0,1,19,1710,Mallorca,0,0,1,2,0,51,1,0,7.06,19
@@ -2671,7 +2672,6 @@ SP2,182700,Albert Caparrós Guzmán,10139,0,0,8,659,Ceuta,7,1,3,26,1,0,1,1,6.28,
 SP2,384861,Aboubaka Souhmahoro,798,0,0,11,664,Mallorca,5,0,2,24,6,0,3,1,6.72,11
 SP2,35,Francisco Montero Rubio,537,0,0,9,686,Leganés,4,1,2,21,2,0,2,1,6.34,9
 SP2,355327,José Català Vázquez,9593,0,0,17,756,CD Sabadell,4,1,2,26,0,0,2,1,6.35,17
-SP2,561063,P. Meixus,9571,0,0,15,792,RC Celta Fortuna,9,4,1,13,4,0,2,2,6.24,15
 SP2,387097,Alejandro Lizancos Saldaña,9580,0,0,12,910,Burgos,12,3,7,57,8,0,2,1,6.43,12
 SP2,104828,Diego Alende López,8157,0,0,14,978,FC Andorra,7,2,2,33,2,0,7,1,6.31,14
 SP2,308346,Alberto Flores López,715,0,0,12,1080,Granada,0,0,1,1,0,48,0,0,7.15,12
@@ -2689,10 +2689,10 @@ SP2,24026,Jérémy Mellot,5254,0,0,18,1522,Castellón,1,0,7,57,6,0,3,1,7.01,18
 SP2,46698,José Caro Díaz,534,0,0,18,1601,Las Palmas,0,0,1,1,0,53,0,0,6.77,18
 SP2,208117,David Rodríguez Ramos,719,0,0,18,1606,Tenerife,7,1,7,67,8,0,5,0,6.67,18
 SP2,46871,Daniel Martín Fernández,719,0,0,18,1615,Tenerife,0,0,0,0,2,39,1,1,6.5,18
-SP2,286623,Jorge Carrillo Balea,9571,0,0,18,1620,RC Celta Fortuna,0,0,1,1,0,64,0,0,6.85,18
 SP2,46673,Aarón Escandell Banacloche,718,0,0,18,1620,Real Oviedo,0,0,0,0,0,59,2,0,6.91,18
 SP2,1684,Andrés Fernández Moreno,723,0,0,19,1710,Almería,0,0,1,0,1,57,1,0,7.03,19
 SP2,47096,Ander Cantero Armendariz,9580,0,0,19,1710,Burgos,0,0,0,1,0,53,0,0,6.78,19
+SP2,286623,Jorge Carrillo Balea,9571,0,0,19,1710,RC Celta Fortuna,0,0,1,1,0,65,0,0,6.78,19
 SP2,178932,Jon Magunagoitia Blasco,545,0,0,19,1710,Eibar,0,0,1,0,0,72,0,0,6.99,19
 SP2,47248,Orlando Yáñez Alabart,731,0,0,19,1710,Sporting Gijón,0,0,1,0,0,54,1,0,6.92,19
 SP2,182713,Diego Lázaro Fuoli,9593,0,0,19,1710,CD Sabadell,0,0,4,1,0,45,0,0,6.64,19
