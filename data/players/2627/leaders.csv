@@ -1309,15 +1309,15 @@ E0,464004,Alysson da Rocha dos Santos,66,8,0,15,668,Aston Villa,16,10,9,19,12,0,
 E0,1485,Bruno Borges Fernandes,33,7,5,16,1440,Manchester United,45,18,56,24,9,0,4,0,7.22,16
 E0,19337,Oliver McBurnie,64,7,3,14,1208,Hull City,17,10,14,11,10,0,5,0,7.13,14
 E0,343684,Thierno Barry,45,7,2,17,1428,Everton,42,17,11,6,10,0,0,0,6.87,17
+E0,978,Kai Havertz,42,7,1,17,1239,Arsenal,23,14,7,9,4,0,1,0,6.99,17
 E0,2864,Alexander Isak,40,7,0,16,1326,Liverpool,44,21,12,7,13,0,1,0,6.84,16
 E0,152856,Francisco de Lima Barbosa,35,6,5,17,1350,AFC Bournemouth,32,12,21,23,11,0,1,0,7.15,17
 E0,18970,Pascal Groß,51,6,4,17,1511,Brighton & Hove Albion,24,11,48,29,2,0,4,0,7.16,17
 E0,19170,Morgan Rogers,49,6,3,17,1513,Chelsea,31,17,30,25,30,0,3,0,6.95,17
-E0,978,Kai Havertz,42,6,1,16,1153,Arsenal,20,11,7,9,3,0,1,0,6.94,16
 E0,19245,Marcus Tavernier,35,6,1,17,1372,AFC Bournemouth,31,20,32,25,18,0,4,0,6.95,17
 E0,156477,Mathis Cherki,50,5,2,14,698,Manchester City,17,9,24,8,12,0,3,0,7.0,14
 E0,392482,Charalampos Kostoulas,51,5,2,17,1075,Brighton & Hove Albion,27,16,13,15,20,0,2,0,6.77,17
-E0,37127,Martin Ødegaard,42,5,1,16,1301,Arsenal,18,10,33,16,8,0,1,0,7.29,16
+E0,37127,Martin Ødegaard,42,5,2,17,1391,Arsenal,18,10,35,16,10,0,1,0,7.32,17
 E0,106725,Keane Lewis-Potter,55,5,1,17,1301,Brentford,27,8,23,22,8,0,0,0,6.78,17
 E0,20589,Bryan Mbeumo,33,5,1,17,1328,Manchester United,33,17,29,19,11,0,3,0,6.81,17
 E0,25927,Jean-Philippe Mateta,52,5,0,8,493,Crystal Palace,16,9,2,3,4,0,0,1,6.89,8
@@ -1342,7 +1342,7 @@ E0,18746,Morgan Gibbs-White,65,3,4,16,1440,Nottingham Forest,35,12,47,21,26,0,0,
 E0,247,Cody Gakpo,40,3,3,10,782,Liverpool,13,5,19,24,13,0,0,0,7.08,10
 E0,792,Justin Kluivert,35,3,3,14,936,AFC Bournemouth,23,12,25,16,13,0,1,1,6.98,14
 E0,284797,Dango Ouattara,55,3,3,17,959,Brentford,17,4,18,26,17,0,0,0,6.92,17
-E0,184226,Yeremy Pino Santos,52,3,3,15,1083,Crystal Palace,18,9,20,26,11,0,7,0,6.72,15
+E0,184226,Yeremy Pino Santos,52,3,3,16,1172,Crystal Palace,19,9,20,28,12,0,7,0,6.67,16
 E0,196156,Igor Nascimento Rodrigues,55,3,3,14,1177,Brentford,29,7,12,16,6,0,4,1,6.55,14
 E0,1096,Dominik Szoboszlai,40,3,2,15,1191,Liverpool,33,13,39,22,7,0,1,0,7.2,15
 E0,1460,Bukayo Saka,42,3,0,7,598,Arsenal,12,10,10,15,8,0,0,0,7.43,7
@@ -1351,7 +1351,7 @@ E0,162007,Maxim De Cuyper,51,2,6,17,1403,Brighton & Hove Albion,26,5,42,37,5,0,4
 E0,19191,John McGinn,66,2,5,17,1338,Aston Villa,15,6,38,31,9,0,4,0,6.77,17
 E0,19163,Jacob Murphy,34,2,4,16,779,Newcastle United,11,5,21,17,7,0,3,0,6.93,16
 E0,196855,Jaidon Anthony,55,2,4,16,1061,Brentford,23,9,16,19,15,0,1,0,6.82,16
-E0,307117,Darío Osorio Osorio,52,2,3,9,281,Crystal Palace,8,4,9,11,6,0,2,0,6.74,8
+E0,307117,Darío Osorio Osorio,52,2,3,10,368,Crystal Palace,8,4,11,12,8,0,3,0,6.66,9
 E0,19281,Antoine Semenyo,50,2,3,12,767,Manchester City,16,9,12,11,8,0,0,0,6.78,12
 E0,82090,Solomon Thomas-Asante,1346,2,3,17,909,Coventry City,24,12,5,22,7,0,0,0,6.59,17
 E0,1422,Jérémy Doku,50,2,3,13,920,Manchester City,14,6,29,14,45,0,0,0,7.09,13
@@ -1359,7 +1359,7 @@ E0,70747,Julio Enciso Espínola,57,2,3,17,1345,Ipswich Town,43,13,23,19,35,0,4,0
 E0,195103,João Gomes da Silva,66,2,1,12,756,Aston Villa,6,3,5,37,4,0,4,2,6.61,12
 E0,311543,Nilson Angulo Ramírez,746,2,1,16,856,Sunderland,10,7,6,31,14,0,5,0,6.55,16
 E0,8598,Taiwo Awoniyi,1346,2,0,9,491,Coventry City,12,5,5,3,9,0,0,1,6.6,9
-E0,136723,Chukwunonso Madueke,42,2,0,13,894,Arsenal,23,8,24,14,25,0,3,0,6.79,12
+E0,136723,Chukwunonso Madueke,42,2,0,14,927,Arsenal,24,8,24,15,28,0,3,0,6.76,13
 E0,6716,Alexis Mac Allister,40,2,0,16,1191,Liverpool,26,9,15,47,8,0,5,0,6.94,16
 E0,152953,Levi Samuels Colwill,49,2,0,15,1231,Chelsea,9,3,3,23,1,0,5,0,6.51,15
 E0,38695,Jan van Hecke,47,2,0,16,1395,Tottenham Hotspur,16,7,15,43,1,0,3,0,7.47,16
@@ -1368,7 +1368,7 @@ E0,161904,Bradley Barcola,40,1,5,13,905,Liverpool,20,2,15,29,17,0,4,1,6.62,13
 E0,15911,Mohammed Kudus,47,1,4,16,1099,Tottenham Hotspur,21,6,18,22,36,0,2,0,6.8,16
 E0,18592,Iliman Baroy Ndiaye,50,1,4,17,1193,Manchester City,26,12,21,21,36,0,1,0,6.91,17
 E0,119121,Trai Hume,746,1,4,16,1272,Sunderland,13,1,14,47,1,0,4,0,6.62,16
-E0,2601,Daichi Kamada,52,1,3,16,1403,Crystal Palace,11,6,14,39,8,0,4,0,6.62,16
+E0,2601,Daichi Kamada,52,1,4,17,1493,Crystal Palace,11,6,16,41,10,0,4,0,6.68,17
 E0,631,Philip Foden,50,1,2,12,499,Manchester City,11,2,16,10,7,0,1,1,6.4,12
 E0,388871,José Andrés Baixauli,51,1,2,13,983,Brighton & Hove Albion,7,2,6,43,2,0,6,0,6.8,13
 E0,138908,Elliot Anderson,50,1,2,17,1396,Manchester City,14,3,23,48,24,0,3,0,7.15,17
@@ -1379,6 +1379,7 @@ E0,263538,Yehor Yarmolyuk,55,1,1,14,636,Brentford,4,3,6,21,4,0,2,1,6.58,14
 E0,19192,Jacob Ramsey,34,1,1,12,647,Newcastle United,8,2,7,25,3,0,4,1,6.56,12
 E0,179843,Lucas Gourna-Douath,64,1,1,11,706,Hull City,5,1,8,30,2,0,5,0,6.68,11
 E0,20649,Yoane Wissa,34,1,1,15,778,Newcastle United,22,7,5,12,8,0,5,0,6.45,15
+E0,21998,Axel Disasi Mhakinis Belho,52,1,1,12,950,Crystal Palace,5,1,3,39,4,0,0,1,6.6,12
 E0,2936,James Tarkowski,45,1,1,14,1210,Everton,6,2,6,53,2,0,3,1,7.07,14
 E0,1146,Nordi Mukiele Mulere,746,1,1,15,1311,Sunderland,11,7,9,65,7,0,3,0,6.81,15
 E0,19760,James Justin,63,1,1,17,1426,Leeds United,12,3,11,59,3,0,2,0,6.73,17
@@ -1387,13 +1388,13 @@ E0,270510,Mathys Tel,47,1,0,11,596,Tottenham Hotspur,14,4,10,5,27,0,1,0,6.61,11
 E0,25287,Kevin Danso,746,1,0,10,827,Sunderland,3,2,7,16,0,0,1,1,6.08,10
 E0,18963,Lewis Dunk,51,1,0,10,839,Brighton & Hove Albion,2,2,3,18,1,0,2,0,7.23,10
 E0,334037,Tyrique George,45,1,0,17,869,Everton,13,5,18,16,24,0,1,0,6.71,17
-E0,338735,Anan Khalaili,52,1,0,16,906,Crystal Palace,10,2,9,57,11,0,4,0,6.52,16
+E0,338735,Anan Khalaili,52,1,0,17,996,Crystal Palace,10,2,9,60,11,0,4,0,6.5,17
 E0,1455,Alexander Iwobi,36,1,0,17,1289,Fulham,12,5,29,21,6,0,1,0,6.93,17
 E0,19201,Jayden Bogle,63,1,0,16,1350,Leeds United,21,10,14,37,15,0,5,0,6.69,16
 E0,407806,Rayan Simplício Rocha,35,1,0,17,1385,AFC Bournemouth,38,14,15,35,12,0,0,0,6.61,17
 E0,2769,Oluwasemilogo Adesewo Ibidapo Ajayi,64,1,0,17,1483,Hull City,9,3,3,57,8,0,2,0,6.58,17
-E0,2937,Declan Rice,42,0,6,15,1216,Arsenal,12,3,23,32,11,0,2,0,7.25,15
-E0,19959,Benjamin White,42,0,5,10,760,Arsenal,0,0,10,20,3,0,0,0,7.2,10
+E0,2937,Declan Rice,42,0,6,16,1306,Arsenal,13,4,24,32,13,0,2,0,7.25,16
+E0,19959,Benjamin White,42,0,5,11,816,Arsenal,1,1,11,24,3,0,1,0,7.11,11
 E0,289,Andrew Robertson,47,0,4,15,1017,Tottenham Hotspur,4,3,22,22,1,0,0,0,6.75,15
 E0,7318,Amar Dedić,34,0,2,13,813,Newcastle United,2,0,8,24,4,0,2,1,6.3,13
 E0,22160,Olivier Boscagli,51,0,2,15,1131,Brighton & Hove Albion,8,2,19,29,0,0,5,0,6.93,15
@@ -1401,7 +1402,6 @@ E0,13736,Daniel Muñoz Mejía,65,0,2,16,1216,Nottingham Forest,9,2,20,57,2,0,2,0
 E0,1095,Xaver Schlager,65,0,2,17,1300,Nottingham Forest,9,1,12,62,11,0,1,0,6.69,17
 E0,542,Ryan Gravenberch,40,0,1,7,344,Liverpool,2,2,5,15,5,0,2,1,6.8,7
 E0,264,Thomas Meunier,746,0,1,11,729,Sunderland,5,4,4,16,4,0,1,1,6.34,11
-E0,21998,Axel Disasi Mhakinis Belho,52,0,1,11,860,Crystal Palace,4,0,3,38,4,0,0,1,6.52,11
 E0,277306,Mamadou Sangaré,55,0,1,17,1030,Brentford,11,2,8,65,12,0,2,0,6.63,17
 E0,284322,Kobbie Mainoo,33,0,1,14,1032,Manchester United,8,1,15,43,25,0,1,0,6.88,14
 E0,303467,Issahaku Fatawu,57,0,1,16,1048,Ipswich Town,17,2,17,25,33,0,5,1,6.49,16
@@ -1422,8 +1422,8 @@ E0,475575,Caleb Yirenkyi,1346,0,0,13,729,Coventry City,1,0,5,20,5,0,5,0,6.26,13
 E0,2467,Lisandro Martínez,33,0,0,11,793,Manchester United,7,3,3,15,1,0,2,1,6.32,11
 E0,1464,Granit Xhaka,746,0,0,10,814,Sunderland,4,1,20,24,7,0,2,0,7.4,10
 E0,19666,Matt Crooks,64,0,0,13,847,Hull City,4,1,5,28,2,0,8,0,6.36,13
-E0,19088,Dean Henderson,52,0,0,11,990,Crystal Palace,0,0,0,0,0,52,0,0,6.7,11
 E0,19298,Matthew Cash,66,0,0,14,992,Aston Villa,3,0,6,41,1,0,7,0,6.46,14
+E0,19088,Dean Henderson,52,0,0,12,1080,Crystal Palace,0,0,0,0,0,58,0,0,6.76,12
 E0,101814,Ronald Araújo da Silva,40,0,0,16,1114,Liverpool,10,3,4,31,6,0,5,0,6.69,16
 E0,19599,Damián Martínez Romero,49,0,0,13,1155,Chelsea,0,0,3,0,0,45,1,0,6.96,13
 E0,19541,Christian Walton,57,0,0,13,1170,Ipswich Town,0,0,2,0,0,43,3,0,6.47,13
@@ -2243,7 +2243,7 @@ I1,162445,Filip Stanković,517,0,0,16,1440,Venezia,0,0,0,1,0,60,1,0,7.1,16
 I1,56459,Wladimiro Falcone,867,0,0,16,1440,Lecce,0,0,1,1,0,51,1,0,6.68,16
 I2,36986,Dennis Tørset Johnsen,522,13,7,19,1446,Palermo,50,24,40,27,26,0,2,0,7.53,19
 I2,325403,Cristian Shpendi,509,12,1,18,1555,Cesena,45,26,21,12,12,0,4,0,7.14,18
-I2,59421,Daniel Mosquera Bonilla,504,12,0,14,986,Hellas Verona,48,23,15,7,38,0,0,0,7.73,14
+I2,59421,Daniel Mosquera Bonilla,504,12,0,15,1076,Hellas Verona,52,25,15,7,40,0,0,0,7.64,15
 I2,128478,Walid Cheddira,528,12,0,17,1161,US Avellino,45,25,5,14,7,0,0,0,7.14,17
 I2,56486,Antonio Di Nardo,863,12,0,18,1347,Juve Stabia,47,22,14,13,4,0,1,0,7.04,18
 I2,31436,Federico Bonazzoli,520,10,2,15,1079,Cremonese,47,20,11,11,8,0,2,1,7.28,15
@@ -2257,27 +2257,20 @@ I2,30509,Andrea Belotti,899,7,1,15,837,Modena,29,10,11,8,2,0,2,0,7.12,15
 I2,437095,Tommaso Rubino,1581,6,3,15,785,Carrarese,31,12,20,17,25,0,2,0,7.39,15
 I2,281191,Fabio Abiuso,1581,6,3,19,1500,Carrarese,49,16,20,20,12,0,3,0,7.09,19
 I2,32084,Francesco Salvemini,506,6,2,19,1453,Benevento,40,18,24,6,4,0,3,0,6.8,19
+I2,236955,Amin Sarr,504,5,4,17,1152,Hellas Verona,34,17,32,9,15,0,1,0,7.06,17
 I2,426362,Gabriele Parlanti,1581,5,3,19,1538,Carrarese,17,9,18,58,16,0,3,0,6.99,19
 I2,266331,Filippo Pittarello,801,5,2,17,1212,Pisa,29,13,13,7,20,0,4,0,6.79,17
+I2,91490,Samuele Mulattieri,504,5,1,13,760,Hellas Verona,20,9,7,18,17,0,0,0,6.95,13
 I2,436271,Tommaso Marras,801,5,1,14,897,Pisa,37,18,24,13,21,0,2,0,7.03,14
 I2,162960,Andrea Silipo,507,5,1,19,1222,Ascoli,36,19,28,15,13,0,0,0,7.05,19
 I2,352354,Edoardo Saporiti,511,5,1,19,1452,Empoli,31,16,33,19,22,0,1,0,6.81,19
 I2,370876,Kenny Mixtur,1578,5,0,17,819,Sudtirol,19,9,4,5,3,0,2,0,6.74,17
 I2,325385,Antonis Siatounis,506,5,0,18,1023,Benevento,21,7,10,36,10,0,2,0,6.8,18
 I2,281772,Francesco Ruocco,1693,5,0,16,1119,Mantova,31,12,16,15,7,0,0,0,6.89,16
+I2,31348,Gennaro Tutino,498,5,0,19,1169,Sampdoria,32,14,8,7,5,0,2,0,6.63,19
 I2,20959,Mattéo Tramoni,801,4,5,14,917,Pisa,35,11,35,15,21,0,0,0,7.37,14
-I2,236955,Amin Sarr,504,4,4,16,1123,Hellas Verona,32,15,31,8,14,0,1,0,6.99,16
-I2,331,Lorenzo Insigne,498,4,3,10,590,Sampdoria,18,8,14,9,7,0,3,0,7.08,10
-I2,56176,Matteo Brunori,507,4,2,12,738,Ascoli,14,6,6,4,8,0,1,0,6.96,12
-I2,263480,Giacomo Olzer,899,4,2,17,1073,Modena,27,8,17,24,19,0,4,0,6.82,17
-I2,290807,Vanja Vlahović,1693,4,1,13,384,Mantova,15,6,7,1,2,0,0,0,6.89,13
-I2,32201,Ettore Gliozzi,1693,4,1,14,722,Mantova,17,10,8,7,5,0,1,0,6.84,14
+I2,331,Lorenzo Insigne,498,4,3,11,609,Sampdoria,20,8,16,11,7,0,3,0,7.08,11
 I2,341974,Tommaso Corazza,1584,4,1,16,1007,Vicenza,21,7,19,27,13,0,5,0,6.64,16
-I2,325399,Tommaso Berti,520,4,1,19,1318,Cremonese,19,8,16,26,12,0,3,0,6.73,19
-I2,91399,Matias Antonini Lui,1687,4,1,19,1631,Catanzaro,15,6,6,49,0,0,4,0,6.88,19
-I2,629024,L. Mezzotero,498,4,0,11,595,Sampdoria,16,5,2,10,4,0,3,0,6.62,11
-I2,334073,Giacomo Corona,527,4,0,18,728,Virtus Entella,14,8,7,6,3,0,1,0,6.66,18
-I2,31503,Leonardo Mancuso,876,4,0,14,751,Arezzo,21,12,9,7,2,0,0,0,6.79,14
 I2,31660,Pietro Iemmello,1687,4,0,18,1325,Catanzaro,37,13,19,7,9,0,2,0,6.76,18
 I2,386393,Rachid Kouda,1693,3,5,18,1238,Mantova,24,12,24,23,6,0,3,0,6.87,18
 I2,31402,Filippo Ranocchia,522,3,4,19,1356,Palermo,30,9,34,51,6,0,4,0,7.17,19
@@ -2291,12 +2284,12 @@ I2,1208,Hernani Azevedo Júnior,522,2,3,17,951,Palermo,20,8,14,33,18,0,1,0,6.69,
 I2,335101,Jonas Rouhi,1581,2,3,19,1669,Carrarese,12,4,49,47,19,0,4,0,6.93,19
 I2,431919,Adin Ličina,520,2,2,16,856,Cremonese,13,2,17,22,23,0,3,0,6.57,16
 I2,197788,Aljosa Vasic,1578,2,2,17,1051,Sudtirol,19,4,12,34,11,0,2,2,6.38,17
+I2,281291,Edoardo Iannoni,504,2,2,17,1223,Hellas Verona,19,5,23,58,12,0,2,0,6.87,17
 I2,31996,Giuseppe Sibilli,863,2,1,16,887,Juve Stabia,22,5,11,13,12,0,6,0,6.57,16
 I2,57075,Luigi Cuppone,527,2,1,18,1116,Virtus Entella,46,12,10,12,8,0,2,0,6.55,18
-I2,281291,Edoardo Iannoni,504,2,1,16,1133,Hellas Verona,18,5,20,56,10,0,2,0,6.86,16
 I2,56848,Andrea Tiritiello,527,2,1,14,1160,Virtus Entella,14,7,5,37,3,0,4,1,6.53,14
 I2,337982,Stiven Shpendi,511,2,1,18,1233,Empoli,26,10,15,22,13,0,2,1,6.6,18
-I2,30932,Liam Henderson,498,2,1,17,1303,Sampdoria,20,10,20,24,4,0,7,0,6.56,17
+I2,30932,Liam Henderson,498,2,1,18,1374,Sampdoria,20,10,22,27,4,0,7,0,6.55,18
 I2,30675,Marco Bellich,863,2,1,16,1440,Juve Stabia,8,3,6,28,1,0,4,1,6.74,16
 I2,351191,Antonio Prisco,506,2,0,14,578,Benevento,6,3,8,13,5,0,5,1,6.53,14
 I2,30469,Arturo Calabresi,801,2,0,14,771,Pisa,5,3,0,32,1,0,5,0,6.52,14
@@ -2310,9 +2303,9 @@ I2,427079,Alessio Castellini,1693,1,5,18,1580,Mantova,23,8,19,46,3,0,6,0,6.79,18
 I2,198470,Fahem Benaissa-Yahia,1693,1,5,19,1690,Mantova,5,1,19,64,12,0,3,0,6.8,19
 I2,57012,Fabio Maistro,863,1,4,15,814,Juve Stabia,32,9,22,15,23,0,0,0,6.83,15
 I2,56633,Camillo Tavernelli,876,1,4,17,1265,Arezzo,24,10,20,31,15,0,1,0,6.77,17
+I2,201466,Tjaš Begić,498,1,4,19,1293,Sampdoria,21,8,28,27,27,0,1,0,6.77,19
 I2,30822,Tommaso Augello,522,1,4,19,1700,Palermo,4,1,34,48,17,0,2,0,6.91,19
 I2,381149,Daniel Tonoli,899,1,3,12,968,Modena,16,5,19,26,7,0,3,0,6.81,12
-I2,201466,Tjaš Begić,498,1,3,18,1203,Sampdoria,21,8,27,27,26,0,1,0,6.79,18
 I2,136017,Tommaso Cassandro,522,1,3,19,1388,Palermo,11,2,11,38,10,0,2,0,6.66,19
 I2,333161,Omar Correia,801,1,3,18,1558,Pisa,24,7,21,51,24,0,1,0,6.74,18
 I2,56709,Abdoul Guiébré,507,1,3,18,1605,Ascoli,21,7,20,46,40,0,7,0,6.8,18
@@ -2324,19 +2317,19 @@ I2,329401,Gerard Yepes Laut,511,1,2,17,1418,Empoli,9,3,11,57,4,0,4,0,6.9,17
 I2,378799,Giovanni Giunti,870,1,1,13,816,Padova,9,5,7,24,6,0,5,0,6.61,13
 I2,141861,Vasco Fortes Lopes,1578,1,1,17,1105,Sudtirol,27,12,17,27,23,0,3,1,6.74,17
 I2,106261,Pietro Fusi,870,1,1,17,1132,Padova,16,3,15,47,18,0,8,0,6.47,17
+I2,56996,Filippo Delli Carri,498,1,1,16,1354,Sampdoria,14,3,5,33,1,0,3,1,6.62,16
 I2,30753,Mehdi Marcel Léris,801,1,1,18,1388,Pisa,24,9,26,64,18,0,3,1,6.76,18
 I2,375953,Ruggero Frosinini,1687,1,0,13,751,Catanzaro,11,2,4,43,2,0,1,1,6.67,13
 I2,56289,Giuseppe Leone,801,1,0,14,960,Pisa,8,2,5,27,4,0,0,1,6.59,14
-I2,15719,Oliver Abildgaard Nielsen,498,1,0,15,1181,Sampdoria,31,8,9,29,3,0,1,1,6.46,15
-I2,56996,Filippo Delli Carri,498,1,0,15,1264,Sampdoria,11,3,3,30,1,0,3,1,6.58,15
+I2,15719,Oliver Abildgaard Nielsen,498,1,0,16,1271,Sampdoria,33,9,10,31,3,0,1,1,6.4,16
 I2,265552,Christian Pierobon,863,1,0,18,1334,Juve Stabia,10,4,14,68,10,0,2,0,6.54,18
 I2,115541,Nicholas Rizzo,507,1,0,17,1440,Ascoli,4,2,4,43,4,0,6,1,6.75,17
 I2,342043,Riccardo Stivanello,1578,1,0,18,1568,Sudtirol,7,1,5,47,2,0,2,1,6.71,18
 I2,31489,Gastón Brugman Duarte,899,0,5,18,1225,Modena,10,2,33,39,6,0,2,1,6.87,18
+I2,343287,D. Livramento,504,0,4,19,995,Hellas Verona,24,5,16,19,10,0,4,0,6.54,19
 I2,31738,Jacopo Petriccione,1687,0,4,17,1463,Catanzaro,9,2,33,45,5,0,5,1,7.09,17
 I2,30788,Andrea Favilli,528,0,3,8,331,US Avellino,10,2,4,2,0,0,1,0,6.61,8
-I2,946,Melingo Mbabu,498,0,3,11,741,Sampdoria,0,0,9,39,8,0,3,0,6.54,11
-I2,343287,D. Livramento,504,0,3,18,950,Hellas Verona,23,5,15,16,10,0,4,0,6.51,18
+I2,946,Melingo Mbabu,498,0,3,12,826,Sampdoria,0,0,10,45,11,0,3,0,6.52,12
 I2,30840,Luca Vignali,527,0,3,16,991,Virtus Entella,12,2,12,36,2,0,4,0,6.23,16
 I2,31139,Dimitri Bisoli,509,0,3,14,1014,Cesena,8,0,14,34,2,0,1,0,6.44,14
 I2,31211,Jari Vandeputte,520,0,3,17,1085,Cremonese,12,5,29,12,7,0,4,0,6.44,17
@@ -2356,7 +2349,7 @@ I2,264481,Patrick Enrici,528,0,1,18,1578,US Avellino,8,2,8,58,2,0,2,0,6.87,18
 I2,277174,Simone Tronchin,1578,0,1,19,1645,Sudtirol,11,2,17,83,11,0,3,0,6.61,19
 I2,31616,Stefano Cella,1693,0,1,19,1693,Mantova,2,0,7,50,6,0,5,0,6.79,19
 I2,383011,Antonio David,509,0,0,6,332,Cesena,0,0,8,11,1,0,0,1,,6
-I2,30551,Nunzio Lella,504,0,0,10,464,Hellas Verona,10,5,4,16,3,0,2,1,6.31,10
+I2,30551,Nunzio Lella,504,0,0,11,465,Hellas Verona,10,5,4,16,3,0,2,1,6.28,11
 I2,327756,Thomas Sandon,1584,0,0,10,599,Vicenza,6,1,7,18,6,0,1,1,6.41,10
 I2,383001,Giacomo Stabile,1578,0,0,14,848,Sudtirol,3,0,2,29,2,0,4,1,6.44,14
 I2,342005,Alessandro Dellavalle,870,0,0,11,913,Padova,5,1,4,53,3,0,5,0,6.75,11
@@ -2368,9 +2361,9 @@ I2,30850,Andrea Fulignati,520,0,0,14,1260,Cremonese,0,0,1,0,0,50,1,0,7.04,14
 I2,31297,Stefano Scognamillo,506,0,0,15,1268,Benevento,6,1,6,34,2,0,5,0,6.61,15
 I2,849,Mattia Perin,522,0,0,15,1328,Palermo,0,0,0,1,0,48,0,0,6.86,15
 I2,418940,Alessandro Nunziante,876,0,0,15,1350,Arezzo,0,0,0,0,0,41,0,0,6.32,15
-I2,169297,Andrias Edmundsson,504,0,0,16,1372,Hellas Verona,8,1,3,65,2,0,4,1,6.61,16
 I2,56390,Michael Venturi,528,0,0,17,1415,US Avellino,9,0,3,56,7,0,4,0,6.81,17
 I2,108533,Federico Del Frate,527,0,0,16,1440,Virtus Entella,0,0,1,0,0,46,0,0,6.8,16
+I2,169297,Andrias Edmundsson,504,0,0,17,1462,Hellas Verona,8,1,3,71,3,0,4,1,6.6,17
 I2,342045,Steven Nador,899,0,0,17,1492,Modena,3,0,4,62,15,0,1,0,6.95,17
 I2,393947,Jacopo Seghetti,511,0,0,17,1530,Empoli,0,0,1,0,0,61,1,0,6.78,17
 I2,31251,Riccardo Gagno,1584,0,0,18,1574,Vicenza,0,0,0,1,0,72,0,0,6.8,18
