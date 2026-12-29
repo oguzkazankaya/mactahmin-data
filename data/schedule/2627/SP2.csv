@@ -208,28 +208,28 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 20/12/2026,17:30,Sp Gijon,Leganes,post,1
 20/12/2026,20:00,Castellon,Granada,post,1
 21/12/2026,19:30,Celta B,Eldense,post,1
-03/01/2027,16:00,Cadiz,Albacete,pre,1
-03/01/2027,16:00,Cordoba,Andorra,pre,1
-03/01/2027,16:00,Eibar,Sociedad B,pre,1
-03/01/2027,16:00,Eldense,Ceuta,pre,1
-03/01/2027,16:00,Girona,Sabadell,pre,1
-03/01/2027,16:00,Granada,Almeria,pre,1
-03/01/2027,16:00,Las Palmas,Tenerife,pre,1
-03/01/2027,16:00,Leganes,Celta B,pre,1
-03/01/2027,16:00,Mallorca,Sp Gijon,pre,1
-03/01/2027,16:00,Oviedo,Castellon,pre,1
-03/01/2027,16:00,Valladolid,Burgos,pre,1
-10/01/2027,16:00,Albacete,Andorra,pre,1
-10/01/2027,16:00,Almeria,Las Palmas,pre,1
-10/01/2027,16:00,Castellon,Cadiz,pre,1
-10/01/2027,16:00,Celta B,Granada,pre,1
-10/01/2027,16:00,Ceuta,Girona,pre,1
-10/01/2027,16:00,Sp Gijon,Cordoba,pre,1
-10/01/2027,16:00,Leganes,Eibar,pre,1
-10/01/2027,16:00,Mallorca,Oviedo,pre,1
-10/01/2027,16:00,Sociedad B,Eldense,pre,1
-10/01/2027,16:00,Sabadell,Valladolid,pre,1
-10/01/2027,16:00,Tenerife,Burgos,pre,1
+02/01/2027,13:00,Eibar,Sociedad B,pre,1
+02/01/2027,15:15,Girona,Sabadell,pre,1
+02/01/2027,17:30,Valladolid,Burgos,pre,1
+02/01/2027,20:00,Granada,Almeria,pre,1
+03/01/2027,13:00,Cordoba,Andorra,pre,1
+03/01/2027,15:15,Cadiz,Albacete,pre,1
+03/01/2027,17:30,Las Palmas,Tenerife,pre,1
+03/01/2027,17:30,Oviedo,Castellon,pre,1
+03/01/2027,20:00,Mallorca,Sp Gijon,pre,1
+04/01/2027,18:00,Leganes,Celta B,pre,1
+04/01/2027,20:00,Eldense,Ceuta,pre,1
+08/01/2027,19:30,Sabadell,Valladolid,pre,1
+09/01/2027,13:00,Celta B,Granada,pre,1
+09/01/2027,15:15,Albacete,Andorra,pre,1
+09/01/2027,17:30,Almeria,Las Palmas,pre,1
+09/01/2027,17:30,Mallorca,Oviedo,pre,1
+09/01/2027,20:00,Ceuta,Girona,pre,1
+10/01/2027,13:00,Tenerife,Burgos,pre,1
+10/01/2027,15:15,Leganes,Eibar,pre,1
+10/01/2027,17:30,Sp Gijon,Cordoba,pre,1
+10/01/2027,20:00,Castellon,Cadiz,pre,1
+11/01/2027,19:30,Sociedad B,Eldense,pre,1
 17/01/2027,16:00,Andorra,Tenerife,pre,1
 17/01/2027,16:00,Burgos,Sp Gijon,pre,1
 17/01/2027,16:00,Cadiz,Mallorca,pre,1
