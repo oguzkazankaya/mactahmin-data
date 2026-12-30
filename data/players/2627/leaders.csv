@@ -1300,7 +1300,7 @@ DFB,162032,Miguel Gutiérrez Ortega,168,0,0,3,293,Bayer Leverkusen,2,0,4,5,2,0,1
 DFB,25334,Marius Gersbeck,159,0,0,3,300,Hertha Berlin,0,0,0,0,0,15,0,0,7.01,3
 DFB,286711,Linus Gechter,159,0,0,3,300,Hertha Berlin,3,2,2,8,1,0,1,0,6.77,3
 DFB,1140,Julian Krahl,745,0,0,3,300,Kaiserslautern,0,0,0,0,0,15,0,0,7.62,3
-E0,1100,Erling Braut Haaland,50,16,1,17,1520,Manchester City,54,30,11,5,9,0,0,0,7.73,17
+E0,1100,Erling Braut Haaland,50,16,1,18,1610,Manchester City,55,30,11,6,9,0,0,0,7.65,18
 E0,18766,Dominic Calvert-Lewin,63,11,1,18,1549,Leeds United,38,22,13,3,8,0,3,0,7.03,18
 E0,283058,Nicolas Jackson,66,10,1,16,1272,Aston Villa,37,16,19,14,27,0,2,0,7.37,16
 E0,10329,João Junqueira de Jesus,49,8,3,8,615,Chelsea,17,11,7,3,7,0,1,0,7.72,8
@@ -1308,7 +1308,7 @@ E0,18778,Harvey Barnes,34,8,3,17,1497,Newcastle United,36,18,28,16,11,0,1,0,6.98
 E0,464004,Alysson da Rocha dos Santos,66,8,0,15,668,Aston Villa,16,10,9,19,12,0,4,0,7.02,15
 E0,1485,Bruno Borges Fernandes,33,7,5,16,1440,Manchester United,45,18,56,24,9,0,4,0,7.22,16
 E0,19337,Oliver McBurnie,64,7,3,14,1208,Hull City,17,10,14,11,10,0,5,0,7.13,14
-E0,343684,Thierno Barry,45,7,2,17,1428,Everton,42,17,11,6,10,0,0,0,6.87,17
+E0,343684,Thierno Barry,45,7,2,18,1439,Everton,42,17,11,6,10,0,0,0,6.86,18
 E0,978,Kai Havertz,42,7,1,17,1239,Arsenal,23,14,7,9,4,0,1,0,6.99,17
 E0,2864,Alexander Isak,40,7,0,16,1326,Liverpool,44,21,12,7,13,0,1,0,6.84,16
 E0,152856,Francisco de Lima Barbosa,35,6,5,17,1350,AFC Bournemouth,32,12,21,23,11,0,1,0,7.15,17
@@ -1316,7 +1316,7 @@ E0,18970,Pascal Groß,51,6,5,18,1601,Brighton & Hove Albion,25,11,51,30,3,0,4,0,
 E0,19170,Morgan Rogers,49,6,3,17,1513,Chelsea,31,17,30,25,30,0,3,0,6.95,17
 E0,392482,Charalampos Kostoulas,51,6,2,18,1157,Brighton & Hove Albion,29,18,13,18,20,0,3,0,6.82,18
 E0,19245,Marcus Tavernier,35,6,1,17,1372,AFC Bournemouth,31,20,32,25,18,0,4,0,6.95,17
-E0,156477,Mathis Cherki,50,5,2,14,698,Manchester City,17,9,24,8,12,0,3,0,7.0,14
+E0,156477,Mathis Cherki,50,5,2,15,762,Manchester City,17,9,25,11,12,0,3,0,6.97,15
 E0,37127,Martin Ødegaard,42,5,2,17,1391,Arsenal,18,10,35,16,10,0,1,0,7.32,17
 E0,106725,Keane Lewis-Potter,55,5,1,17,1301,Brentford,27,8,23,22,8,0,0,0,6.78,17
 E0,20589,Bryan Mbeumo,33,5,1,17,1328,Manchester United,33,17,29,19,11,0,3,0,6.81,17
@@ -1330,7 +1330,7 @@ E0,20372,Jack Rudoni,1346,4,3,16,1223,Coventry City,22,10,32,25,17,0,1,0,6.79,16
 E0,299923,Mohamed Belloumi,64,4,3,17,1223,Hull City,37,16,18,46,35,0,1,0,6.89,17
 E0,195106,Rodrigo Muniz Carvalho,36,4,1,15,683,Fulham,18,9,6,1,3,0,3,0,6.82,15
 E0,48648,Dan Ndoye,65,4,1,16,957,Nottingham Forest,26,11,11,9,10,0,2,0,6.75,16
-E0,148099,Kiernan Dewsbury-Hall,45,4,1,17,1502,Everton,29,14,34,35,17,0,2,0,7.03,17
+E0,148099,Kiernan Dewsbury-Hall,45,4,1,18,1592,Everton,31,15,34,38,19,0,2,0,7.01,18
 E0,203762,Emanuel Esseh Emegha,49,4,0,6,257,Chelsea,11,7,2,1,1,0,1,0,,6
 E0,48389,Noah Okafor,63,4,0,15,833,Leeds United,17,6,11,11,23,0,2,0,6.89,15
 E0,178077,Kevin Schade,55,4,0,17,1042,Brentford,23,10,6,16,8,0,3,0,6.74,17
@@ -1352,9 +1352,9 @@ E0,19163,Jacob Murphy,34,2,4,16,779,Newcastle United,11,5,21,17,7,0,3,0,6.93,16
 E0,196855,Jaidon Anthony,55,2,4,16,1061,Brentford,23,9,16,19,15,0,1,0,6.82,16
 E0,307117,Darío Osorio Osorio,52,2,3,10,368,Crystal Palace,8,4,11,12,8,0,3,0,6.66,9
 E0,18901,Sean Longstaff,63,2,3,14,762,Leeds United,7,6,11,21,0,0,4,0,6.86,12
-E0,19281,Antoine Semenyo,50,2,3,12,767,Manchester City,16,9,12,11,8,0,0,0,6.78,12
+E0,19281,Antoine Semenyo,50,2,3,13,857,Manchester City,18,9,13,13,9,0,0,0,6.77,13
 E0,82090,Solomon Thomas-Asante,1346,2,3,17,909,Coventry City,24,12,5,22,7,0,0,0,6.59,17
-E0,1422,Jérémy Doku,50,2,3,13,920,Manchester City,14,6,29,14,45,0,0,0,7.09,13
+E0,1422,Jérémy Doku,50,2,3,14,984,Manchester City,15,6,29,15,46,0,1,0,7.02,14
 E0,70747,Julio Enciso Espínola,57,2,3,17,1345,Ipswich Town,43,13,23,19,35,0,4,0,6.71,17
 E0,195103,João Gomes da Silva,66,2,1,12,756,Aston Villa,6,3,5,37,4,0,4,2,6.61,12
 E0,311543,Nilson Angulo Ramírez,746,2,1,16,856,Sunderland,10,7,6,31,14,0,5,0,6.55,16
@@ -1367,27 +1367,26 @@ E0,38695,Jan van Hecke,47,2,0,17,1485,Tottenham Hotspur,16,7,16,44,1,0,3,0,7.43,
 E0,129033,Joško Gvardiol,50,1,6,17,1188,Manchester City,10,4,12,44,9,0,3,0,6.74,17
 E0,161904,Bradley Barcola,40,1,5,13,905,Liverpool,20,2,15,29,17,0,4,1,6.62,13
 E0,15911,Mohammed Kudus,47,1,4,16,1099,Tottenham Hotspur,21,6,18,22,36,0,2,0,6.8,16
-E0,18592,Iliman Baroy Ndiaye,50,1,4,17,1193,Manchester City,26,12,21,21,36,0,1,0,6.91,17
+E0,18592,Iliman Baroy Ndiaye,50,1,4,18,1219,Manchester City,27,13,23,21,36,0,1,0,6.91,18
 E0,119121,Trai Hume,746,1,4,16,1272,Sunderland,13,1,14,47,1,0,4,0,6.62,16
 E0,2601,Daichi Kamada,52,1,4,17,1493,Crystal Palace,11,6,16,41,10,0,4,0,6.68,17
 E0,631,Philip Foden,50,1,2,12,499,Manchester City,11,2,16,10,7,0,1,1,6.4,12
 E0,388871,José Andrés Baixauli,51,1,2,14,1073,Brighton & Hove Albion,7,2,8,47,2,0,6,0,6.77,14
-E0,138908,Elliot Anderson,50,1,2,17,1396,Manchester City,14,3,23,48,24,0,3,0,7.15,17
+E0,138908,Elliot Anderson,50,1,2,18,1486,Manchester City,14,3,25,48,25,0,3,0,7.15,18
 E0,284492,Lewis Hall,34,1,2,17,1527,Newcastle United,10,5,18,69,19,0,2,0,6.74,17
 E0,20093,James Hill,35,1,2,17,1530,AFC Bournemouth,8,2,11,67,0,0,1,0,7.01,17
-E0,452685,Rio Ngumoha,40,1,1,15,521,Liverpool,11,2,12,5,24,0,0,0,6.66,15
 E0,263538,Yehor Yarmolyuk,55,1,1,14,636,Brentford,4,3,6,21,4,0,2,1,6.58,14
 E0,19192,Jacob Ramsey,34,1,1,12,647,Newcastle United,8,2,7,25,3,0,4,1,6.56,12
 E0,270510,Mathys Tel,47,1,1,12,669,Tottenham Hotspur,14,4,11,7,30,0,1,0,6.65,12
 E0,179843,Lucas Gourna-Douath,64,1,1,11,706,Hull City,5,1,8,30,2,0,5,0,6.68,11
 E0,20649,Yoane Wissa,34,1,1,15,778,Newcastle United,22,7,5,12,8,0,5,0,6.45,15
 E0,21998,Axel Disasi Mhakinis Belho,52,1,1,12,950,Crystal Palace,5,1,3,39,4,0,0,1,6.6,12
-E0,2936,James Tarkowski,45,1,1,14,1210,Everton,6,2,6,53,2,0,3,1,7.07,14
+E0,2936,James Tarkowski,45,1,1,15,1300,Everton,7,2,6,55,2,0,3,1,7.05,15
 E0,1146,Nordi Mukiele Mulere,746,1,1,15,1311,Sunderland,11,7,9,65,7,0,3,0,6.81,15
 E0,19032,Kouassi Sessegnon,36,1,0,10,410,Fulham,10,5,3,10,7,0,1,1,6.49,10
 E0,25287,Kevin Danso,746,1,0,10,827,Sunderland,3,2,7,16,0,0,1,1,6.08,10
 E0,18963,Lewis Dunk,51,1,0,10,839,Brighton & Hove Albion,2,2,3,18,1,0,2,0,7.23,10
-E0,334037,Tyrique George,45,1,0,17,869,Everton,13,5,18,16,24,0,1,0,6.71,17
+E0,334037,Tyrique George,45,1,0,18,959,Everton,16,6,19,20,26,0,1,0,6.71,18
 E0,338735,Anan Khalaili,52,1,0,17,996,Crystal Palace,10,2,9,60,11,0,4,0,6.5,17
 E0,1455,Alexander Iwobi,36,1,0,17,1289,Fulham,12,5,29,21,6,0,1,0,6.93,17
 E0,407806,Rayan Simplício Rocha,35,1,0,17,1385,AFC Bournemouth,38,14,15,35,12,0,0,0,6.61,17
@@ -1407,7 +1406,7 @@ E0,284322,Kobbie Mainoo,33,0,1,14,1032,Manchester United,8,1,15,43,25,0,1,0,6.88
 E0,303467,Issahaku Fatawu,57,0,1,16,1048,Ipswich Town,17,2,17,25,33,0,5,1,6.49,16
 E0,19549,Antonee Robinson,36,0,1,15,1156,Fulham,5,2,14,46,6,0,1,1,6.42,15
 E0,284356,Shea Charles,36,0,1,16,1241,Fulham,7,3,14,45,8,0,5,0,6.73,16
-E0,895,James Garner,45,0,1,16,1315,Everton,15,3,17,58,3,0,5,0,6.92,16
+E0,895,James Garner,45,0,1,17,1405,Everton,15,3,19,61,3,0,5,0,6.94,17
 E0,363695,Murillo,65,0,1,16,1438,Nottingham Forest,18,6,10,58,5,0,5,0,6.8,16
 E0,162267,Adrien Truffert,35,0,1,17,1515,AFC Bournemouth,10,2,14,52,17,0,5,0,6.6,17
 E0,278088,Carl Rushworth,1346,0,1,17,1530,Coventry City,0,0,2,2,1,47,0,0,6.28,17
@@ -1437,25 +1436,25 @@ E0,152967,Calvin Bassey Ughelumba,36,0,0,16,1440,Fulham,5,3,0,36,12,0,6,0,6.66,1
 E0,199578,Zion Suzuki,66,0,0,16,1440,Aston Villa,0,0,0,1,0,50,2,0,6.93,16
 E0,367636,Jérémy Jacquet,40,0,0,17,1495,Liverpool,9,2,9,59,9,0,3,0,7.12,17
 E0,162511,Senne Lammens,33,0,0,17,1530,Manchester United,0,0,1,0,0,56,0,0,6.59,17
-E0,2932,Jordan Pickford,45,0,0,17,1530,Everton,0,0,0,0,1,48,1,0,6.66,17
 E0,194536,Robin Roefs,746,0,0,17,1530,Sunderland,0,0,1,0,1,43,0,0,6.66,17
 E0,1622,Gianluigi Donnarumma,50,0,0,17,1530,Manchester City,0,0,0,0,1,43,2,0,6.79,17
 E0,269349,Lukáš Horníček,34,0,0,17,1530,Newcastle United,1,0,1,0,1,57,1,0,6.75,17
 E0,280,Alisson Becker,40,0,0,17,1530,Liverpool,0,0,1,0,1,49,2,0,7.01,17
 E0,1438,Bernd Leno,36,0,0,17,1530,Fulham,0,0,0,0,0,47,1,0,6.73,17
 E0,1591,Konstantinos Tzolakis,64,0,0,18,1620,Hull City,0,0,2,2,2,75,2,0,7.06,18
+E0,2932,Jordan Pickford,45,0,0,18,1620,Everton,0,0,1,0,1,50,1,0,6.66,18
 E0,162489,James Trafford,63,0,0,18,1620,Leeds United,0,0,0,0,0,58,0,0,7.11,18
 E0,265826,Antonín Kinský,47,0,0,18,1620,Tottenham Hotspur,0,0,3,0,1,49,0,0,6.82,18
 E0,129058,Bart Verbruggen,51,0,0,18,1620,Brighton & Hove Albion,0,0,0,0,0,47,0,0,7.21,18
-E1,161803,Jack Moylan,43,16,3,23,2009,Cardiff City,72,38,31,37,22,0,2,0,6.96,23
+E1,161803,Jack Moylan,43,19,3,24,2090,Cardiff City,76,42,33,43,24,0,2,0,7.04,24
 E1,393195,William Lankshear,70,16,0,18,1365,Middlesbrough,48,36,10,1,3,0,4,0,7.27,18
 E1,204109,Andri Guðjohnsen,67,12,1,22,1583,Blackburn Rovers,32,15,13,13,10,0,3,0,7.04,22
-E1,2001,Cyle Larin,41,11,1,19,1321,Southampton,52,21,15,10,8,0,4,0,7.11,19
-E1,344816,August Priske Flyger,54,9,1,19,1488,Birmingham City,34,17,4,3,4,0,2,0,6.77,19
+E1,2001,Cyle Larin,41,11,1,20,1411,Southampton,53,21,15,11,8,0,4,0,7.07,20
+E1,344816,August Priske Flyger,54,9,1,20,1551,Birmingham City,34,17,4,3,4,0,2,0,6.74,20
 E1,19484,Adam Armstrong,39,9,1,22,1713,Wolverhampton Wanderers,43,23,12,13,7,0,2,1,6.93,22
 E1,391822,Fernando López González,39,8,3,23,1734,Wolverhampton Wanderers,50,17,43,36,20,0,4,0,7.2,23
-E1,320017,Yousef Salech,43,8,2,20,1717,Cardiff City,51,28,17,6,5,0,3,0,6.88,20
-E1,1445,Konstantinos Mavropanos,48,8,0,21,1838,West Ham United,32,14,9,63,7,0,4,0,7.27,21
+E1,320017,Yousef Salech,43,8,3,21,1781,Cardiff City,51,28,18,7,5,0,3,1,6.86,21
+E1,1445,Konstantinos Mavropanos,48,8,0,22,1928,West Ham United,32,14,9,65,7,0,4,0,7.25,22
 E1,19428,Jarrod Bowen,48,7,7,18,1530,West Ham United,51,22,54,28,25,0,1,0,7.39,18
 E1,265546,Mathias Damm Kvistgaarden,71,7,6,20,1223,Norwich City,24,13,17,17,7,0,3,1,6.8,20
 E1,237050,Ji-Sung Eom,76,7,6,20,1240,Swansea City,30,15,38,35,11,0,1,0,7.16,20
@@ -1465,9 +1464,10 @@ E1,37380,Anthony Musaba,71,7,3,22,1361,Norwich City,35,17,27,23,24,0,1,0,7.03,22
 E1,19134,Patrick Bamford,62,7,2,18,1180,Sheffield United,20,11,12,7,4,0,2,0,6.73,18
 E1,18372,Reeco Hackett-Fairchild,1379,7,1,22,1435,Lincoln City,37,16,20,36,18,0,2,0,6.74,22
 E1,17878,Samuel Dalby,68,7,0,20,1471,Bolton Wanderers,28,15,18,13,4,0,0,0,6.87,20
-E1,231039,Finn Azaz,41,6,7,23,1939,Southampton,56,24,49,27,19,0,2,0,7.07,23
+E1,231039,Finn Azaz,41,6,7,24,2029,Southampton,56,24,50,28,19,0,2,0,7.02,24
 E1,273757,Alfie Devine,59,6,5,23,1810,Preston North End,30,12,44,42,13,0,2,0,7.0,23
 E1,490151,Joseph Amankwaah Opoku,76,6,4,17,1063,Swansea City,26,11,23,27,12,0,1,0,7.17,17
+E1,44798,Liam Millar,54,6,4,20,1411,Birmingham City,29,17,36,32,33,0,2,0,7.11,20
 E1,330599,Iker Bravo Solanilla,38,6,4,24,1846,Watford,42,21,32,38,36,0,6,0,6.85,24
 E1,38575,Rúben da Rocha Rodrigues,68,6,3,21,1237,Bolton Wanderers,31,18,52,40,18,0,3,0,7.1,21
 E1,19485,Benjamin Brereton Díaz,62,6,3,22,1609,Sheffield United,28,14,16,22,12,0,1,0,6.85,22
@@ -1476,33 +1476,33 @@ E1,312256,Sydie Peck,62,6,3,23,1907,Sheffield United,36,21,29,45,6,0,6,0,6.74,23
 E1,133916,Aune Selland Heggebø,60,6,2,22,1101,West Bromwich Albion,26,11,9,12,7,0,0,0,6.79,22
 E1,19072,Todd Cantwell,67,6,2,23,1938,Blackburn Rovers,37,19,51,54,27,0,5,1,6.84,23
 E1,138776,Largie Ramazani,44,6,1,21,1668,Burnley,50,20,36,37,27,0,5,0,6.88,21
+E1,1243,Tomáš Souček,48,6,0,16,729,West Ham United,28,17,13,23,4,0,0,0,6.84,16
 E1,309501,Amario Cozier-Duberry,70,5,8,19,1522,Middlesbrough,52,18,37,26,29,0,0,0,7.37,19
 E1,17632,Ilias Chair,72,5,4,17,914,Queens Park Rangers,29,12,29,6,6,0,1,0,6.79,17
-E1,44798,Liam Millar,54,5,4,19,1366,Birmingham City,28,16,31,31,31,0,2,0,7.05,19
 E1,207768,Jack McGlynn,75,5,4,20,1546,Stoke City,29,15,29,29,7,0,3,0,7.13,20
+E1,137071,Ollie Tanner,43,4,6,24,1568,Cardiff City,44,16,36,38,12,0,3,0,6.75,24
 E1,138814,Ethan Galbraith,75,4,6,22,1918,Stoke City,27,15,31,53,24,0,7,0,6.95,22
 E1,39066,Felix Horn Myhre,60,4,4,21,1441,West Bromwich Albion,21,9,24,15,9,0,1,0,6.84,21
 E1,201713,Sebastian Berhalter,70,4,4,24,1730,Middlesbrough,28,10,61,60,2,0,5,0,7.19,24
 E1,334729,Bobby Clark,69,4,4,24,1922,Derby County,31,11,35,56,23,0,3,0,6.6,24
-E1,191971,Jay Stansfield,54,4,3,23,1938,Birmingham City,45,23,18,37,18,0,5,0,6.68,23
+E1,191971,Jay Stansfield,54,4,3,24,2028,Birmingham City,48,25,18,39,18,0,6,0,6.65,24
 E1,379150,Andre Chance Brooks,71,4,2,24,1712,Norwich City,36,11,18,38,35,0,2,0,6.55,24
 E1,381810,Moussa Yeo,76,4,0,13,880,Swansea City,17,10,14,41,19,0,1,0,7.17,13
 E1,282767,Tommy Conway,70,3,5,22,1229,Middlesbrough,18,6,24,28,12,0,2,0,6.89,22
-E1,137071,Ollie Tanner,43,3,5,23,1487,Cardiff City,40,14,34,37,12,0,3,0,6.69,23
 E1,290635,Camiel Neghli,58,3,5,24,2100,Millwall,29,11,49,45,11,0,2,0,6.74,24
-E1,301184,Rubin Colwill,43,3,4,16,1187,Cardiff City,27,11,23,17,12,0,3,0,6.77,16
+E1,301184,Rubin Colwill,43,3,4,17,1277,Cardiff City,28,11,24,20,12,0,3,0,6.73,17
+E1,50856,Valentín Castellanos Giménez,48,3,4,22,1299,West Ham United,46,17,26,16,4,0,4,0,6.85,22
 E1,382355,Jacob Wright,71,3,3,23,1395,Norwich City,32,13,40,45,9,0,4,0,6.96,23
 E1,456206,Mateus Dami Mané,39,3,3,24,1640,Wolverhampton Wanderers,48,16,49,39,39,0,4,0,6.87,24
-E1,401278,Mohamadou Kanté,48,3,2,21,1122,West Ham United,28,10,13,14,8,0,1,1,6.61,21
+E1,401278,Mohamadou Kanté,48,3,2,22,1127,West Ham United,28,10,13,15,8,0,1,1,6.61,22
 E1,19806,Callum Styles,60,3,1,24,2160,West Bromwich Albion,21,8,39,87,11,0,2,0,6.89,24
 E1,149550,Japhet Tanganga,62,3,0,23,2050,Sheffield United,13,6,5,62,1,0,6,1,6.76,23
 E1,128365,Gaizka Larrazabal Goikoetxea,68,2,7,22,1671,Bolton Wanderers,23,8,31,46,14,0,3,1,6.58,22
-E1,383815,Cian Ashford,43,2,6,23,1374,Cardiff City,26,13,29,21,31,0,1,0,6.72,23
+E1,383815,Cian Ashford,43,2,6,24,1383,Cardiff City,26,13,29,22,31,0,1,0,6.71,24
 E1,51293,Thelonius Bair,68,2,4,15,579,Bolton Wanderers,16,6,9,5,0,0,2,0,6.67,14
-E1,19211,Max Bird,54,2,4,16,620,Birmingham City,12,7,16,18,6,0,0,0,6.86,16
-E1,50856,Valentín Castellanos Giménez,48,2,4,21,1210,West Ham United,42,15,24,13,4,0,4,0,6.79,21
+E1,19211,Max Bird,54,2,4,17,647,Birmingham City,12,7,16,19,6,0,0,0,6.83,17
 E1,697,Manor Solomon,48,2,4,21,1376,West Ham United,21,5,37,20,31,0,2,0,6.97,21
-E1,19587,Ryan Manning,41,2,4,21,1617,Southampton,17,4,43,26,8,0,6,0,6.9,21
+E1,19587,Ryan Manning,41,2,4,22,1707,Southampton,18,4,43,31,8,0,6,0,6.88,22
 E1,557379,R. Kavuma McQueen,1355,2,2,22,1078,Portsmouth,33,12,10,35,38,0,2,0,6.68,22
 E1,17730,Benjamin House,1379,2,2,21,1732,Lincoln City,28,9,12,78,11,0,6,0,6.5,21
 E1,82034,Joshua Sheehan,68,2,2,23,2050,Bolton Wanderers,25,12,33,45,6,0,6,1,7.09,23
@@ -1516,10 +1516,10 @@ E1,201714,Aidan Morris,70,2,0,22,1980,Middlesbrough,28,10,20,107,14,0,3,0,7.21,2
 E1,330238,Lucas Pires Silva,44,1,6,18,1316,Burnley,9,4,24,64,11,0,3,0,6.72,18
 E1,380703,Rio Cardines,56,1,6,22,1694,Bristol City,10,2,53,54,6,0,1,0,6.74,22
 E1,137220,Andrew Moran,59,1,5,15,1050,Preston North End,20,6,18,27,14,0,4,0,6.68,15
-E1,162210,Arne Engels,48,1,5,22,1775,West Ham United,17,5,52,52,4,0,4,0,7.17,22
+E1,162210,Arne Engels,48,1,5,23,1860,West Ham United,18,6,52,53,4,0,5,0,7.13,23
 E1,402317,Romelle Donovan,62,1,3,18,946,Sheffield United,15,7,19,30,29,0,4,0,6.7,18
 E1,19130,Kalvin Phillips,62,1,3,17,1107,Sheffield United,8,3,16,57,5,0,4,1,6.8,17
-E1,41597,Christopher Willock,43,1,3,23,1337,Cardiff City,15,7,45,18,30,0,0,0,6.76,23
+E1,41597,Christopher Willock,43,1,3,24,1407,Cardiff City,15,7,46,18,30,0,0,0,6.74,24
 E1,17421,Callum Brittain,70,1,3,23,2012,Middlesbrough,20,7,37,69,37,0,6,0,6.87,23
 E1,335098,Viktor Widell,76,1,2,24,1535,Swansea City,29,8,14,71,21,0,2,0,6.6,24
 E1,297641,Jenson Metcalfe,58,1,2,23,1674,Millwall,13,3,25,71,8,0,8,1,6.65,23
@@ -1536,9 +1536,10 @@ E1,126791,Nathan Broadhead,1837,1,0,7,473,Wrexham,9,3,6,7,6,0,1,1,,7
 E1,19824,Jordan Zemura,38,1,0,15,906,Watford,8,2,15,37,10,0,3,1,6.18,15
 E1,362400,Maximilian Arfsten,70,1,0,23,1023,Middlesbrough,7,3,27,33,26,0,0,0,6.81,23
 E1,349224,Lisav Eissat,56,1,0,16,1251,Bristol City,13,2,8,32,7,0,2,1,6.48,15
+E1,339757,James Giles Beadle,54,1,0,20,1693,Birmingham City,1,1,1,2,0,56,0,1,6.69,20
 E1,130856,Hector Kyprianou,38,1,0,23,2001,Watford,17,6,10,71,9,0,8,0,6.47,23
 E1,144732,Thomas Doyle,39,0,4,23,936,Wolverhampton Wanderers,22,7,17,33,10,0,2,0,6.76,23
-E1,47521,Patrick Roberts,54,0,4,18,986,Birmingham City,9,4,29,24,12,0,1,0,6.62,17
+E1,47521,Patrick Roberts,54,0,4,19,1013,Birmingham City,10,5,29,26,13,0,1,0,6.58,18
 E1,19961,Harrison Burrows,62,0,4,16,1357,Sheffield United,12,4,21,42,8,0,2,0,6.68,16
 E1,19499,Joshua Tymon,76,0,4,23,2042,Swansea City,3,1,32,49,7,0,6,0,6.6,23
 E1,418851,Luca Bombino,75,0,3,19,1091,Stoke City,9,2,21,59,8,0,2,1,6.54,19
@@ -1555,11 +1556,11 @@ E1,19641,Danny McNamara,1335,0,1,20,1578,Charlton Athletic,2,1,12,50,4,0,7,1,6.2
 E1,284532,Zak Norton Sturge,58,0,1,20,1635,Millwall,5,0,15,59,13,0,4,1,6.41,20
 E1,325781,Ayodeji Akinola Elerewe,1379,0,1,20,1783,Lincoln City,14,3,6,40,6,0,2,1,6.28,20
 E1,123437,Dion Sanderson,69,0,1,22,1903,Derby County,2,0,2,51,4,0,5,1,6.57,22
-E1,196875,Joel Bagan,43,0,1,22,1959,Cardiff City,5,4,38,58,7,0,7,0,6.97,22
+E1,196875,Joel Bagan,43,0,1,23,2049,Cardiff City,5,4,39,61,7,0,7,0,6.96,23
 E1,17832,Matthew Pollock,38,0,1,23,2070,Watford,10,4,4,67,0,0,8,0,6.49,23
 E1,19258,Max O’Leary,60,0,1,24,2160,West Bromwich Albion,0,0,2,0,0,59,0,0,6.96,24
 E1,30809,Svante Ingel Ingelsson,75,0,0,8,226,Stoke City,1,0,3,8,1,0,3,1,,8
-E1,282060,Caspar Jander,41,0,0,8,433,Southampton,2,1,4,19,5,0,2,1,,8
+E1,282060,Caspar Jander,41,0,0,9,523,Southampton,2,1,4,22,6,0,2,1,,9
 E1,126630,Maksym Talovierov,75,0,0,13,541,Stoke City,3,1,0,14,0,0,2,1,6.48,13
 E1,162076,Dennis Cirkin,72,0,0,14,650,Queens Park Rangers,8,1,4,25,6,0,1,1,6.36,14
 E1,17740,Thomas Hamer,1379,0,0,13,684,Lincoln City,3,0,8,26,0,0,1,1,6.2,13
@@ -1569,26 +1570,25 @@ E1,19331,Connor Roberts,44,0,0,12,894,Burnley,2,1,6,19,1,0,1,1,6.04,12
 E1,17438,Conor McGrandles,1379,0,0,12,944,Lincoln City,5,2,5,41,4,0,5,1,6.45,12
 E1,274275,Brayann Pereira,60,0,0,12,959,West Bromwich Albion,2,0,10,20,14,0,3,1,6.55,12
 E1,325787,Derek Mazou-Sacko,58,0,0,19,1114,Millwall,10,3,6,47,0,0,7,0,6.43,19
-E1,19826,Krystian Bielik,43,0,0,17,1345,Cardiff City,9,3,6,42,5,0,7,0,6.55,16
 E1,127472,Nathaniel Phillips,60,0,0,20,1431,West Bromwich Albion,10,2,4,53,5,0,7,0,6.78,20
+E1,19826,Krystian Bielik,43,0,0,18,1435,Cardiff City,9,3,6,43,5,0,7,0,6.55,17
 E1,328273,Max Weiß,44,0,0,16,1440,Burnley,0,0,0,2,2,50,0,0,6.68,16
 E1,437930,Madiodio Dia,1355,0,0,19,1488,Portsmouth,10,0,4,45,2,0,0,1,6.56,19
 E1,18779,Hamza Dewan Choudhury,62,0,0,20,1557,Sheffield United,5,1,7,81,2,0,4,1,6.49,20
-E1,339757,James Giles Beadle,54,0,0,19,1603,Birmingham City,0,0,1,2,0,54,0,1,6.74,19
 E1,282254,Odeluga Offiah,59,0,0,21,1648,Preston North End,1,0,1,82,5,0,1,1,6.46,20
 E1,18202,Liam Kitching,62,0,0,19,1698,Sheffield United,12,2,6,56,1,0,9,0,6.44,19
 E1,231062,Arthur Okonkwo,1335,0,0,19,1710,Charlton Athletic,0,0,1,3,0,73,0,0,6.79,19
 E1,48033,Jacob Widell Zetterström,69,0,0,20,1800,Derby County,1,0,1,0,0,79,0,0,6.79,20
 E1,18820,Conor Coventry,1335,0,0,22,1846,Charlton Athletic,7,4,10,74,3,0,6,0,6.56,22
 E1,20384,Michael Cooper,62,0,0,22,1980,Sheffield United,0,0,0,2,0,52,0,0,6.71,22
-E1,126530,Daniel Peretz,41,0,0,23,2070,Southampton,0,0,0,1,0,95,0,0,7.18,23
-E1,90494,Nathan Newman Trott,43,0,0,23,2070,Cardiff City,0,0,0,0,1,85,0,0,6.78,23
 E1,1590,José Malheiro de Sá,39,0,0,23,2070,Wolverhampton Wanderers,0,0,0,0,1,51,1,0,6.75,23
 E1,153420,George Wickens,1379,0,0,24,2160,Lincoln City,1,0,5,0,4,72,1,0,6.5,24
 E1,301285,Pierce Charles,72,0,0,24,2160,Queens Park Rangers,0,0,4,1,0,65,1,0,7.03,24
 E1,158700,Viktor Johansson,75,0,0,24,2160,Stoke City,0,0,1,0,0,72,1,0,7.02,24
 E1,2549,Lawrence Vigouroux,76,0,0,24,2160,Swansea City,0,0,1,0,1,64,1,0,6.63,24
 E1,31098,Federico Ravaglia,38,0,0,24,2160,Watford,0,0,1,1,3,75,2,0,6.67,24
+E1,126530,Daniel Peretz,41,0,0,24,2160,Southampton,0,0,0,1,0,100,0,0,7.17,24
+E1,90494,Nathan Newman Trott,43,0,0,24,2160,Cardiff City,0,0,1,0,1,88,0,0,6.75,24
 E1,19881,Anthony Patterson,1837,0,0,24,2160,Wrexham,0,0,0,0,0,62,1,0,6.64,24
 EFL,343684,Thierno Barry,45,6,2,4,297,Everton,14,12,8,1,3,0,0,0,8.45,4
 EFL,284191,Harry Leonard,1350,4,0,3,242,Peterborough United,16,8,2,0,1,0,2,0,7.23,3
