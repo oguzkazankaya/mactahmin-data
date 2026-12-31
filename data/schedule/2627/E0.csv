@@ -199,76 +199,76 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 06/01/2027,19:30,Ipswich,Coventry,pre,1
 06/01/2027,20:15,Leeds,Man City,pre,1
 07/01/2027,20:00,Man United,Newcastle,pre,1
-16/01/2027,15:00,Aston Villa,Man United,pre,1
-16/01/2027,15:00,Bournemouth,Ipswich,pre,1
-16/01/2027,15:00,Brentford,Brighton,pre,1
+16/01/2027,12:30,Coventry,Everton,pre,1
 16/01/2027,15:00,Chelsea,Sunderland,pre,1
-16/01/2027,15:00,Coventry,Everton,pre,1
 16/01/2027,15:00,Hull,Arsenal,pre,1
 16/01/2027,15:00,Liverpool,Crystal Palace,pre,1
 16/01/2027,15:00,Man City,Nott'm Forest,pre,1
 16/01/2027,15:00,Newcastle,Fulham,pre,1
-16/01/2027,15:00,Tottenham,Leeds,pre,1
-23/01/2027,15:00,Arsenal,Newcastle,pre,1
-23/01/2027,15:00,Brighton,Man City,pre,1
-23/01/2027,15:00,Crystal Palace,Tottenham,pre,1
-23/01/2027,15:00,Everton,Brentford,pre,1
+16/01/2027,17:30,Aston Villa,Man United,pre,1
+17/01/2027,14:00,Bournemouth,Ipswich,pre,1
+17/01/2027,16:30,Tottenham,Leeds,pre,1
+18/01/2027,20:00,Brentford,Brighton,pre,1
 23/01/2027,15:00,Fulham,Aston Villa,pre,1
 23/01/2027,15:00,Ipswich,Hull,pre,1
-23/01/2027,15:00,Leeds,Chelsea,pre,1
-23/01/2027,15:00,Man United,Liverpool,pre,1
-23/01/2027,15:00,Nott'm Forest,Bournemouth,pre,1
-23/01/2027,15:00,Sunderland,Coventry,pre,1
+23/01/2027,17:30,Arsenal,Newcastle,pre,1
+23/01/2027,20:00,Brighton,Man City,pre,1
+24/01/2027,14:00,Crystal Palace,Tottenham,pre,1
+24/01/2027,14:00,Everton,Brentford,pre,1
+24/01/2027,14:00,Nott'm Forest,Bournemouth,pre,1
+24/01/2027,14:00,Sunderland,Coventry,pre,1
+24/01/2027,16:30,Man United,Liverpool,pre,1
+25/01/2027,20:00,Leeds,Chelsea,pre,1
+30/01/2027,12:30,Liverpool,Everton,pre,1
 30/01/2027,15:00,Aston Villa,Ipswich,pre,1
-30/01/2027,15:00,Bournemouth,Fulham,pre,1
-30/01/2027,15:00,Brentford,Man United,pre,1
-30/01/2027,15:00,Chelsea,Nott'm Forest,pre,1
-30/01/2027,15:00,Coventry,Leeds,pre,1
-30/01/2027,15:00,Hull,Crystal Palace,pre,1
-30/01/2027,15:00,Liverpool,Everton,pre,1
-30/01/2027,15:00,Man City,Arsenal,pre,1
 30/01/2027,15:00,Newcastle,Brighton,pre,1
-30/01/2027,15:00,Tottenham,Sunderland,pre,1
-06/02/2027,15:00,Arsenal,Liverpool,pre,1
+30/01/2027,17:30,Chelsea,Nott'm Forest,pre,1
+31/01/2027,14:00,Bournemouth,Fulham,pre,1
+31/01/2027,14:00,Coventry,Leeds,pre,1
+31/01/2027,14:00,Hull,Crystal Palace,pre,1
+31/01/2027,14:00,Tottenham,Sunderland,pre,1
+31/01/2027,16:30,Man City,Arsenal,pre,1
+01/02/2027,20:00,Brentford,Man United,pre,1
+05/02/2027,20:00,Leeds,Bournemouth,pre,1
+06/02/2027,12:30,Ipswich,Tottenham,pre,1
 06/02/2027,15:00,Brighton,Hull,pre,1
 06/02/2027,15:00,Crystal Palace,Coventry,pre,1
-06/02/2027,15:00,Everton,Newcastle,pre,1
-06/02/2027,15:00,Fulham,Man City,pre,1
-06/02/2027,15:00,Ipswich,Tottenham,pre,1
-06/02/2027,15:00,Leeds,Bournemouth,pre,1
-06/02/2027,15:00,Man United,Chelsea,pre,1
 06/02/2027,15:00,Nott'm Forest,Brentford,pre,1
 06/02/2027,15:00,Sunderland,Aston Villa,pre,1
-10/02/2027,20:00,Aston Villa,Bournemouth,pre,1
-10/02/2027,20:00,Coventry,Liverpool,pre,1
-10/02/2027,20:00,Crystal Palace,Brentford,pre,1
-10/02/2027,20:00,Everton,Leeds,pre,1
-10/02/2027,20:00,Fulham,Nott'm Forest,pre,1
-10/02/2027,20:00,Hull,Sunderland,pre,1
-10/02/2027,20:00,Ipswich,Arsenal,pre,1
-10/02/2027,20:00,Man United,Brighton,pre,1
-10/02/2027,20:00,Newcastle,Chelsea,pre,1
-10/02/2027,20:00,Tottenham,Man City,pre,1
-20/02/2027,15:00,Arsenal,Fulham,pre,1
+06/02/2027,17:30,Man United,Chelsea,pre,1
+07/02/2027,14:00,Everton,Newcastle,pre,1
+07/02/2027,14:00,Fulham,Man City,pre,1
+07/02/2027,16:30,Arsenal,Liverpool,pre,1
+09/02/2027,19:30,Aston Villa,Bournemouth,pre,1
+09/02/2027,19:30,Crystal Palace,Brentford,pre,1
+09/02/2027,19:30,Hull,Sunderland,pre,1
+09/02/2027,20:15,Man United,Brighton,pre,1
+10/02/2027,19:30,Coventry,Liverpool,pre,1
+10/02/2027,19:30,Everton,Leeds,pre,1
+10/02/2027,19:30,Fulham,Nott'm Forest,pre,1
+10/02/2027,19:30,Newcastle,Chelsea,pre,1
+10/02/2027,20:15,Tottenham,Man City,pre,1
+11/02/2027,20:00,Ipswich,Arsenal,pre,1
+20/02/2027,12:30,Arsenal,Fulham,pre,1
 20/02/2027,15:00,Bournemouth,Crystal Palace,pre,1
 20/02/2027,15:00,Brentford,Coventry,pre,1
-20/02/2027,15:00,Brighton,Tottenham,pre,1
 20/02/2027,15:00,Chelsea,Ipswich,pre,1
 20/02/2027,15:00,Leeds,Aston Villa,pre,1
-20/02/2027,15:00,Liverpool,Hull,pre,1
-20/02/2027,15:00,Man City,Newcastle,pre,1
-20/02/2027,15:00,Nott'm Forest,Man United,pre,1
 20/02/2027,15:00,Sunderland,Everton,pre,1
-27/02/2027,15:00,Aston Villa,Chelsea,pre,1
+20/02/2027,17:30,Man City,Newcastle,pre,1
+21/02/2027,14:00,Liverpool,Hull,pre,1
+21/02/2027,16:30,Nott'm Forest,Man United,pre,1
+22/02/2027,20:00,Brighton,Tottenham,pre,1
+26/02/2027,20:00,Fulham,Leeds,pre,1
+27/02/2027,12:30,Hull,Man City,pre,1
 27/02/2027,15:00,Coventry,Bournemouth,pre,1
 27/02/2027,15:00,Crystal Palace,Sunderland,pre,1
 27/02/2027,15:00,Everton,Nott'm Forest,pre,1
-27/02/2027,15:00,Fulham,Leeds,pre,1
-27/02/2027,15:00,Hull,Man City,pre,1
 27/02/2027,15:00,Ipswich,Brighton,pre,1
-27/02/2027,15:00,Man United,Arsenal,pre,1
 27/02/2027,15:00,Newcastle,Brentford,pre,1
-27/02/2027,15:00,Tottenham,Liverpool,pre,1
+27/02/2027,17:30,Tottenham,Liverpool,pre,1
+28/02/2027,14:00,Aston Villa,Chelsea,pre,1
+28/02/2027,16:30,Man United,Arsenal,pre,1
 03/03/2027,20:00,Arsenal,Crystal Palace,pre,1
 03/03/2027,20:00,Bournemouth,Tottenham,pre,1
 03/03/2027,20:00,Brentford,Ipswich,pre,1
