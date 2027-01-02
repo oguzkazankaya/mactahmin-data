@@ -160,10 +160,10 @@ Date,Time,HomeTeam,AwayTeam,Status,TimeValid
 20/12/2026,17:00,Genoa,Udinese,post,1
 20/12/2026,19:45,Atalanta,Napoli,post,1
 02/01/2027,11:30,Cagliari,Genoa,post,1
-02/01/2027,14:00,Fiorentina,Lazio,pre,1
-02/01/2027,14:00,Torino,Venezia,pre,1
-02/01/2027,17:00,Roma,Frosinone,pre,1
-02/01/2027,19:45,Monza,Milan,pre,1
+02/01/2027,14:00,Fiorentina,Lazio,post,1
+02/01/2027,14:00,Torino,Venezia,post,1
+02/01/2027,17:00,Roma,Frosinone,post,1
+02/01/2027,19:45,Monza,Milan,in,1
 03/01/2027,11:30,Inter,Sassuolo,pre,1
 03/01/2027,14:00,Como,Lecce,pre,1
 03/01/2027,14:00,Udinese,Atalanta,pre,1
